@@ -108,6 +108,8 @@
       t.last = Date.now();
       persist();
       Store.push(topicId, kind, row);
+      if (kind === 'quiz') Store.pushQuiz(topicId, row);
+      if (kind === 'practice') Store.pushPractice(topicId, row);
       return row;
     },
 
@@ -128,6 +130,46 @@
         .upsert(payload, { onConflict: 'learner,topic_id,kind' })
         .then(function (res) {
           if (res && res.error) console.info('[conv] 서버 저장 실패:', res.error.message);
+        });
+    },
+
+    /* 퀴즈 한 판 결과 → conv_quiz_results (한 판씩 쌓임) */
+    pushQuiz: function (topicId, row) {
+      var c = sb();
+      if (!c) return;
+      var total = Math.round(row.total || 10);
+      var score = Math.round(typeof row.best === 'number' ? row.best : 0);
+      var percent = typeof row.percent === 'number'
+        ? Math.round(row.percent)
+        : (total ? Math.round((score / total) * 100) : 0);
+      c.from('conv_quiz_results')
+        .insert({
+          learner: db.current,
+          topic_id: topicId,
+          score: score,
+          total: total,
+          percent: percent,
+          answers: Array.isArray(row.answers) ? row.answers : [],
+        })
+        .then(function (res) {
+          if (res && res.error) console.info('[conv] 퀴즈 결과 저장 실패:', res.error.message);
+        });
+    },
+
+    /* 구문 연습(따라 말하기) 마침 → conv_practice_log */
+    pushPractice: function (topicId, row) {
+      var c = sb();
+      if (!c) return;
+      c.from('conv_practice_log')
+        .insert({
+          learner: db.current,
+          topic_id: topicId,
+          rounds: Math.round(row.reps || 4),
+          sentences: Math.round(row.sentences || 30),
+          seconds: row.seconds == null ? null : Math.round(row.seconds),
+        })
+        .then(function (res) {
+          if (res && res.error) console.info('[conv] 연습 기록 저장 실패:', res.error.message);
         });
     },
 

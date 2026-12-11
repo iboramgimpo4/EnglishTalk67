@@ -10,7 +10,7 @@ window.CONV_CONFIG = {
   supabase: {
     url: "https://lrshkvzgbxefanylvbrw.supabase.co",
     key: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imxyc2hrdnpnYnhlZmFueWx2YnJ3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY1MDc5NzMsImV4cCI6MjExMjA4Mzk3M30.NZgtj1Wj5Z632Ix86CxL0K79bjSF-DJfw1-OF7IigX4",
-    enabled: false, // SQL 적용 후 true
+    enabled: true, // conv_ 테이블과 anon 정책 생성 후 켬
   },
   // 따라 말하기 대기 시간: 3~4초 (문장 길이에 비례)
   talkSeconds: { min: 3, max: 4 },

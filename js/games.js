@@ -942,7 +942,7 @@
 
     function finish() {
       var percent = Math.round((score / qs.length) * 100);
-      if (store() && t) store().mark(t.id, 'quiz', { best: score, total: qs.length, percent: percent });
+      if (store() && t) store().mark(t.id, 'quiz', { best: score, total: qs.length, percent: percent, answers: results });
       var stars = percent >= 90 ? '★★★' : percent >= 70 ? '★★☆' : percent >= 50 ? '★☆☆' : '☆☆☆';
       var dots = results.map(function (r) {
         return '<i class="' + (r.ok ? 'ok' : 'no') + '">' + (r.ok ? '✓' : '✕') + '</i>';
