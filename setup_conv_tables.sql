@@ -110,12 +110,18 @@ create policy conv_practice_admin_read on public.conv_practice_log
   using (exists (select 1 from public.profiles p where p.id = auth.uid() and p.is_admin));
 
 -- 5-3. (선택) 로그인 없이 '이름'만으로 저장하는 교실용 설정
---      프로토타입을 교실에서 바로 쓰려면 아래 3줄의 주석을 풀어 실행하세요.
---      이름만 알면 누구나 그 기록을 읽고 쓸 수 있으므로, 정식 배포 전에는
---      다시 지우고 Supabase Auth 로그인으로 바꾸는 것을 권합니다.
+--      프로토타입을 교실에서 바로 쓰려면 아래 6줄의 주석을 풀어 실행하세요.
+--      ※ 정책(policy)만으로는 동작하지 않습니다. 이 프로젝트는 anon 역할의
+--        테이블 권한이 회수되어 있어 grant 까지 함께 줘야 합니다.
+--      ※ 이름만 알면(anon 키를 가진 사람이면) 누구나 그 기록을 읽고 쓸 수 있고,
+--        anon 키는 이 저장소(config.js)에 공개되어 있습니다. 정식 배포 전에는
+--        아래 grant 와 정책을 다시 지우고 Supabase Auth 로그인으로 바꾸세요.
 -- create policy conv_progress_class on public.conv_progress     for all to anon using (true) with check (true);
 -- create policy conv_quiz_class     on public.conv_quiz_results for all to anon using (true) with check (true);
 -- create policy conv_practice_class on public.conv_practice_log for all to anon using (true) with check (true);
+-- grant select, insert, update on public.conv_progress     to anon;
+-- grant select, insert         on public.conv_quiz_results to anon;
+-- grant select, insert         on public.conv_practice_log to anon;
 
 -- ── 6. 선생님용 요약 뷰 ─────────────────────────────────
 create or replace view public.conv_topic_summary
@@ -140,5 +146,6 @@ commit;
 -- 1) 프로토타입 config.js 의 supabase.enabled 를 true 로 바꾼다.
 -- 2) 페이지에 supabase-js 를 싣는다(예:
 --    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>).
--- 3) 로그인 없이 쓰려면 위 5-3 주석을 풀어 anon 정책을 만든다.
+-- 3) 로그인 없이 쓰려면 위 5-3 주석을 풀어 anon 정책과 grant 를 만든다.
+--    (이 프로젝트는 anon 테이블 권한이 회수되어 있어 정책만으로는 동작하지 않는다.)
 -- ============================================================

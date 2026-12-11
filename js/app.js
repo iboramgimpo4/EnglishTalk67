@@ -736,6 +736,10 @@
   document.addEventListener('DOMContentLoaded', function () {
     renderChips();
     renderHome();
+    /* 켜져 있으면 서버에 쌓인 그 사람 기록을 받아 화면에 바로 반영한다. */
+    if (window.ConvStore && window.ConvStore.pull) {
+      window.ConvStore.pull(function (err, changed) { if (!err && changed) renderHome(); });
+    }
     $('#pPlay').addEventListener('click', function () {
       var t = P.topic;
       if (!t) return;

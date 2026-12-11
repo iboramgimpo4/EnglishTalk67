@@ -7,7 +7,7 @@
   배포 주소: https://iboramgimpo4.github.io/EnglishTalk90/
 - 문장 음성 2,700개 + 정답/오답·효과음 4개를 `edge-tts`로 미리 만들어 두었습니다.
 - 사진·음원이 아직 없어도 자리 표시(이모지)로 화면이 깨지지 않습니다.
-- 학습 기록은 지금 브라우저(localStorage)에 저장되고, Supabase `conv_` 테이블에 붙일 준비가 되어 있습니다.
+- 학습 기록은 브라우저(localStorage)에 저장되고, Supabase `conv_` 테이블에도 함께 저장됩니다(아래 anon 권한을 준 뒤부터).
 
 ## 실행
 
@@ -92,7 +92,8 @@ conv_app/
 2. `index.html`에 supabase-js를 추가:
    `<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>`
 3. 단어장 계정으로 로그인해 쓰려면 그대로 두고, 로그인 없이 이름만 쓰려면 SQL의 `5-3` 주석을 풀어
-   anon 정책을 만듭니다(교실용, 정식 배포 전 제거 권장).
+   anon 정책 **과 grant 3줄**을 함께 만듭니다(교실용, 정식 배포 전 제거 권장).
+   이 프로젝트는 anon 역할의 테이블 권한이 회수되어 있어 정책만 만들어서는 동작하지 않습니다.
 
 ## 자체 점검(Playwright)
 
@@ -120,7 +121,7 @@ python3 tools/test_app.py
   다시 인코딩해 72MB → 10MB로 줄였고, 토픽 아이콘은 1254px PNG(1.3MB)를 384px로 줄여 117MB → 7MB로
   줄였습니다. 원본은 `assets/_gen/`(저장소 제외)에 백업해 두었습니다.
 - ①의 자동 진행은 화면이 꺼지거나 탭이 백그라운드로 가면 느려집니다(브라우저의 requestAnimationFrame 제한).
-- 학습 기록은 브라우저를 바꾸면 이어지지 않습니다. Supabase를 켜면 이어집니다.
+- 학습 기록은 브라우저를 바꾸면 이어지지 않습니다. anon 권한을 주면 같은 이름으로 들어올 때 서버 기록을 받아 이어집니다.
 ## 배포 (GitHub Pages)
 
 `main` 브랜치 루트를 그대로 올리면 됩니다. `assets/_gen/`, `tmp/`, `screenshots/`,

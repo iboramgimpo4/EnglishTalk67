@@ -173,6 +173,41 @@
         });
     },
 
+    /* 서버에서 그 사람 기록을 받아 로컬에 합친다(설정이 켜져 있을 때만).
+       서버 기록이 더 최근이면 서버 값을 쓴다. 실패해도 학습은 막지 않는다. */
+    pull: function (done) {
+      var c = sb();
+      if (!c) { if (done) done(null, 0); return; }
+      var name = db.current;
+      c.from('conv_progress')
+        .select('topic_id,kind,best,detail,updated_at')
+        .eq('learner', name)
+        .then(function (res) {
+          if (!res || res.error || !Array.isArray(res.data)) {
+            if (res && res.error) console.info('[conv] 서버 불러오기 실패:', res.error.message);
+            if (done) done((res && res.error) || null, 0);
+            return;
+          }
+          var changed = 0;
+          res.data.forEach(function (r) {
+            var at = Date.parse(r.updated_at) || Date.now();
+            if (!db.progress[name]) db.progress[name] = {};
+            var t = db.progress[name][r.topic_id] || (db.progress[name][r.topic_id] = {});
+            var row = t[r.kind] || {};
+            if (row.at && row.at > at) return;   /* 로컬이 더 최근이면 그대로 둔다 */
+            var detail = (r.detail && typeof r.detail === 'object') ? r.detail : {};
+            for (var k in detail) if (Object.prototype.hasOwnProperty.call(detail, k)) row[k] = detail[k];
+            if (r.best != null) row.best = Number(r.best);
+            row.at = at;
+            t[r.kind] = row;
+            t.last = Math.max(t.last || 0, at);
+            changed++;
+          });
+          if (changed) persist();
+          if (done) done(null, changed);
+        });
+    },
+
     soundOn: function () {
       return db.sound !== false;
     },

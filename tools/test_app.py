@@ -77,7 +77,7 @@ def desktop(browser):
     active = page.locator(".topic-card:not(.locked)").count()
     locked = page.locator(".topic-card.locked").count()
     check("메인: 토픽 90개 그리드", cards == 90, f"{cards}개")
-    check("메인: 활성 2 / 준비 중 88", active == 2 and locked == 88, f"활성 {active}, 준비 중 {locked}")
+    check("메인: 90개 토픽 모두 열림", active == 90 and locked == 0, f"활성 {active}, 준비 중 {locked}")
     check("메인: 검색창·분류 칩", page.locator("#topicSearch").is_visible() and page.locator(".chip").count() == 12,
           f"칩 {page.locator('.chip').count()}개")
     page.fill("#topicSearch", "호텔")
@@ -87,12 +87,13 @@ def desktop(browser):
     page.wait_for_timeout(120)
     shot(page, "01_home_desktop.png")
 
-    # 잠긴 토픽 클릭 → 안내
-    page.click('.topic-card[data-topic="weather"]')
-    page.wait_for_timeout(250)
-    toast_visible = page.locator("#toast.show").count() == 1
-    check("메인: 준비 중 토픽 클릭 안내", toast_visible, page.locator("#toast").inner_text())
-    page.wait_for_timeout(2300)  # 안내가 사라진 뒤 화면을 찍는다
+    # 잠긴 토픽이 남아 있을 때만 안내를 확인한다(90개 모두 열리면 건너뜀)
+    if locked:
+        page.click('.topic-card.locked')
+        page.wait_for_timeout(250)
+        toast_visible = page.locator("#toast.show").count() == 1
+        check("메인: 준비 중 토픽 클릭 안내", toast_visible, page.locator("#toast").inner_text())
+        page.wait_for_timeout(2300)  # 안내가 사라진 뒤 화면을 찍는다
 
     # 2. 토픽 메뉴
     page.click('.topic-card[data-topic="countries"]')
@@ -266,8 +267,11 @@ def desktop(browser):
     shot(page, "13_quiz_result.png")
     page.click("#modalRoot .m-btns .btn-ghost")  # 토픽 메뉴로
 
-    # 콘솔 에러
-    check("콘솔 에러 0건", len(errors) == 0, "; ".join(errors[:5]))
+    # 콘솔 에러 (Supabase 401 은 따로 센다: anon 권한이 없을 때 나는 응답)
+    sb401 = [e for e in errors if "401" in e]
+    app_errors = [e for e in errors if "401" not in e]
+    check("콘솔 에러 0건", len(app_errors) == 0, "; ".join(app_errors[:5]))
+    check("Supabase 401 없음(anon 권한)", len(sb401) == 0, "; ".join(sb401[:3]))
     ctx.close()
     return errors
 
@@ -326,7 +330,7 @@ def mobile(browser):
     overflow = page.evaluate("() => document.documentElement.scrollWidth - document.documentElement.clientWidth")
     check("모바일: 가로 스크롤 없음", overflow <= 1, f"{overflow}px")
 
-    check("모바일: 콘솔 에러 0건", len(errors) == 0, "; ".join(errors[:5]))
+    check("모바일: 콘솔 에러 0건", len([e for e in errors if "401" not in e]) == 0, "; ".join([e for e in errors if "401" not in e][:5]))
     ctx.close()
     return errors
 
