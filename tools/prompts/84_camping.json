@@ -1,0 +1,190 @@
+{
+ "num": 84,
+ "id": "camping",
+ "title_ko": "캠핑",
+ "title_en": "Camping",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature orange dome tent pitched on a small patch of green moss with a tiny glowing campfire made of crossed logs and a little enamel mug beside it, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no numbers, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, warm late-afternoon daylight with soft shadows and gentle evening lantern light, no text, no letters, no numbers, no logos, no watermark, and nothing readable on any sign, ticket, package, cooler, tent flap, map or phone screen. The recurring subject is a Korean woman in her early twenties with long dark hair tied in a low ponytail, wearing an olive-green outdoor shell jacket over a gray fleece, black hiking pants and dark trail shoes. Her close friend is a Korean woman in her mid-twenties with a short bob in a mustard-yellow puffer jacket and black leggings. Settings: a well-kept Korean forest campsite with numbered grass pitches separated by low wooden posts, a green and orange dome tent, a folding table and camp chairs, a stone fire pit with a small grill, a wooden sink and washing-up area, a small campsite shop near the entrance gate, and a calm lake with pine trees on the far shore. Frame each photo as a medium shot from the waist up with her face clearly visible and in focus, and keep her face and expression the main subject of the frame.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Do you want to go camping this weekend?",
+   "ko": "이번 주말에 캠핑 갈래?",
+   "img_prompt": "the woman standing in her open-plan living room holding her phone to her ear with a small excited smile, a folded green tent bag and a rolled sleeping mat leaning against the sofa behind her"
+  },
+  {
+   "idx": 2,
+   "en": "Let's leave early to avoid the traffic.",
+   "ko": "차 막히기 전에 일찍 출발하자.",
+   "img_prompt": "the woman loading a plastic cooler and a folded camp chair into the trunk of a small SUV in a quiet apartment parking lot in early morning light, her friend lifting a duffel bag beside her"
+  },
+  {
+   "idx": 3,
+   "en": "Did you book the campsite already?",
+   "ko": "캠핑장은 벌써 예약했어?",
+   "img_prompt": "the woman sitting in the passenger seat of the car looking at her friend who is driving, a phone with a plain blurred booking screen in her hand, green fields passing outside the window"
+  },
+  {
+   "idx": 4,
+   "en": "How much is it for one night?",
+   "ko": "하룻밤에 얼마예요?",
+   "img_prompt": "the woman asking a young campsite staff member in a navy vest at the small entrance shop, a wooden counter with a card reader and a stack of paper slips between them"
+  },
+  {
+   "idx": 5,
+   "en": "Is there a power outlet at our site?",
+   "ko": "우리 사이트에 전기 콘센트 있어요?",
+   "img_prompt": "the woman crouching beside a low wooden post with a small gray electrical box on it, pointing at it while her friend stands nearby holding an extension cord"
+  },
+  {
+   "idx": 6,
+   "en": "We need to check in before six.",
+   "ko": "6시 전에 체크인해야 해.",
+   "img_prompt": "the woman walking toward the campsite entrance gate with a backpack on, glancing at her wristwatch in warm late-afternoon light, her friend catching up behind her"
+  },
+  {
+   "idx": 7,
+   "en": "Where should we set up the tent?",
+   "ko": "텐트를 어디에 칠까?",
+   "img_prompt": "the woman standing on an empty grass pitch looking around with both hands on her hips, a flat grassy area with wooden posts and pine trees at the edge, her friend beside her holding a tent bag"
+  },
+  {
+   "idx": 8,
+   "en": "Can you hold the pole while I hammer the peg?",
+   "ko": "내가 팩 칠 동안 장대 좀 잡아 줄래?",
+   "img_prompt": "the woman kneeling on the grass hammering a metal peg into the ground with a small mallet while her friend holds the half-raised tent pole upright, the green and orange tent partly standing"
+  },
+  {
+   "idx": 9,
+   "en": "This spot is flat and near the water.",
+   "ko": "여기가 평평하고 물가에서도 가까워.",
+   "img_prompt": "the woman standing at the edge of the pitch looking toward a calm lake reflecting the trees, the pitched tent just behind her and grass all around"
+  },
+  {
+   "idx": 10,
+   "en": "It's getting windy. Let's tie the tent down.",
+   "ko": "바람이 세지네. 텐트 단단히 묶자.",
+   "img_prompt": "the woman pulling a guy line taut and tying it to a peg, her hair blowing across her face, tall grass bending in the wind and gray clouds above the treetops"
+  },
+  {
+   "idx": 11,
+   "en": "Did you bring the lantern and batteries?",
+   "ko": "랜턴하고 건전지 챙겼어?",
+   "img_prompt": "the woman kneeling inside the open tent door sorting a small plastic box of batteries and a camping lantern on a sleeping mat, her friend looking in from outside"
+  },
+  {
+   "idx": 12,
+   "en": "I forgot the matches for the fire.",
+   "ko": "불 피울 성냥을 깜빡했어.",
+   "img_prompt": "the woman standing over the stone fire pit with an open cardboard box of kitchen supplies, her face fallen in disappointment, a stack of split firewood beside the pit"
+  },
+  {
+   "idx": 13,
+   "en": "Let's gather some dry wood over there.",
+   "ko": "저기서 마른 나무 좀 모으자.",
+   "img_prompt": "the woman bending to pick up dry fallen branches among pine trees at the edge of the campsite, an armful of twigs already in her other arm, her friend collecting wood nearby"
+  },
+  {
+   "idx": 14,
+   "en": "The fire won't start in this damp air.",
+   "ko": "공기가 눅눅해서 불이 안 붙네.",
+   "img_prompt": "the woman crouching low over the fire pit blowing gently at a small smoking pile of twigs and paper, a thin wisp of smoke rising, her friend watching from a camp chair"
+  },
+  {
+   "idx": 15,
+   "en": "We should put out the fire before bed.",
+   "ko": "자기 전에 불은 꺼야 해.",
+   "img_prompt": "the woman pouring water from a metal kettle onto the glowing embers of the fire pit at night, steam rising, her face lit warmly from below, the tent glowing behind her"
+  },
+  {
+   "idx": 16,
+   "en": "What should we cook for dinner?",
+   "ko": "저녁은 뭐 해 먹을까?",
+   "img_prompt": "the woman standing at the folding camp table with a small gas stove, holding a pack of instant noodles in one hand and a pan in the other, food bags and a cooler around her"
+  },
+  {
+   "idx": 17,
+   "en": "Let's grill some pork and vegetables.",
+   "ko": "고기랑 채소 좀 구워 먹자.",
+   "img_prompt": "the woman turning slices of pork and green vegetables with tongs on a small grill over the fire pit, smoke curling up, her friend holding a plate ready"
+  },
+  {
+   "idx": 18,
+   "en": "The food tastes better outside.",
+   "ko": "밖에서 먹으니까 더 맛있다.",
+   "img_prompt": "the woman sitting in a camp chair with a bowl in her lap eating happily, the small table with plates of grilled food in front of her, warm lantern light and trees behind"
+  },
+  {
+   "idx": 19,
+   "en": "Can I have another cup of coffee?",
+   "ko": "커피 한 잔 더 줘?",
+   "img_prompt": "the woman holding out a small enamel mug toward her friend who is pouring from a steaming kettle on the camp stove, early morning mist over the grass"
+  },
+  {
+   "idx": 20,
+   "en": "There are too many mosquitoes here.",
+   "ko": "여기 모기가 너무 많아.",
+   "img_prompt": "the woman swatting at the air with one hand and waving her other hand near her face, an annoyed expression, the tent and trees in the soft dusk behind her"
+  },
+  {
+   "idx": 21,
+   "en": "Put on some bug spray before it gets dark.",
+   "ko": "어두워지기 전에 모기 기피제 발라.",
+   "img_prompt": "the woman spraying insect repellent onto her arm while her friend does the same beside her, the two standing outside the tent in the fading light"
+  },
+  {
+   "idx": 22,
+   "en": "My sleeping bag is really warm.",
+   "ko": "내 침낭 정말 따뜻해.",
+   "img_prompt": "the woman lying inside a zipped-up sleeping bag inside the tent, only her face and hands out, a small lantern glowing beside her head, cozy and content"
+  },
+  {
+   "idx": 23,
+   "en": "I can hear the crickets all night.",
+   "ko": "밤새 귀뚜라미 소리가 들려.",
+   "img_prompt": "the woman sitting up in her sleeping bag at the open tent door looking out at the dark campsite with a distant lantern, moonlight on the grass"
+  },
+  {
+   "idx": 24,
+   "en": "I didn't sleep well because of the cold.",
+   "ko": "추워서 잠을 잘 못 잤어.",
+   "img_prompt": "the woman stepping out of the tent in the morning wrapped in her puffy jacket, hair messy, rubbing her eyes with a tired face, dew on the grass"
+  },
+  {
+   "idx": 25,
+   "en": "It's supposed to rain tomorrow morning.",
+   "ko": "내일 아침에 비가 온대.",
+   "img_prompt": "the woman looking up at heavy gray clouds over the treetops while holding her phone, her friend beside her also glancing upward, the tent behind them"
+  },
+  {
+   "idx": 26,
+   "en": "Let's pack up the chairs first.",
+   "ko": "의자부터 접자.",
+   "img_prompt": "the woman folding a camp chair flat on the grass, a bag of other folded chairs beside her, the tent still standing in the background"
+  },
+  {
+   "idx": 27,
+   "en": "Don't leave any trash behind.",
+   "ko": "쓰레기 하나도 남기지 마.",
+   "img_prompt": "the woman picking up a plastic bag and a paper cup from the grass and putting them into a large trash bag, her friend holding the bag open"
+  },
+  {
+   "idx": 28,
+   "en": "The bathroom is a five-minute walk away.",
+   "ko": "화장실은 걸어서 5분 거리에 있어.",
+   "img_prompt": "the woman pointing down a gravel path between pine trees toward a small wooden cabin building in the distance, her friend looking that way"
+  },
+  {
+   "idx": 29,
+   "en": "Can we stay one more night?",
+   "ko": "하룻밤 더 묵어도 돼요?",
+   "img_prompt": "the woman talking to the young campsite staff member at the entrance shop counter, leaning slightly forward with a hopeful smile, the campsite visible through the open door behind"
+  },
+  {
+   "idx": 30,
+   "en": "Camping was more fun than I expected.",
+   "ko": "캠핑이 생각보다 훨씬 재밌었어.",
+   "img_prompt": "the woman walking away from the empty pitch carrying her backpack and smiling back over her shoulder, the flattened grass where the tent stood, the lake glinting behind her"
+  }
+ ]
+}

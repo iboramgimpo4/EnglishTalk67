@@ -1,0 +1,197 @@
+{
+ "num": 60,
+ "id": "gift",
+ "title_ko": "선물 고르기",
+ "title_en": "Choosing a Gift",
+ "emoji": "🎁",
+ "category": "생활",
+ "color": "#FCE7F3",
+ "ink": "#BE185D",
+ "active": true,
+ "icon": "assets/icons/topic_60.png",
+ "img_dir": "assets/img/gift",
+ "audio_dir": "assets/audio/gift",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "I need a birthday gift for my best friend.",
+   "ko": "가장 친한 친구 생일 선물을 사야 해요."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Do you have any ideas for a small gift?",
+   "ko": "작은 선물로 뭐가 좋을지 아이디어 있어요?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "How much would you like to spend?",
+   "ko": "예산은 얼마 정도 생각하세요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "I'm thinking around thirty thousand won.",
+   "ko": "3만 원 정도 생각하고 있어요."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "She likes candles and pretty notebooks.",
+   "ko": "걔는 캔들이랑 예쁜 노트를 좋아해요."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "This scented candle set is popular these days.",
+   "ko": "요즘 이 향초 세트가 인기예요."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Can I see that one in the box?",
+   "ko": "저거 상자에 든 걸로 보여 주시겠어요?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Do you have this in a different color?",
+   "ko": "이거 다른 색으로도 있나요?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "We have it in pink, mint, and beige.",
+   "ko": "핑크, 민트, 베이지 색으로 있어요."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "I'll take the pink one, please.",
+   "ko": "핑크색으로 주세요."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Can you gift-wrap it for me?",
+   "ko": "선물 포장해 주시겠어요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Would you like a ribbon and a card?",
+   "ko": "리본이랑 카드도 넣어 드릴까요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Yes, and please write \"Happy birthday\" on the card.",
+   "ko": "네, 카드에 \"생일 축하해\"라고 써 주세요."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "I'd like to return this, if that's okay.",
+   "ko": "이거 반품하고 싶어요, 괜찮을까요?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Do you have the receipt with you?",
+   "ko": "영수증 가지고 계세요?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "I bought the wrong size.",
+   "ko": "사이즈를 잘못 샀어요."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Could I exchange it for a larger one?",
+   "ko": "더 큰 걸로 교환할 수 있을까요?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "A gift card might be safer.",
+   "ko": "상품권이 더 안전할지도 몰라요."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Is there a shop where I can buy flowers?",
+   "ko": "꽃 살 수 있는 가게가 있나요?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "What would be a good gift for my mom?",
+   "ko": "엄마 선물로 뭐가 좋을까요?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "A warm scarf would be nice in winter.",
+   "ko": "겨울엔 따뜻한 목도리가 좋을 것 같아요."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "I'm looking for something handmade.",
+   "ko": "수제 물건을 찾고 있어요."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "This shop sells gifts made by local artists.",
+   "ko": "이 가게는 지역 작가들이 만든 선물을 팔아요."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "How much is this in total?",
+   "ko": "이거 총 얼마예요?"
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "I'll pay in cash.",
+   "ko": "현금으로 낼게요."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Where is the cashier?",
+   "ko": "계산대가 어디예요?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Would you like a bag for that?",
+   "ko": "봉투 필요하세요?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "She'll love this.",
+   "ko": "걔가 이거 정말 좋아할 거야."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "I'm not sure yet. Let me look around a little more.",
+   "ko": "아직 잘 모르겠어요. 좀 더 둘러볼게요."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Do you know when the sale ends?",
+   "ko": "세일이 언제 끝나는지 아세요?"
+  }
+ ]
+}

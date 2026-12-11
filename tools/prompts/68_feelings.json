@@ -1,0 +1,190 @@
+{
+ "num": 68,
+ "id": "feelings",
+ "title_ko": "기분 표현",
+ "title_en": "Talking About Feelings",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a small plush heart cushion beside a tiny box of tissues on a warm wooden table, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, soft natural light and gentle window light, no text, no letters, no numbers, no logos, no watermark, and nothing readable on any screen, paper, sign or book cover. Everyday Korean settings: a warm apartment bedroom and living room, a quiet cafe, a classroom, a small office, a park bench, a bus stop and a neighborhood street. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a light beige coat outdoors and a cream sweater indoors. Her close friend is a Korean woman in her mid-twenties with a short bob, wearing a gray knit top.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "I'm feeling great today.",
+   "ko": "오늘 기분이 정말 좋아.",
+   "img_prompt": "the woman stretching both arms up by the bedroom window in bright morning sunlight, eyes closed and smiling"
+  },
+  {
+   "idx": 2,
+   "en": "I'm a little tired.",
+   "ko": "좀 피곤해.",
+   "img_prompt": "the woman at her office desk resting her chin on one hand with heavy eyes, a mug and papers beside her"
+  },
+  {
+   "idx": 3,
+   "en": "I feel nervous about the test.",
+   "ko": "시험 때문에 긴장돼.",
+   "img_prompt": "the woman at a classroom desk holding a pencil with both hands, biting her lip, empty desks around her"
+  },
+  {
+   "idx": 4,
+   "en": "I'm so happy to see you.",
+   "ko": "너 만나서 너무 반가워.",
+   "img_prompt": "the woman hugging her friend warmly on a neighborhood street, both laughing, shopping bags at their feet"
+  },
+  {
+   "idx": 5,
+   "en": "I feel lonely these days.",
+   "ko": "요즘 외로워.",
+   "img_prompt": "the woman alone in her dim apartment by the window holding a warm cup, looking out at city lights"
+  },
+  {
+   "idx": 6,
+   "en": "I'm really stressed out.",
+   "ko": "스트레스가 정말 심해.",
+   "img_prompt": "the woman at her office desk with both hands pressed to her hair, eyes shut, a tall pile of documents in front of her"
+  },
+  {
+   "idx": 7,
+   "en": "I feel sad for no reason.",
+   "ko": "이유 없이 슬퍼.",
+   "img_prompt": "the woman sitting on a park bench in a beige coat looking down at her hands, an overcast gray sky and bare trees behind"
+  },
+  {
+   "idx": 8,
+   "en": "I'm excited about the trip.",
+   "ko": "여행이 기대돼.",
+   "img_prompt": "the woman kneeling on the bedroom floor packing an open suitcase with folded clothes, smiling at a small travel pouch"
+  },
+  {
+   "idx": 9,
+   "en": "I'm a bit worried about my mom.",
+   "ko": "엄마가 조금 걱정돼.",
+   "img_prompt": "the woman on the living room sofa with a phone at her ear, brow furrowed and free hand on her knee"
+  },
+  {
+   "idx": 10,
+   "en": "I feel like myself again.",
+   "ko": "이제 다시 내 기분으로 돌아온 것 같아.",
+   "img_prompt": "the woman on the sofa with a blanket over her knees holding a warm drink with both hands, a soft relieved smile"
+  },
+  {
+   "idx": 11,
+   "en": "I'm exhausted after work.",
+   "ko": "일하고 나면 녹초가 돼.",
+   "img_prompt": "the woman walking home along an evening street in her beige coat with a tote bag, shoulders drooping, streetlights on"
+  },
+  {
+   "idx": 12,
+   "en": "I'm so proud of you.",
+   "ko": "네가 정말 자랑스러워.",
+   "img_prompt": "the woman beaming and clapping with both hands toward her friend in a classroom, her friend holding a small bouquet"
+  },
+  {
+   "idx": 13,
+   "en": "I feel embarrassed.",
+   "ko": "창피해.",
+   "img_prompt": "the woman at a cafe covering her red face with both hands while her friend laughs across the table"
+  },
+  {
+   "idx": 14,
+   "en": "I'm bored. Let's do something.",
+   "ko": "심심해. 뭐라도 하자.",
+   "img_prompt": "the woman lying on the living room sofa staring up at the ceiling with one arm dangling, phone face down on the cushion"
+  },
+  {
+   "idx": 15,
+   "en": "I feel guilty about it.",
+   "ko": "그것 때문에 죄책감이 들어.",
+   "img_prompt": "the woman sitting on the edge of the sofa with her hands clasped in her lap and eyes lowered, her friend beside her"
+  },
+  {
+   "idx": 16,
+   "en": "I'm in a good mood today.",
+   "ko": "오늘 기분 좋아.",
+   "img_prompt": "the woman walking down a sunny street with earphones in, a light bounce in her step and a bright smile"
+  },
+  {
+   "idx": 17,
+   "en": "I feel left out sometimes.",
+   "ko": "가끔은 소외된 기분이야.",
+   "img_prompt": "three friends talking closely at a cafe table while the woman sits at the edge looking down at her phone"
+  },
+  {
+   "idx": 18,
+   "en": "I'm scared of the dark.",
+   "ko": "나는 어두운 게 무서워.",
+   "img_prompt": "the woman in a dark apartment hallway holding her phone up as a light, looking nervously over her shoulder"
+  },
+  {
+   "idx": 19,
+   "en": "I feel safe with you.",
+   "ko": "너와 있으면 안심돼.",
+   "img_prompt": "the woman resting her head on her friend's shoulder on a park bench in warm afternoon light, eyes closed peacefully"
+  },
+  {
+   "idx": 20,
+   "en": "I'm not in the mood to go out.",
+   "ko": "나갈 기분이 아니야.",
+   "img_prompt": "the woman in loungewear shaking her head at the apartment door while her dressed-up friend waits with a hand on the handle"
+  },
+  {
+   "idx": 21,
+   "en": "I feel really relieved.",
+   "ko": "마음이 정말 놓여.",
+   "img_prompt": "the woman at her office desk exhaling with one hand on her chest and a soft smile, the monitor behind her"
+  },
+  {
+   "idx": 22,
+   "en": "I'm disappointed with the result.",
+   "ko": "결과가 실망스러워.",
+   "img_prompt": "the woman in a classroom holding a paper face down on her desk with a letdown expression, her friend watching quietly"
+  },
+  {
+   "idx": 23,
+   "en": "I'm tired of waiting.",
+   "ko": "기다리는 것도 지겨워.",
+   "img_prompt": "the woman at a bus stop checking her watch with arms crossed and an impatient face, empty road behind"
+  },
+  {
+   "idx": 24,
+   "en": "I feel like crying.",
+   "ko": "울고 싶은 기분이야.",
+   "img_prompt": "the woman sitting on the edge of her bed in the evening with watery eyes and a tissue in her hand"
+  },
+  {
+   "idx": 25,
+   "en": "I feel hopeful about the future.",
+   "ko": "미래가 희망차게 느껴져.",
+   "img_prompt": "the woman standing on a rooftop at sunrise looking out over the city with a calm lifted face, warm light on her"
+  },
+  {
+   "idx": 26,
+   "en": "I feel a little sick today.",
+   "ko": "오늘 몸이 좀 안 좋아.",
+   "img_prompt": "the woman wrapped in a blanket on the sofa with a tissue box and a glass of water on the table, pale and tired"
+  },
+  {
+   "idx": 27,
+   "en": "I'm jealous of her.",
+   "ko": "그녀가 부러워.",
+   "img_prompt": "the woman in a school hallway glancing sideways at another young woman laughing with friends by the lockers"
+  },
+  {
+   "idx": 28,
+   "en": "I feel calm when I listen to music.",
+   "ko": "음악 들으면 마음이 편해.",
+   "img_prompt": "the woman in her bedroom with headphones on and eyes closed, leaning back against the headboard, soft lamp light"
+  },
+  {
+   "idx": 29,
+   "en": "How are you feeling?",
+   "ko": "기분이 어떠?",
+   "img_prompt": "the woman at a cafe table leaning toward her friend with a caring look, one hand resting near her cup"
+  },
+  {
+   "idx": 30,
+   "en": "I'm fine, thanks for asking.",
+   "ko": "괜찮아, 물어봐 줘서 고마워.",
+   "img_prompt": "the woman at a cafe with a small gentle smile and her hand around a warm cup, her friend across from her"
+  }
+ ]
+}

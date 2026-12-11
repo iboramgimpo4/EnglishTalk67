@@ -1,0 +1,190 @@
+{
+ "num": 62,
+ "id": "sorry",
+ "title_ko": "사과와 화해",
+ "title_en": "Saying Sorry",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a small bouquet of white flowers tied with a cream ribbon lying beside a folded handwritten note envelope, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, soft natural light and gentle indoor window light, no text, no letters, no numbers, no logos, no watermark, and nothing readable on any sign, note, card or phone screen. Everyday Korean settings: a quiet cafe with wooden tables, a small park with a bench, a warm apartment living room, a neighborhood street and a small office. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a light beige coat outdoors and a cream sweater indoors. The friend she apologizes to is a Korean woman in her mid-twenties with a short bob, wearing a gray knit top.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "I'm really sorry about yesterday.",
+   "ko": "어제 일 정말 미안해.",
+   "img_prompt": "the woman sitting across from her friend at a cafe table with an apologetic expression, hands folded in front of her"
+  },
+  {
+   "idx": 2,
+   "en": "I didn't mean to hurt your feelings.",
+   "ko": "너 기분 상하게 할 생각은 아니었어.",
+   "img_prompt": "close view of the woman speaking earnestly to her friend at the cafe table, the friend listening"
+  },
+  {
+   "idx": 3,
+   "en": "It was my mistake, and I know it.",
+   "ko": "내 실수였고, 나도 알아.",
+   "img_prompt": "the woman with her head slightly lowered at the cafe table, the friend across from her with a cup"
+  },
+  {
+   "idx": 4,
+   "en": "I shouldn't have said that.",
+   "ko": "그런 말 하지 말았어야 했어.",
+   "img_prompt": "the woman covering her mouth slightly as she realizes what she said, her friend looking at her"
+  },
+  {
+   "idx": 5,
+   "en": "Can you forgive me?",
+   "ko": "용서해 줄 수 있어?",
+   "img_prompt": "the two friends at the cafe table, the friend reaching out to touch the woman's arm"
+  },
+  {
+   "idx": 6,
+   "en": "I'm sorry I kept you waiting so long.",
+   "ko": "오래 기다리게 해서 미안해.",
+   "img_prompt": "the woman rushing into the cafe where her friend is already seated with an empty cup"
+  },
+  {
+   "idx": 7,
+   "en": "I should have called you first.",
+   "ko": "먼저 전화했어야 했는데.",
+   "img_prompt": "the woman holding her phone to her ear outside a building at night, worried expression"
+  },
+  {
+   "idx": 8,
+   "en": "I'm sorry I forgot your birthday.",
+   "ko": "네 생일 잊어서 미안해.",
+   "img_prompt": "the woman handing a small belated birthday gift bag to her friend in the cafe"
+  },
+  {
+   "idx": 9,
+   "en": "I know you're upset, and you have every right to be.",
+   "ko": "네가 화난 것도 당연해.",
+   "img_prompt": "the two friends sitting on a park bench, the woman listening quietly, her hands together"
+  },
+  {
+   "idx": 10,
+   "en": "I wasn't listening to you properly.",
+   "ko": "네 말을 제대로 안 들었어.",
+   "img_prompt": "the woman leaning forward on the cafe table listening closely to her friend"
+  },
+  {
+   "idx": 11,
+   "en": "I was stressed and took it out on you.",
+   "ko": "내가 스트레스 받아서 너한테 화풀이했어.",
+   "img_prompt": "the woman rubbing her neck tiredly at her desk in a small office in the evening"
+  },
+  {
+   "idx": 12,
+   "en": "I'm sorry for canceling at the last minute.",
+   "ko": "막판에 약속 취소해서 미안해.",
+   "img_prompt": "the woman in a coat hurrying down a neighborhood street with her phone in her hand"
+  },
+  {
+   "idx": 13,
+   "en": "It won't happen again, I promise.",
+   "ko": "다시는 안 그럴게, 약속해.",
+   "img_prompt": "the two friends linking pinky fingers over the cafe table, both smiling a little"
+  },
+  {
+   "idx": 14,
+   "en": "I want to make it up to you.",
+   "ko": "만회하고 싶어.",
+   "img_prompt": "the woman offering a small paper bag across the cafe table to her friend"
+  },
+  {
+   "idx": 15,
+   "en": "Let me buy you dinner.",
+   "ko": "저녁 내가 살게.",
+   "img_prompt": "the woman pointing at a menu with her friend at a small restaurant table"
+  },
+  {
+   "idx": 16,
+   "en": "You don't have to do that.",
+   "ko": "그럴 필요 없어.",
+   "img_prompt": "the friend shaking her head gently with a small smile at the restaurant table"
+  },
+  {
+   "idx": 17,
+   "en": "I was wrong, and I'm sorry.",
+   "ko": "내가 잘못했어, 미안해.",
+   "img_prompt": "the woman with her eyes down at the restaurant table, hands in her lap"
+  },
+  {
+   "idx": 18,
+   "en": "Please don't be angry with me.",
+   "ko": "나한테 화내지 마.",
+   "img_prompt": "the friend looking slightly away at the cafe table, the woman watching her carefully"
+  },
+  {
+   "idx": 19,
+   "en": "I understand why you're disappointed.",
+   "ko": "네가 실망한 이유 알아.",
+   "img_prompt": "the two friends sitting close on the park bench, the woman's hand on her friend's shoulder"
+  },
+  {
+   "idx": 20,
+   "en": "Can we talk about it calmly?",
+   "ko": "우리 차분하게 얘기해 볼 수 있을까?",
+   "img_prompt": "the two friends facing each other calmly at the cafe table, both serious"
+  },
+  {
+   "idx": 21,
+   "en": "I didn't think you would feel that way.",
+   "ko": "네가 그렇게 느낄 줄 몰랐어.",
+   "img_prompt": "the woman at home on the sofa hugging a cushion, thinking alone"
+  },
+  {
+   "idx": 22,
+   "en": "Thank you for telling me honestly.",
+   "ko": "솔직하게 말해 줘서 고마워.",
+   "img_prompt": "the friend talking with an open expression at the cafe table, the woman nodding"
+  },
+  {
+   "idx": 23,
+   "en": "I'm sorry too. I overreacted.",
+   "ko": "나도 미안해. 내가 너무 심하게 반응했어.",
+   "img_prompt": "the two friends both laughing a little awkwardly at the cafe table"
+  },
+  {
+   "idx": 24,
+   "en": "Let's forget about it.",
+   "ko": "그냥 잊자.",
+   "img_prompt": "the two friends walking side by side on a tree-lined street, easing up"
+  },
+  {
+   "idx": 25,
+   "en": "We all make mistakes.",
+   "ko": "누구나 실수해.",
+   "img_prompt": "the friend patting the woman's back at the cafe table, warm afternoon light"
+  },
+  {
+   "idx": 26,
+   "en": "Are we okay now?",
+   "ko": "우리 이제 괜찮은 거지?",
+   "img_prompt": "the two friends smiling at each other with empty cups and a small plate on the table"
+  },
+  {
+   "idx": 27,
+   "en": "Of course. You're still my best friend.",
+   "ko": "당연하지. 너는 여전히 내 가장 친한 친구야.",
+   "img_prompt": "the two friends hugging outside the cafe"
+  },
+  {
+   "idx": 28,
+   "en": "I'm sorry. I really mean it.",
+   "ko": "미안해. 진심이야.",
+   "img_prompt": "close view of the woman's face, sincere and calm, at the cafe table"
+  },
+  {
+   "idx": 29,
+   "en": "I'll be more careful next time.",
+   "ko": "다음엔 더 조심할게.",
+   "img_prompt": "the woman hanging up her coat neatly at home in calm morning light"
+  },
+  {
+   "idx": 30,
+   "en": "Thank you for understanding.",
+   "ko": "이해해 줘서 고마워.",
+   "img_prompt": "the two friends walking away together down a tree-lined street, arms linked"
+  }
+ ]
+}

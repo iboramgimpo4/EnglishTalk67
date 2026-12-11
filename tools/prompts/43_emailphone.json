@@ -1,0 +1,190 @@
+{
+ "num": 43,
+ "id": "emailphone",
+ "title_ko": "이메일과 전화",
+ "title_en": "Email and Phone Calls",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a black desk telephone handset, a sealed white envelope and a small silver laptop arranged together, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no logos, no watermark. A bright modern Korean open-plan office with light wood desks, monitors, desk phones, notebooks and windows onto the city; screens show only soft blurred abstract shapes with no readable letters, and papers are plain. The recurring subject is a Korean woman in her late twenties with shoulder-length black hair, wearing a beige blazer over a white blouse, working at her desk with a phone and a laptop. Her coworkers are a Korean man in a white shirt and a Korean woman with a dark ponytail in a grey cardigan.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Could I speak to Mr. Kim, please?",
+   "ko": "김 부장님과 통화할 수 있을까요?",
+   "img_prompt": "the woman at her desk holding a desk phone to her ear, a notebook open in front of her"
+  },
+  {
+   "idx": 2,
+   "en": "This is Jiwon from Hanul Trading.",
+   "ko": "한울무역의 지원입니다.",
+   "img_prompt": "the woman speaking on the phone with a calm professional smile, her monitor glowing softly behind her"
+  },
+  {
+   "idx": 3,
+   "en": "Who's calling, please?",
+   "ko": "어느 분이세요?",
+   "img_prompt": "a male coworker at his desk answering the phone with a handset to his ear, frowning slightly in concentration"
+  },
+  {
+   "idx": 4,
+   "en": "I'm calling about the order.",
+   "ko": "주문 건 때문에 전화드렸어요.",
+   "img_prompt": "the woman on the phone at her desk with a plain order sheet in her hand"
+  },
+  {
+   "idx": 5,
+   "en": "Can I leave a message?",
+   "ko": "메시지 남겨도 될까요?",
+   "img_prompt": "the woman holding the phone with a pen ready over a plain notepad"
+  },
+  {
+   "idx": 6,
+   "en": "Could you hold on a moment?",
+   "ko": "잠시만 기다려 주시겠어요?",
+   "img_prompt": "the woman covering the phone mouthpiece and turning toward a coworker beside her desk"
+  },
+  {
+   "idx": 7,
+   "en": "Sorry, the line is breaking up.",
+   "ko": "죄송해요, 통화가 끊기네요.",
+   "img_prompt": "the woman standing near the office window with the phone at her ear, frowning slightly"
+  },
+  {
+   "idx": 8,
+   "en": "Could you repeat that, please?",
+   "ko": "다시 한 번 말씀해 주시겠어요?",
+   "img_prompt": "the woman at her desk with the phone, concentrating with her eyes lowered"
+  },
+  {
+   "idx": 9,
+   "en": "I'm sorry, he's in a meeting.",
+   "ko": "죄송합니다, 회의 중이세요.",
+   "img_prompt": "a female coworker on the phone at her desk gesturing toward a closed glass meeting-room door"
+  },
+  {
+   "idx": 10,
+   "en": "Can I take a message?",
+   "ko": "메시지 전해 드릴까요?",
+   "img_prompt": "the female coworker writing on a plain notepad with the phone at her ear"
+  },
+  {
+   "idx": 11,
+   "en": "I'll put you through.",
+   "ko": "바로 연결해 드릴게요.",
+   "img_prompt": "the woman pressing a button on her desk phone, looking at the handset"
+  },
+  {
+   "idx": 12,
+   "en": "I'm returning your call.",
+   "ko": "전화 주셔서 다시 걸었습니다.",
+   "img_prompt": "the woman at her desk with the phone to her ear and a notepad with a few scribbles"
+  },
+  {
+   "idx": 13,
+   "en": "Could you send that by email?",
+   "ko": "그거 이메일로 보내 주시겠어요?",
+   "img_prompt": "the woman on the phone pointing toward her laptop screen, which shows only a soft blurred shape"
+  },
+  {
+   "idx": 14,
+   "en": "I'll send you an email with the details.",
+   "ko": "자세한 내용은 이메일로 보내 드릴게요.",
+   "img_prompt": "the woman typing at her desk, a mug and a plant beside the monitor"
+  },
+  {
+   "idx": 15,
+   "en": "Did you get my email?",
+   "ko": "제 이메일 받으셨어요?",
+   "img_prompt": "the woman leaning toward a male coworker across the desk partition, her laptop turned slightly"
+  },
+  {
+   "idx": 16,
+   "en": "I'm attaching the file to this email.",
+   "ko": "이 메일에 파일 첨부해서 보낼게요.",
+   "img_prompt": "close view of the woman's hands on a laptop keyboard, the screen a blurred abstract glow with no letters"
+  },
+  {
+   "idx": 17,
+   "en": "Please reply by Friday.",
+   "ko": "금요일까지 회신 부탁드려요.",
+   "img_prompt": "the woman on the phone nodding, a blurred calendar on the wall behind her"
+  },
+  {
+   "idx": 18,
+   "en": "I've cc'd my manager.",
+   "ko": "팀장님도 참조에 넣었어요.",
+   "img_prompt": "the woman at her laptop speaking to a coworker, the screen blurred"
+  },
+  {
+   "idx": 19,
+   "en": "Could you forward that to me?",
+   "ko": "그거 저한테 전달해 주시겠어요?",
+   "img_prompt": "a male coworker leaning over the woman's desk pointing at her screen, the screen blurred"
+  },
+  {
+   "idx": 20,
+   "en": "The attachment didn't open.",
+   "ko": "첨부 파일이 안 열려요.",
+   "img_prompt": "the woman frowning at her laptop with the phone at her ear, one hand on the trackpad"
+  },
+  {
+   "idx": 21,
+   "en": "I'll get back to you by tomorrow.",
+   "ko": "내일까지 다시 연락드릴게요.",
+   "img_prompt": "the woman on the phone writing a short note on a plain pad"
+  },
+  {
+   "idx": 22,
+   "en": "Please confirm you received this.",
+   "ko": "받으셨으면 확인 답장 부탁드려요.",
+   "img_prompt": "the woman typing at her desk with a coffee cup and a stack of plain papers beside her"
+  },
+  {
+   "idx": 23,
+   "en": "Sorry for the late reply.",
+   "ko": "답장이 늦어서 죄송해요.",
+   "img_prompt": "the woman with an apologetic expression at her desk, phone in hand"
+  },
+  {
+   "idx": 24,
+   "en": "Thanks for your quick reply.",
+   "ko": "빠른 답장 감사합니다.",
+   "img_prompt": "the woman smiling while holding her phone, the screen a soft blurred glow with no letters"
+  },
+  {
+   "idx": 25,
+   "en": "Let me check and call you back.",
+   "ko": "확인하고 다시 전화드릴게요.",
+   "img_prompt": "the woman looking at her desktop monitor with the phone at her ear"
+  },
+  {
+   "idx": 26,
+   "en": "You have the wrong number.",
+   "ko": "전화 잘못 거셨어요.",
+   "img_prompt": "a male coworker at his desk holding the phone with a puzzled, polite expression"
+  },
+  {
+   "idx": 27,
+   "en": "I'll transfer you to his extension.",
+   "ko": "그분 내선으로 연결해 드릴게요.",
+   "img_prompt": "the woman at a reception-style desk pressing a button on the phone with a friendly face"
+  },
+  {
+   "idx": 28,
+   "en": "Could you speak a little slower, please?",
+   "ko": "조금 천천히 말씀해 주시겠어요?",
+   "img_prompt": "the woman on the phone making a small calming gesture with her free hand"
+  },
+  {
+   "idx": 29,
+   "en": "I'll email you the summary right away.",
+   "ko": "요약본 바로 메일로 보내 드릴게요.",
+   "img_prompt": "the woman typing quickly at her desk, leaning slightly toward the screen"
+  },
+  {
+   "idx": 30,
+   "en": "Thanks for calling. Have a good day.",
+   "ko": "전화 주셔서 감사합니다. 좋은 하루 보내세요.",
+   "img_prompt": "the woman at the front desk smiling as she sets the phone back in its cradle"
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "num": 78,
+ "id": "baseball",
+ "title_ko": "야구",
+ "title_en": "Baseball",
+ "emoji": "⚾",
+ "category": "스포츠",
+ "color": "#FFEDD5",
+ "ink": "#C2410C",
+ "active": true,
+ "icon": "assets/icons/topic_78.png",
+ "img_dir": "assets/img/baseball",
+ "audio_dir": "assets/audio/baseball",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Let's play catch in the park.",
+   "ko": "공원에서 캐치볼 하자."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Do you have a glove I can borrow?",
+   "ko": "빌려 쓸 글러브 있어?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Throw it gently. I'm still learning.",
+   "ko": "살살 던져. 나 아직 배우는 중이야."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Nice catch!",
+   "ko": "잘 잡았어!"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "I can't throw that far.",
+   "ko": "그렇게 멀리까지는 못 던지겠어."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Your throw is getting stronger.",
+   "ko": "네 송구가 점점 세지네."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Which team is batting first?",
+   "ko": "어느 팀이 먼저 공격해?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "He struck out swinging.",
+   "ko": "그는 휘두르다 삼진 아웃됐어."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "That was a ball, not a strike.",
+   "ko": "방금 건 스트라이크가 아니라 볼이야."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "It's a full count now.",
+   "ko": "지금 풀카운트야."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "The batter hit a home run.",
+   "ko": "타자가 홈런을 쳤어."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "It's a foul ball.",
+   "ko": "파울 볼이야."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "He stole second base.",
+   "ko": "그가 2루를 훔쳤어."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "The runner is out at first.",
+   "ko": "주자가 1루에서 아웃이야."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Great double play!",
+   "ko": "멋진 병살이야!"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "The pitcher threw a fastball.",
+   "ko": "투수가 직구를 던졌어."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "How many innings are left?",
+   "ko": "몇 회 남았어?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "It's the bottom of the ninth.",
+   "ko": "9회 말이야."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "The bases are loaded.",
+   "ko": "만루야."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "He walked with the bases loaded.",
+   "ko": "만루에서 볼넷으로 걸어 나갔어."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "The score is tied in the last inning.",
+   "ko": "마지막 회에 동점이야."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "We need one more out.",
+   "ko": "아웃 하나만 잡으면 돼."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Their closer is really fast.",
+   "ko": "상대 마무리 투수가 정말 빠르네."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Let's practice batting at the cage.",
+   "ko": "배팅 케이지에서 타격 연습하자."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "I keep swinging too late.",
+   "ko": "나 자꾸 스윙이 늦어."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Keep your eyes on the ball.",
+   "ko": "공에서 눈을 떼지 마."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "My shoulder is sore from throwing.",
+   "ko": "던지느라 어깨가 뻐근해."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "We have practice at seven tomorrow morning.",
+   "ko": "우리 내일 아침 7시에 연습 있어."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Let's grab dinner after the game.",
+   "ko": "경기 끝나고 저녁 먹자."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "I want to see a game at the stadium this weekend.",
+   "ko": "이번 주말에 경기장에서 경기 보고 싶어."
+  }
+ ]
+}

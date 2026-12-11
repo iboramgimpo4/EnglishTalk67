@@ -1,0 +1,190 @@
+{
+ "num": 70,
+ "id": "angry",
+ "title_ko": "화남과 다툼",
+ "title_en": "Anger and Arguments",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of two small ceramic mugs facing each other on a wooden table with a tiny glossy orange lightning-shaped charm between them, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, soft natural light and gentle window light, no text, no letters, no numbers, no logos, no watermark, and nothing readable on any screen, paper, sign or book cover. Everyday Korean settings: a warm apartment living room and kitchen, a quiet cafe, a classroom, a small office, a hallway and a neighborhood street. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a light beige coat outdoors and a cream sweater indoors. Her close friend is a Korean woman in her mid-twenties with a short bob, wearing a gray knit top.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "I'm really angry right now.",
+   "ko": "나 지금 정말 화나 있어.",
+   "img_prompt": "the woman standing in the middle of the living room with clenched fists at her sides and a tight jaw, looking straight ahead"
+  },
+  {
+   "idx": 2,
+   "en": "Calm down. Let's talk about it.",
+   "ko": "진정해. 얘기 좀 하자.",
+   "img_prompt": "her friend holding up both palms toward her in a soothing gesture in the living room, speaking quietly"
+  },
+  {
+   "idx": 3,
+   "en": "Why are you upset with me?",
+   "ko": "왜 나한테 화났어?",
+   "img_prompt": "the woman pointing at her own chest with a puzzled, hurt face while her friend looks away across the kitchen table"
+  },
+  {
+   "idx": 4,
+   "en": "You never listen to me.",
+   "ko": "너는 내 말을 안 들어.",
+   "img_prompt": "the woman mid-argument in the narrow apartment hallway while her friend stands with arms crossed looking at the floor"
+  },
+  {
+   "idx": 5,
+   "en": "That's not what I meant.",
+   "ko": "그런 뜻이 아니었어.",
+   "img_prompt": "her friend gesturing with an open palm and an earnest face over the dining table, leaning forward in her chair"
+  },
+  {
+   "idx": 6,
+   "en": "Please don't raise your voice at me.",
+   "ko": "나한테 소리 지르지 마.",
+   "img_prompt": "the woman taking a step back with a hurt expression and one hand raised in front of her in the kitchen"
+  },
+  {
+   "idx": 7,
+   "en": "I'm sorry I shouted at you.",
+   "ko": "소리 질러서 미안해.",
+   "img_prompt": "the woman bowing her head slightly with a sheepish, apologetic face while her friend sits on the sofa looking up at her"
+  },
+  {
+   "idx": 8,
+   "en": "I need some time to cool off.",
+   "ko": "좀 진정할 시간이 필요해.",
+   "img_prompt": "the woman stepping out through the front door while her friend stands still in the hallway behind her"
+  },
+  {
+   "idx": 9,
+   "en": "Let's not fight over something so small.",
+   "ko": "그런 작은 일로 싸우지 말자.",
+   "img_prompt": "her friend holding up a small torn paper shopping bag between them at the kitchen counter, both of them half smiling"
+  },
+  {
+   "idx": 10,
+   "en": "I'm upset because you were late again.",
+   "ko": "또 늦어서 화났어.",
+   "img_prompt": "the woman checking her watch outside a restaurant in the evening while her friend hurries up the sidewalk with an apologetic wave"
+  },
+  {
+   "idx": 11,
+   "en": "You promised you would call me.",
+   "ko": "전화하기로 약속했잖아.",
+   "img_prompt": "the woman holding up her phone in the living room while her friend sinks back into the sofa looking guilty"
+  },
+  {
+   "idx": 12,
+   "en": "I'm tired of arguing about this.",
+   "ko": "이 얘기로 싸우는 것도 지쳤어.",
+   "img_prompt": "the woman sitting on the sofa with her forehead resting on one hand while her friend stands by the window with her back turned"
+  },
+  {
+   "idx": 13,
+   "en": "Let's stop and listen to each other.",
+   "ko": "잠깐 멈추고 서로 말 좀 들어보자.",
+   "img_prompt": "her friend sitting down on the far end of the sofa and leaning forward with open hands and a calm face"
+  },
+  {
+   "idx": 14,
+   "en": "I didn't mean to hurt you.",
+   "ko": "너를 상처 주려던 건 아니야.",
+   "img_prompt": "her friend reaching out to touch the woman's arm in the kitchen doorway, the woman looking away with wet eyes"
+  },
+  {
+   "idx": 15,
+   "en": "That really annoyed me.",
+   "ko": "그건 정말 짜증났어.",
+   "img_prompt": "the woman frowning at a tall pile of dirty dishes in the sink while her friend stands beside her drying a plate"
+  },
+  {
+   "idx": 16,
+   "en": "Let's sit down and talk it through.",
+   "ko": "앉아서 차분히 얘기하자.",
+   "img_prompt": "her friend pouring water into two glasses at the dining table in calm afternoon light, both chairs pulled out"
+  },
+  {
+   "idx": 17,
+   "en": "You're being unfair.",
+   "ko": "너 지금 불공평해.",
+   "img_prompt": "the woman pointing down at a heap of laundry on the floor while her friend stands holding a laundry basket"
+  },
+  {
+   "idx": 18,
+   "en": "I can't believe you did that.",
+   "ko": "네가 그랬다는 게 믿기지 않아.",
+   "img_prompt": "the woman with wide eyes and her mouth open in disbelief, both hands flat on the kitchen counter"
+  },
+  {
+   "idx": 19,
+   "en": "I'm not mad at you. I'm just tired.",
+   "ko": "너한테 화난 게 아니야. 그냥 지친 거야.",
+   "img_prompt": "the woman sighing on the sofa with a cushion hugged against her chest while her friend sits nearby on the armrest"
+  },
+  {
+   "idx": 20,
+   "en": "Let's agree to disagree.",
+   "ko": "서로 생각이 다르다는 걸 인정하자.",
+   "img_prompt": "the two women at a cafe table, one leaning back with a small resigned smile and her hands around an empty cup"
+  },
+  {
+   "idx": 21,
+   "en": "Please don't yell in front of the kids.",
+   "ko": "아이들 앞에서 소리 지르지 마.",
+   "img_prompt": "the woman glancing toward a doorway where two small children are peeking into the living room"
+  },
+  {
+   "idx": 22,
+   "en": "I lost my temper. I'm sorry.",
+   "ko": "내가 화를 참지 못했어. 미안해.",
+   "img_prompt": "the woman sitting on the edge of her bed with her face buried in both hands, her shoulders curved"
+  },
+  {
+   "idx": 23,
+   "en": "He apologized and we made up.",
+   "ko": "그가 사과했고 우리는 화해했어.",
+   "img_prompt": "the two women hugging lightly in the living room with small smiles, a bright window behind them"
+  },
+  {
+   "idx": 24,
+   "en": "I need you to be honest with me.",
+   "ko": "나한테 솔직하게 말해 줘.",
+   "img_prompt": "the woman looking directly across the table at her friend with a serious face and her hands folded"
+  },
+  {
+   "idx": 25,
+   "en": "You should respect my opinion.",
+   "ko": "내 의견을 존중해 줘야지.",
+   "img_prompt": "the woman holding a notebook and pointing at an open page while her friend sits with arms crossed at the desk"
+  },
+  {
+   "idx": 26,
+   "en": "Let's take a break and talk later.",
+   "ko": "잠깐 쉬고 나중에 얘기하자.",
+   "img_prompt": "her friend picking up her shoulder bag to leave while the woman stands beside the dining table with folded arms"
+  },
+  {
+   "idx": 27,
+   "en": "I feel hurt by what you said.",
+   "ko": "네가 한 말에 상처받았어.",
+   "img_prompt": "the woman looking down with teary eyes and a tremble at her lips while her friend stands still a few steps away"
+  },
+  {
+   "idx": 28,
+   "en": "It's not a big deal. Let it go.",
+   "ko": "별일 아니야. 그냥 넘어가.",
+   "img_prompt": "her friend waving one hand dismissively with a small smile at the kitchen table, a bowl of fruit beside her"
+  },
+  {
+   "idx": 29,
+   "en": "We can fix this together.",
+   "ko": "우리가 같이 해결할 수 있어.",
+   "img_prompt": "the two women sitting side by side at the table with paper and a pen, leaning their heads toward each other"
+  },
+  {
+   "idx": 30,
+   "en": "I'm glad we talked it out.",
+   "ko": "얘기해서 풀려서 다행이야.",
+   "img_prompt": "the two women walking out of a cafe together at night under the warm glow of the shop window"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "num": 25,
+ "id": "ordering",
+ "title_ko": "음식 주문",
+ "title_en": "Ordering Food",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a white plate with a juicy grilled chicken breast and colorful vegetables, a silver fork and knife resting beside it, warm light, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no logos, no watermark. Cozy American diner-style restaurant table with wooden surfaces and warm light. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a beige trench coat over a white shirt.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Could we see the menu, please?",
+   "ko": "메뉴판 좀 볼 수 있을까요?",
+   "img_prompt": "the woman seated at a wooden table holding a folded menu in both hands, her friend across from her, a waiter approaching"
+  },
+  {
+   "idx": 2,
+   "en": "Do you have a kids' menu?",
+   "ko": "어린이 메뉴 있나요?",
+   "img_prompt": "the woman at the table with a little boy beside her, asking a waiter who holds out a small colorful children's menu card"
+  },
+  {
+   "idx": 3,
+   "en": "What do you recommend?",
+   "ko": "뭐가 맛있어요?",
+   "img_prompt": "the woman pointing at the open menu while the waiter leans in and points to a dish, both smiling"
+  },
+  {
+   "idx": 4,
+   "en": "What's today's special?",
+   "ko": "오늘의 특선 메뉴는 뭐예요?",
+   "img_prompt": "a waiter presenting a plate of the day's special dish to the woman at her table, steam rising, she looks curious"
+  },
+  {
+   "idx": 5,
+   "en": "We're ready to order.",
+   "ko": "주문할 준비됐어요.",
+   "img_prompt": "the woman raising her hand slightly with a closed menu in front of her, catching the waiter's eye across the dining room"
+  },
+  {
+   "idx": 6,
+   "en": "I'll have the grilled chicken.",
+   "ko": "그릴드 치킨으로 할게요.",
+   "img_prompt": "the waiter setting down a plate of golden grilled chicken with vegetables in front of the woman, her hands unfolded on the table"
+  },
+  {
+   "idx": 7,
+   "en": "Could I get the same thing?",
+   "ko": "저도 같은 걸로 주시겠어요?",
+   "img_prompt": "two identical plates of tomato pasta in front of the woman and her friend, both laughing, twirling forks"
+  },
+  {
+   "idx": 8,
+   "en": "I'd like mine medium, please.",
+   "ko": "제 고기는 미디엄으로 해 주세요.",
+   "img_prompt": "close view of the woman cutting into a medium-cooked steak on her plate, pink center visible, the waiter standing beside the table"
+  },
+  {
+   "idx": 9,
+   "en": "Is this dish spicy?",
+   "ko": "이거 매운 음식인가요?",
+   "img_prompt": "the woman pointing at a bright red spicy chili dish held up by the waiter on a plate, her other hand fanning her open mouth, her friend watching with a grin"
+  },
+  {
+   "idx": 10,
+   "en": "Could I have it not spicy?",
+   "ko": "안 맵게 해 주실 수 있나요?",
+   "img_prompt": "the woman holding her palm up in a mild gesture toward the waiter, who is holding a plate of red chili noodles"
+  },
+  {
+   "idx": 11,
+   "en": "No onions, please.",
+   "ko": "양파는 빼 주세요.",
+   "img_prompt": "the woman pointing at the chopped onions in a fresh salad and shaking her head slightly, waiter listening with a notepad"
+  },
+  {
+   "idx": 12,
+   "en": "I'm allergic to shrimp.",
+   "ko": "저는 새우 알레르기가 있어요.",
+   "img_prompt": "the woman showing her phone screen with an allergy note to the waiter, a plate of grilled shrimp on the table beside her"
+  },
+  {
+   "idx": 13,
+   "en": "Does this dish have any meat in it?",
+   "ko": "이 요리에 고기가 들어 있나요?",
+   "img_prompt": "the woman pointing at a bowl of mixed noodles with a question on her face, the waiter leaning closer to look"
+  },
+  {
+   "idx": 14,
+   "en": "Do you have a vegetarian option?",
+   "ko": "채식 메뉴도 있나요?",
+   "img_prompt": "the waiter setting a colorful bowl of roasted vegetables and greens on the table in front of the woman, she points at it with a pleased smile, no meat dishes on the table"
+  },
+  {
+   "idx": 15,
+   "en": "Could I get a side of fries?",
+   "ko": "감자튀김을 사이드로 주시겠어요?",
+   "img_prompt": "a basket of golden french fries placed beside the woman's burger, her hand reaching for one"
+  },
+  {
+   "idx": 16,
+   "en": "We'll take two of these.",
+   "ko": "이거 두 개 주세요.",
+   "img_prompt": "the woman holding up two fingers and pointing at a plate of dumplings, the waiter writing on his notepad"
+  },
+  {
+   "idx": 17,
+   "en": "Could we get some more water?",
+   "ko": "물 좀 더 주시겠어요?",
+   "img_prompt": "a waiter pouring water from a glass pitcher into the woman's empty glass, she smiles and thanks him"
+  },
+  {
+   "idx": 18,
+   "en": "Can I get a refill on my soda?",
+   "ko": "콜라 리필해 주실 수 있나요?",
+   "img_prompt": "the waiter refilling the woman's soda glass with a straw in it at the table, condensation on the glass"
+  },
+  {
+   "idx": 19,
+   "en": "Could I have another fork?",
+   "ko": "포크 하나 더 주시겠어요?",
+   "img_prompt": "the woman holding up her fork with a small apologetic smile while the waiter hands her a clean one"
+  },
+  {
+   "idx": 20,
+   "en": "Could I get some extra napkins?",
+   "ko": "냅킨 좀 더 주시겠어요?",
+   "img_prompt": "the woman holding a thin paper napkin and asking the waiter, who brings a napkin dispenser to the table"
+  },
+  {
+   "idx": 21,
+   "en": "I think there's been a mistake with my order.",
+   "ko": "제 주문이 잘못 나온 것 같아요.",
+   "img_prompt": "the woman looking with a puzzled expression at a pizza in front of her while pointing at it, the waiter checking his notepad"
+  },
+  {
+   "idx": 22,
+   "en": "My food hasn't come yet.",
+   "ko": "제 음식이 아직 안 나왔어요.",
+   "img_prompt": "the woman sitting at an empty place setting while her two friends are already eating, a waiter passing behind her"
+  },
+  {
+   "idx": 23,
+   "en": "How much longer will it take?",
+   "ko": "얼마나 더 걸릴까요?",
+   "img_prompt": "the woman asking the waiter with a patient expression, pointing at her empty table setting, a wall clock behind them"
+  },
+  {
+   "idx": 24,
+   "en": "This is really delicious.",
+   "ko": "이거 정말 맛있어요.",
+   "img_prompt": "the woman holding a fork of pasta near her mouth with her eyes closed in delight, her friend laughing across the table"
+  },
+  {
+   "idx": 25,
+   "en": "Could I get some more sauce?",
+   "ko": "소스 좀 더 주시겠어요?",
+   "img_prompt": "the waiter pouring sauce from a small jug onto the woman's plate, she watches happily"
+  },
+  {
+   "idx": 26,
+   "en": "Could I have this to go?",
+   "ko": "이거 포장해 주시겠어요?",
+   "img_prompt": "the waiter handing the woman a paper takeaway bag at her table, her half-finished meal plate beside her"
+  },
+  {
+   "idx": 27,
+   "en": "Can I get a box for the leftovers?",
+   "ko": "남은 거 담아 갈 통 주시겠어요?",
+   "img_prompt": "the woman pointing at a half-eaten plate of pasta while the waiter brings a clear takeaway container"
+  },
+  {
+   "idx": 28,
+   "en": "Could we pay separately?",
+   "ko": "따로 계산할 수 있나요?",
+   "img_prompt": "the woman and her friend at the table each holding a card over two separate small payment terminals, the waiter between them"
+  },
+  {
+   "idx": 29,
+   "en": "The check, please.",
+   "ko": "계산서 주세요.",
+   "img_prompt": "a waiter placing a small black bill folder on the wooden table in front of the woman, she reaches for it"
+  },
+  {
+   "idx": 30,
+   "en": "Can I pay by card?",
+   "ko": "카드로 계산해도 될까요?",
+   "img_prompt": "the woman tapping her credit card on a handheld card reader held out by the waiter, warm restaurant light"
+  }
+ ]
+}

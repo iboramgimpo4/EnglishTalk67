@@ -1,0 +1,190 @@
+{
+ "num": 26,
+ "id": "cafe",
+ "title_ko": "카페에서",
+ "title_en": "At a Cafe",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature cafe scene of a warm ceramic cup of latte with rosetta latte art on a saucer, a golden croissant beside it on a small wooden board, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no logos, no watermark. Cozy specialty coffee shop with warm wood, plants and soft window light. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a beige trench coat over a white shirt.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Hi, could I get an iced Americano?",
+   "ko": "안녕하세요, 아이스 아메리카노 하나 주세요.",
+   "img_prompt": "the woman at the cafe counter receiving a tall clear cup of iced Americano from a smiling barista, ice cubes visible"
+  },
+  {
+   "idx": 2,
+   "en": "I'd like a large latte, please.",
+   "ko": "라지 라테 한 잔 주세요.",
+   "img_prompt": "the woman holding a large ceramic cup of latte with rosetta art above a saucer, barista and espresso machine behind"
+  },
+  {
+   "idx": 3,
+   "en": "Could I get that hot instead?",
+   "ko": "그거 따뜻한 걸로 바꿔 주시겠어요?",
+   "img_prompt": "the woman standing at the counter pointing at a clear cup of iced coffee and holding her other hand cupped as if it were warm, the barista looking at her and nodding"
+  },
+  {
+   "idx": 4,
+   "en": "Do you have decaf?",
+   "ko": "디카페인 있나요?",
+   "img_prompt": "the barista opening a glass jar of dark coffee beans for the woman, a small unlabeled bag on the counter"
+  },
+  {
+   "idx": 5,
+   "en": "Could I get soy milk in that?",
+   "ko": "그거 두유로 해 주실 수 있나요?",
+   "img_prompt": "the barista pouring soy milk from a plain unlabeled white carton into a ceramic cup on the counter, the woman watching the pour, plain carton with no label and no printing"
+  },
+  {
+   "idx": 6,
+   "en": "Could you make it less sweet?",
+   "ko": "덜 달게 해 주시겠어요?",
+   "img_prompt": "the woman pinching her fingers close together to signal a small amount while the barista holds a syrup pump"
+  },
+  {
+   "idx": 7,
+   "en": "Could I get one extra shot?",
+   "ko": "샷 하나 추가해 주시겠어요?",
+   "img_prompt": "the barista pulling a fresh espresso shot into a small cup at the machine, the woman waiting at the counter"
+  },
+  {
+   "idx": 8,
+   "en": "Could I get some vanilla syrup?",
+   "ko": "바닐라 시럽 넣어 주시겠어요?",
+   "img_prompt": "the barista pumping vanilla syrup into a paper cup, a bottle of syrup beside the machine, the woman nodding"
+  },
+  {
+   "idx": 9,
+   "en": "For here, please.",
+   "ko": "여기서 마실게요.",
+   "img_prompt": "the woman sitting at a wooden table by the window with a ceramic mug, her coat draped over the chair, sunlight on the table"
+  },
+  {
+   "idx": 10,
+   "en": "To go, please.",
+   "ko": "포장해 주세요.",
+   "img_prompt": "the woman at the counter receiving a paper cup with a cardboard sleeve and a lid, to-go cups stacked behind"
+  },
+  {
+   "idx": 11,
+   "en": "Could I have a lid and a straw?",
+   "ko": "뚜껑이랑 빨대 주시겠어요?",
+   "img_prompt": "the woman holding a paper cup while the barista hands her a plastic lid and a wrapped straw above the counter"
+  },
+  {
+   "idx": 12,
+   "en": "What's your most popular drink?",
+   "ko": "제일 잘 나가는 음료가 뭐예요?",
+   "img_prompt": "the woman asking the barista, who gestures toward a drink displayed on a wooden menu board with no readable letters"
+  },
+  {
+   "idx": 13,
+   "en": "Do you have any non-coffee drinks?",
+   "ko": "커피 말고 다른 음료도 있나요?",
+   "img_prompt": "the woman looking at glass jars of tea leaves and a bottle of lemonade on the counter while the barista points to them"
+  },
+  {
+   "idx": 14,
+   "en": "Could I get a hot chocolate for my little brother?",
+   "ko": "동생 줄 핫초코 하나 주세요.",
+   "img_prompt": "the woman handing a small mug of hot chocolate with whipped cream to a young boy sitting at a cafe table, both smiling"
+  },
+  {
+   "idx": 15,
+   "en": "What pastries do you have today?",
+   "ko": "오늘 나온 빵은 뭐가 있어요?",
+   "img_prompt": "the woman leaning over a glass pastry case filled with croissants, muffins and scones, one hand on the glass"
+  },
+  {
+   "idx": 16,
+   "en": "Could you warm this up for me?",
+   "ko": "이거 데워 주시겠어요?",
+   "img_prompt": "the barista lifting a croissant with tongs into a small counter oven while the woman waits, steam on the glass"
+  },
+  {
+   "idx": 17,
+   "en": "Is this cake gluten-free?",
+   "ko": "이 케이크는 글루텐이 없나요?",
+   "img_prompt": "the woman pointing at a slice of cake inside the glass case while asking the barista, who looks at a small label card"
+  },
+  {
+   "idx": 18,
+   "en": "I'll also take a blueberry muffin.",
+   "ko": "블루베리 머핀도 하나 주세요.",
+   "img_prompt": "the barista placing a blueberry muffin on a small plate for the woman at the counter"
+  },
+  {
+   "idx": 19,
+   "en": "What's the Wi-Fi password?",
+   "ko": "와이파이 비밀번호가 뭐예요?",
+   "img_prompt": "the woman showing her phone to the barista, who points at a small card standing on the counter"
+  },
+  {
+   "idx": 20,
+   "en": "Is there a table with an outlet?",
+   "ko": "콘센트 있는 자리가 있나요?",
+   "img_prompt": "the woman plugging her laptop charger into a wall outlet beside a wooden cafe table, laptop already open"
+  },
+  {
+   "idx": 21,
+   "en": "Could I sit upstairs?",
+   "ko": "위층에 앉아도 될까요?",
+   "img_prompt": "the woman looking up a wooden staircase in the cafe, more tables and soft lamps visible on the upper floor"
+  },
+  {
+   "idx": 22,
+   "en": "Is this seat taken?",
+   "ko": "여기 자리 비었나요?",
+   "img_prompt": "the woman standing beside an empty chair at a small cafe table, gesturing toward it while a seated guest looks up"
+  },
+  {
+   "idx": 23,
+   "en": "Could you turn the music down a little?",
+   "ko": "음악 소리 조금 줄여 주시겠어요?",
+   "img_prompt": "the woman speaking to the barista and gesturing toward a ceiling speaker, the cafe quiet around them"
+  },
+  {
+   "idx": 24,
+   "en": "Do you have a loyalty card?",
+   "ko": "스탬프 카드 있나요?",
+   "img_prompt": "the woman holding out a small paper stamp card at the counter, the barista looking at it"
+  },
+  {
+   "idx": 25,
+   "en": "Could I get a stamp, please?",
+   "ko": "스탬프 하나 찍어 주세요.",
+   "img_prompt": "close view of the barista pressing a round stamp onto the woman's small card at the counter"
+  },
+  {
+   "idx": 26,
+   "en": "I think I got the wrong drink.",
+   "ko": "제가 다른 음료를 받은 것 같아요.",
+   "img_prompt": "the woman at the counter pointing at a drink she was handed, a puzzled look, the barista checking the cup"
+  },
+  {
+   "idx": 27,
+   "en": "Could I change my order?",
+   "ko": "주문을 바꿔도 될까요?",
+   "img_prompt": "the woman at the counter with one finger raised, talking to the barista who is holding a cup halfway to the machine"
+  },
+  {
+   "idx": 28,
+   "en": "Where can I get some water?",
+   "ko": "물은 어디서 받아요?",
+   "img_prompt": "the woman filling a glass at a self-service water station with a glass dispenser beside the cafe counter"
+  },
+  {
+   "idx": 29,
+   "en": "What time do you close?",
+   "ko": "몇 시에 문을 닫아요?",
+   "img_prompt": "the woman asking the barista at the counter in the evening, chairs stacked on tables and warm low lights"
+  },
+  {
+   "idx": 30,
+   "en": "Could I get a bag for this?",
+   "ko": "이거 담을 봉투 하나 주시겠어요?",
+   "img_prompt": "the barista handing the woman a small paper bag holding a boxed cake, she smiles at the counter"
+  }
+ ]
+}

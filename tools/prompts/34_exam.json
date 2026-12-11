@@ -1,0 +1,190 @@
+{
+ "num": 34,
+ "id": "exam",
+ "title_ko": "시험 준비",
+ "title_en": "Getting Ready for a Test",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a blank exam sheet on a desk with two sharpened pencils, a pink eraser and a small round alarm clock with a plain face, warm desk lamp light, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no numbers, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no numbers, no logos, no watermark. The recurring subjects are two Korean middle school students around fourteen: a girl with long dark hair in a low ponytail wearing a navy zip-up hoodie over a white T-shirt, and a boy with short black hair wearing a light gray hoodie. Korean middle school test week in soft natural light: classrooms, a school hallway, a library, a school yard and a bedroom study desk at night. Every test paper, notebook, textbook cover, whiteboard, poster and screen is blank or too blurred to read, and wall clocks have no numbers.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "When is our English test?",
+   "ko": "영어 시험이 언제야?",
+   "img_prompt": "the girl raising her hand at her classroom desk to ask the teacher standing beside her"
+  },
+  {
+   "idx": 2,
+   "en": "Is the test on Monday or Tuesday?",
+   "ko": "시험이 월요일이야, 화요일이야?",
+   "img_prompt": "the girl holding up two fingers in the school hallway while the boy leans on the lockers, asking"
+  },
+  {
+   "idx": 3,
+   "en": "What's on the test?",
+   "ko": "시험 범위가 뭐야?",
+   "img_prompt": "the boy asking the teacher at her desk, the teacher holding an open textbook with blank pages"
+  },
+  {
+   "idx": 4,
+   "en": "How many questions are there?",
+   "ko": "문제가 몇 개야?",
+   "img_prompt": "the teacher at the desk holding a stack of blank test papers, the girl's eyes wide in surprise"
+  },
+  {
+   "idx": 5,
+   "en": "I need to study for the math test.",
+   "ko": "수학 시험 공부해야 해.",
+   "img_prompt": "the girl at her home desk with an open math book showing blank pages, a calculator and a pencil beside it"
+  },
+  {
+   "idx": 6,
+   "en": "Are you ready for tomorrow's test?",
+   "ko": "내일 시험 준비됐어?",
+   "img_prompt": "the two students in the school yard at lunch, the girl asking while the boy scratches his head"
+  },
+  {
+   "idx": 7,
+   "en": "I studied all weekend.",
+   "ko": "주말 내내 공부했어.",
+   "img_prompt": "the girl at her desk with a tall stack of books with plain covers and sticky notes, daylight from the window"
+  },
+  {
+   "idx": 8,
+   "en": "I'm really nervous about this test.",
+   "ko": "이번 시험 정말 긴장돼.",
+   "img_prompt": "the girl outside the classroom door holding her pencil case tightly and biting her lip"
+  },
+  {
+   "idx": 9,
+   "en": "Could you quiz me on these words?",
+   "ko": "이 단어들로 문제 내 줄래?",
+   "img_prompt": "the two students at a table with blank flashcards, the girl holding the cards up toward the boy"
+  },
+  {
+   "idx": 10,
+   "en": "Let's review the notes together.",
+   "ko": "같이 필기 복습하자.",
+   "img_prompt": "the two students at a library table with open blank notebooks side by side, heads bowed together"
+  },
+  {
+   "idx": 11,
+   "en": "How do you remember this formula?",
+   "ko": "이 공식 어떻게 외워?",
+   "img_prompt": "the boy tapping his temple with a puzzled look, the girl beside him holding a pencil over a blank page"
+  },
+  {
+   "idx": 12,
+   "en": "I keep forgetting this word.",
+   "ko": "이 단어가 자꾸 기억이 안 나.",
+   "img_prompt": "the girl pressing her hands to her cheeks in frustration over an open blank notebook"
+  },
+  {
+   "idx": 13,
+   "en": "I didn't have time to review.",
+   "ko": "복습할 시간이 없었어.",
+   "img_prompt": "the boy putting a blank notebook into his backpack in the classroom with a sheepish look"
+  },
+  {
+   "idx": 14,
+   "en": "Do we need a pencil or a pen?",
+   "ko": "연필이 필요해, 펜이 필요해?",
+   "img_prompt": "the girl holding up a pencil in one hand and a pen in the other, asking the teacher"
+  },
+  {
+   "idx": 15,
+   "en": "Can I use a dictionary during the test?",
+   "ko": "시험 볼 때 사전 써도 돼요?",
+   "img_prompt": "the girl at the teacher's desk holding a closed dictionary with a plain cover, the teacher listening"
+  },
+  {
+   "idx": 16,
+   "en": "What time does the test start?",
+   "ko": "시험 몇 시에 시작해?",
+   "img_prompt": "the boy looking up at a wall clock with a plain face, the girl beside him holding her backpack straps"
+  },
+  {
+   "idx": 17,
+   "en": "I arrived early to calm down.",
+   "ko": "긴장을 풀려고 일찍 왔어.",
+   "img_prompt": "the girl sitting alone on a bench in an empty school hallway, eyes closed, taking a deep breath"
+  },
+  {
+   "idx": 18,
+   "en": "I think I did okay on the test.",
+   "ko": "시험 괜찮게 본 것 같아.",
+   "img_prompt": "the two students walking out of the classroom, the girl giving a small thumbs up with a relaxed smile"
+  },
+  {
+   "idx": 19,
+   "en": "Was the test hard for you?",
+   "ko": "시험 어려웠어?",
+   "img_prompt": "the boy leaning against the hallway wall with a tired face while the girl asks him"
+  },
+  {
+   "idx": 20,
+   "en": "I ran out of time on the last question.",
+   "ko": "마지막 문제에서 시간이 모자랐어.",
+   "img_prompt": "the boy in the hallway showing a blank test paper with a disappointed face, the girl beside him"
+  },
+  {
+   "idx": 21,
+   "en": "I made a careless mistake.",
+   "ko": "사소한 실수를 했어.",
+   "img_prompt": "the girl pressing her palm to her forehead with a wry smile, a blank test paper in her other hand"
+  },
+  {
+   "idx": 22,
+   "en": "When will we get our scores?",
+   "ko": "점수는 언제 나와?",
+   "img_prompt": "the two students at the teacher's desk, the teacher holding blank papers and smiling"
+  },
+  {
+   "idx": 23,
+   "en": "I did better than I expected.",
+   "ko": "생각보다 잘 봤어.",
+   "img_prompt": "the girl holding up a blank test paper with a big happy smile in the school hallway"
+  },
+  {
+   "idx": 24,
+   "en": "I need to do better next time.",
+   "ko": "다음에는 더 잘해야겠어.",
+   "img_prompt": "the boy writing on a blank page at his desk with a determined expression"
+  },
+  {
+   "idx": 25,
+   "en": "Don't worry. You'll do great.",
+   "ko": "걱정 마, 너 잘할 거야.",
+   "img_prompt": "the girl putting a comforting hand on the boy's shoulder in the school hallway, both smiling"
+  },
+  {
+   "idx": 26,
+   "en": "Let's study together at my house.",
+   "ko": "우리 집에서 같이 공부하자.",
+   "img_prompt": "the two students stepping into a cozy living room with a low table and books, warm evening light"
+  },
+  {
+   "idx": 27,
+   "en": "I'm going to bed early tonight.",
+   "ko": "오늘은 일찍 잘 거야.",
+   "img_prompt": "the girl in pajamas switching off a bedside lamp, a small stack of books with plain covers on the nightstand"
+  },
+  {
+   "idx": 28,
+   "en": "Take a deep breath and start.",
+   "ko": "심호흡하고 시작해.",
+   "img_prompt": "the girl at a classroom desk with her eyes closed breathing in, a blank test paper in front of her"
+  },
+  {
+   "idx": 29,
+   "en": "I'm glad the test is over.",
+   "ko": "시험이 끝나서 다행이야.",
+   "img_prompt": "the two students outside the school gate stretching their arms up happily in the afternoon light"
+  },
+  {
+   "idx": 30,
+   "en": "Good luck on your test!",
+   "ko": "시험 잘 봐!",
+   "img_prompt": "the girl giving the boy a fist bump outside the classroom door, both grinning"
+  }
+ ]
+}

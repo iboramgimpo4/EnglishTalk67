@@ -1,0 +1,190 @@
+{
+ "num": 24,
+ "id": "reservation",
+ "title_ko": "식당 예약",
+ "title_en": "Reserving a Table",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature restaurant scene of a round table set with a white tablecloth, two wine glasses, a small candle and a folded napkin, warm evening light, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no logos, no watermark. Warm modern restaurant interior with soft window light. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a beige trench coat over a white shirt.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Hi, I'd like to make a reservation.",
+   "ko": "안녕하세요, 예약하고 싶어요.",
+   "img_prompt": "the woman standing at the wooden host stand at the entrance of a warm restaurant, talking to a smiling hostess who holds a small reservation book, wide shot of the dining room behind them"
+  },
+  {
+   "idx": 2,
+   "en": "Do you have a table for four tonight?",
+   "ko": "오늘 저녁에 네 명 앉을 자리 있나요?",
+   "img_prompt": "the woman holding up four fingers while speaking to the hostess at the host stand, an empty set dining room with several free tables visible in the background"
+  },
+  {
+   "idx": 3,
+   "en": "Around seven would be perfect.",
+   "ko": "7시쯤이면 딱 좋아요.",
+   "img_prompt": "the woman pointing at her wristwatch and smiling at the hostess, who taps a tablet reservation screen on the podium, evening restaurant light"
+  },
+  {
+   "idx": 4,
+   "en": "We'd like to sit outside if possible.",
+   "ko": "가능하면 야외에 앉고 싶어요.",
+   "img_prompt": "the woman gesturing through a glass door toward a sunlit outdoor terrace with empty tables, chairs and small potted plants, the hostess standing beside her"
+  },
+  {
+   "idx": 5,
+   "en": "Do you have a table by the window?",
+   "ko": "창가 자리 있나요?",
+   "img_prompt": "the woman and the hostess looking toward a free table beside large windows overlooking a city street, daylight streaming in"
+  },
+  {
+   "idx": 6,
+   "en": "We have a reservation under Kim.",
+   "ko": "김 이름으로 예약했어요.",
+   "img_prompt": "the woman arriving with three friends at the host stand and speaking to the hostess, who checks a list on her tablet, coats and bags over their arms"
+  },
+  {
+   "idx": 7,
+   "en": "We're a party of six.",
+   "ko": "저희 여섯 명이에요.",
+   "img_prompt": "a group of six young friends standing together at the host stand, the woman counting on her fingers while the hostess listens"
+  },
+  {
+   "idx": 8,
+   "en": "Is it possible to add one more person?",
+   "ko": "한 명 더 추가할 수 있을까요?",
+   "img_prompt": "the woman at the host stand holding up one extra finger with a hopeful expression, her friends waiting behind her, the hostess looking at the table chart"
+  },
+  {
+   "idx": 9,
+   "en": "I'd like to change my reservation to Friday.",
+   "ko": "예약을 금요일로 바꾸고 싶어요.",
+   "img_prompt": "close view of the woman on the phone at home beside a wall calendar, her finger resting on a Friday square, a cup of tea on the table"
+  },
+  {
+   "idx": 10,
+   "en": "I need to cancel tonight's reservation.",
+   "ko": "오늘 저녁 예약을 취소해야 해요.",
+   "img_prompt": "the woman sitting at her kitchen table with a phone to her ear and an apologetic expression, a coat and bag hung on the chair beside her"
+  },
+  {
+   "idx": 11,
+   "en": "I'm calling to confirm my reservation.",
+   "ko": "예약을 확인하려고 전화드렸어요.",
+   "img_prompt": "the woman standing on the sidewalk outside a restaurant entrance, phone to her ear, looking at the lit restaurant door in the evening"
+  },
+  {
+   "idx": 12,
+   "en": "We'll be about ten minutes late.",
+   "ko": "10분 정도 늦을 것 같아요.",
+   "img_prompt": "the woman walking quickly along an evening city street toward a restaurant, checking her watch and holding a phone to her ear"
+  },
+  {
+   "idx": 13,
+   "en": "Could you hold our table for fifteen minutes?",
+   "ko": "15분만 자리를 잡아 주실 수 있나요?",
+   "img_prompt": "the woman on the phone outside the restaurant making a calm wait gesture with her open palm, city lights behind her"
+  },
+  {
+   "idx": 14,
+   "en": "Do you take walk-ins?",
+   "ko": "예약 없이도 들어갈 수 있나요?",
+   "img_prompt": "the woman standing at the host stand asking the hostess, who opens her palm in a welcoming gesture toward the dining room, no reservation book in sight"
+  },
+  {
+   "idx": 15,
+   "en": "How long is the wait?",
+   "ko": "얼마나 기다려야 하나요?",
+   "img_prompt": "the woman asking at a busy restaurant lobby where several guests sit on a waiting bench, the hostess holding a small buzzer"
+  },
+  {
+   "idx": 16,
+   "en": "Could we wait at the bar?",
+   "ko": "바에서 기다려도 될까요?",
+   "img_prompt": "the woman and a friend sitting on bar stools with small drinks, a bartender polishing a glass behind a wooden bar, warm pendant lights"
+  },
+  {
+   "idx": 17,
+   "en": "Do you have a high chair for a toddler?",
+   "ko": "아기용 의자 하나 있나요?",
+   "img_prompt": "the woman lifting a wooden high chair beside a table while a friend holds a toddler in her arms, a waiter helping in a family restaurant"
+  },
+  {
+   "idx": 18,
+   "en": "Is there parking near the restaurant?",
+   "ko": "식당 근처에 주차할 곳이 있나요?",
+   "img_prompt": "the woman talking with a doorman outside the restaurant entrance, a row of parked cars behind them in the evening"
+  },
+  {
+   "idx": 19,
+   "en": "Is there a dress code?",
+   "ko": "복장 규정이 있나요?",
+   "img_prompt": "the woman looking down at her own outfit in a tall mirror by the restaurant entrance, smoothing her coat while a hostess waits nearby"
+  },
+  {
+   "idx": 20,
+   "en": "Do you have a private room?",
+   "ko": "개인실이 있나요?",
+   "img_prompt": "the woman opening the door of a small private dining room with a round table, upholstered chairs and a warm chandelier, the hostess showing the way"
+  },
+  {
+   "idx": 21,
+   "en": "Is there a deposit for the reservation?",
+   "ko": "예약금이 있나요?",
+   "img_prompt": "the woman holding a credit card over a small payment terminal at the host stand, the hostess guiding her hand, restaurant lobby background"
+  },
+  {
+   "idx": 22,
+   "en": "It's my mom's birthday.",
+   "ko": "엄마 생신이거든요.",
+   "img_prompt": "the woman sitting beside her mother at a warmly lit restaurant table with a small birthday cake and one candle, both smiling"
+  },
+  {
+   "idx": 23,
+   "en": "Could we have a table away from the door?",
+   "ko": "문에서 먼 자리로 주시겠어요?",
+   "img_prompt": "the woman pointing toward a table at the back of the restaurant far from the entrance door, the hostess holding menus and looking that way"
+  },
+  {
+   "idx": 24,
+   "en": "We'd like a quiet corner, please.",
+   "ko": "조용한 구석 자리로 부탁드려요.",
+   "img_prompt": "the woman settling into a corner table surrounded by green plants and a candle, quiet empty restaurant around her"
+  },
+  {
+   "idx": 25,
+   "en": "Are you fully booked on Saturday?",
+   "ko": "토요일은 예약이 다 찼나요?",
+   "img_prompt": "the woman leaning on the host stand with a disappointed face while the hostess shows her a tablet schedule filled with small colored dots"
+  },
+  {
+   "idx": 26,
+   "en": "What time do you close?",
+   "ko": "몇 시에 문을 닫으세요?",
+   "img_prompt": "the woman talking with the hostess at the restaurant door at night, warm light spilling from inside, an unlettered sign above the door"
+  },
+  {
+   "idx": 27,
+   "en": "Can we book a table for next weekend?",
+   "ko": "다음 주말로 예약할 수 있나요?",
+   "img_prompt": "the woman on the phone sitting on a sofa at home with a notebook on her knee and a pen in her hand, afternoon light through the window"
+  },
+  {
+   "idx": 28,
+   "en": "My friend is allergic to nuts.",
+   "ko": "제 친구가 견과류 알레르기가 있어요.",
+   "img_prompt": "the woman talking seriously with a waiter at the table, one hand raised while her friend beside her nods, a bowl of mixed nuts on the table"
+  },
+  {
+   "idx": 29,
+   "en": "Could you write the address down for me?",
+   "ko": "주소를 적어 주시겠어요?",
+   "img_prompt": "the hostess writing on a small notepad at the podium while the woman leans in to look, warm restaurant entrance light"
+  },
+  {
+   "idx": 30,
+   "en": "Great, see you at seven on Friday.",
+   "ko": "좋아요, 금요일 7시에 뵐게요.",
+   "img_prompt": "the woman waving goodbye to the hostess while stepping out of the restaurant door, evening street behind her, satisfied smile"
+  }
+ ]
+}

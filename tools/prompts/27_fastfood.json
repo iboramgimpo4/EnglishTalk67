@@ -1,0 +1,190 @@
+{
+ "num": 27,
+ "id": "fastfood",
+ "title_ko": "패스트푸드점",
+ "title_en": "At a Fast Food Place",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature fast-food tray with a glossy cheeseburger, a red carton of golden fries and a plain red paper cup with a straw, tiny ketchup packets beside them, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no logos, no watermark. Bright modern fast-food restaurant with red and yellow accents, tiled service counter and plastic trays. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a beige trench coat over a white shirt.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Can I get the number two combo?",
+   "ko": "2번 콤보 세트로 주세요.",
+   "img_prompt": "the woman at the counter pointing up at a menu board that shows only blurred food photos, a cashier in a red uniform nodding at the register"
+  },
+  {
+   "idx": 2,
+   "en": "Could I make it a large?",
+   "ko": "라지로 바꿔 주시겠어요?",
+   "img_prompt": "the cashier holding a large empty paper cup beside a smaller one for the woman to choose, both standing at the counter"
+  },
+  {
+   "idx": 3,
+   "en": "What comes with the set?",
+   "ko": "세트에는 뭐가 들어 있어요?",
+   "img_prompt": "the cashier gesturing at a tray holding a burger, golden fries and a drink while the woman leans in to look"
+  },
+  {
+   "idx": 4,
+   "en": "I'll have a double cheeseburger.",
+   "ko": "더블 치즈버거로 할게요.",
+   "img_prompt": "the woman pointing at a burger photo on the counter menu while the cashier taps the register, burger warmer behind them"
+  },
+  {
+   "idx": 5,
+   "en": "No pickles on mine, please.",
+   "ko": "제 건 피클은 빼 주세요.",
+   "img_prompt": "the cashier typing on the register while the woman shakes her head slightly with a small smile, a burger being assembled on the line behind"
+  },
+  {
+   "idx": 6,
+   "en": "Could I get extra ketchup?",
+   "ko": "케첩 더 주시겠어요?",
+   "img_prompt": "the woman holding a paper tray of fries while the cashier hands her two plain unlabeled ketchup packets over the counter"
+  },
+  {
+   "idx": 7,
+   "en": "Is the chicken spicy?",
+   "ko": "이 치킨은 매워요?",
+   "img_prompt": "the woman asking the cashier, who points at crispy fried chicken pieces in a warmer behind the counter, the woman looking curious"
+  },
+  {
+   "idx": 8,
+   "en": "Can I order at the kiosk?",
+   "ko": "키오스크에서 주문해도 되나요?",
+   "img_prompt": "the woman standing at a self-order kiosk with a touchscreen showing only blurred food photos, her finger on the screen, a staff member nearby"
+  },
+  {
+   "idx": 9,
+   "en": "Which counter do I pick up at?",
+   "ko": "어느 카운터에서 받아요?",
+   "img_prompt": "the woman standing between two counters looking at a tray with her order, a staff member pointing to the pickup counter"
+  },
+  {
+   "idx": 10,
+   "en": "Is it going to take long?",
+   "ko": "오래 걸려요?",
+   "img_prompt": "the woman checking her phone at the counter of a half-empty dining room, staff working at the fry station behind her"
+  },
+  {
+   "idx": 11,
+   "en": "We're eating here.",
+   "ko": "여기서 먹을게요.",
+   "img_prompt": "the woman carrying a tray with burgers and fries toward a booth by the window, her friend already seated and waving"
+  },
+  {
+   "idx": 12,
+   "en": "I'll eat it on the way.",
+   "ko": "가면서 먹을게요.",
+   "img_prompt": "the woman stepping out of the fast-food restaurant holding a plain paper bag and a drink cup, the street visible through the glass door"
+  },
+  {
+   "idx": 13,
+   "en": "Can I use this coupon?",
+   "ko": "이 쿠폰 쓸 수 있어요?",
+   "img_prompt": "the woman holding out a small blank paper coupon at the register while the cashier takes it, the coupon plain with no printing"
+  },
+  {
+   "idx": 14,
+   "en": "Can I order on the app?",
+   "ko": "앱으로 주문해도 돼요?",
+   "img_prompt": "the woman showing her phone screen with a blurred order list to the cashier, both leaning toward the counter"
+  },
+  {
+   "idx": 15,
+   "en": "Could I get a cup of water?",
+   "ko": "물 한 컵 주시겠어요?",
+   "img_prompt": "the cashier filling a small paper cup at the drink station while the woman waits with her tray"
+  },
+  {
+   "idx": 16,
+   "en": "Do you have a veggie burger?",
+   "ko": "베지 버거 있어요?",
+   "img_prompt": "the woman asking the cashier, who points at a green-wrapped burger in the warmer, the plain wrapper unprinted"
+  },
+  {
+   "idx": 17,
+   "en": "Could I swap the fries for a salad?",
+   "ko": "감자튀김 대신 샐러드로 바꿀 수 있어요?",
+   "img_prompt": "the woman pointing first at fries on the menu photo and then at a salad bowl in the display case, the cashier listening"
+  },
+  {
+   "idx": 18,
+   "en": "One more burger, please.",
+   "ko": "버거 하나 더 주세요.",
+   "img_prompt": "the cashier placing a second wrapped burger on the woman's tray at the counter, the woman smiling"
+  },
+  {
+   "idx": 19,
+   "en": "Is there a play area for kids?",
+   "ko": "아이들이 놀 곳이 있나요?",
+   "img_prompt": "the woman gesturing toward a small indoor play area with a slide and soft blocks where a child is playing, a staff member at the counter"
+  },
+  {
+   "idx": 20,
+   "en": "Could we get two straws?",
+   "ko": "빨대 두 개 주시겠어요?",
+   "img_prompt": "the woman and a friend at a table with two drink cups, the cashier handing them two wrapped straws"
+  },
+  {
+   "idx": 21,
+   "en": "My order is missing the fries.",
+   "ko": "제 주문에 감자튀김이 빠졌어요.",
+   "img_prompt": "the woman opening a paper bag on the counter while the cashier looks inside with an apologetic face, a tray of fries behind"
+  },
+  {
+   "idx": 22,
+   "en": "This isn't what I ordered.",
+   "ko": "이건 제가 주문한 게 아니에요.",
+   "img_prompt": "the woman holding an open burger box toward the cashier, a different burger visible inside, both looking at it"
+  },
+  {
+   "idx": 23,
+   "en": "Could I get a refund?",
+   "ko": "환불받을 수 있을까요?",
+   "img_prompt": "the woman at the register speaking to a manager in a dark polo shirt, a receipt in her hand, the cashier standing beside him"
+  },
+  {
+   "idx": 24,
+   "en": "There's no ice in the soda machine.",
+   "ko": "음료 기계에 얼음이 없어요.",
+   "img_prompt": "the woman holding her cup under a drink dispenser with an empty ice chute, a staff member walking toward it"
+  },
+  {
+   "idx": 25,
+   "en": "Can we sit anywhere?",
+   "ko": "아무 데나 앉아도 되나요?",
+   "img_prompt": "the woman holding a tray and gesturing at the empty booths in the dining room while a staff member nods"
+  },
+  {
+   "idx": 26,
+   "en": "Could you wipe this table?",
+   "ko": "이 테이블 좀 닦아 주시겠어요?",
+   "img_prompt": "the woman standing beside a table with crumbs and a tray, a staff member arriving with a cloth and a spray bottle"
+  },
+  {
+   "idx": 27,
+   "en": "Is the drive-through open late?",
+   "ko": "드라이브스루는 늦게까지 해요?",
+   "img_prompt": "the woman at the counter asking the cashier, a drive-through window and a car visible through the window behind them"
+  },
+  {
+   "idx": 28,
+   "en": "Could I get a kids' meal with a toy?",
+   "ko": "장난감 들어 있는 어린이 세트 주세요.",
+   "img_prompt": "the woman handing a kids' meal box with a small plain toy figure to a young boy sitting in a booth"
+  },
+  {
+   "idx": 29,
+   "en": "Do you have a breakfast menu?",
+   "ko": "아침 메뉴 있어요?",
+   "img_prompt": "the woman at the counter in soft morning light, the cashier pointing at a breakfast sandwich in the warmer"
+  },
+  {
+   "idx": 30,
+   "en": "That's all, thank you.",
+   "ko": "그게 다예요, 감사합니다.",
+   "img_prompt": "the woman paying at the register with a card while the cashier smiles, her tray ready beside the register"
+  }
+ ]
+}

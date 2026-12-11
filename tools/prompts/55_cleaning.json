@@ -1,0 +1,190 @@
+{
+ "num": 55,
+ "id": "cleaning",
+ "title_ko": "청소와 정리",
+ "title_en": "Cleaning Up",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a bright yellow sponge, a clear spray bottle of cleaner, a folded blue microfiber cloth and a small scrub brush arranged together, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, bright soft daylight, no text, no letters, no numbers, no logos, no watermark, and nothing readable on any book spine, box label, spray bottle or phone screen. A small tidy Korean apartment living room with a low gray sofa, wooden bookshelves, a round rug and a balcony door, with a bathroom, a bedroom closet and a kitchen corner in some scenes. The recurring subject is a Korean woman in her early twenties with long dark hair tied up in a messy bun, wearing a light gray T-shirt, dark sweatpants and yellow rubber gloves. Her friend, a Korean woman of the same age with a short bob, helps her in some scenes.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "I'm going to clean the house today.",
+   "ko": "오늘은 집 청소를 할 거예요.",
+   "img_prompt": "the woman standing in the middle of the living room in rubber gloves holding a spray bottle, morning light"
+  },
+  {
+   "idx": 2,
+   "en": "Where is the vacuum cleaner?",
+   "ko": "청소기는 어디에 있어?",
+   "img_prompt": "the woman looking into a hallway closet filled with a vacuum cleaner, broom and folded blankets"
+  },
+  {
+   "idx": 3,
+   "en": "Could you vacuum the living room?",
+   "ko": "거실 좀 청소기로 돌려 줄래?",
+   "img_prompt": "her friend pushing a vacuum cleaner across the rug in the living room while the woman wipes the sofa"
+  },
+  {
+   "idx": 4,
+   "en": "The kitchen floor is sticky near the sink.",
+   "ko": "싱크대 근처 부엌 바닥이 끈적해.",
+   "img_prompt": "the woman crouching by the kitchen sink wiping a sticky spot on the floor with a cloth and spray bottle"
+  },
+  {
+   "idx": 5,
+   "en": "Let's mop the kitchen floor now.",
+   "ko": "이제 부엌 바닥을 닦자.",
+   "img_prompt": "the woman mopping the kitchen floor with a flat mop, bucket of water beside her"
+  },
+  {
+   "idx": 6,
+   "en": "The bathroom needs a good scrub.",
+   "ko": "화장실을 깨끗이 닦아야 해.",
+   "img_prompt": "the woman scrubbing the bathroom tiles with a brush and gloves, foamy cleaner on the wall"
+  },
+  {
+   "idx": 7,
+   "en": "Can you wipe the table with this cloth?",
+   "ko": "이 천으로 식탁 좀 닦아 줄래?",
+   "img_prompt": "her friend wiping the wooden dining table with a damp blue cloth, the woman pointing"
+  },
+  {
+   "idx": 8,
+   "en": "The mirror is full of spots.",
+   "ko": "거울에 얼룩이 잔뜩 묻었어.",
+   "img_prompt": "the woman cleaning a bathroom mirror with a cloth, her reflection blurred in the spotted glass"
+  },
+  {
+   "idx": 9,
+   "en": "I'll clean the windows tomorrow.",
+   "ko": "창문은 내일 닦을게.",
+   "img_prompt": "the woman standing at a balcony window with a squeegee and a bucket, city view outside"
+  },
+  {
+   "idx": 10,
+   "en": "This stain won't come off.",
+   "ko": "이 얼룩이 안 지워져.",
+   "img_prompt": "the woman kneeling and scrubbing a dark stain on the rug with a brush, frowning"
+  },
+  {
+   "idx": 11,
+   "en": "Let's put everything back in its place.",
+   "ko": "다 제자리에 정리하자.",
+   "img_prompt": "the woman placing books and small items back onto shelves in the living room"
+  },
+  {
+   "idx": 12,
+   "en": "My desk is a total mess.",
+   "ko": "내 책상이 완전 엉망이야.",
+   "img_prompt": "a desk piled with papers, pens, cables and a mug, the woman standing over it with a sigh"
+  },
+  {
+   "idx": 13,
+   "en": "Should we throw this away or keep it?",
+   "ko": "이거 버릴까, 둘까?",
+   "img_prompt": "the woman holding up an old cardboard box toward her friend, unsure, closet open behind"
+  },
+  {
+   "idx": 14,
+   "en": "I haven't worn this in years.",
+   "ko": "이건 몇 년째 안 입었어.",
+   "img_prompt": "the woman holding an old sweater in front of an open closet full of clothes"
+  },
+  {
+   "idx": 15,
+   "en": "Let's give these clothes to a donation center.",
+   "ko": "이 옷들은 기부 센터에 주자.",
+   "img_prompt": "the woman and her friend folding clothes into a large cardboard donation box on the floor"
+  },
+  {
+   "idx": 16,
+   "en": "I'm going to sort the recycling.",
+   "ko": "재활용을 분리할게.",
+   "img_prompt": "the woman sorting plastic bottles and paper into separate bins on the balcony"
+  },
+  {
+   "idx": 17,
+   "en": "I wiped down all the door handles.",
+   "ko": "문 손잡이를 다 닦았어.",
+   "img_prompt": "the woman wiping a door handle with a disinfecting cloth, front door of the apartment"
+  },
+  {
+   "idx": 18,
+   "en": "The trash bin is already full.",
+   "ko": "쓰레기통이 벌써 꽉 찼어.",
+   "img_prompt": "the woman lifting the lid of a full kitchen trash bin overflowing with bags"
+  },
+  {
+   "idx": 19,
+   "en": "Can you reach the top shelf?",
+   "ko": "위쪽 선반에 손이 닿아?",
+   "img_prompt": "the woman on tiptoes reaching toward a high shelf while her friend steadies a small step stool"
+  },
+  {
+   "idx": 20,
+   "en": "Let's organize the closet this weekend.",
+   "ko": "이번 주말에 옷장을 정리하자.",
+   "img_prompt": "the woman standing in front of an open bedroom closet with clothes sorted into piles on the bed"
+  },
+  {
+   "idx": 21,
+   "en": "I put the shoes on the rack.",
+   "ko": "신발은 신발장에 정리했어.",
+   "img_prompt": "the woman lining up shoes neatly on a shoe rack by the front door"
+  },
+  {
+   "idx": 22,
+   "en": "It's dusty on top of the fridge.",
+   "ko": "냉장고 위에 먼지가 쌓였어.",
+   "img_prompt": "the woman wiping the top of the refrigerator with a cloth, standing on a stool"
+  },
+  {
+   "idx": 23,
+   "en": "Don't forget to clean under the bed.",
+   "ko": "침대 밑 청소하는 것 잊지 마.",
+   "img_prompt": "the woman kneeling and dusting under the bed with a long cloth, slippers and dust visible"
+  },
+  {
+   "idx": 24,
+   "en": "I feel so much better after cleaning.",
+   "ko": "청소하고 나니까 속이 다 시원해.",
+   "img_prompt": "the woman stretching happily in a clean tidy living room, sunlight on the floor"
+  },
+  {
+   "idx": 25,
+   "en": "It looks like a totally different room.",
+   "ko": "완전 다른 방 같아 보여.",
+   "img_prompt": "the woman and her friend standing side by side looking around a freshly cleaned living room"
+  },
+  {
+   "idx": 26,
+   "en": "Let's open the window to air it out.",
+   "ko": "환기하자고 창문 좀 열자.",
+   "img_prompt": "the woman opening a large living room window, thin curtain lifting in the breeze"
+  },
+  {
+   "idx": 27,
+   "en": "Can you help me move this sofa?",
+   "ko": "이 소파 옮기는 것 좀 도와줄래?",
+   "img_prompt": "the woman and her friend lifting one end of a gray sofa together, rug rolled up nearby"
+  },
+  {
+   "idx": 28,
+   "en": "We should clean the air conditioner filter.",
+   "ko": "에어컨 필터를 청소해야 해.",
+   "img_prompt": "the woman holding a dusty air conditioner filter over the sink, vacuum nearby"
+  },
+  {
+   "idx": 29,
+   "en": "I'll clean the bathroom, and you do the living room.",
+   "ko": "화장실은 내가 할게, 거실은 네가 해.",
+   "img_prompt": "the woman with a scrub brush headed toward the bathroom while her friend holds the vacuum in the living room"
+  },
+  {
+   "idx": 30,
+   "en": "Let's keep it this clean from now on.",
+   "ko": "이제부터 이렇게 깨끗하게 유지하자.",
+   "img_prompt": "the woman and her friend sitting on the clean sofa with tea, tidy room around them"
+  }
+ ]
+}

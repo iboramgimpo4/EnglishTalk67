@@ -1,0 +1,190 @@
+{
+ "num": 90,
+ "id": "travelplan",
+ "title_ko": "여행 계획",
+ "title_en": "Planning a Trip",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature folded cream paper map standing beside a small glossy white airplane and a tiny navy passport booklet, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no numbers, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, bright natural daylight mixed with warm apartment lamp light, no text, no letters, no numbers, no logos, no watermark, and nothing readable on any map, brochure, calendar, boarding pass, passport, sticky note, screen, sign or phone screen. The recurring subject is a Korean woman in her early twenties with long dark hair in a high ponytail, wearing a light denim jacket over a white tee and beige chinos. Her close friend is a Korean woman in her mid-twenties with a short bob in a coral linen shirt. Settings: a bright apartment kitchen table with a laptop, a paper map and two mugs, a living room sofa, a bank counter with a currency exchange window, a station ticket office with a touch-screen kiosk, a bedroom floor with an open suitcase, a small rental car in a quiet parking area, and a rooftop with a city view at sunset. Frame each photo as a medium shot from the waist up with her face clearly visible and in focus, and keep her face and expression the main subject of the frame.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Where should we go this summer?",
+   "ko": "이번 여름에 어디 갈까?",
+   "img_prompt": "the woman at the kitchen table leaning over an open laptop with a folded paper map beside her, chin in hand, her friend pointing at the map"
+  },
+  {
+   "idx": 2,
+   "en": "Let's plan a trip together.",
+   "ko": "같이 여행 계획 세우자.",
+   "img_prompt": "the woman and her friend at the kitchen table with notebooks open, both leaning in, two mugs between them"
+  },
+  {
+   "idx": 3,
+   "en": "I only have three days off.",
+   "ko": "나는 쉬는 날이 사흘밖에 없어.",
+   "img_prompt": "the woman on the sofa with a phone to her ear, frowning slightly, a notebook open on her knee"
+  },
+  {
+   "idx": 4,
+   "en": "Which dates work for you?",
+   "ko": "너는 며칠이 괜찮아?",
+   "img_prompt": "the woman holding her phone out so her friend can see the screen, both leaning their heads together"
+  },
+  {
+   "idx": 5,
+   "en": "Let's go in early August.",
+   "ko": "8월 초에 가자.",
+   "img_prompt": "the woman tapping the table twice with a decisive nod, the laptop open in front of her, her friend nodding back"
+  },
+  {
+   "idx": 6,
+   "en": "How much do you want to spend?",
+   "ko": "얼마 정도 쓸 생각이야?",
+   "img_prompt": "the woman holding up two fingers and tilting her head toward her friend at the kitchen table, thinking about a budget"
+  },
+  {
+   "idx": 7,
+   "en": "The flight is cheaper at night.",
+   "ko": "밤 비행기가 더 싸.",
+   "img_prompt": "the woman at the laptop pointing at the screen with an excited face, her friend leaning in close to look"
+  },
+  {
+   "idx": 8,
+   "en": "Should we take the train instead?",
+   "ko": "대신 기차 타는 게 어때?",
+   "img_prompt": "the woman at the station ticket office looking up at the staff member behind the counter, her friend beside her at the kiosk"
+  },
+  {
+   "idx": 9,
+   "en": "I'll look at hotels tonight.",
+   "ko": "오늘 밤에 호텔 알아볼게.",
+   "img_prompt": "the woman at the kitchen table with a phone to her ear and a notebook, pen in her other hand, evening light through the window"
+  },
+  {
+   "idx": 10,
+   "en": "Let's compare a few cities first.",
+   "ko": "먼저 몇 개 도시를 비교해 보자.",
+   "img_prompt": "the woman spreading two plain travel brochures on the table side by side, both palms open above them"
+  },
+  {
+   "idx": 11,
+   "en": "I found a cheap flight.",
+   "ko": "싼 항공편 찾았어.",
+   "img_prompt": "the woman on the sofa holding her phone up in triumph, mouth open in delight, her friend rushing over"
+  },
+  {
+   "idx": 12,
+   "en": "We need to book before prices go up.",
+   "ko": "가격 오르기 전에 예약해야 해.",
+   "img_prompt": "the woman pointing at her wrist then at the laptop with an urgent face, her friend nodding quickly beside her"
+  },
+  {
+   "idx": 13,
+   "en": "Do we need a visa for that country?",
+   "ko": "그 나라에 비자 필요해?",
+   "img_prompt": "the woman at the desk with a navy passport booklet in one hand and her phone in the other, listening carefully"
+  },
+  {
+   "idx": 14,
+   "en": "How many hours does it take to get there?",
+   "ko": "거기까지 몇 시간 걸려?",
+   "img_prompt": "the woman leaning back on the sofa looking up as if imagining, one hand raised in the air, her friend watching"
+  },
+  {
+   "idx": 15,
+   "en": "Let's make a list of places to see.",
+   "ko": "볼 곳 목록을 만들자.",
+   "img_prompt": "the woman at the table writing a list in a notebook, a folded guidebook beside her, pen moving quickly"
+  },
+  {
+   "idx": 16,
+   "en": "We can't do everything in two days.",
+   "ko": "이틀 만에 다 할 수는 없어.",
+   "img_prompt": "the woman holding up both hands with a shrug over a full notebook page, her friend laughing across the table"
+  },
+  {
+   "idx": 17,
+   "en": "What do you want to see most?",
+   "ko": "제일 보고 싶은 게 뭐야?",
+   "img_prompt": "the woman pointing at a spot on the paper map with one finger, faces close to her friend's, asking"
+  },
+  {
+   "idx": 18,
+   "en": "Should we rent a car there?",
+   "ko": "거기서 렌터카 빌릴까?",
+   "img_prompt": "the woman standing in a quiet parking area holding car keys up, a small white rental car behind her, her friend beside her"
+  },
+  {
+   "idx": 19,
+   "en": "Let's keep the first day free.",
+   "ko": "첫날은 비워 두자.",
+   "img_prompt": "the woman setting her pen down on the table and leaning back with a mug, a blank page open in front of her"
+  },
+  {
+   "idx": 20,
+   "en": "I'll check the weather for next week.",
+   "ko": "다음 주 날씨 좀 확인해 볼게.",
+   "img_prompt": "the woman at the window looking out at the sky with her phone in her hand, rain streaking the glass"
+  },
+  {
+   "idx": 21,
+   "en": "What should I pack?",
+   "ko": "뭐 챙겨야 해?",
+   "img_prompt": "the woman kneeling beside an open suitcase on the bedroom floor holding up two folded shirts, asking her friend"
+  },
+  {
+   "idx": 22,
+   "en": "Don't forget your passport.",
+   "ko": "여권 챙기는 거 잊지 마.",
+   "img_prompt": "the woman holding a navy passport booklet up toward her friend by the front door, bag on her shoulder"
+  },
+  {
+   "idx": 23,
+   "en": "Bring comfortable shoes for walking.",
+   "ko": "많이 걸을 테니 편한 신발 챙겨.",
+   "img_prompt": "the woman sitting on the edge of the bed holding a pair of worn walking shoes, a suitcase open at her feet"
+  },
+  {
+   "idx": 24,
+   "en": "Should we buy travel insurance?",
+   "ko": "여행자 보험 들까?",
+   "img_prompt": "the woman at the kitchen table with the laptop and her phone, one hand raised as she asks her friend"
+  },
+  {
+   "idx": 25,
+   "en": "I need to exchange some money.",
+   "ko": "환전을 좀 해야 해.",
+   "img_prompt": "the woman at a bank counter holding a stack of banknotes, a clerk behind the glass window in front of her"
+  },
+  {
+   "idx": 26,
+   "en": "Let's split the cost in half.",
+   "ko": "비용은 반씩 나누자.",
+   "img_prompt": "the woman pointing back and forth between herself and her friend then tapping the laptop, sharing the cost"
+  },
+  {
+   "idx": 27,
+   "en": "Send me the plan in the group chat.",
+   "ko": "단톡방에 계획 보내 줘.",
+   "img_prompt": "the woman holding her phone up with both thumbs typing, her notebook open on the table beside her"
+  },
+  {
+   "idx": 28,
+   "en": "Let's book the hotel today.",
+   "ko": "오늘 호텔 예약하자.",
+   "img_prompt": "the woman on the sofa with a laptop on her knees, one hand hovering over the trackpad, concentrating hard"
+  },
+  {
+   "idx": 29,
+   "en": "What time should we leave?",
+   "ko": "몇 시에 출발할까?",
+   "img_prompt": "the woman standing by the front door with a suitcase handle in one hand, pointing at her bare wrist as if at a watch"
+  },
+  {
+   "idx": 30,
+   "en": "I can't wait for this trip.",
+   "ko": "이번 여행이 너무 기대돼.",
+   "img_prompt": "the woman at a rooftop railing at sunset with both hands on the rail, looking out over the city with a big smile"
+  }
+ ]
+}

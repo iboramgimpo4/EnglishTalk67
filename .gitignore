@@ -1,0 +1,10 @@
+# 임시·대용량 작업 파일 (저장소에 올리지 않음)
+assets/_gen/
+tmp/
+screenshots/
+tools/__pycache__/
+__pycache__/
+*.pyc
+*.part
+*.tmp
+.DS_Store

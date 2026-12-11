@@ -1,0 +1,197 @@
+{
+ "num": 38,
+ "id": "pe",
+ "title_ko": "체육 시간",
+ "title_en": "In PE Class",
+ "emoji": "🏃",
+ "category": "학교",
+ "color": "#FFEDD5",
+ "ink": "#C2410C",
+ "active": true,
+ "icon": "assets/icons/topic_38.png",
+ "img_dir": "assets/img/pe",
+ "audio_dir": "assets/audio/pe",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Do we have PE today?",
+   "ko": "오늘 체육 있어?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Let's line up, everyone.",
+   "ko": "다들 줄 서자."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "What are we doing today?",
+   "ko": "오늘 뭐 해?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "It's too hot to run outside.",
+   "ko": "밖에서 뛰기엔 너무 더워."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Can I sit out today? My ankle hurts.",
+   "ko": "오늘 빠져도 돼? 발목이 아파."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "I forgot my PE clothes.",
+   "ko": "체육복을 안 가져왔어."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Can I borrow your extra shorts?",
+   "ko": "여분 반바지 좀 빌릴 수 있어?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Stretch first, then we'll start.",
+   "ko": "먼저 스트레칭하고 시작하자."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "How many laps are we doing?",
+   "ko": "우리 몇 바퀴 뛰는 거야?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "I'm out of breath already.",
+   "ko": "벌써 숨이 차."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Pass the ball to me!",
+   "ko": "나한테 패스해!"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Nice shot!",
+   "ko": "좋았어!"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Sorry, my bad.",
+   "ko": "미안, 내 실수야."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "That was so close.",
+   "ko": "아깝다."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Who's on my team?",
+   "ko": "누가 우리 팀이야?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Let's pick teams fairly.",
+   "ko": "팀을 공평하게 나누자."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Can I switch teams?",
+   "ko": "팀 바꿔도 돼?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "Watch out!",
+   "ko": "조심해!"
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Are you okay? Can you stand?",
+   "ko": "괜찮아? 일어날 수 있어?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "I think I twisted my ankle.",
+   "ko": "발목을 삔 것 같아."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "Let's take a water break.",
+   "ko": "물 마시고 좀 쉬자."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "How much time is left?",
+   "ko": "얼마나 남았어?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "The whistle blew. Game over.",
+   "ko": "휘슬이 울렸어. 경기 끝."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Good game, everyone.",
+   "ko": "다들 수고했어."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Let's clean up the equipment.",
+   "ko": "기구 정리하자."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Where do we put the balls?",
+   "ko": "공은 어디에 둬?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Is the gym open after lunch?",
+   "ko": "점심 먹고 체육관 열려?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Try again. You can do it.",
+   "ko": "다시 해 봐. 할 수 있어."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Let's practice one more time.",
+   "ko": "한 번 더 연습하자."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "I'm so tired, but that was fun.",
+   "ko": "너무 힘들었지만 재밌었어."
+  }
+ ]
+}

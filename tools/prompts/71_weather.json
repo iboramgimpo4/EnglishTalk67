@@ -1,0 +1,190 @@
+{
+ "num": 71,
+ "id": "weather",
+ "title_ko": "날씨 이야기",
+ "title_en": "Talking About Weather",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a small blue umbrella with clear raindrops beside a tiny bright sun peeking out from a soft white cloud above a patch of green moss, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, natural outdoor daylight that matches the weather in the scene, no text, no letters, no numbers, no logos, no watermark, and nothing readable on any screen, paper, sign or book cover. Everyday Korean settings: an apartment balcony and living room, a neighborhood street, a bus stop, a park, a cafe window, a riverside path and a classroom. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a light beige coat in cool weather, a light jacket in warm weather, and a cream sweater indoors. Her close friend is a Korean woman in her mid-twenties with a short bob, wearing a gray knit top.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "It's a beautiful day today.",
+   "ko": "오늘 정말 날씨가 좋다.",
+   "img_prompt": "the woman standing on an apartment balcony stretching her arms with her face turned up to a clear blue sky"
+  },
+  {
+   "idx": 2,
+   "en": "It's really hot outside.",
+   "ko": "밖이 정말 덥다.",
+   "img_prompt": "the woman fanning herself with a folding paper fan on a sunlit street, a thin sheen of sweat on her forehead"
+  },
+  {
+   "idx": 3,
+   "en": "It's freezing this morning.",
+   "ko": "오늘 아침은 정말 춥다.",
+   "img_prompt": "the woman in a thick padded coat with her hands deep in her pockets and her breath visible on a cold early morning street"
+  },
+  {
+   "idx": 4,
+   "en": "Looks like it's going to rain.",
+   "ko": "비가 올 것 같아.",
+   "img_prompt": "the woman standing at a bus stop looking up at heavy dark clouds gathering over the street"
+  },
+  {
+   "idx": 5,
+   "en": "Don't forget to take an umbrella.",
+   "ko": "우산 챙기는 거 잊지 마.",
+   "img_prompt": "her friend handing a folded umbrella to the woman at the apartment doorway, both of them half ready to leave"
+  },
+  {
+   "idx": 6,
+   "en": "It's pouring outside.",
+   "ko": "밖에 비가 엄청 쏟아져.",
+   "img_prompt": "the two women standing under a shop awning while heavy rain streams down in front of them, the street glossy with water"
+  },
+  {
+   "idx": 7,
+   "en": "The wind is really strong today.",
+   "ko": "오늘 바람이 정말 세다.",
+   "img_prompt": "the woman holding her hair back from her face on a windy street, her coat flapping to one side"
+  },
+  {
+   "idx": 8,
+   "en": "It's really humid today.",
+   "ko": "오늘 정말 습해.",
+   "img_prompt": "the woman wiping her neck with a small towel in a humid room with the window wide open and thin curtains hanging still"
+  },
+  {
+   "idx": 9,
+   "en": "The sky is clear. Let's go for a walk.",
+   "ko": "하늘이 맑아. 산책하자.",
+   "img_prompt": "the two women walking along a tree-lined path under a wide clear blue sky, dappled light on the pavement"
+  },
+  {
+   "idx": 10,
+   "en": "It's cloudy and gray today.",
+   "ko": "오늘은 흐리고 우중충해.",
+   "img_prompt": "the woman standing at the living room window looking out at a flat gray overcast city skyline"
+  },
+  {
+   "idx": 11,
+   "en": "Did you hear the thunder last night?",
+   "ko": "어젯밤 천둥 소리 들었어?",
+   "img_prompt": "the woman sitting up in bed looking toward the bedroom window as lightning lights the curtains from outside"
+  },
+  {
+   "idx": 12,
+   "en": "It's snowing! Look outside.",
+   "ko": "눈이 와! 밖에 봐.",
+   "img_prompt": "the woman at the window with both palms flat on the cold glass, thick snow falling outside the apartment"
+  },
+  {
+   "idx": 13,
+   "en": "The roads are icy. Drive carefully.",
+   "ko": "길이 얼었어. 운전 조심해.",
+   "img_prompt": "the woman stepping carefully across a frosty sidewalk in thick rubber soles, small white patches of ice along the curb"
+  },
+  {
+   "idx": 14,
+   "en": "The forecast says it will clear up later.",
+   "ko": "일기예보에서 나중에 맑아진대.",
+   "img_prompt": "the woman holding her phone near the window with a small hopeful smile, the clouds outside beginning to break apart"
+  },
+  {
+   "idx": 15,
+   "en": "It's warmer than yesterday.",
+   "ko": "어제보다 따뜻하다.",
+   "img_prompt": "the woman walking outdoors with her coat hanging open and her face lifted toward warm golden afternoon light"
+  },
+  {
+   "idx": 16,
+   "en": "Spring is finally here.",
+   "ko": "드디어 봄이 왔네.",
+   "img_prompt": "the woman standing under a blooming cherry blossom tree looking up at the pale pink flowers, petals on her shoulders"
+  },
+  {
+   "idx": 17,
+   "en": "It's been raining all week.",
+   "ko": "일주일 내내 비가 왔어.",
+   "img_prompt": "the woman standing by a wet window with a closed umbrella leaning against the wall, rain streaking the glass"
+  },
+  {
+   "idx": 18,
+   "en": "The sun is really strong. Wear some sunscreen.",
+   "ko": "햇볕이 정말 강해. 자외선 차단제 발라.",
+   "img_prompt": "her friend squeezing sunscreen onto her palm at a sunny park while the woman in a wide brim hat holds out her arm"
+  },
+  {
+   "idx": 19,
+   "en": "There's a typhoon coming this weekend.",
+   "ko": "이번 주말에 태풍이 온대.",
+   "img_prompt": "the woman looking out the window with a worried face at a tree bending hard in the wind, the sky bruised dark gray"
+  },
+  {
+   "idx": 20,
+   "en": "What's the weather like there?",
+   "ko": "거기 날씨 어때?",
+   "img_prompt": "the woman by the window holding a phone to her ear and smiling while she looks outside"
+  },
+  {
+   "idx": 21,
+   "en": "It's a bit chilly. You should wear a jacket.",
+   "ko": "좀 쌀쌀해. 재킷 입어.",
+   "img_prompt": "her friend holding out a light jacket to the woman in the apartment hallway, the front door already open"
+  },
+  {
+   "idx": 22,
+   "en": "The temperature will drop tonight.",
+   "ko": "오늘 밤 기온이 떨어질 거야.",
+   "img_prompt": "the woman unfolding a thick blanket over her bed in the evening, the window dark behind her"
+  },
+  {
+   "idx": 23,
+   "en": "It's perfect weather for a picnic.",
+   "ko": "소풍 가기 딱 좋은 날씨야.",
+   "img_prompt": "the two women sitting on a checkered picnic blanket in a park with a wicker basket and clear mild sky above"
+  },
+  {
+   "idx": 24,
+   "en": "I got caught in the rain.",
+   "ko": "비를 맞았어.",
+   "img_prompt": "the woman standing just inside the apartment entrance dripping wet from the rain, damp hair on her shoulders and her coat dark and soaked, while her friend hurries toward her holding out a dry towel"
+  },
+  {
+   "idx": 25,
+   "en": "My umbrella broke in the wind.",
+   "ko": "바람에 우산이 부러졌어.",
+   "img_prompt": "the woman on a wet street holding a bent umbrella flipped inside out by the wind, her face half laughing"
+  },
+  {
+   "idx": 26,
+   "en": "It's foggy this morning. Be careful driving.",
+   "ko": "오늘 아침 안개가 꼈어. 운전 조심해.",
+   "img_prompt": "the woman standing at a crosswalk with heavy white fog swallowing the buildings behind her"
+  },
+  {
+   "idx": 27,
+   "en": "The rain stopped. Let's go now.",
+   "ko": "비가 그쳤어. 이제 가자.",
+   "img_prompt": "the two women stepping out of a cafe onto wet pavement that reflects the warm shop lights"
+  },
+  {
+   "idx": 28,
+   "en": "It's too cold to go outside.",
+   "ko": "밖에 나가기엔 너무 추워.",
+   "img_prompt": "the woman wrapped in a blanket on the sofa looking out the window at snow piled on the street below"
+  },
+  {
+   "idx": 29,
+   "en": "Is it going to be sunny tomorrow?",
+   "ko": "내일은 맑을까?",
+   "img_prompt": "the woman glancing at her phone with a hopeful look at the kitchen table, morning light on the counter behind her"
+  },
+  {
+   "idx": 30,
+   "en": "It's getting warmer day by day.",
+   "ko": "날이 갈수록 따뜻해지네.",
+   "img_prompt": "the woman opening the living room window in a light sweater, fresh air moving the thin curtains inward"
+  }
+ ]
+}

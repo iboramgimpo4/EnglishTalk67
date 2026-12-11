@@ -1,0 +1,190 @@
+{
+ "num": 69,
+ "id": "comfort",
+ "title_ko": "걱정과 위로",
+ "title_en": "Worry and Comfort",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a small steaming mug of tea on a wooden tray beside a neatly folded soft knitted blanket, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, soft natural light and gentle window light, no text, no letters, no numbers, no logos, no watermark, and nothing readable on any screen, paper, sign or book cover. Everyday Korean settings: a warm apartment bedroom and living room, a quiet cafe, a classroom, a small office, a park bench, a bus stop and a neighborhood street. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a light beige coat outdoors and a cream sweater indoors. Her close friend is a Korean woman in her mid-twenties with a short bob, wearing a gray knit top.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "I'm worried about the exam tomorrow.",
+   "ko": "내일 시험이 걱정돼.",
+   "img_prompt": "the woman sitting at a desk late at night with an open textbook and a notebook, chin resting on her hand, a small desk lamp glowing beside her"
+  },
+  {
+   "idx": 2,
+   "en": "Don't worry too much. It'll be okay.",
+   "ko": "너무 걱정하지 마. 다 잘 될 거야.",
+   "img_prompt": "her friend sitting beside her on the living room sofa with one hand on her shoulder, leaning in and speaking warmly"
+  },
+  {
+   "idx": 3,
+   "en": "You look tired. Are you okay?",
+   "ko": "피곤해 보여. 괜찮아?",
+   "img_prompt": "her friend leaning across a cafe table toward her with a concerned expression, one hand reaching out over the cups"
+  },
+  {
+   "idx": 4,
+   "en": "I'm sure you did your best.",
+   "ko": "최선을 다한 거 알아.",
+   "img_prompt": "her friend handing her a warm cup of tea in the living room, the two of them sitting on floor cushions with a low wooden table"
+  },
+  {
+   "idx": 5,
+   "en": "Thanks. I really needed to hear that.",
+   "ko": "고마워. 그 말이 정말 필요했어.",
+   "img_prompt": "the woman with slightly teary eyes holding the warm cup with both hands and giving a faint smile, her friend blurred in the foreground"
+  },
+  {
+   "idx": 6,
+   "en": "Everything will work out in the end.",
+   "ko": "결국엔 다 잘 될 거야.",
+   "img_prompt": "the two women walking along a riverside path at sunset with their arms linked, warm orange light on the water"
+  },
+  {
+   "idx": 7,
+   "en": "You can always talk to me.",
+   "ko": "언제든 나한테 말해도 돼.",
+   "img_prompt": "her friend sitting cross-legged on the bed facing her, the two of them on a soft duvet in the bedroom"
+  },
+  {
+   "idx": 8,
+   "en": "I can't sleep because of money problems.",
+   "ko": "돈 문제 때문에 잠이 안 와.",
+   "img_prompt": "the woman lying awake on her bed in a dark room staring at the ceiling, her phone face down on the nightstand beside a glass of water"
+  },
+  {
+   "idx": 9,
+   "en": "Take your time. There's no rush.",
+   "ko": "천천히 해. 서두를 필요 없어.",
+   "img_prompt": "the woman slowly putting things into a tote bag by the front door while her friend waits patiently beside the shoe rack"
+  },
+  {
+   "idx": 10,
+   "en": "I feel much better after talking to you.",
+   "ko": "너랑 얘기하고 나니까 훨씬 나아.",
+   "img_prompt": "the two women sitting on a park bench, the woman smiling with relaxed shoulders and her head tilted back a little"
+  },
+  {
+   "idx": 11,
+   "en": "Don't be too hard on yourself.",
+   "ko": "너무 자책하지 마.",
+   "img_prompt": "her friend gently holding the woman's wrist as she covers her face with her other hand at the kitchen table"
+  },
+  {
+   "idx": 12,
+   "en": "It's not your fault.",
+   "ko": "네 잘못이 아니야.",
+   "img_prompt": "the woman standing beside a spilled cup of coffee on the table while her friend shakes her head kindly and holds a cloth"
+  },
+  {
+   "idx": 13,
+   "en": "I'm here for you, no matter what.",
+   "ko": "무슨 일이 있어도 내가 네 편이야.",
+   "img_prompt": "the two women hugging tightly in the entryway of the apartment, both still wearing their coats"
+  },
+  {
+   "idx": 14,
+   "en": "Cheer up! Things will get better.",
+   "ko": "힘내! 다 좋아질 거야.",
+   "img_prompt": "her friend giving a small fist pump with a bright smile at a bus stop, the woman laughing weakly beside her"
+  },
+  {
+   "idx": 15,
+   "en": "I'm afraid of making mistakes.",
+   "ko": "실수할까 봐 두려워.",
+   "img_prompt": "the woman hesitating with a pen above a paper form at an office desk, her friend standing next to her chair looking down at the page"
+  },
+  {
+   "idx": 16,
+   "en": "Would you like a hug?",
+   "ko": "안아줄까?",
+   "img_prompt": "her friend opening both arms toward the woman in the middle of the living room, warm afternoon light through the curtains"
+  },
+  {
+   "idx": 17,
+   "en": "Let's get some fresh air.",
+   "ko": "바람 좀 쐬자.",
+   "img_prompt": "the two women walking out of an apartment entrance onto a quiet residential street, the woman taking a deep breath"
+  },
+  {
+   "idx": 18,
+   "en": "I'm scared my parents will be disappointed.",
+   "ko": "부모님이 실망하실까 봐 무서워.",
+   "img_prompt": "the woman sitting on the edge of her bed holding a phone in both hands and looking down at the floor"
+  },
+  {
+   "idx": 19,
+   "en": "You'll do great. I believe in you.",
+   "ko": "잘할 거야. 나는 너를 믿어.",
+   "img_prompt": "her friend holding both of the woman's hands across a cafe table and looking straight into her eyes"
+  },
+  {
+   "idx": 20,
+   "en": "I'm nervous about the interview tomorrow.",
+   "ko": "내일 면접이 긴장돼.",
+   "img_prompt": "the woman in a dark blazer checking herself in a hallway mirror while her friend adjusts the collar of her jacket"
+  },
+  {
+   "idx": 21,
+   "en": "Try to get some rest tonight.",
+   "ko": "오늘 밤은 푹 쉬어.",
+   "img_prompt": "her friend pulling a blanket up over the woman lying on the sofa in a dim living room lit by one warm lamp"
+  },
+  {
+   "idx": 22,
+   "en": "I'll check on you again tomorrow.",
+   "ko": "내일 또 연락할게.",
+   "img_prompt": "her friend standing in the open doorway with her coat on, looking back over her shoulder with a gentle smile"
+  },
+  {
+   "idx": 23,
+   "en": "It's okay to feel that way.",
+   "ko": "그렇게 느끼는 건 당연해.",
+   "img_prompt": "the woman wiping her eyes with a tissue on the sofa while her friend sits close beside her with a hand on her back"
+  },
+  {
+   "idx": 24,
+   "en": "I've been worrying about it all week.",
+   "ko": "일주일 내내 그 걱정만 하고 있어.",
+   "img_prompt": "the woman at the kitchen table with a wall calendar and a notebook full of crossed-out lines, her hair loosely tied"
+  },
+  {
+   "idx": 25,
+   "en": "Thanks for checking on me.",
+   "ko": "신경 써 줘서 고마워.",
+   "img_prompt": "the woman opening her apartment door to her friend who is holding up a paper bag of fruit"
+  },
+  {
+   "idx": 26,
+   "en": "It's going to be fine. Trust me.",
+   "ko": "괜찮을 거야. 나를 믿어.",
+   "img_prompt": "her friend smiling confidently while the two of them sit on the living room floor with tea and a cushion between them"
+  },
+  {
+   "idx": 27,
+   "en": "How did it go? I was worried about you.",
+   "ko": "어떻게 됐어? 걱정했어.",
+   "img_prompt": "the two women meeting outside a brick building, her friend stepping closer with a concerned face and a hand on her arm"
+  },
+  {
+   "idx": 28,
+   "en": "I feel a lot of pressure these days.",
+   "ko": "요즘 압박감이 심해.",
+   "img_prompt": "the woman at her office desk surrounded by stacked folders and papers, rubbing her forehead with her eyes closed"
+  },
+  {
+   "idx": 29,
+   "en": "You're not alone in this.",
+   "ko": "이 일에 혼자가 아니야.",
+   "img_prompt": "her friend sitting down close beside her on the concrete steps outside a classroom building, their shoulders touching"
+  },
+  {
+   "idx": 30,
+   "en": "Let's grab a coffee and talk.",
+   "ko": "커피 마시면서 얘기하자.",
+   "img_prompt": "the two women walking together into a small neighborhood cafe through its open glass door"
+  }
+ ]
+}

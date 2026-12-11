@@ -1,0 +1,190 @@
+{
+ "num": 51,
+ "id": "findinghome",
+ "title_ko": "집 구하기",
+ "title_en": "Finding a Home",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a small white modern apartment building with balconies, a shiny brass house key on a plain ring and a tiny potted plant, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no numbers, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, soft winter daylight, no text, no letters, no logos, no watermark, and absolutely no legible writing on any sign, screen, form or paper. A small Korean real estate agency office in a Seoul neighborhood with a cluttered desk, a wall of plain property photos pinned to a board, and a middle-aged Korean agent in a dark sweater; and a bright empty apartment with pale laminate floors, white walls, large windows and a small clean kitchen. The recurring subject is a Korean woman in her early thirties with shoulder-length wavy dark brown hair, wearing a cream wool coat over a white blouse and carrying a small black leather bag.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "I'm looking for a place near the subway.",
+   "ko": "지하철 근처에 있는 집을 찾고 있어요.",
+   "img_prompt": "the woman standing across the desk from the middle-aged agent in the small agency office, pointing at a plain blank map spread on the desk, the wall behind holding only plain unprinted photographs with no writing"
+  },
+  {
+   "idx": 2,
+   "en": "Is this apartment still available?",
+   "ko": "이 아파트 아직 구할 수 있나요?",
+   "img_prompt": "the woman leaning over the agent's desk as he taps a property photo on the wall board with a pen"
+  },
+  {
+   "idx": 3,
+   "en": "How much is the deposit?",
+   "ko": "보증금이 얼마예요?",
+   "img_prompt": "the woman seated in a chair across the desk, the agent holding up a plain sheet of paper and pointing at a line with a pen"
+  },
+  {
+   "idx": 4,
+   "en": "Is the rent negotiable?",
+   "ko": "월세 조정이 가능한가요?",
+   "img_prompt": "the woman leaning forward with a hopeful expression while the agent gestures with an open palm, paperwork between them"
+  },
+  {
+   "idx": 5,
+   "en": "How many bedrooms does it have?",
+   "ko": "방이 몇 개예요?",
+   "img_prompt": "the agent drawing a simple floor plan on a blank sheet with a pen while the woman watches over the desk"
+  },
+  {
+   "idx": 6,
+   "en": "When can I come see it?",
+   "ko": "언제 보러 갈 수 있어요?",
+   "img_prompt": "the woman holding her phone up with a calendar screen facing the agent, both standing by the desk"
+  },
+  {
+   "idx": 7,
+   "en": "Could we see the place this afternoon?",
+   "ko": "오늘 오후에 집을 볼 수 있을까요?",
+   "img_prompt": "the woman standing in the agency doorway with her bag on her shoulder, the agent grabbing his coat behind the desk"
+  },
+  {
+   "idx": 8,
+   "en": "Is it close to a bus stop?",
+   "ko": "버스 정류장과 가까운가요?",
+   "img_prompt": "the woman and the agent standing on a snowy Seoul sidewalk, the agent pointing down the street while she looks that way"
+  },
+  {
+   "idx": 9,
+   "en": "How long does it take to get downtown?",
+   "ko": "시내까지 얼마나 걸려요?",
+   "img_prompt": "the woman and the agent walking along a quiet residential street of low brick apartment buildings, both mid-conversation"
+  },
+  {
+   "idx": 10,
+   "en": "Is the building pet-friendly?",
+   "ko": "이 건물은 반려동물 키워도 되나요?",
+   "img_prompt": "the woman standing at the entrance of a low-rise apartment building, the agent beside her holding a ring of keys while she asks"
+  },
+  {
+   "idx": 11,
+   "en": "Are utilities included in the rent?",
+   "ko": "월세에 공과금이 포함돼 있나요?",
+   "img_prompt": "the woman looking at a plain sheet of paper held between them outside the building entrance, the agent explaining with one finger raised"
+  },
+  {
+   "idx": 12,
+   "en": "Is there a parking space?",
+   "ko": "주차 공간이 있나요?",
+   "img_prompt": "the woman looking toward an empty outdoor parking lot behind a low apartment building while the agent gestures toward it"
+  },
+  {
+   "idx": 13,
+   "en": "What floor is it on?",
+   "ko": "몇 층이에요?",
+   "img_prompt": "the woman and the agent inside a clean tiled apartment stairwell, the agent pointing upward with his hand"
+  },
+  {
+   "idx": 14,
+   "en": "Is there a security guard in the building?",
+   "ko": "건물에 경비원이 있나요?",
+   "img_prompt": "the woman standing in a small apartment lobby looking toward a glass security booth with a small desk, the agent beside her"
+  },
+  {
+   "idx": 15,
+   "en": "How long is the lease?",
+   "ko": "계약 기간은 얼마나 되나요?",
+   "img_prompt": "the woman sitting at the agent's desk as he holds up two fingers and then writes on a blank contract form"
+  },
+  {
+   "idx": 16,
+   "en": "Can I pay the rent monthly?",
+   "ko": "월세는 매달 내면 되나요?",
+   "img_prompt": "the agent handing a pen across the desk to the woman, a blank multi-page contract lying open in front of her"
+  },
+  {
+   "idx": 17,
+   "en": "Is the kitchen furnished?",
+   "ko": "주방에 가구가 갖춰져 있나요?",
+   "img_prompt": "the woman standing in the doorway of a small empty white kitchen in the apartment, opening a cabinet door"
+  },
+  {
+   "idx": 18,
+   "en": "Does it come with a washing machine?",
+   "ko": "세탁기도 딸려 있나요?",
+   "img_prompt": "the woman crouching in a narrow utility alcove of the empty apartment, looking at a plain white washing machine, the agent standing behind her"
+  },
+  {
+   "idx": 19,
+   "en": "How old is the building?",
+   "ko": "이 건물은 지은 지 얼마나 됐어요?",
+   "img_prompt": "the woman standing outside looking up at the weathered red brick facade of a low apartment building, the agent beside her"
+  },
+  {
+   "idx": 20,
+   "en": "Is the water pressure okay?",
+   "ko": "수압은 괜찮은가요?",
+   "img_prompt": "the woman turning on the kitchen faucet in the empty apartment and holding her hand under the running water, the agent watching"
+  },
+  {
+   "idx": 21,
+   "en": "Could I have a look at the contract first?",
+   "ko": "계약서를 먼저 볼 수 있을까요?",
+   "img_prompt": "the woman holding a blank contract booklet with both hands, reading it closely, seated at the agency desk"
+  },
+  {
+   "idx": 22,
+   "en": "Are there any extra fees?",
+   "ko": "추가로 드는 비용이 있나요?",
+   "img_prompt": "the woman pointing at a blank fee sheet on the desk with a pen while the agent leans over beside her"
+  },
+  {
+   "idx": 23,
+   "en": "I'd like to think about it for a day.",
+   "ko": "하루만 생각해 볼게요.",
+   "img_prompt": "the woman standing up from the desk chair with her bag, one hand raised in a calm gesture toward the agent"
+  },
+  {
+   "idx": 24,
+   "en": "Is the neighborhood quiet at night?",
+   "ko": "밤에 이 동네는 조용한가요?",
+   "img_prompt": "the woman standing at the window of the empty apartment looking down at a quiet residential street of small houses and parked cars"
+  },
+  {
+   "idx": 25,
+   "en": "How far is the nearest supermarket?",
+   "ko": "가장 가까운 마트가 얼마나 멀어요?",
+   "img_prompt": "the woman and the agent walking on a quiet Korean street with a small grocery store's striped awning visible at the end of the block"
+  },
+  {
+   "idx": 26,
+   "en": "Can I move in next month?",
+   "ko": "다음 달에 들어갈 수 있나요?",
+   "img_prompt": "the woman standing in the middle of the empty sunlit living room with her bag on her shoulder, looking around and smiling slightly"
+  },
+  {
+   "idx": 27,
+   "en": "I'd like to sign the lease.",
+   "ko": "계약서에 서명하고 싶어요.",
+   "img_prompt": "the woman signing a blank contract with a pen at the agency desk, the agent seated across from her"
+  },
+  {
+   "idx": 28,
+   "en": "Could you show me another place?",
+   "ko": "다른 집도 보여 주시겠어요?",
+   "img_prompt": "the woman standing with the agent on the sidewalk in front of a different low apartment building, both looking toward its entrance"
+  },
+  {
+   "idx": 29,
+   "en": "The place looks smaller than the photos.",
+   "ko": "사진보다 집이 작아 보이네요.",
+   "img_prompt": "the woman standing in a narrow empty room with her arms slightly out, measuring the space with her eyes, the agent at the doorway"
+  },
+  {
+   "idx": 30,
+   "en": "Thank you, I'll call you back.",
+   "ko": "감사합니다, 다시 연락드릴게요.",
+   "img_prompt": "the woman shaking hands with the agent in the agency doorway, her bag over her shoulder, both smiling politely"
+  }
+ ]
+}

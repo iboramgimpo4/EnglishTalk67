@@ -1,0 +1,190 @@
+{
+ "num": 61,
+ "id": "dating",
+ "title_ko": "데이트",
+ "title_en": "Going on a Date",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of two ceramic coffee cups on a saucer beside a single small red rose and a folded napkin, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, soft natural light and warm evening street light, no text, no letters, no numbers, no logos, no watermark, and nothing readable on any poster, menu, ticket or phone screen. Everyday Korean settings: a small cafe with a window seat, a cozy Italian restaurant, a riverside walking path at night, a cinema lobby, a rooftop with a city view and a small apartment living room. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a light beige coat outdoors and a cream sweater at home. Her date is a Korean man in his mid-twenties with short black hair, wearing a dark navy coat.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Are you doing anything tonight?",
+   "ko": "오늘 밤에 뭐 해요?",
+   "img_prompt": "the woman sitting at a cafe table in the late afternoon, checking her phone, an empty chair across from her"
+  },
+  {
+   "idx": 2,
+   "en": "Would you like to grab dinner with me?",
+   "ko": "저랑 저녁 먹을래요?",
+   "img_prompt": "the woman talking with the man in a navy coat at a bus stop in the evening, both smiling"
+  },
+  {
+   "idx": 3,
+   "en": "I'd love to. What time works for you?",
+   "ko": "좋아요. 몇 시가 좋아요?",
+   "img_prompt": "the woman sitting on her sofa at home smiling at her phone, a cushion beside her"
+  },
+  {
+   "idx": 4,
+   "en": "How about seven at the cafe near the station?",
+   "ko": "역 근처 카페에서 7시 어때요?",
+   "img_prompt": "the woman walking toward a small cafe near a subway station at dusk, warm light from the windows"
+  },
+  {
+   "idx": 5,
+   "en": "You look really nice today.",
+   "ko": "오늘 정말 멋있어 보여요.",
+   "img_prompt": "the man in a navy coat greeting the woman outside the cafe, both smiling at each other"
+  },
+  {
+   "idx": 6,
+   "en": "I brought you a small flower.",
+   "ko": "작은 꽃 하나 가져왔어요.",
+   "img_prompt": "the woman handing a single small flower across the cafe table to the man"
+  },
+  {
+   "idx": 7,
+   "en": "That's so sweet of you.",
+   "ko": "너무 다정하네요.",
+   "img_prompt": "close view of the woman smiling warmly across the cafe table, the man softly out of focus in front of her"
+  },
+  {
+   "idx": 8,
+   "en": "This place has great pasta.",
+   "ko": "이 집 파스타가 정말 맛있어요.",
+   "img_prompt": "the couple at a restaurant table with two plates of pasta and glasses of water between them"
+  },
+  {
+   "idx": 9,
+   "en": "Do you want to share a dessert?",
+   "ko": "디저트 같이 먹을래요?",
+   "img_prompt": "the woman and man sharing a slice of cake with two forks at the cafe table"
+  },
+  {
+   "idx": 10,
+   "en": "I had a really good time tonight.",
+   "ko": "오늘 정말 즐거웠어요.",
+   "img_prompt": "the couple standing outside the restaurant at night, streetlights glowing behind them"
+  },
+  {
+   "idx": 11,
+   "en": "Should we walk a little before we go home?",
+   "ko": "집에 가기 전에 좀 걸을까요?",
+   "img_prompt": "the couple walking along a riverside path at night, city lights reflecting on the water"
+  },
+  {
+   "idx": 12,
+   "en": "It's chilly. Here, take my jacket.",
+   "ko": "쌀쌀하네요. 내 재킷 걸쳐요.",
+   "img_prompt": "the man putting his navy coat over the woman's shoulders on the riverside path"
+  },
+  {
+   "idx": 13,
+   "en": "Thank you. I'll give it back next time.",
+   "ko": "고마워요. 다음에 돌려줄게요.",
+   "img_prompt": "the woman wearing the man's oversized navy coat and laughing, holding a warm cup in both hands"
+  },
+  {
+   "idx": 14,
+   "en": "Are you free this weekend?",
+   "ko": "이번 주말에 시간 있어요?",
+   "img_prompt": "the woman at home on the sofa texting on her phone in the evening, lamp light behind her"
+  },
+  {
+   "idx": 15,
+   "en": "How about seeing a movie on Saturday?",
+   "ko": "토요일에 영화 보는 거 어때요?",
+   "img_prompt": "the couple standing in front of a cinema entrance in the evening, the woman pointing toward the doors"
+  },
+  {
+   "idx": 16,
+   "en": "I've been looking forward to seeing you.",
+   "ko": "오늘 만나기만 기다렸어요.",
+   "img_prompt": "the woman waiting at a cafe window seat, smiling as the man arrives at the table"
+  },
+  {
+   "idx": 17,
+   "en": "I'm a little nervous, honestly.",
+   "ko": "솔직히 조금 떨려요.",
+   "img_prompt": "close view of the woman at the cafe table fidgeting with her sweater sleeve, a little shy"
+  },
+  {
+   "idx": 18,
+   "en": "Don't be. It's just me.",
+   "ko": "뭐가 그래요. 저잖아요.",
+   "img_prompt": "the man laughing gently across the cafe table, the woman relaxing into a smile"
+  },
+  {
+   "idx": 19,
+   "en": "Can I hold your hand?",
+   "ko": "손잡아도 돼요?",
+   "img_prompt": "the man's hand reaching toward the woman's hand on the cafe table between their cups"
+  },
+  {
+   "idx": 20,
+   "en": "Your hands are cold.",
+   "ko": "손이 차네요.",
+   "img_prompt": "close view of the couple's hands held together on a cold evening, one sleeve knit and one coat cuff"
+  },
+  {
+   "idx": 21,
+   "en": "I made a reservation for two at seven.",
+   "ko": "7시에 두 명 예약했어요.",
+   "img_prompt": "a restaurant host leading the couple to a small reserved table for two by the window"
+  },
+  {
+   "idx": 22,
+   "en": "The view from here is beautiful at night.",
+   "ko": "여기서 보는 밤 풍경이 예뻐요.",
+   "img_prompt": "the couple standing at a rooftop railing at night, looking out over the city skyline"
+  },
+  {
+   "idx": 23,
+   "en": "I'm sorry I was late. The bus didn't come.",
+   "ko": "늦어서 미안해요. 버스가 안 왔어요.",
+   "img_prompt": "the woman arriving at the restaurant out of breath, the man waiting at the door"
+  },
+  {
+   "idx": 24,
+   "en": "It's okay. I just got here too.",
+   "ko": "괜찮아요. 저도 방금 왔어요.",
+   "img_prompt": "the man waving it off kindly at the restaurant entrance, both of them smiling"
+  },
+  {
+   "idx": 25,
+   "en": "Can I call you later?",
+   "ko": "나중에 전화해도 돼요?",
+   "img_prompt": "the woman on the phone at home in the evening, sitting by the window, smiling"
+  },
+  {
+   "idx": 26,
+   "en": "I'll text you when I get home.",
+   "ko": "집에 도착하면 문자할게요.",
+   "img_prompt": "the woman texting on her phone while sitting on her bed at night under a warm lamp"
+  },
+  {
+   "idx": 27,
+   "en": "I had fun. Let's do this again.",
+   "ko": "즐거웠어요. 또 만나요.",
+   "img_prompt": "the couple saying goodbye at the cafe doorway, both smiling at each other"
+  },
+  {
+   "idx": 28,
+   "en": "Do you like taking walks by the river?",
+   "ko": "강변 산책 좋아해요?",
+   "img_prompt": "the couple walking a riverside path in the daytime, bicycles passing behind them"
+  },
+  {
+   "idx": 29,
+   "en": "I bought two tickets.",
+   "ko": "표 두 장 샀어요.",
+   "img_prompt": "the man holding up two cinema tickets in the cinema lobby, the woman beside him"
+  },
+  {
+   "idx": 30,
+   "en": "Is it okay if we take a photo together?",
+   "ko": "같이 사진 찍어도 돼요?",
+   "img_prompt": "the woman holding her phone up to take a selfie with the man, both leaning their heads together"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "num": 52,
+ "id": "moving",
+ "title_ko": "이사하기",
+ "title_en": "Moving Day",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a stack of brown cardboard moving boxes taped shut with a roll of clear tape, a tiny brass hand truck and a small white moving van, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no numbers, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, soft winter daylight, no text, no letters, no logos, no watermark, and absolutely no legible writing on any sign, screen, form or paper. A Korean apartment on moving day: stacked taped cardboard boxes, furniture wrapped in gray moving blankets, a rusty metal hand truck and a small white moving truck parked outside a low brick apartment building, with two Korean movers in gray work uniforms and caps. The recurring subject is a Korean woman in her early thirties with shoulder-length wavy dark brown hair, wearing a cream wool coat over a white blouse and carrying a small black leather bag.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "The movers are coming at nine.",
+   "ko": "이사 기사님들이 아홉 시에 오세요.",
+   "img_prompt": "the woman standing at the doorway of her apartment with a phone in hand, taped cardboard boxes stacked in the hallway behind her"
+  },
+  {
+   "idx": 2,
+   "en": "Where should I put these boxes?",
+   "ko": "이 상자들은 어디에 두면 좋을까요?",
+   "img_prompt": "a mover in a gray uniform holding a brown box while looking at the woman, who points toward a corner of the empty living room"
+  },
+  {
+   "idx": 3,
+   "en": "Please be careful with this box.",
+   "ko": "이 상자는 조심히 다뤄 주세요.",
+   "img_prompt": "the woman resting one hand on top of a small cardboard box that a mover is lifting, both looking at it"
+  },
+  {
+   "idx": 4,
+   "en": "This one has glass in it.",
+   "ko": "이건 유리 제품이 들어 있어요.",
+   "img_prompt": "the woman kneeling beside an open box full of newspaper-wrapped glasses and cups, pointing inside it"
+  },
+  {
+   "idx": 5,
+   "en": "Can you carry this to the third floor?",
+   "ko": "이걸 삼 층으로 옮겨 주시겠어요?",
+   "img_prompt": "a mover carrying a large box up a tiled apartment stairwell while the woman follows behind with a small bag"
+  },
+  {
+   "idx": 6,
+   "en": "Is the elevator working today?",
+   "ko": "오늘 엘리베이터가 되나요?",
+   "img_prompt": "the woman standing in the apartment lobby looking at closed elevator doors with a mover beside her holding boxes"
+  },
+  {
+   "idx": 7,
+   "en": "We have to reserve the elevator for moving.",
+   "ko": "이사하려면 엘리베이터를 미리 예약해야 해요.",
+   "img_prompt": "the woman speaking with a building caretaker in a hallway, a mover waiting with a hand truck loaded with boxes behind them"
+  },
+  {
+   "idx": 8,
+   "en": "I've labeled every box.",
+   "ko": "상자마다 표시를 해 뒀어요.",
+   "img_prompt": "the woman tapping a strip of blank white tape on the top of a cardboard box with her fingertip"
+  },
+  {
+   "idx": 9,
+   "en": "Let's load the furniture first.",
+   "ko": "큰 가구부터 먼저 실어요.",
+   "img_prompt": "two movers lifting a sofa wrapped in a gray blanket toward the open back of a small white moving truck, the woman holding the door"
+  },
+  {
+   "idx": 10,
+   "en": "Do you need a hand with that?",
+   "ko": "그거 좀 도와드릴까요?",
+   "img_prompt": "the woman stepping forward with both hands out toward a mover carrying a heavy stacked box"
+  },
+  {
+   "idx": 11,
+   "en": "How much do you charge for moving?",
+   "ko": "이사 비용은 얼마예요?",
+   "img_prompt": "the woman standing beside the open truck talking with a mover who is wiping his brow with a towel"
+  },
+  {
+   "idx": 12,
+   "en": "Will you help me put the bed together?",
+   "ko": "침대 조립도 도와주시나요?",
+   "img_prompt": "a mover kneeling on the floor of the new apartment with wooden bed frame parts and a screwdriver, the woman crouching beside him"
+  },
+  {
+   "idx": 13,
+   "en": "Could you send me a receipt?",
+   "ko": "영수증을 보내 주시겠어요?",
+   "img_prompt": "the woman holding her phone out toward a mover, who looks at it and nods, the truck behind them"
+  },
+  {
+   "idx": 14,
+   "en": "I need to set up the internet today.",
+   "ko": "오늘 인터넷을 설치해야 해요.",
+   "img_prompt": "the woman standing in the new empty living room looking at a small white router on the floor beside a wall outlet"
+  },
+  {
+   "idx": 15,
+   "en": "Where do I put the boxes from the kitchen?",
+   "ko": "부엌 상자들은 어디에 놓을까요?",
+   "img_prompt": "the woman standing in the new white kitchen pointing at the counter while a mover carries in a cardboard box"
+  },
+  {
+   "idx": 16,
+   "en": "These curtains need to be hung.",
+   "ko": "커튼을 달아야 해요.",
+   "img_prompt": "the woman standing on a low step stool reaching up toward a curtain rod with a folded beige curtain in her hands"
+  },
+  {
+   "idx": 17,
+   "en": "Let's unpack the kitchen things first.",
+   "ko": "부엌 물건부터 풀어 놓을게요.",
+   "img_prompt": "the woman kneeling on the kitchen floor cutting the tape on a box with scissors, plates and cups already spread on the counter"
+  },
+  {
+   "idx": 18,
+   "en": "I can't find the box with the plates.",
+   "ko": "접시가 든 상자를 못 찾겠어요.",
+   "img_prompt": "the woman standing among a tall stack of identical cardboard boxes in the living room, one hand on her hip and her head tilted"
+  },
+  {
+   "idx": 19,
+   "en": "Let's let the fridge cool down first.",
+   "ko": "냉장고가 차가워질 때까지 좀 기다려요.",
+   "img_prompt": "the woman standing with the refrigerator door open in the new kitchen, looking inside at empty shelves"
+  },
+  {
+   "idx": 20,
+   "en": "The old place needs a final cleaning.",
+   "ko": "예전 집은 마지막 청소를 해야 해요.",
+   "img_prompt": "the woman in the bare old apartment holding a mop and a bucket, empty rooms behind her with sunlight on the floor"
+  },
+  {
+   "idx": 21,
+   "en": "When do I have to return the old keys?",
+   "ko": "예전 집 열쇠는 언제 돌려줘야 해요?",
+   "img_prompt": "the woman holding a small set of keys in her palm, talking with a middle-aged landlord in the hallway of the old building"
+  },
+  {
+   "idx": 22,
+   "en": "Let's take a break and eat something.",
+   "ko": "잠깐 쉬면서 뭐 좀 먹어요.",
+   "img_prompt": "the woman and two movers sitting on the floor of the new living room eating from takeout containers among half-opened boxes"
+  },
+  {
+   "idx": 23,
+   "en": "I'm glad we finished before dark.",
+   "ko": "어두워지기 전에 끝나서 다행이에요.",
+   "img_prompt": "the woman standing in the doorway of the new apartment at dusk looking at the empty truck driving away down the street"
+  },
+  {
+   "idx": 24,
+   "en": "Could you move that sofa a little to the left?",
+   "ko": "그 소파를 조금 왼쪽으로 옮겨 주시겠어요?",
+   "img_prompt": "the woman standing in the new living room gesturing with both hands toward a light gray sofa as a mover pushes it"
+  },
+  {
+   "idx": 25,
+   "en": "This shelf goes against the wall.",
+   "ko": "이 선반은 벽에 붙여 놓으면 돼요.",
+   "img_prompt": "the woman holding one end of a low wooden shelf while a mover holds the other, both beside a white wall"
+  },
+  {
+   "idx": 26,
+   "en": "Please leave the empty boxes outside.",
+   "ko": "빈 상자는 밖에 놔 주세요.",
+   "img_prompt": "the woman flattening a cardboard box with her foot on the landing outside her door, a neat pile of flattened boxes beside her"
+  },
+  {
+   "idx": 27,
+   "en": "I'll send the payment tomorrow.",
+   "ko": "결제는 내일 보낼게요.",
+   "img_prompt": "the woman standing at the door of the new apartment talking with a mover who holds a clipboard and pen"
+  },
+  {
+   "idx": 28,
+   "en": "Where should the washing machine go?",
+   "ko": "세탁기는 어디에 놓으면 되나요?",
+   "img_prompt": "two movers in the narrow utility alcove of the new apartment lowering a white washing machine into place, the woman pointing"
+  },
+  {
+   "idx": 29,
+   "en": "We still have a lot to unpack.",
+   "ko": "아직 풀어야 할 짐이 많아요.",
+   "img_prompt": "the woman sitting cross-legged on the floor surrounded by open boxes and packing paper, a lamp and books around her"
+  },
+  {
+   "idx": 30,
+   "en": "Thanks for your hard work today.",
+   "ko": "오늘 정말 고생 많으셨어요.",
+   "img_prompt": "the woman bowing slightly at the door and handing a bottle of water to a tired mover, the truck behind him"
+  }
+ ]
+}

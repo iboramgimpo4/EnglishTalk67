@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2563eb">
+<title>말하기 영어 90 · 영어회화 웹앱</title>
+<meta name="description" content="90가지 생활 상황을 듣고 따라 말하며 배우는 영어회화 학습 웹앱">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app" id="app">
+
+  <header class="topbar">
+    <button class="brand" data-act="home" title="처음 화면으로">
+      <span class="brand-mark">🗣️</span>
+      <span class="brand-text">
+        <strong>말하기 영어</strong>
+        <small>90 Topics</small>
+      </span>
+    </button>
+    <div class="topbar-right">
+      <button class="user-chip" data-act="user">
+        <span class="user-avatar" id="userAvatar">🙂</span>
+        <span class="user-name" id="userName">게스트</span>
+        <span class="user-caret">▾</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- ── 메인: 90개 토픽 ─────────────────────────────── -->
+    <section class="screen" id="screen-home">
+      <div class="hero">
+        <h1 class="hero-title"><span id="heroName">게스트</span>님, 어떤 상황을 말해 볼까요?</h1>
+        <p class="hero-sub">생활 속 90가지 상황 · 상황마다 30문장 · 듣고, 따라 말하고, 게임으로 익혀요.</p>
+        <div class="hero-tools">
+          <label class="search">
+            <span>🔍</span>
+            <input type="search" id="topicSearch" placeholder="토픽 찾기 (예: 호텔, 날씨, 병원)" autocomplete="off">
+          </label>
+          <div class="cat-chips" id="catChips" role="tablist"></div>
+        </div>
+      </div>
+      <div class="grid-wrap">
+        <div class="topic-grid" id="topicGrid" aria-label="90개 토픽"></div>
+        <p class="empty" id="topicEmpty" hidden>찾는 토픽이 없어요. 다른 낱말로 검색해 보세요.</p>
+      </div>
+      <div class="home-foot">
+        <span class="dot-live"></span> 지금 <b id="openCount">2</b>개 토픽이 열려 있어요 · 나머지 <b id="soonCount">88</b>개는 준비 중
+      </div>
+    </section>
+
+    <!-- ── 토픽 메뉴: 6가지 학습 ───────────────────────── -->
+    <section class="screen" id="screen-menu" hidden>
+      <div class="subbar">
+        <button class="btn-back" data-act="home" aria-label="메인으로">←</button>
+        <div class="subbar-title" id="menuTitle"></div>
+        <button class="btn-ghost" data-act="home">토픽 목록</button>
+      </div>
+      <div class="topic-head" id="topicHead"></div>
+      <div class="menu-grid" id="menuGrid"></div>
+      <p class="menu-note">①구문 연습(약 12분) + ②~⑥ 게임(약 8분) — <b>6가지를 모두 해도 20분 안팎</b>이면 끝나요.<br>모든 학습은 마이크와 스피커를 사용해요. 조용한 곳에서 시작해 보세요.</p>
+    </section>
+
+    <!-- ── 1. 구문 연습 ─────────────────────────────────── -->
+    <section class="screen screen-stretch" id="screen-practice" hidden>
+      <div class="subbar">
+        <button class="btn-back" data-act="menu" aria-label="메뉴로">←</button>
+        <div class="subbar-title">Sentence Practice <span class="subbar-topic" id="practiceTopic"></span></div>
+        <div class="practice-side-tools">
+          <label class="rate">
+            배속
+            <select id="rateSelect">
+              <option value="0.75">0.75×</option>
+              <option value="1" selected>1×</option>
+              <option value="1.25">1.25×</option>
+            </select>
+          </label>
+          <button class="btn-auto" id="autoStart">▶ 자동 진행</button>
+        </div>
+      </div>
+
+      <div class="practice" id="practiceWrap">
+        <figure class="photo" id="pPhotoBox">
+          <div class="photo-media" id="pPhotoMedia"></div>
+          <figcaption class="photo-cap">
+            <span class="photo-idx"><b id="pIdx">1</b><i>/ 30</i></span>
+            <span class="photo-en" id="pCap"></span>
+          </figcaption>
+        </figure>
+
+        <div class="panel">
+          <div class="now">
+            <p class="now-en" id="pEn"></p>
+            <button type="button" class="ko-toggle" id="pKo" data-open="0">해석 보기</button>
+            <div class="now-tools">
+              <button class="btn-round" data-act="prev" aria-label="이전 문장">◀</button>
+              <button class="btn-play" id="pPlay">🔊 다시 듣기</button>
+              <button class="btn-round" data-act="next" aria-label="다음 문장">▶</button>
+            </div>
+          </div>
+          <ol class="slist" id="pList"></ol>
+        </div>
+      </div>
+
+      <div class="autobar" id="autoBar" hidden>
+        <div class="auto-state">
+          <span class="auto-phase" id="autoPhase">준비</span>
+          <span class="auto-detail" id="autoDetail">자동 진행을 시작해요</span>
+        </div>
+        <div class="auto-count" id="autoCount" aria-live="polite">3</div>
+        <div class="auto-btns">
+          <button class="btn-ghost" id="autoPause">일시정지</button>
+          <button class="btn-ghost" id="autoStop">그만하기</button>
+          <button class="btn-ghost strong" id="autoSkip">건너뛰고 게임으로</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 2. 사진 섞기 매칭 게임 ───────────────────────── -->
+    <section class="screen screen-stretch" id="screen-match" hidden>
+      <div class="subbar">
+        <button class="btn-back" data-act="menu" aria-label="메뉴로">←</button>
+        <div class="subbar-title">Photo Match <span class="subbar-topic" id="matchTopic"></span></div>
+        <div class="subbar-progress" id="matchProgress"></div>
+      </div>
+      <div class="game-wrap">
+        <div class="game-head">
+          <p class="game-ask" id="matchAsk">사진과 문장을 기억해 두세요.</p>
+          <div class="game-tools">
+            <button class="btn-ghost" id="matchReplay" hidden>🔊 다시 듣기</button>
+            <span class="set-dots" id="matchDots"></span>
+          </div>
+        </div>
+        <div class="match-grid" id="matchGrid"></div>
+        <div class="game-foot">
+          <span class="game-msg" id="matchMsg"></span>
+          <button class="btn-primary" id="matchNext" hidden>다음 세트 →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 3. 내 목소리로 사진 찾기 ─────────────────────── -->
+    <section class="screen screen-stretch" id="screen-find" hidden>
+      <div class="subbar">
+        <button class="btn-back" data-act="menu" aria-label="메뉴로">←</button>
+        <div class="subbar-title">Speak &amp; Find <span class="subbar-topic" id="findTopic"></span></div>
+        <div class="subbar-progress" id="findProgress"></div>
+      </div>
+      <div class="game-wrap">
+        <div class="game-head">
+          <p class="game-ask">말하고 싶은 사진의 <b>영어 문장</b>을 마이크에 대고 말해 보세요.</p>
+          <div class="game-tools">
+            <button class="btn-ghost" id="findPass">패스하기</button>
+          </div>
+        </div>
+        <div class="find-grid" id="findGrid"></div>
+        <div class="voice-bar">
+          <button class="mic" id="findMic" aria-label="마이크로 말하기"><span class="mic-ico">🎤</span><span class="mic-wave"></span></button>
+          <div class="voice-info">
+            <p class="voice-hint" id="findHint">마이크를 누르고 문장을 말해 보세요.</p>
+            <p class="voice-heard" id="findHeard" hidden></p>
+            <p class="voice-warn" id="findWarn" hidden></p>
+          </div>
+          <button class="btn-ghost" id="findReveal" hidden>정답 보기</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 4. 스스로 읽어보기 ───────────────────────────── -->
+    <section class="screen screen-stretch" id="screen-read" hidden>
+      <div class="subbar">
+        <button class="btn-back" data-act="menu" aria-label="메뉴로">←</button>
+        <div class="subbar-title">Read Aloud <span class="subbar-topic" id="readTopic"></span></div>
+        <div class="subbar-progress" id="readProgress"></div>
+      </div>
+      <div class="read-wrap">
+        <figure class="photo read-photo">
+          <div class="photo-media" id="readPhoto"></div>
+        </figure>
+        <div class="read-body">
+          <div class="read-sentence">
+            <p class="read-en" id="readEn"></p>
+            <button type="button" class="ko-toggle" id="readKo" data-open="0">해석 보기</button>
+            <div class="read-tools">
+              <button class="btn-ghost" id="readHide">🙈 문장 가리기</button>
+              <button class="btn-ghost" id="readListen">🔊 듣기</button>
+              <button class="btn-ghost" id="readPass">패스하기</button>
+            </div>
+          </div>
+          <div class="voice-bar">
+            <button class="mic" id="readMic" aria-label="마이크로 읽기"><span class="mic-ico">🎤</span><span class="mic-wave"></span></button>
+            <div class="voice-info">
+              <p class="voice-hint" id="readHint">마이크를 누르고 문장을 소리 내어 읽어 보세요.</p>
+              <p class="voice-heard" id="readHeard" hidden></p>
+              <p class="voice-warn" id="readWarn" hidden></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 5. 문장 어순 맞추기 ─────────────────────────── -->
+    <section class="screen screen-stretch" id="screen-order" hidden>
+      <div class="subbar">
+        <button class="btn-back" data-act="menu" aria-label="메뉴로">←</button>
+        <div class="subbar-title">Word Order <span class="subbar-topic" id="orderTopic"></span></div>
+        <div class="subbar-progress" id="orderProgress"></div>
+      </div>
+      <div class="order-wrap">
+        <figure class="photo order-photo">
+          <div class="photo-media" id="orderPhoto"></div>
+        </figure>
+        <div class="order-body">
+          <button type="button" class="ko-toggle" id="orderKo" data-open="0">해석 보기</button>
+          <div class="order-answer" id="orderAnswer" aria-label="내가 만든 문장"></div>
+          <div class="order-chips" id="orderChips"></div>
+          <div class="order-tools">
+            <button class="btn-ghost" id="orderHint">💡 힌트</button>
+            <button class="btn-ghost" id="orderReset">↺ 다시 섞기</button>
+            <button class="btn-ghost" id="orderSkip">건너뛰기</button>
+            <button class="btn-primary" id="orderNext" hidden>다음 문장 →</button>
+          </div>
+          <p class="order-msg" id="orderMsg"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 6. 실전 랜덤 퀴즈 ────────────────────────────── -->
+    <section class="screen screen-stretch" id="screen-quiz" hidden>
+      <div class="subbar">
+        <button class="btn-back" data-act="menu" aria-label="메뉴로">←</button>
+        <div class="subbar-title">Listening Quiz <span class="subbar-topic" id="quizTopic"></span></div>
+        <div class="subbar-progress" id="quizProgress"></div>
+      </div>
+      <div class="quiz-wrap">
+        <div class="quiz-head">
+          <span class="quiz-q" id="quizQ">Q1</span>
+          <button class="btn-play" id="quizPlay">🔊 문장 듣기</button>
+          <span class="quiz-score" id="quizScore"></span>
+        </div>
+        <div class="quiz-grid" id="quizGrid"></div>
+        <div class="quiz-foot">
+          <p class="quiz-msg" id="quizMsg">문장을 듣고 맞는 사진을 골라 보세요.</p>
+          <button class="btn-primary" id="quizNext" hidden>다음 문제 →</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-root" id="modalRoot" hidden></div>
+
+<script src="config.js"></script>
+<script src="data/images.js"></script>
+<script src="data/pilot_data.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/app.js"></script>
+<script src="js/games.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+{
+ "num": 48,
+ "id": "bank",
+ "title_ko": "은행에서",
+ "title_en": "At the Bank",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a neat stack of Korean won banknotes, a glossy gold credit card with a blank surface and a small marble bank building with columns, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no numbers, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, soft winter daylight, no text, no letters, no logos, no watermark, and absolutely no legible writing on any sign, screen, form or paper. A modern Korean bank branch in Seoul: polished pale floors, glass teller windows with light wood counters, a queue number machine, self-service kiosks and an ATM corner, Korean staff in plain navy uniforms without badges. The recurring subject is a Korean woman in her early thirties with shoulder-length wavy dark brown hair, wearing a cream wool coat over a white blouse and carrying a small black leather bag.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Where's the nearest bank around here?",
+   "ko": "이 근처에 은행이 어디 있어요?",
+   "img_prompt": "the woman standing on a cold Seoul sidewalk in winter, turning to a passerby and pointing down the street toward a bank entrance"
+  },
+  {
+   "idx": 2,
+   "en": "I'd like to open a bank account.",
+   "ko": "계좌를 하나 만들고 싶어요.",
+   "img_prompt": "the woman seated at a teller counter, sliding her ID card across to a female bank clerk who is reaching for it"
+  },
+  {
+   "idx": 3,
+   "en": "What do I need to bring to open an account?",
+   "ko": "계좌 만들려면 뭐 챙겨 와야 해요?",
+   "img_prompt": "the clerk behind the counter explaining with an open hand, blank forms on the desk, the woman listening and nodding"
+  },
+  {
+   "idx": 4,
+   "en": "Can I open an account with my passport?",
+   "ko": "여권으로 계좌를 만들 수 있나요?",
+   "img_prompt": "the woman holding up a navy passport booklet with a blank cover, the clerk leaning in to look at it"
+  },
+  {
+   "idx": 5,
+   "en": "I'm here to update my address on my account.",
+   "ko": "계좌에 등록된 주소를 바꾸러 왔어요.",
+   "img_prompt": "the woman standing at the teller counter holding a small blank slip, the clerk turning to her computer"
+  },
+  {
+   "idx": 6,
+   "en": "I lost my debit card. Can I get a new one?",
+   "ko": "체크카드를 잃어버렸어요. 새로 발급받을 수 있나요?",
+   "img_prompt": "the woman at the counter with a worried face, holding her open wallet and a bank card, the clerk listening"
+  },
+  {
+   "idx": 7,
+   "en": "How long will the new card take to arrive?",
+   "ko": "새 카드는 언제쯤 받을 수 있어요?",
+   "img_prompt": "the clerk gesturing with an open hand while explaining, the woman leaning on the counter with a calm face"
+  },
+  {
+   "idx": 8,
+   "en": "I'd like to deposit this money.",
+   "ko": "이 돈을 입금하고 싶어요.",
+   "img_prompt": "the woman handing a thick envelope of Korean won banknotes across the counter to the clerk"
+  },
+  {
+   "idx": 9,
+   "en": "I'd like to withdraw fifty thousand won.",
+   "ko": "오만 원만 찾고 싶어요.",
+   "img_prompt": "the clerk counting Korean won bills into the woman's hand at the counter"
+  },
+  {
+   "idx": 10,
+   "en": "Could you break this into smaller bills?",
+   "ko": "이거 잔돈으로 바꿔 주실 수 있어요?",
+   "img_prompt": "the clerk sorting bills into small stacks on the counter while the woman watches, other customers blurred behind"
+  },
+  {
+   "idx": 11,
+   "en": "I need to send money to this account.",
+   "ko": "이 계좌로 송금하고 싶어요.",
+   "img_prompt": "the woman standing at a writing table in the bank lobby, filling in a blank deposit slip with a pen, her bag beside her"
+  },
+  {
+   "idx": 12,
+   "en": "Could you check my balance?",
+   "ko": "잔액 좀 확인해 주시겠어요?",
+   "img_prompt": "the clerk turning a computer monitor slightly toward the seated woman, the screen glowing with blurred content"
+  },
+  {
+   "idx": 13,
+   "en": "Where is the ATM?",
+   "ko": "ATM이 어디에 있어요?",
+   "img_prompt": "the woman in the bank lobby pointing toward a row of ATMs, a male staff member guiding her with his hand"
+  },
+  {
+   "idx": 14,
+   "en": "The ATM won't accept my card.",
+   "ko": "ATM에 카드가 인식이 안 돼요.",
+   "img_prompt": "the woman at an ATM holding her card near the slot with a frustrated expression, glancing toward a nearby clerk"
+  },
+  {
+   "idx": 15,
+   "en": "I forgot my PIN. What should I do?",
+   "ko": "비밀번호를 잊어버렸어요. 어떻게 해야 하죠?",
+   "img_prompt": "the woman standing at the ATM keypad with her hand hovering over the buttons, looking worried"
+  },
+  {
+   "idx": 16,
+   "en": "I'd like to exchange some dollars for won.",
+   "ko": "달러를 원화로 바꾸고 싶어요.",
+   "img_prompt": "the woman at the currency exchange counter handing over green dollar bills, the clerk counting them over a tray"
+  },
+  {
+   "idx": 17,
+   "en": "What's the exchange rate today?",
+   "ko": "오늘 환율이 어떻게 되나요?",
+   "img_prompt": "the woman looking toward a large rate board with blurred unreadable numbers while the clerk gestures toward it"
+  },
+  {
+   "idx": 18,
+   "en": "What time does the bank close?",
+   "ko": "은행은 몇 시에 문을 닫아요?",
+   "img_prompt": "the woman in the evening standing near the glass bank entrance looking at her watch, warm interior lights on"
+  },
+  {
+   "idx": 19,
+   "en": "Do I need an appointment for a loan consultation?",
+   "ko": "대출 상담은 예약해야 하나요?",
+   "img_prompt": "the woman speaking with a staff member at an information desk, both looking toward an open consultation room"
+  },
+  {
+   "idx": 20,
+   "en": "I'd like to apply for a loan.",
+   "ko": "대출을 신청하고 싶어요.",
+   "img_prompt": "the woman sitting across a desk from a male loan officer in a shirt, blank papers spread between them, faces serious"
+  },
+  {
+   "idx": 21,
+   "en": "Can I set up automatic payments for my bills?",
+   "ko": "공과금 자동이체를 걸고 싶어요.",
+   "img_prompt": "the clerk typing on a keyboard while the woman points at a blank form on the counter"
+  },
+  {
+   "idx": 22,
+   "en": "I'd like to get a bank statement.",
+   "ko": "거래 내역서를 받고 싶어요.",
+   "img_prompt": "the clerk pulling a printed sheet from a printer beside the counter, the woman waiting with her hand out"
+  },
+  {
+   "idx": 23,
+   "en": "Could you print out a statement for the last three months?",
+   "ko": "지난 석 달치 거래 내역서를 출력해 주시겠어요?",
+   "img_prompt": "the clerk handing a neat stack of blank printed pages over the counter to the woman"
+  },
+  {
+   "idx": 24,
+   "en": "My card was charged twice for the same purchase.",
+   "ko": "같은 결제가 두 번 청구됐어요.",
+   "img_prompt": "the woman holding up her phone with a blurred payment screen toward the clerk, who leans in to look"
+  },
+  {
+   "idx": 25,
+   "en": "I'd like to cancel a recent transaction.",
+   "ko": "최근 거래를 취소하고 싶어요.",
+   "img_prompt": "the woman at the counter holding her card between two fingers while the clerk studies her screen"
+  },
+  {
+   "idx": 26,
+   "en": "I'd like to cash this check.",
+   "ko": "이 수표를 현금으로 바꾸고 싶어요.",
+   "img_prompt": "the woman sliding a blank paper check across the counter to the clerk, both hands in view"
+  },
+  {
+   "idx": 27,
+   "en": "Is there a fee for international transfers?",
+   "ko": "해외 송금 수수료가 있나요?",
+   "img_prompt": "the clerk explaining with a small gesture of two fingers, the woman listening closely at the counter"
+  },
+  {
+   "idx": 28,
+   "en": "I'll take a number and wait.",
+   "ko": "번호표 뽑고 기다릴게요.",
+   "img_prompt": "the woman pulling a small ticket from a queue number machine, other people waiting in chairs behind her"
+  },
+  {
+   "idx": 29,
+   "en": "Could you help me use this machine?",
+   "ko": "이 기계 사용하는 것 좀 도와주시겠어요?",
+   "img_prompt": "a young bank staff member leaning beside the woman at a self-service kiosk, pointing at the touch screen"
+  },
+  {
+   "idx": 30,
+   "en": "I'm just checking my account on the app.",
+   "ko": "그냥 앱으로 계좌 확인하는 중이에요.",
+   "img_prompt": "the woman sitting relaxed on a lobby sofa looking at her phone, her coat folded beside her"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "num": 46,
+ "id": "interview",
+ "title_ko": "면접 보기",
+ "title_en": "A Job Interview",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a brown leather briefcase, a closed document folder and two hands in a handshake, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, bright natural daylight from a window, no text, no letters, no logos, no watermark, blank screens and blank papers. The recurring subject is a Korean woman in her late twenties with dark hair in a low bun, wearing a navy blazer over a white blouse, carrying a slim document folder. The interview takes place in a bright modern Korean company meeting room with a long wooden table, glass walls, black chairs and a city view through a big window. Across the table sit two interviewers, a Korean man in his forties in a gray suit and a Korean woman in her thirties in a beige jacket. The building lobby has polished stone floors and a reception desk.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Thank you for coming in today.",
+   "ko": "오늘 와 주셔서 감사합니다.",
+   "img_prompt": "the male interviewer in a gray suit rising from his chair and extending his hand across the meeting table as the woman enters the room"
+  },
+  {
+   "idx": 2,
+   "en": "It's a pleasure to meet you.",
+   "ko": "만나서 반갑습니다.",
+   "img_prompt": "the woman shaking the interviewer's hand with a polite smile, her folder held against her chest with the other hand"
+  },
+  {
+   "idx": 3,
+   "en": "Please, have a seat.",
+   "ko": "앉으세요.",
+   "img_prompt": "the female interviewer gesturing to a chair with an open palm while the woman sets her folder on the table"
+  },
+  {
+   "idx": 4,
+   "en": "Could you tell me about yourself?",
+   "ko": "자기소개를 해 주시겠어요?",
+   "img_prompt": "the two interviewers facing the woman across the long table, the man with a pen over a notepad, the woman sitting upright with her hands folded"
+  },
+  {
+   "idx": 5,
+   "en": "I studied business in college.",
+   "ko": "대학에서 경영학을 공부했습니다.",
+   "img_prompt": "medium close-up of the woman from the front, speaking with one hand slightly raised, her face and shoulders filling most of the frame, the interviewers softly blurred in the foreground"
+  },
+  {
+   "idx": 6,
+   "en": "I worked at a café for two years.",
+   "ko": "카페에서 2년 동안 일했습니다.",
+   "img_prompt": "the woman talking about her work, gesturing as if holding a tray, a slight smile on her face"
+  },
+  {
+   "idx": 7,
+   "en": "What made you apply for this position?",
+   "ko": "이 자리에 지원한 이유가 뭐예요?",
+   "img_prompt": "the female interviewer leaning forward with her hands on the table asking the question, the woman listening before answering"
+  },
+  {
+   "idx": 8,
+   "en": "I want to grow in this field.",
+   "ko": "이 분야에서 성장하고 싶습니다.",
+   "img_prompt": "tight close-up of the woman's face and upper body answering with a confident expression, big window light on her cheek, the table edge at the bottom of the frame"
+  },
+  {
+   "idx": 9,
+   "en": "What are your strengths?",
+   "ko": "장점이 뭐예요?",
+   "img_prompt": "the male interviewer looking up from his notepad to ask, the woman pausing to think with her lips slightly pressed"
+  },
+  {
+   "idx": 10,
+   "en": "I'm good at working under pressure.",
+   "ko": "저는 압박 속에서 일하는 걸 잘합니다.",
+   "img_prompt": "the woman speaking calmly with both hands on the table, the interviewers nodding"
+  },
+  {
+   "idx": 11,
+   "en": "What is your biggest weakness?",
+   "ko": "가장 큰 단점은 뭐예요?",
+   "img_prompt": "close-up of the woman's clasped hands resting on her document folder on the table, her worried face softly out of focus above, the wooden table filling the frame"
+  },
+  {
+   "idx": 12,
+   "en": "I sometimes focus too much on details.",
+   "ko": "가끔 세부 사항에 지나치게 집중해요.",
+   "img_prompt": "the woman explaining with an honest shrug and a half smile, the male interviewer writing something down"
+  },
+  {
+   "idx": 13,
+   "en": "Can you give me an example?",
+   "ko": "예를 하나 들어 줄래요?",
+   "img_prompt": "the male interviewer raising his pen toward her, asking, the woman thinking with a finger to her chin"
+  },
+  {
+   "idx": 14,
+   "en": "How do you handle conflict with coworkers?",
+   "ko": "동료와 갈등이 생기면 어떻게 하나요?",
+   "img_prompt": "the female interviewer asking the question while the woman listens seriously, hands folded on her folder"
+  },
+  {
+   "idx": 15,
+   "en": "I try to listen first and then explain.",
+   "ko": "먼저 듣고 나서 설명하려고 합니다.",
+   "img_prompt": "over-the-shoulder shot from behind the two interviewers toward the woman across the table as she answers with a small gesture of her hands"
+  },
+  {
+   "idx": 16,
+   "en": "Why did you leave your last job?",
+   "ko": "전 직장은 왜 그만두셨어요?",
+   "img_prompt": "the male interviewer asking in a softer tone, leaning back in his chair with his pen down"
+  },
+  {
+   "idx": 17,
+   "en": "I was looking for a new challenge.",
+   "ko": "새로운 도전을 찾고 있었습니다.",
+   "img_prompt": "the woman answering clearly, chin up slightly, the city view bright behind the interviewers"
+  },
+  {
+   "idx": 18,
+   "en": "Are you comfortable working overtime?",
+   "ko": "야근하는 것도 괜찮으세요?",
+   "img_prompt": "the female interviewer asking while the woman nods slowly and answers"
+  },
+  {
+   "idx": 19,
+   "en": "What are your salary expectations?",
+   "ko": "희망하는 급여가 어떻게 되세요?",
+   "img_prompt": "close-up of the male interviewer's face looking over his glasses with his pen paused over the notepad, the woman's shoulder blurred at the edge of the frame"
+  },
+  {
+   "idx": 20,
+   "en": "I'd like to discuss that if I'm offered the job.",
+   "ko": "채용되면 그때 논의하고 싶습니다.",
+   "img_prompt": "the woman answering politely with a slight smile, the two interviewers exchanging a glance"
+  },
+  {
+   "idx": 21,
+   "en": "When can you start?",
+   "ko": "언제부터 출근 가능해요?",
+   "img_prompt": "the female interviewer with a pen ready over her notepad, asking, the woman opening her folder to check"
+  },
+  {
+   "idx": 22,
+   "en": "I can start from next Monday.",
+   "ko": "다음 주 월요일부터 가능합니다.",
+   "img_prompt": "the woman answering with a clear nod, one hand raised as she counts the days"
+  },
+  {
+   "idx": 23,
+   "en": "Do you have any questions for us?",
+   "ko": "저희에게 궁금한 점 있으세요?",
+   "img_prompt": "the male interviewer setting his pen down and opening his hands toward her, the woman leaning forward slightly"
+  },
+  {
+   "idx": 24,
+   "en": "What does a typical day look like?",
+   "ko": "하루 업무가 보통 어떻게 진행되나요?",
+   "img_prompt": "close-up of the female interviewer answering with one hand raised, her face in focus, the window city view blurred behind her"
+  },
+  {
+   "idx": 25,
+   "en": "How big is the team?",
+   "ko": "팀은 몇 명인가요?",
+   "img_prompt": "the woman listening as the male interviewer holds up his hand to count the team members"
+  },
+  {
+   "idx": 26,
+   "en": "We'll contact you by the end of the week.",
+   "ko": "이번 주 안으로 연락드리겠습니다.",
+   "img_prompt": "the male interviewer standing and speaking to the woman, who is gathering her folder from the table"
+  },
+  {
+   "idx": 27,
+   "en": "Thank you for your time.",
+   "ko": "시간 내 주셔서 감사합니다.",
+   "img_prompt": "the woman bowing slightly with her folder in both hands at the meeting room door, the two interviewers standing"
+  },
+  {
+   "idx": 28,
+   "en": "I look forward to hearing from you.",
+   "ko": "연락 기다리겠습니다.",
+   "img_prompt": "the woman shaking hands with the female interviewer at the door, a hopeful expression on her face"
+  },
+  {
+   "idx": 29,
+   "en": "How did the interview go?",
+   "ko": "면접 어땠어?",
+   "img_prompt": "the woman standing outside the building on the sidewalk, phone to her ear, a friend's voice on the other end, afternoon sun on the glass tower behind her"
+  },
+  {
+   "idx": 30,
+   "en": "I think it went pretty well.",
+   "ko": "꽤 잘 본 것 같아.",
+   "img_prompt": "the woman walking away down the street with her folder under her arm, smiling and talking on the phone, the office tower blurred behind her"
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "num": 59,
+ "id": "birthday",
+ "title_ko": "생일 파티",
+ "title_en": "A Birthday Party",
+ "emoji": "🎂",
+ "category": "생활",
+ "color": "#DCFCE7",
+ "ink": "#15803D",
+ "active": true,
+ "icon": "assets/icons/topic_59.png",
+ "img_dir": "assets/img/birthday",
+ "audio_dir": "assets/audio/birthday",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Happy birthday!",
+   "ko": "생일 축하해!"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Thank you for coming.",
+   "ko": "와 줘서 고마워."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "We're throwing a surprise party for Dad.",
+   "ko": "아빠 깜짝 파티를 열 거야."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Did you get the invitation?",
+   "ko": "초대장 받았어?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "The party starts at seven.",
+   "ko": "파티는 7시에 시작해."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Can you help me decorate?",
+   "ko": "장식하는 것 좀 도와줄래?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Where should we put the balloons?",
+   "ko": "풍선은 어디에 달까?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "I ordered the cake yesterday.",
+   "ko": "어제 케이크를 주문했어."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Let's light the candles.",
+   "ko": "초에 불을 붙이자."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Make a wish and blow out the candles.",
+   "ko": "소원 빌고 초 끄세요."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "How old are you now?",
+   "ko": "이제 몇 살이야?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "I can't believe you're already twenty.",
+   "ko": "벌써 스무 살이라니 믿기지 않아."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Here's a little something for you.",
+   "ko": "작은 선물이야."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Can I open it now?",
+   "ko": "지금 열어 봐도 돼?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "I love it! Thank you so much.",
+   "ko": "너무 마음에 들어! 정말 고마워."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Let's take a group photo.",
+   "ko": "다 같이 단체 사진 찍자."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Sing along with us!",
+   "ko": "다 같이 노래 부르자!"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "Cut the cake, please.",
+   "ko": "케이크 좀 잘라 줘."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Who wants more cake?",
+   "ko": "케이크 더 먹을 사람?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "There's plenty of food, help yourself.",
+   "ko": "음식 많으니까 많이 먹어."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "The party was so much fun.",
+   "ko": "파티 정말 즐거웠어."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Thanks for the lovely evening.",
+   "ko": "멋진 저녁 고마웠어."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Sorry I couldn't come to your party.",
+   "ko": "네 파티에 못 가서 미안해."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "I left your gift at home.",
+   "ko": "네 선물을 집에 두고 왔어."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Let's have dinner for your birthday next week.",
+   "ko": "다음 주에 생일 기념으로 저녁 먹자."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "The candles won't stay lit.",
+   "ko": "초가 자꾸 꺼져."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Everyone hide, she's coming!",
+   "ko": "다들 숨어, 그분 오셔!"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Blow them all out in one breath.",
+   "ko": "한 번에 초 다 끄세요."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Let's celebrate with some music.",
+   "ko": "음악 틀고 축하하자."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Text me the photos later.",
+   "ko": "사진은 나중에 문자로 보내 줘."
+  }
+ ]
+}

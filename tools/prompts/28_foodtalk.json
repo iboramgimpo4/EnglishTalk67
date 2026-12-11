@@ -1,0 +1,190 @@
+{
+ "num": 28,
+ "id": "foodtalk",
+ "title_ko": "맛 이야기",
+ "title_en": "Talking About Taste",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature silver tasting spoon holding a bite of steaming stew, a small red chili pepper and a golden fork crossed beside it, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no logos, no watermark. Cozy home dining room and small neighborhood restaurants with warm wood, ceramic dishes and soft daylight. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a beige trench coat over a white shirt.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "This tastes amazing.",
+   "ko": "이거 맛이 정말 좋아요.",
+   "img_prompt": "the woman at a home dining table holding a fork with a bite of pasta, eyes bright, steam rising from the plate"
+  },
+  {
+   "idx": 2,
+   "en": "It's a little too salty for me.",
+   "ko": "저한테는 조금 짜요.",
+   "img_prompt": "the woman tasting soup from a spoon at the table with a slight frown, a small salt shaker beside her bowl"
+  },
+  {
+   "idx": 3,
+   "en": "It's not spicy at all.",
+   "ko": "하나도 안 매워요.",
+   "img_prompt": "the woman holding a piece of red-sauced chicken with a surprised relaxed expression, a friend laughing across the table"
+  },
+  {
+   "idx": 4,
+   "en": "It's sweeter than I expected.",
+   "ko": "생각보다 달아요.",
+   "img_prompt": "the woman holding a piece of cake on a fork and looking at it closely, a slice of cake on a plate before her"
+  },
+  {
+   "idx": 5,
+   "en": "The sauce is really rich.",
+   "ko": "소스가 정말 진해요.",
+   "img_prompt": "close view of the woman dipping a piece of bread into a thick dark sauce on a ceramic plate"
+  },
+  {
+   "idx": 6,
+   "en": "I love the crispy texture.",
+   "ko": "바삭한 식감이 정말 좋아요.",
+   "img_prompt": "the woman biting into a piece of fried chicken with a visibly crispy golden crust, more pieces on a plate"
+  },
+  {
+   "idx": 7,
+   "en": "It tastes like chicken.",
+   "ko": "닭고기 맛이 나요.",
+   "img_prompt": "the woman chewing with a thoughtful look, a fork in her hand, a plate of sliced meat before her"
+  },
+  {
+   "idx": 8,
+   "en": "This is my favorite food.",
+   "ko": "이게 제가 제일 좋아하는 음식이에요.",
+   "img_prompt": "the woman holding a bowl of steaming noodles close to her with a happy expression at a wooden table"
+  },
+  {
+   "idx": 9,
+   "en": "I'm not a big fan of mushrooms.",
+   "ko": "저는 버섯을 별로 안 좋아해요.",
+   "img_prompt": "the woman pushing a few mushrooms to the side of her plate with her fork while a friend watches"
+  },
+  {
+   "idx": 10,
+   "en": "How does it taste?",
+   "ko": "맛이 어때요?",
+   "img_prompt": "the woman leaning toward a friend who is tasting a dish, both at a warm restaurant table"
+  },
+  {
+   "idx": 11,
+   "en": "It smells amazing.",
+   "ko": "냄새가 정말 좋아요.",
+   "img_prompt": "the woman leaning over a pot on the stove with her eyes closed as steam rises, a kitchen behind her"
+  },
+  {
+   "idx": 12,
+   "en": "Could you pass me the salt?",
+   "ko": "소금 좀 건네주시겠어요?",
+   "img_prompt": "the woman reaching across the table while a friend hands her a small salt shaker"
+  },
+  {
+   "idx": 13,
+   "en": "It needs a little more pepper.",
+   "ko": "후추가 조금 더 필요해요.",
+   "img_prompt": "the woman grinding black pepper over her plate with a wooden pepper mill"
+  },
+  {
+   "idx": 14,
+   "en": "This is way better than the last one.",
+   "ko": "이게 지난번 것보다 훨씬 맛있어요.",
+   "img_prompt": "the woman holding a slice of pizza, an open pizza box with a half-eaten pizza on the table beside her"
+  },
+  {
+   "idx": 15,
+   "en": "I could eat this every day.",
+   "ko": "이거 매일 먹어도 좋겠어요.",
+   "img_prompt": "the woman holding a bowl of rice and stew with a grin, empty bowls around her on the table"
+  },
+  {
+   "idx": 16,
+   "en": "It's too greasy for me.",
+   "ko": "저한테는 너무 기름져요.",
+   "img_prompt": "the woman dabbing her lips with a napkin, a plate of fried food in front of her, a slightly uneasy face"
+  },
+  {
+   "idx": 17,
+   "en": "The meat is so tender.",
+   "ko": "고기가 정말 부드러워요.",
+   "img_prompt": "the woman cutting a piece of braised meat with a fork, the meat pulling apart, knife and fork in her hands"
+  },
+  {
+   "idx": 18,
+   "en": "It's not as good as it looks.",
+   "ko": "보기만큼 맛있지는 않아요.",
+   "img_prompt": "the woman looking at a beautifully plated dessert with a doubtful expression, a spoon in her hand"
+  },
+  {
+   "idx": 19,
+   "en": "What's in this sauce?",
+   "ko": "이 소스에 뭐가 들어 있어요?",
+   "img_prompt": "the woman pointing at a small bowl of sauce while a friend cooking at the counter explains, ingredients spread out"
+  },
+  {
+   "idx": 20,
+   "en": "Can you give me the recipe?",
+   "ko": "조리법 좀 알려 주시겠어요?",
+   "img_prompt": "the woman holding a notebook and pen at a kitchen counter while a friend stirs a pot and laughs"
+  },
+  {
+   "idx": 21,
+   "en": "How do you make this?",
+   "ko": "이거 어떻게 만들어요?",
+   "img_prompt": "the woman watching a friend stir a pan on the stove, both leaning over the kitchen counter"
+  },
+  {
+   "idx": 22,
+   "en": "I'm craving something sweet.",
+   "ko": "단 게 자꾸 먹고 싶어요.",
+   "img_prompt": "the woman opening a kitchen cupboard and looking at a plain cookie tin, a mug on the counter beside her"
+  },
+  {
+   "idx": 23,
+   "en": "Let's try something new today.",
+   "ko": "오늘은 새로운 걸 먹어 봐요.",
+   "img_prompt": "the woman and a friend standing at a food counter looking at unfamiliar dishes, bright and curious"
+  },
+  {
+   "idx": 24,
+   "en": "I'll try a bite.",
+   "ko": "한 입만 먹어 볼게요.",
+   "img_prompt": "the woman reaching her fork toward a friend's plate while the friend holds it out to her"
+  },
+  {
+   "idx": 25,
+   "en": "It's an acquired taste.",
+   "ko": "먹다 보면 좋아지는 맛이에요.",
+   "img_prompt": "the woman sipping a dark drink with a complicated expression while a friend smiles knowingly"
+  },
+  {
+   "idx": 26,
+   "en": "It goes well with rice.",
+   "ko": "밥이랑 잘 어울려요.",
+   "img_prompt": "the woman placing a piece of grilled fish beside a bowl of rice on the table"
+  },
+  {
+   "idx": 27,
+   "en": "It's a bit bland.",
+   "ko": "좀 심심해요.",
+   "img_prompt": "the woman tasting a bowl of clear soup with a flat expression, a spoon in her hand"
+  },
+  {
+   "idx": 28,
+   "en": "This is exactly what I wanted.",
+   "ko": "딱 원하던 맛이에요.",
+   "img_prompt": "the woman holding a warm bowl with both hands and a satisfied closed-eye smile, steam rising"
+  },
+  {
+   "idx": 29,
+   "en": "I'm stuffed.",
+   "ko": "배불러서 더 못 먹겠어요.",
+   "img_prompt": "the woman leaning back in her chair with a hand on her stomach, empty plates on the table, a friend laughing"
+  },
+  {
+   "idx": 30,
+   "en": "You should try this sometime.",
+   "ko": "이거 한번 먹어 봐요.",
+   "img_prompt": "the woman pushing a plate of food toward a friend across the table with a smile"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "num": 41,
+ "id": "firstwork",
+ "title_ko": "회사 첫 출근",
+ "title_en": "First Day at Work",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a brown leather briefcase, a plain white employee card on a lanyard, a takeaway coffee cup and a small green potted plant arranged together, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no numbers, no logos, no watermark. A modern Korean office in central Seoul on a bright weekday morning: a glass lobby with a security desk, an open-plan office with rows of desks and monitors, a small meeting room, a pantry, a copy room and a nearby lunch restaurant. The recurring subjects are a Korean woman around twenty-four with dark hair in a neat low bun, wearing a beige blazer over a white blouse, a Korean man in his forties with short graying hair in a light blue dress shirt who is her team manager, and a Korean woman in her early thirties in a gray knit cardigan who is her desk neighbor. Every sign, badge, monitor screen, document, whiteboard, sticky note, poster, clock face and phone screen is blank or too blurred to read.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Good morning. I'm the new hire.",
+   "ko": "안녕하세요. 신입사원입니다.",
+   "img_prompt": "the woman in a beige blazer standing in the office lobby and bowing slightly to the security guard at the desk"
+  },
+  {
+   "idx": 2,
+   "en": "Today is my first day here.",
+   "ko": "오늘 제 첫 출근이에요.",
+   "img_prompt": "the woman stepping out of a glass elevator holding a small box and a folder"
+  },
+  {
+   "idx": 3,
+   "en": "Where is the HR office?",
+   "ko": "인사팀이 어디에 있나요?",
+   "img_prompt": "the woman at a reception desk asking a young woman employee for directions"
+  },
+  {
+   "idx": 4,
+   "en": "I'm here for orientation.",
+   "ko": "오리엔테이션 때문에 왔습니다.",
+   "img_prompt": "the woman sitting across a desk from an HR manager in a small office, filling out a form"
+  },
+  {
+   "idx": 5,
+   "en": "Please fill out these forms.",
+   "ko": "이 서류들을 작성해 주세요.",
+   "img_prompt": "close view of the woman's hand filling out a blank form on a clipboard with a pen"
+  },
+  {
+   "idx": 6,
+   "en": "Do you need my ID card?",
+   "ko": "신분증이 필요한가요?",
+   "img_prompt": "the woman sliding a plain white card across the desk to the HR manager"
+  },
+  {
+   "idx": 7,
+   "en": "Your desk is next to mine.",
+   "ko": "네 자리는 내 옆이에요.",
+   "img_prompt": "the desk neighbor in a gray cardigan leading the woman down an aisle of desks and pointing to an empty chair"
+  },
+  {
+   "idx": 8,
+   "en": "Let me show you around.",
+   "ko": "사무실 구경시켜 줄게요.",
+   "img_prompt": "the desk neighbor gesturing around the open-plan office while the woman follows with a notepad"
+  },
+  {
+   "idx": 9,
+   "en": "This is the break room.",
+   "ko": "여기가 휴게실이에요.",
+   "img_prompt": "the woman standing in the office pantry holding a coffee mug and looking around"
+  },
+  {
+   "idx": 10,
+   "en": "The printer is down the hall.",
+   "ko": "프린터는 복도 끝에 있어요.",
+   "img_prompt": "the woman looking at a large office printer in the copy room while a coworker points down the hall"
+  },
+  {
+   "idx": 11,
+   "en": "How do I log in to the system?",
+   "ko": "시스템은 어떻게 로그인해요?",
+   "img_prompt": "the woman seated at her new desk in front of a monitor with a blank screen, typing"
+  },
+  {
+   "idx": 12,
+   "en": "My password isn't working.",
+   "ko": "비밀번호가 안 돼요.",
+   "img_prompt": "the woman frowning at her blank monitor with one hand on the mouse"
+  },
+  {
+   "idx": 13,
+   "en": "You'll get an email with your account.",
+   "ko": "계정 안내 메일이 갈 거예요.",
+   "img_prompt": "the desk neighbor leaning over to point at the woman's monitor and handing her a blank sticky note"
+  },
+  {
+   "idx": 14,
+   "en": "Let me introduce you to the team.",
+   "ko": "팀원들 소개해 드릴게요.",
+   "img_prompt": "the manager introducing the woman to a small group of coworkers standing near the desks"
+  },
+  {
+   "idx": 15,
+   "en": "Nice to meet you. I'm looking forward to working with you.",
+   "ko": "만나서 반갑습니다. 잘 부탁드립니다.",
+   "img_prompt": "the woman bowing to the team with a bright smile while the team members smile back"
+  },
+  {
+   "idx": 16,
+   "en": "What time does the team meeting start?",
+   "ko": "팀 회의는 몇 시에 시작해요?",
+   "img_prompt": "the team gathered around a long table in a meeting room with the manager at the head"
+  },
+  {
+   "idx": 17,
+   "en": "It's at ten every Monday.",
+   "ko": "매주 월요일 10시예요.",
+   "img_prompt": "the woman checking the plain-faced wall clock in the meeting room"
+  },
+  {
+   "idx": 18,
+   "en": "Who should I ask if I have a question?",
+   "ko": "궁금한 게 있으면 누구한테 물어보면 돼요?",
+   "img_prompt": "the woman leaning toward her desk neighbor to ask a question, the neighbor turning in her chair"
+  },
+  {
+   "idx": 19,
+   "en": "Just ask me anytime.",
+   "ko": "언제든 저한테 물어보세요.",
+   "img_prompt": "the desk neighbor handing the woman a small notebook with a warm smile"
+  },
+  {
+   "idx": 20,
+   "en": "Where can I get lunch?",
+   "ko": "점심은 어디서 먹어요?",
+   "img_prompt": "the woman and two coworkers walking out of the office building into a busy street at noon"
+  },
+  {
+   "idx": 21,
+   "en": "There's a good place downstairs.",
+   "ko": "아래층에 괜찮은 곳이 있어요.",
+   "img_prompt": "the woman and coworkers sitting at a small restaurant table full of lunch dishes"
+  },
+  {
+   "idx": 22,
+   "en": "Do you want to join us?",
+   "ko": "같이 갈래요?",
+   "img_prompt": "the woman holding a lunch tray at a restaurant counter and gesturing to a coworker to join her"
+  },
+  {
+   "idx": 23,
+   "en": "I'll take notes during the meeting.",
+   "ko": "회의 중에 메모할게요.",
+   "img_prompt": "the woman writing notes in a notebook during a meeting while others listen to the manager"
+  },
+  {
+   "idx": 24,
+   "en": "Could you say that again, please?",
+   "ko": "다시 한 번 말씀해 주시겠어요?",
+   "img_prompt": "the woman with a puzzled expression looking at the manager across the meeting table"
+  },
+  {
+   "idx": 25,
+   "en": "I'm still learning, so please bear with me.",
+   "ko": "아직 배우는 중이라 양해 부탁드려요.",
+   "img_prompt": "the woman raising her hand slightly with an apologetic smile in the meeting room"
+  },
+  {
+   "idx": 26,
+   "en": "Sorry, I didn't catch that.",
+   "ko": "죄송해요, 못 들었어요.",
+   "img_prompt": "the woman tilting her head with one hand near her ear, leaning forward at her desk"
+  },
+  {
+   "idx": 27,
+   "en": "Could you send me the file?",
+   "ko": "파일 좀 보내 주시겠어요?",
+   "img_prompt": "the woman passing a folder across the desk to her desk neighbor"
+  },
+  {
+   "idx": 28,
+   "en": "I'll finish it by the end of the day.",
+   "ko": "오늘 퇴근 전까지 마치겠습니다.",
+   "img_prompt": "the woman working at her desk in late afternoon light with a small stack of papers beside the keyboard"
+  },
+  {
+   "idx": 29,
+   "en": "What time do we usually leave?",
+   "ko": "보통 몇 시에 퇴근해요?",
+   "img_prompt": "the woman standing up and packing her bag at her desk while coworkers still work"
+  },
+  {
+   "idx": 30,
+   "en": "Thank you for your help today.",
+   "ko": "오늘 도와주셔서 감사합니다.",
+   "img_prompt": "the woman bowing to the team at the office door in the evening while the manager waves"
+  }
+ ]
+}

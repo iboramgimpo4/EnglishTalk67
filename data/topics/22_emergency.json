@@ -1,0 +1,197 @@
+{
+ "num": 22,
+ "id": "emergency",
+ "title_ko": "응급실에서",
+ "title_en": "At the Emergency Room",
+ "emoji": "🚑",
+ "category": "건강",
+ "color": "#FFEDD5",
+ "ink": "#C2410C",
+ "active": true,
+ "icon": "assets/icons/topic_22.png",
+ "img_dir": "assets/img/emergency",
+ "audio_dir": "assets/audio/emergency",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Call an ambulance, please!",
+   "ko": "구급차를 불러 주세요!"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "My friend is unconscious.",
+   "ko": "제 친구가 의식이 없어요."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "I need help right now.",
+   "ko": "지금 바로 도움이 필요해요."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "There's been an accident.",
+   "ko": "사고가 났어요."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Where is the emergency room?",
+   "ko": "응급실이 어디에 있나요?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "He fell down the stairs.",
+   "ko": "그가 계단에서 넘어졌어요."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "My hand won't stop bleeding.",
+   "ko": "손에서 피가 안 멈춰요."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "I think I broke my arm.",
+   "ko": "팔이 부러진 것 같아요."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "It's bleeding a lot.",
+   "ko": "피가 많이 나요."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "I have a bad stomachache.",
+   "ko": "배가 심하게 아파요."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "I can't breathe well.",
+   "ko": "숨쉬기가 힘들어요."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "He has a high fever.",
+   "ko": "그가 열이 매우 높아요."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "I stepped on broken glass.",
+   "ko": "깨진 유리를 밟았어요."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "My ankle is swollen.",
+   "ko": "발목이 부어 있어요."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "I got burned on my hand.",
+   "ko": "손에 화상을 입었어요."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "I'm allergic to this medicine.",
+   "ko": "이 약에 알레르기가 있어요."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "I have asthma.",
+   "ko": "천식이 있어요."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "I am taking blood pressure medicine.",
+   "ko": "혈압약을 먹고 있어요."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Here is my insurance card.",
+   "ko": "보험 카드 여기 있어요."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Do I need to fill out this form?",
+   "ko": "이 양식 작성해야 하나요?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "How long will it take?",
+   "ko": "얼마나 걸리나요?"
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Is the doctor available?",
+   "ko": "의사 선생님 계신가요?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Can you take a look?",
+   "ko": "한번 봐 주시겠어요?"
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "It hurts here.",
+   "ko": "여기가 아파요."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Could I get a painkiller?",
+   "ko": "진통제 좀 주시겠어요?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "I need stitches.",
+   "ko": "꿰매야 할 것 같아요."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Do I need an X-ray?",
+   "ko": "엑스레이 찍어야 하나요?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Can my family wait here?",
+   "ko": "제 가족도 여기서 기다릴 수 있나요?"
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "When can I go home?",
+   "ko": "언제 집에 갈 수 있나요?"
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Thank you for your help.",
+   "ko": "도와주셔서 감사합니다."
+  }
+ ]
+}

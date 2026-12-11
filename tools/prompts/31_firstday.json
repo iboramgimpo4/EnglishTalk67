@@ -1,0 +1,190 @@
+{
+ "num": 31,
+ "id": "firstday",
+ "title_ko": "학교 첫날",
+ "title_en": "First Day of School",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a navy blue school backpack standing upright, two plain new textbooks and a shiny red apple on a wooden desk, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no logos, no watermark. Bright Korean middle school in the morning: clean tiled hallway, metal lockers, classrooms with large windows, spring daylight. The recurring subject is a Korean girl about fifteen years old with shoulder-length dark hair, wearing a navy school blazer over a white shirt and carrying a backpack.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Hi, I'm new here. My name is Mina.",
+   "ko": "안녕하세요, 저는 전학생이에요. 제 이름은 미나예요.",
+   "img_prompt": "the girl standing at the front of a classroom introducing herself, students at their desks turning to look at her, a teacher standing beside her"
+  },
+  {
+   "idx": 2,
+   "en": "Nice to meet you.",
+   "ko": "만나서 반가워요.",
+   "img_prompt": "the girl shaking hands with a smiling classmate in the school hallway, lockers behind them"
+  },
+  {
+   "idx": 3,
+   "en": "Which class am I in?",
+   "ko": "저는 몇 반이에요?",
+   "img_prompt": "the girl standing in the school hallway looking up at a teacher who is pointing down the corridor"
+  },
+  {
+   "idx": 4,
+   "en": "Where is the teachers' office?",
+   "ko": "교무실이 어디예요?",
+   "img_prompt": "the girl asking an older student in the hallway, the student gesturing toward a door at the end of the corridor"
+  },
+  {
+   "idx": 5,
+   "en": "Where is my classroom?",
+   "ko": "제 교실이 어디예요?",
+   "img_prompt": "the girl with her backpack standing at the top of a stairwell looking along a hallway of classroom doors"
+  },
+  {
+   "idx": 6,
+   "en": "Is this seat taken?",
+   "ko": "이 자리 비었어요?",
+   "img_prompt": "the girl standing beside an empty desk in a classroom and gesturing toward the chair, a classmate at the next desk shaking her head"
+  },
+  {
+   "idx": 7,
+   "en": "Can I sit here?",
+   "ko": "여기 앉아도 돼요?",
+   "img_prompt": "the girl setting her backpack down beside a desk by the window, a smiling classmate sitting next to her"
+  },
+  {
+   "idx": 8,
+   "en": "What's your name?",
+   "ko": "이름이 뭐예요?",
+   "img_prompt": "the girl sitting at her desk turned toward a classmate, both smiling at each other"
+  },
+  {
+   "idx": 9,
+   "en": "Which elementary school did you go to?",
+   "ko": "어느 초등학교 나왔어요?",
+   "img_prompt": "two girls at their desks talking, the classmate leaning on her elbow toward the girl"
+  },
+  {
+   "idx": 10,
+   "en": "Do we have to wear a uniform?",
+   "ko": "교복 입어야 해요?",
+   "img_prompt": "the girl looking at the sleeve of her navy blazer and then at a classmate wearing the same uniform"
+  },
+  {
+   "idx": 11,
+   "en": "Where can I buy the textbooks?",
+   "ko": "교과서는 어디서 사요?",
+   "img_prompt": "the girl holding a stack of new plain-covered textbooks at a small school book kiosk, the covers unmarked"
+  },
+  {
+   "idx": 12,
+   "en": "When is lunch time?",
+   "ko": "점심시간은 언제예요?",
+   "img_prompt": "the girl asking a classmate, the classmate pointing toward the round wall clock in the classroom"
+  },
+  {
+   "idx": 13,
+   "en": "Where is the cafeteria?",
+   "ko": "급식실이 어디예요?",
+   "img_prompt": "the girl walking with two classmates down a school hallway toward wide open doors at the end"
+  },
+  {
+   "idx": 14,
+   "en": "Could you show me around?",
+   "ko": "학교 좀 안내해 줄 수 있어요?",
+   "img_prompt": "the girl walking beside a classmate through the school hallway, the classmate gesturing toward the classrooms as they go"
+  },
+  {
+   "idx": 15,
+   "en": "Where is the gym?",
+   "ko": "체육관이 어디예요?",
+   "img_prompt": "the girl standing at the door of a school gymnasium looking in, a classmate beside her, wooden floor and high ceiling"
+  },
+  {
+   "idx": 16,
+   "en": "Is there a locker for me?",
+   "ko": "제 사물함은 어디예요?",
+   "img_prompt": "the girl opening one of a row of metal lockers in the school hallway, trying the handle"
+  },
+  {
+   "idx": 17,
+   "en": "Where is the restroom?",
+   "ko": "화장실이 어디예요?",
+   "img_prompt": "the girl asking a passing teacher in the hallway, the teacher pointing toward a door along the corridor"
+  },
+  {
+   "idx": 18,
+   "en": "I'm a little nervous.",
+   "ko": "조금 긴장돼요.",
+   "img_prompt": "close view of the girl standing alone at the back of the classroom holding the strap of her backpack, looking down slightly"
+  },
+  {
+   "idx": 19,
+   "en": "Don't worry, I'll help you.",
+   "ko": "걱정 마, 내가 도와줄게.",
+   "img_prompt": "a classmate putting a hand on the girl's shoulder and smiling warmly in the school hallway"
+  },
+  {
+   "idx": 20,
+   "en": "What's the homework?",
+   "ko": "숙제가 뭐예요?",
+   "img_prompt": "the girl at her desk looking at her classmate, who is holding up an open notebook with blank pages"
+  },
+  {
+   "idx": 21,
+   "en": "Can I borrow a pen?",
+   "ko": "펜 좀 빌려도 돼요?",
+   "img_prompt": "the girl holding out her hand toward a classmate who is offering a pen across the desk"
+  },
+  {
+   "idx": 22,
+   "en": "Could you say that again, please?",
+   "ko": "다시 한번 말해 줄래요?",
+   "img_prompt": "the girl leaning slightly toward a classmate at the next desk, one hand half raised beside her ear"
+  },
+  {
+   "idx": 23,
+   "en": "How do I get to the science room?",
+   "ko": "과학실은 어떻게 가요?",
+   "img_prompt": "the girl and a classmate standing in the hallway looking up a stairway, the classmate pointing upward"
+  },
+  {
+   "idx": 24,
+   "en": "What time does school start?",
+   "ko": "학교는 몇 시에 시작해요?",
+   "img_prompt": "the girl walking through the school gate in the morning, other students in navy uniforms ahead of her"
+  },
+  {
+   "idx": 25,
+   "en": "Where do I wait after school?",
+   "ko": "방과 후에 어디서 기다려요?",
+   "img_prompt": "the girl standing by the school gate in the afternoon with her backpack, other students walking past"
+  },
+  {
+   "idx": 26,
+   "en": "Could I join the soccer club?",
+   "ko": "축구부에 들어갈 수 있나요?",
+   "img_prompt": "the girl talking with a boy in a plain navy and black striped soccer jersey on the school field, the jersey completely plain with no logo, no crest and no number, a plain soccer ball at his feet"
+  },
+  {
+   "idx": 27,
+   "en": "I like your backpack.",
+   "ko": "가방 예쁘다.",
+   "img_prompt": "the girl looking at a classmate's backpack with a small keychain hanging from it, both smiling in the hallway"
+  },
+  {
+   "idx": 28,
+   "en": "Let's have lunch together.",
+   "ko": "같이 점심 먹자.",
+   "img_prompt": "the girl and two classmates carrying lunch trays together in the school cafeteria"
+  },
+  {
+   "idx": 29,
+   "en": "Thank you for being so kind.",
+   "ko": "친절하게 해 줘서 고마워.",
+   "img_prompt": "the girl bowing slightly to a classmate in the school hallway, the classmate waving a hand with a smile"
+  },
+  {
+   "idx": 30,
+   "en": "I'm looking forward to this year.",
+   "ko": "올해가 기대돼요.",
+   "img_prompt": "the girl walking out of the school gate with a slight hopeful smile in warm afternoon sunlight, her backpack on her shoulders"
+  }
+ ]
+}

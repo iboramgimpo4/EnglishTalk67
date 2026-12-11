@@ -1,0 +1,190 @@
+{
+ "num": 50,
+ "id": "office",
+ "title_ko": "관공서에서",
+ "title_en": "At a Government Office",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a small classical government building with a dome and columns, a red official seal stamp and a stack of blank certificate papers with a blue ribbon, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no numbers, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, soft winter daylight, no text, no letters, no logos, no watermark, and absolutely no legible writing on any sign, screen, form or paper. A Korean community service center (jumin center) in Seoul: a wide bright hall with rows of gray plastic waiting chairs, low service counters with glass partitions, civil servants in dark cardigans behind the counters, a self-service document printer in the corner. The recurring subject is a Korean woman in her early thirties with shoulder-length wavy dark brown hair, wearing a cream wool coat over a white blouse and carrying a small black leather bag.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Where do I go to renew my ID card?",
+   "ko": "신분증을 갱신하러 어디로 가야 해요?",
+   "img_prompt": "the woman in the bright community center hall asking a staff member at an information desk, other visitors blurred behind"
+  },
+  {
+   "idx": 2,
+   "en": "I'd like to apply for a resident registration certificate.",
+   "ko": "주민등록등본을 떼고 싶어요.",
+   "img_prompt": "the woman handing her ID card through the gap under a glass partition to a civil servant at a low counter"
+  },
+  {
+   "idx": 3,
+   "en": "I need a copy of my family register.",
+   "ko": "가족관계증명서가 필요해요.",
+   "img_prompt": "the woman filling in a blank request form at a small writing desk with a pen, her coat draped on the chair"
+  },
+  {
+   "idx": 4,
+   "en": "Where's the ticket machine?",
+   "ko": "번호표 뽑는 기계가 어디예요?",
+   "img_prompt": "the woman standing in front of a ticket kiosk pressing the screen, a small printed ticket coming out"
+  },
+  {
+   "idx": 5,
+   "en": "Do you handle passport applications here?",
+   "ko": "여권 신청도 여기서 하나요?",
+   "img_prompt": "the woman holding a folder of documents while speaking to a civil servant at a passport counter"
+  },
+  {
+   "idx": 6,
+   "en": "What form do I need to fill out?",
+   "ko": "무슨 서류를 써야 해요?",
+   "img_prompt": "the clerk pointing at a blank form on the counter while the woman holds a pen ready"
+  },
+  {
+   "idx": 7,
+   "en": "Is this the right window for address changes?",
+   "ko": "주소 변경은 이 창구가 맞나요?",
+   "img_prompt": "the woman leaning toward a service window, asking a civil servant seated behind the glass partition"
+  },
+  {
+   "idx": 8,
+   "en": "I'm here to report a change of address.",
+   "ko": "전입신고를 하러 왔어요.",
+   "img_prompt": "the woman handing a blank document through the gap in the glass partition to the clerk"
+  },
+  {
+   "idx": 9,
+   "en": "Could you check if my documents are all here?",
+   "ko": "서류가 다 갖춰졌는지 봐 주시겠어요?",
+   "img_prompt": "the woman spreading several blank documents on the counter while the civil servant flips through them"
+  },
+  {
+   "idx": 10,
+   "en": "How long will it take to process?",
+   "ko": "처리하는 데 얼마나 걸려요?",
+   "img_prompt": "the civil servant checking her computer screen while the woman waits with her hands folded on the counter"
+  },
+  {
+   "idx": 11,
+   "en": "Where do I pay the fee?",
+   "ko": "수수료는 어디서 내요?",
+   "img_prompt": "the clerk pointing across the hall toward a payment window while the woman turns her head to look"
+  },
+  {
+   "idx": 12,
+   "en": "Can I pay by card?",
+   "ko": "카드로 낼 수 있나요?",
+   "img_prompt": "the woman holding out a credit card at a payment window, the clerk reaching for the card reader"
+  },
+  {
+   "idx": 13,
+   "en": "I need this stamped and signed.",
+   "ko": "이 서류에 도장이랑 서명이 필요해요.",
+   "img_prompt": "the civil servant pressing a red stamp onto a blank document while the woman watches from behind the glass"
+  },
+  {
+   "idx": 14,
+   "en": "I'd like to apply for a copy of my property register.",
+   "ko": "등기부등본을 떼고 싶어요.",
+   "img_prompt": "the woman standing at a self-service document printer with a staff member helping her touch the screen"
+  },
+  {
+   "idx": 15,
+   "en": "I'd like to print out an electronic document.",
+   "ko": "전자문서를 출력하고 싶어요.",
+   "img_prompt": "the woman at a public computer and printer station, a printed sheet sliding out of the machine"
+  },
+  {
+   "idx": 16,
+   "en": "Where can I make a photocopy?",
+   "ko": "복사는 어디서 할 수 있어요?",
+   "img_prompt": "the woman holding a few papers standing beside a copy machine in a corner of the hall, a staff member pointing to it"
+  },
+  {
+   "idx": 17,
+   "en": "Do you have this form in English?",
+   "ko": "이 서류 영어로 된 것도 있어요?",
+   "img_prompt": "the clerk holding up a blank form toward the woman at the counter, both looking at it"
+  },
+  {
+   "idx": 18,
+   "en": "I'll come back with the missing document.",
+   "ko": "빠진 서류를 챙겨서 다시 올게요.",
+   "img_prompt": "the woman gathering her papers into a folder and standing up from the counter chair"
+  },
+  {
+   "idx": 19,
+   "en": "Can someone else submit this for me?",
+   "ko": "다른 사람이 대신 제출해도 되나요?",
+   "img_prompt": "the woman asking the clerk at the counter, holding a folder of documents against her chest"
+  },
+  {
+   "idx": 20,
+   "en": "What time does the office open?",
+   "ko": "관공서는 몇 시에 문을 여나요?",
+   "img_prompt": "the woman standing at the glass entrance door of the community center looking at her watch, a security guard near the door"
+  },
+  {
+   "idx": 21,
+   "en": "I'd like to register my marriage.",
+   "ko": "혼인신고를 하고 싶어요.",
+   "img_prompt": "the woman and a man in a dark coat standing together at the counter with blank documents and a pen between them"
+  },
+  {
+   "idx": 22,
+   "en": "I need to report a lost ID card.",
+   "ko": "신분증 분실 신고를 하고 싶어요.",
+   "img_prompt": "the woman at the counter speaking to the clerk who holds a blank form up"
+  },
+  {
+   "idx": 23,
+   "en": "Could you print two copies for me?",
+   "ko": "두 부로 출력해 주시겠어요?",
+   "img_prompt": "the clerk at a printer handing two stacks of blank pages to the woman across the counter"
+  },
+  {
+   "idx": 24,
+   "en": "My number hasn't been called yet.",
+   "ko": "제 번호가 아직 안 불렸어요.",
+   "img_prompt": "the woman seated on a gray waiting chair looking up at a large display screen with blurred unreadable numbers"
+  },
+  {
+   "idx": 25,
+   "en": "How many people are ahead of me?",
+   "ko": "제 앞에 몇 명이나 있어요?",
+   "img_prompt": "the woman seated in a row of waiting chairs in the hall, several other visitors seated ahead of her"
+  },
+  {
+   "idx": 26,
+   "en": "I'd like to file a complaint about this.",
+   "ko": "이 건으로 민원을 접수하고 싶어요.",
+   "img_prompt": "the woman at the counter speaking firmly to a civil servant, a document in her hand"
+  },
+  {
+   "idx": 27,
+   "en": "Where do I sign?",
+   "ko": "어디에 서명해야 해요?",
+   "img_prompt": "the clerk pointing at a line on a blank form while the woman holds a pen above it"
+  },
+  {
+   "idx": 28,
+   "en": "Could you explain it a bit more simply?",
+   "ko": "조금 더 쉽게 설명해 주시겠어요?",
+   "img_prompt": "the woman leaning toward the glass partition while the civil servant explains with open hands"
+  },
+  {
+   "idx": 29,
+   "en": "Can I get these mailed to my home?",
+   "ko": "이거 집으로 우편으로 받을 수 있어요?",
+   "img_prompt": "the woman holding a few documents while the clerk nods and reaches for an envelope"
+  },
+  {
+   "idx": 30,
+   "en": "Thanks for your help.",
+   "ko": "도와주셔서 감사합니다.",
+   "img_prompt": "the woman smiling and bowing slightly toward the civil servant behind the glass partition"
+  }
+ ]
+}

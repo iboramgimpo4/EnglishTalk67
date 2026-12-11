@@ -1,0 +1,190 @@
+{
+ "num": 42,
+ "id": "meeting",
+ "title_ko": "회의에서",
+ "title_en": "In a Meeting",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a round white conference table with four small black chairs, a tiny silver microphone and a closed document folder on it, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no logos, no watermark. A bright modern Korean office meeting room with a long white table, black mesh chairs, a glass wall to the corridor and a wall-mounted display showing only a soft blurred abstract image with no readable letters; any papers and notebooks are plain and unreadable. The recurring subject is a Korean woman in her late twenties with shoulder-length black hair, wearing a beige blazer over a white blouse. Her coworkers are two Korean men in shirts and a Korean woman with a dark ponytail in business casual, and a Korean male team leader in his forties in a light blue shirt leads the meeting.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Let's get started, everyone.",
+   "ko": "다들 시작하죠.",
+   "img_prompt": "the team leader standing at the head of the table with a plain folder, the woman and her coworkers turning toward him"
+  },
+  {
+   "idx": 2,
+   "en": "Sorry I'm late. Did I miss anything?",
+   "ko": "늦어서 미안해요. 뭐 놓친 거 있나요?",
+   "img_prompt": "the woman stepping into the meeting room with a notebook, slightly out of breath and apologetic, the others looking up at her"
+  },
+  {
+   "idx": 3,
+   "en": "Can everyone hear me okay?",
+   "ko": "다들 제 말 잘 들리세요?",
+   "img_prompt": "the woman sitting at a laptop during a video meeting, looking into the camera and touching her headset, coworkers around the table"
+  },
+  {
+   "idx": 4,
+   "en": "Let's go over today's agenda.",
+   "ko": "오늘 안건을 짚어 보죠.",
+   "img_prompt": "the team leader pointing at a plain printed sheet on the table, the woman leaning in to read it"
+  },
+  {
+   "idx": 5,
+   "en": "Could you share your screen, please?",
+   "ko": "화면 공유해 주시겠어요?",
+   "img_prompt": "a male coworker connecting a cable to the wall display while the woman turns her laptop toward the group, the screen a blurred abstract image"
+  },
+  {
+   "idx": 6,
+   "en": "You're on mute.",
+   "ko": "음소거 되어 있어요.",
+   "img_prompt": "the woman pointing at her own laptop with a small laugh while the leader gestures toward his microphone, the group smiling"
+  },
+  {
+   "idx": 7,
+   "en": "Can you speak up a little?",
+   "ko": "조금만 크게 말씀해 주시겠어요?",
+   "img_prompt": "the woman leaning forward with a hand cupped near her ear as the team leader speaks from the end of the table"
+  },
+  {
+   "idx": 8,
+   "en": "Sorry, I didn't catch that.",
+   "ko": "죄송해요, 잘 못 들었어요.",
+   "img_prompt": "the woman tilting her head with a pen in her hand, apologetic, the coworker beside her repeating himself"
+  },
+  {
+   "idx": 9,
+   "en": "Let me walk you through the numbers.",
+   "ko": "숫자를 하나씩 설명드릴게요.",
+   "img_prompt": "the woman standing beside the large wall display holding a small remote, the display showing only a plain soft blue gradient with absolutely no letters, numbers or charts, the team watching her"
+  },
+  {
+   "idx": 10,
+   "en": "I have a quick question.",
+   "ko": "잠깐 질문 하나만 할게요.",
+   "img_prompt": "the woman lifting her hand slightly at the table, everyone turning to her"
+  },
+  {
+   "idx": 11,
+   "en": "What's the timeline for this project?",
+   "ko": "이 프로젝트 일정이 어떻게 되나요?",
+   "img_prompt": "the woman asking with her notebook open while the team leader holds a plain calendar notepad"
+  },
+  {
+   "idx": 12,
+   "en": "Who's in charge of this?",
+   "ko": "이건 누가 담당하나요?",
+   "img_prompt": "the team leader gesturing toward a male coworker who raises his hand, the woman watching"
+  },
+  {
+   "idx": 13,
+   "en": "I'll follow up after the meeting.",
+   "ko": "회의 끝나고 다시 챙길게요.",
+   "img_prompt": "the woman writing a note in her notebook and nodding to the leader"
+  },
+  {
+   "idx": 14,
+   "en": "Can we move on to the next item?",
+   "ko": "다음 안건으로 넘어갈까요?",
+   "img_prompt": "the team leader turning a page of the plain agenda sheet, the others settling back in their chairs"
+  },
+  {
+   "idx": 15,
+   "en": "I'd like to hear your thoughts.",
+   "ko": "의견을 듣고 싶어요.",
+   "img_prompt": "the team leader looking directly at the woman, who is about to speak with her hands on the table"
+  },
+  {
+   "idx": 16,
+   "en": "That's a good point.",
+   "ko": "좋은 지적이네요.",
+   "img_prompt": "the team leader nodding toward a coworker with his pen raised, the woman agreeing"
+  },
+  {
+   "idx": 17,
+   "en": "Let's take this offline.",
+   "ko": "이 얘기는 따로 하죠.",
+   "img_prompt": "the woman and the team leader stepping aside near the meeting-room door, talking quietly while the others gather papers"
+  },
+  {
+   "idx": 18,
+   "en": "Let's circle back to that later.",
+   "ko": "그건 나중에 다시 얘기하죠.",
+   "img_prompt": "the team leader making a small note with a raised finger while the woman nods"
+  },
+  {
+   "idx": 19,
+   "en": "We need to make a decision today.",
+   "ko": "오늘 결정을 내려야 해요.",
+   "img_prompt": "the team leader with both hands flat on the table speaking seriously, the group attentive"
+  },
+  {
+   "idx": 20,
+   "en": "Are we all in agreement?",
+   "ko": "다들 동의하시나요?",
+   "img_prompt": "the team leader looking around the table while several coworkers nod and the woman raises her hand slightly"
+  },
+  {
+   "idx": 21,
+   "en": "I'll send out the meeting notes.",
+   "ko": "회의록 보내 드릴게요.",
+   "img_prompt": "the woman typing on her laptop at the now half-empty table, the screen a blurred abstract image"
+  },
+  {
+   "idx": 22,
+   "en": "Could you put that in writing?",
+   "ko": "그거 문서로 남겨 주시겠어요?",
+   "img_prompt": "the woman speaking to a male coworker who nods with a pen over a plain notepad"
+  },
+  {
+   "idx": 23,
+   "en": "What do we need to get started?",
+   "ko": "시작하려면 뭐가 필요하죠?",
+   "img_prompt": "the woman leaning over a table with a coworker, plain papers and a laptop between them"
+  },
+  {
+   "idx": 24,
+   "en": "Let's set a deadline.",
+   "ko": "마감일을 정하죠.",
+   "img_prompt": "the team leader standing at a blank wall calendar with a marker, the woman watching from the table"
+  },
+  {
+   "idx": 25,
+   "en": "Can we schedule the next meeting?",
+   "ko": "다음 회의 일정 잡을까요?",
+   "img_prompt": "the woman checking a calendar app on her phone, the screen blurred with no letters, a coworker beside her"
+  },
+  {
+   "idx": 26,
+   "en": "I have a hard stop at three.",
+   "ko": "세 시에는 꼭 나가야 해요.",
+   "img_prompt": "the woman glancing at her wristwatch while speaking at the table, the leader nodding"
+  },
+  {
+   "idx": 27,
+   "en": "Let's wrap up here.",
+   "ko": "여기서 마무리하죠.",
+   "img_prompt": "the team leader closing a folder while everyone gathers papers and stands up"
+  },
+  {
+   "idx": 28,
+   "en": "Thank you all for your time.",
+   "ko": "시간 내 주셔서 감사합니다.",
+   "img_prompt": "the team leader giving a slight bow at the end of the table, the woman and coworkers smiling"
+  },
+  {
+   "idx": 29,
+   "en": "Can you send me the file after this?",
+   "ko": "이따 파일 좀 보내 주실래요?",
+   "img_prompt": "the woman asking a male coworker as they stand up, her phone in one hand"
+  },
+  {
+   "idx": 30,
+   "en": "Good meeting. See you next week.",
+   "ko": "좋은 회의였어요. 다음 주에 봐요.",
+   "img_prompt": "the woman smiling by the meeting-room door as coworkers file out with laptops and mugs"
+  }
+ ]
+}

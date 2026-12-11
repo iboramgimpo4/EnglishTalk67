@@ -1,0 +1,190 @@
+{
+ "num": 30,
+ "id": "dessert",
+ "title_ko": "디저트 가게",
+ "title_en": "At a Dessert Shop",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature dessert shop scene of a slice of strawberry layer cake on a small white plate with a silver fork, three pastel macarons beside it, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no logos, no watermark. Bright modern Korean dessert cafe with a glass display case of cakes, macarons and pastries, marble counter, pastel walls and warm pendant lights, spring daylight. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a beige trench coat over a white shirt.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Hi, could I get a slice of strawberry cake?",
+   "ko": "안녕하세요, 딸기 케이크 한 조각 주세요.",
+   "img_prompt": "the woman leaning toward a glass dessert display case and pointing at a slice of strawberry shortcake, a smiling staff member in a pastel apron behind the counter"
+  },
+  {
+   "idx": 2,
+   "en": "What cakes do you have today?",
+   "ko": "오늘 무슨 케이크가 있어요?",
+   "img_prompt": "the woman looking into a glass case filled with whole cakes and cake slices on cake stands, the staff member gesturing toward the case"
+  },
+  {
+   "idx": 3,
+   "en": "Which one is the most popular?",
+   "ko": "어떤 게 제일 인기예요?",
+   "img_prompt": "the staff member pointing at a strawberry cream cake inside the display case while the woman leans in to look closely"
+  },
+  {
+   "idx": 4,
+   "en": "Could I get a box of six macarons?",
+   "ko": "마카롱 여섯 개 들어 있는 상자 하나 주세요.",
+   "img_prompt": "the woman picking colorful macarons from a tray with small tongs, the staff member holding an open pastel pastry box beside her"
+  },
+  {
+   "idx": 5,
+   "en": "What flavors are these macarons?",
+   "ko": "이 마카롱은 무슨 맛이에요?",
+   "img_prompt": "close view of a tray of pastel macarons in neat rows, the woman pointing at one and the staff member explaining, shallow depth of field"
+  },
+  {
+   "idx": 6,
+   "en": "Could you make it less sweet?",
+   "ko": "덜 달게 해 주실 수 있나요?",
+   "img_prompt": "the woman pinching her thumb and index finger close together in front of the counter, a slice of cream cake on a plate between her and the staff member"
+  },
+  {
+   "idx": 7,
+   "en": "Is this cake fresh today?",
+   "ko": "이 케이크 오늘 만든 거예요?",
+   "img_prompt": "the staff member lifting a glass dome off a cake stand to show a fresh cream cake, the woman peering in with interest"
+  },
+  {
+   "idx": 8,
+   "en": "Could I get a fork and a knife?",
+   "ko": "포크랑 나이프 주시겠어요?",
+   "img_prompt": "the staff member handing a small paper sleeve holding a fork and knife to the woman across the marble counter, a cake box beside them"
+  },
+  {
+   "idx": 9,
+   "en": "Could you cut it into two pieces?",
+   "ko": "두 조각으로 잘라 주시겠어요?",
+   "img_prompt": "the staff member slicing a piece of cake on a wooden board with a long knife, the woman watching from the other side of the counter"
+  },
+  {
+   "idx": 10,
+   "en": "I'd like a scoop of vanilla ice cream.",
+   "ko": "바닐라 아이스크림 한 스쿱 주세요.",
+   "img_prompt": "the staff member scooping vanilla ice cream from a tub into a small paper cup, the woman waiting at the counter with a smile"
+  },
+  {
+   "idx": 11,
+   "en": "Could I get a cup instead of a cone?",
+   "ko": "콘 말고 컵에 담아 주시겠어요?",
+   "img_prompt": "a paper cup of ice cream on the counter with a waffle cone standing beside it, the woman's hand reaching for the cup"
+  },
+  {
+   "idx": 12,
+   "en": "Do you have any sugar-free desserts?",
+   "ko": "무설탕 디저트 있나요?",
+   "img_prompt": "the woman asking the staff member, who is pointing at a small tray of plain-looking desserts inside the glass case"
+  },
+  {
+   "idx": 13,
+   "en": "Is there anything without nuts?",
+   "ko": "견과류 안 들어간 것 있나요?",
+   "img_prompt": "the woman checking a dessert tray through the open glass case while the staff member points at another tray and shakes her head slightly"
+  },
+  {
+   "idx": 14,
+   "en": "Could I get the chocolate one instead?",
+   "ko": "초콜릿 걸로 주시겠어요?",
+   "img_prompt": "the woman pointing at a chocolate cake slice in the display case, a strawberry cake already set in an open box on the counter"
+  },
+  {
+   "idx": 15,
+   "en": "How much is this one?",
+   "ko": "이건 얼마예요?",
+   "img_prompt": "the staff member tapping the small price tag of a cake box while the woman leans in over the counter to look"
+  },
+  {
+   "idx": 16,
+   "en": "Could I get a bigger box?",
+   "ko": "더 큰 상자로 주시겠어요?",
+   "img_prompt": "the staff member holding a large cake box open beside a small one on the marble counter, the woman gesturing toward the bigger box"
+  },
+  {
+   "idx": 17,
+   "en": "Could you wrap it as a gift?",
+   "ko": "선물용으로 포장해 주시겠어요?",
+   "img_prompt": "the staff member wrapping a small cake box in pastel paper with both hands at the counter, the woman watching happily"
+  },
+  {
+   "idx": 18,
+   "en": "Could I get a ribbon on it?",
+   "ko": "리본 달아 주시겠어요?",
+   "img_prompt": "close view of two hands tying a satin ribbon around a wrapped cake box on the marble counter"
+  },
+  {
+   "idx": 19,
+   "en": "Do you have birthday candles?",
+   "ko": "생일 초 있나요?",
+   "img_prompt": "the staff member holding out a small paper bag of thin colorful birthday candles to the woman, a wrapped cake box beside them"
+  },
+  {
+   "idx": 20,
+   "en": "Could I get a small ice pack with it?",
+   "ko": "아이스팩 하나 같이 넣어 주시겠어요?",
+   "img_prompt": "the staff member sliding a small gel ice pack into a pastel paper bag that holds a cake box"
+  },
+  {
+   "idx": 21,
+   "en": "I'll eat it here.",
+   "ko": "여기서 먹을게요.",
+   "img_prompt": "the woman sitting at a small marble table by the window with a slice of cake and a cup of tea in front of her, warm afternoon light"
+  },
+  {
+   "idx": 22,
+   "en": "Could I get some water?",
+   "ko": "물 좀 주시겠어요?",
+   "img_prompt": "the woman at the counter holding a small empty glass beside a water dispenser with paper cups"
+  },
+  {
+   "idx": 23,
+   "en": "Could I get another spoon?",
+   "ko": "숟가락 하나 더 주시겠어요?",
+   "img_prompt": "two small plates of cake on a cafe table, the woman holding up a spoon toward a passing staff member"
+  },
+  {
+   "idx": 24,
+   "en": "This cake is a little dry.",
+   "ko": "이 케이크가 조금 퍽퍽해요.",
+   "img_prompt": "the woman at the table taking a small bite of cake from her fork with a slightly disappointed expression, the cake slice on a plate before her"
+  },
+  {
+   "idx": 25,
+   "en": "Could I get a different one?",
+   "ko": "다른 걸로 바꿔 주시겠어요?",
+   "img_prompt": "the woman at the counter holding her plate of cake toward the staff member, who is looking at the display case with a helpful expression"
+  },
+  {
+   "idx": 26,
+   "en": "Do you have a stamp card?",
+   "ko": "스탬프 카드 있나요?",
+   "img_prompt": "the staff member stamping a small loyalty card at the register, the woman holding her wallet and watching"
+  },
+  {
+   "idx": 27,
+   "en": "Could I get a receipt?",
+   "ko": "영수증 주시겠어요?",
+   "img_prompt": "the woman receiving a printed receipt from the staff member's hand over the marble counter, a card reader between them"
+  },
+  {
+   "idx": 28,
+   "en": "What time do you close today?",
+   "ko": "오늘 몇 시에 문 닫아요?",
+   "img_prompt": "the woman asking at the counter while the staff member points toward a round wall clock above the espresso machine"
+  },
+  {
+   "idx": 29,
+   "en": "Could I get a bag, please?",
+   "ko": "봉투 하나 주시겠어요?",
+   "img_prompt": "the staff member handing a pastel paper bag with a cake box inside to the woman across the counter"
+  },
+  {
+   "idx": 30,
+   "en": "Could I order a cake for tomorrow?",
+   "ko": "내일 쓸 케이크를 주문할 수 있나요?",
+   "img_prompt": "the staff member holding a small order notebook open at the counter while the woman points at a whole cake in the display case, the notebook seen from behind"
+  }
+ ]
+}

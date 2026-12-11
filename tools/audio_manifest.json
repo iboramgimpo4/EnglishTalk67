@@ -1,0 +1,1672 @@
+{
+ "airport/01": {
+  "bytes": 20160,
+  "hash": "38face6104566b5d6ae8af115cd92f84cda801b1",
+  "text": "Where is the check-in counter for this flight?"
+ },
+ "airport/02": {
+  "bytes": 18720,
+  "hash": "dc90c0dd103ae0014a50bc7ea6d4bb14a21a66d4",
+  "text": "I would like to check in for my flight."
+ },
+ "airport/03": {
+  "bytes": 17856,
+  "hash": "b5e6b0255c49f98d7ec72346db8b60e23e001db7",
+  "text": "Here is my passport and ticket."
+ },
+ "airport/04": {
+  "bytes": 16272,
+  "hash": "a84e5912b1d6f302b67effee30bb621ce2dc76f8",
+  "text": "I have two bags to check."
+ },
+ "airport/05": {
+  "bytes": 14688,
+  "hash": "1439758aa16701cba2a2e7408a4735f4c79e4a52",
+  "text": "Is my bag too heavy?"
+ },
+ "airport/06": {
+  "bytes": 18720,
+  "hash": "1f0ad93b4f6c2176513ace72973ea6e49058d476",
+  "text": "Can I have a window seat, please?"
+ },
+ "airport/07": {
+  "bytes": 17424,
+  "hash": "f1c3fa574a6d80d12b0cc820e4a31c312c66090c",
+  "text": "How much is the extra bag fee?"
+ },
+ "airport/08": {
+  "bytes": 18288,
+  "hash": "a7175997f9fbf15a71aa154b34ff67fd1c55da20",
+  "text": "Which gate does this flight leave from?"
+ },
+ "airport/09": {
+  "bytes": 16848,
+  "hash": "5448b9792ea7a3b8a11ffdde705e9be6c87666e5",
+  "text": "What time does boarding start?"
+ },
+ "airport/10": {
+  "bytes": 16416,
+  "hash": "cb6e66cd51a5e8b17115bcb1fdbfaeb8c7dc99a7",
+  "text": "Where is the security check?"
+ },
+ "airport/11": {
+  "bytes": 18000,
+  "hash": "41a54fb4670a3f4a194e3384cba34f0b0d7ae494",
+  "text": "Do I have to take off my shoes?"
+ },
+ "airport/12": {
+  "bytes": 18288,
+  "hash": "dd63069c24203961e214641ff183e75e65f7083c",
+  "text": "Can I put my laptop in this tray?"
+ },
+ "airport/13": {
+  "bytes": 16128,
+  "hash": "6fe8ba2423dd24edc922a62e57da56d207861cdc",
+  "text": "Can I bring this water bottle?"
+ },
+ "airport/14": {
+  "bytes": 15552,
+  "hash": "fdadb3be3ad7fdcb75cfa1b2ead194f8c8de5cc4",
+  "text": "Where can I get some water?"
+ },
+ "airport/15": {
+  "bytes": 19152,
+  "hash": "6f8a21e7d0aeb512d3b0de132242021c563cc48f",
+  "text": "Is this the line for gate 24?"
+ },
+ "airport/16": {
+  "bytes": 14112,
+  "hash": "24af92bd7cd4d73dcc5871b7d72f058d0b51344f",
+  "text": "Is the flight on time?"
+ },
+ "airport/17": {
+  "bytes": 18432,
+  "hash": "62f34df5cf0e366e90276250568b30cbee04a01b",
+  "text": "My flight is delayed by an hour."
+ },
+ "airport/18": {
+  "bytes": 15696,
+  "hash": "d6e29e109f5b4386d9cfbeb591465c1c4765aa4a",
+  "text": "Where is the departure board?"
+ },
+ "airport/19": {
+  "bytes": 15840,
+  "hash": "e4786f61f7bcfbd029426005a23f19084c844b0c",
+  "text": "Can I charge my phone here?"
+ },
+ "airport/20": {
+  "bytes": 13824,
+  "hash": "fc9239db0882e2e21811538e35f5fada36322e4d",
+  "text": "Where is the restroom?"
+ },
+ "airport/21": {
+  "bytes": 15408,
+  "hash": "78174cbe41d47759394528d85a235121368ca393",
+  "text": "I think this is my seat."
+ },
+ "airport/22": {
+  "bytes": 15984,
+  "hash": "672b1780212ab8c5dff3803f786392bdd6b927ba",
+  "text": "Could you help me with my bag?"
+ },
+ "airport/23": {
+  "bytes": 17280,
+  "hash": "62be231b67d609b26006c7cfaece3d279cc2a886",
+  "text": "Can I have a blanket, please?"
+ },
+ "airport/24": {
+  "bytes": 18144,
+  "hash": "c639b692d4f5f22d8b72bc5c1d8f0cea30b9525a",
+  "text": "Could I have some water, please?"
+ },
+ "airport/25": {
+  "bytes": 14256,
+  "hash": "7ffb5db6fead734b76145d2ac641ed0dfab1cfcb",
+  "text": "How long is the flight?"
+ },
+ "airport/26": {
+  "bytes": 16848,
+  "hash": "31d51f2cdcd99471e22166d74fbb5cedc56ff368",
+  "text": "Can I sit next to my friend?"
+ },
+ "airport/27": {
+  "bytes": 15552,
+  "hash": "0bd865585bb80fab3428292d74a50edefd95c2d8",
+  "text": "Where is the baggage claim?"
+ },
+ "airport/28": {
+  "bytes": 17712,
+  "hash": "d78803628ede4459002faf7b7339f1e828c05f6b",
+  "text": "Where can I find a luggage cart?"
+ },
+ "airport/29": {
+  "bytes": 17856,
+  "hash": "10bae0e68801d89a6c60b73285a1cfd85577332f",
+  "text": "My suitcase did not come out."
+ },
+ "airport/30": {
+  "bytes": 18864,
+  "hash": "c70671a06dc2918fa4e04bf42eeb9e19ee9b00a4",
+  "text": "Excuse me, where is the exit?"
+ },
+ "countries/01": {
+  "bytes": 28368,
+  "hash": "7e573739a03433a7b577a00cff4d9eefb22c8d20",
+  "text": "The Statue of Liberty stands in New York in the United States."
+ },
+ "countries/02": {
+  "bytes": 21168,
+  "hash": "bf109ba55c9ae9fe37b48c260941b9b65f764880",
+  "text": "Maple syrup from Canada is famous."
+ },
+ "countries/03": {
+  "bytes": 19872,
+  "hash": "e7875cae3730097e708479f6ebcab3d886870927",
+  "text": "We ate fresh tacos in Mexico."
+ },
+ "countries/04": {
+  "bytes": 17136,
+  "hash": "a1e13d97e8f5965baf388868084a2203676d4c61",
+  "text": "People love soccer in Brazil."
+ },
+ "countries/05": {
+  "bytes": 20448,
+  "hash": "732d13fc5ac15e7c52c4bbd2f0b9b4b1d73be017",
+  "text": "Tango music started in Argentina."
+ },
+ "countries/06": {
+  "bytes": 29520,
+  "hash": "7fe6a37a34ce7b32076ab43634400c26114726c1",
+  "text": "Red double-decker buses travel through London in the United Kingdom."
+ },
+ "countries/07": {
+  "bytes": 22752,
+  "hash": "f3cddfcd7d7b8020cd793e09d52c8ebe9249bbaa",
+  "text": "She wants to visit the Eiffel Tower in France."
+ },
+ "countries/08": {
+  "bytes": 20304,
+  "hash": "5e8511e5570bb697edc23763125a006ba2292528",
+  "text": "Many famous cars are made in Germany."
+ },
+ "countries/09": {
+  "bytes": 18720,
+  "hash": "9dc19c010369e71aad3afccfeb03b64b1be46cb0",
+  "text": "Pizza and pasta come from Italy."
+ },
+ "countries/10": {
+  "bytes": 25776,
+  "hash": "5ae81b13310ddf680b2cc56bcc772bb99abd29a9",
+  "text": "Flamenco dancing and paella are famous in Spain."
+ },
+ "countries/11": {
+  "bytes": 21312,
+  "hash": "2f68033c5c9fe5769b6730e5ba68c018fed9634a",
+  "text": "You can see snowy mountains in Switzerland."
+ },
+ "countries/12": {
+  "bytes": 20736,
+  "hash": "b7a7984459923f578600310843c651d93f68ef31",
+  "text": "There are colorful tulips in the Netherlands."
+ },
+ "countries/13": {
+  "bytes": 26640,
+  "hash": "f44e3162710c59f385e9e6801d9f98993944efe1",
+  "text": "Colorful northern lights shine in the winter sky of Sweden."
+ },
+ "countries/14": {
+  "bytes": 21168,
+  "hash": "0d3ccc42ac2953e662890c47c3590351aea54fd8",
+  "text": "Ancient temples stand on hills in Greece."
+ },
+ "countries/15": {
+  "bytes": 22320,
+  "hash": "963aababae66c52ce3a0968f5427d89ce9d1d893",
+  "text": "Egg tarts are a popular snack in Portugal."
+ },
+ "countries/16": {
+  "bytes": 21744,
+  "hash": "ef31bc9a88882c1eb9440fd2dbbd638b0c2a7fe8",
+  "text": "Cherry blossoms bloom in spring in Japan."
+ },
+ "countries/17": {
+  "bytes": 17856,
+  "hash": "ff8fb01fc47a4085faf01d1a5bf96540bb610347",
+  "text": "Giant pandas live in China."
+ },
+ "countries/18": {
+  "bytes": 19872,
+  "hash": "31ccc5ea47d33480b5dbf9ef516a97d56071ef56",
+  "text": "Night markets are lively in Thailand."
+ },
+ "countries/19": {
+  "bytes": 21024,
+  "hash": "ced13c2eb1b0fea6659cbcedab6112e90e6f7305",
+  "text": "Rice noodles are delicious in Vietnam."
+ },
+ "countries/20": {
+  "bytes": 22032,
+  "hash": "111d69a61e1dac204b81beefcf62466209e4956b",
+  "text": "Spices are used in many dishes in India."
+ },
+ "countries/21": {
+  "bytes": 23472,
+  "hash": "ec6e57bf13c90361cfad2f83b0fa331be5b57f65",
+  "text": "Indonesia has thousands of beautiful islands."
+ },
+ "countries/22": {
+  "bytes": 28224,
+  "hash": "81b79fec33ad2a5b233d876fc392c6f569fad28d",
+  "text": "The Merlion statue spouts water by the bay in Singapore."
+ },
+ "countries/23": {
+  "bytes": 26784,
+  "hash": "88077ff353b8c567255e5d82d3a8b4ee63f56cbb",
+  "text": "Hot air balloons fly over Cappadocia in Turkey."
+ },
+ "countries/24": {
+  "bytes": 20304,
+  "hash": "9450e8dd6124cdbec3547d11a4494263c976861d",
+  "text": "The pyramids are in the desert of Egypt."
+ },
+ "countries/25": {
+  "bytes": 27216,
+  "hash": "27b75a486be85bf9935f1a6077591a57ca67263c",
+  "text": "Table Mountain rises behind Cape Town in South Africa."
+ },
+ "countries/26": {
+  "bytes": 18432,
+  "hash": "a80b82fddad4fbca3acf002f2abe59186d4aee2f",
+  "text": "You can ride a camel in Morocco."
+ },
+ "countries/27": {
+  "bytes": 21456,
+  "hash": "c98f92ded72f61d25658ce348d463b5bd2779a20",
+  "text": "Wild giraffes and lions live in Kenya."
+ },
+ "countries/28": {
+  "bytes": 33264,
+  "hash": "8d80c1d4c70e87866b3adee8bbf724cf09e57080",
+  "text": "Colorful traditional outfits and Afrobeats music shine in Nigeria."
+ },
+ "countries/29": {
+  "bytes": 22176,
+  "hash": "e14277ba0f93e785701f31e609e7246fb98c3364",
+  "text": "Kangaroos and koalas live in Australia."
+ },
+ "countries/30": {
+  "bytes": 20160,
+  "hash": "4e99363d56da5044625a63d3075715b14436a574",
+  "text": "Green sheep farms cover New Zealand."
+ },
+ "customs/01": {
+  "bytes": 17280,
+  "hash": "ee5b7bc6cda1da9bfc2ad198bd02fd79f8c8fa26",
+  "text": "Where do I go for immigration?"
+ },
+ "customs/02": {
+  "bytes": 19296,
+  "hash": "25b1bb0ca307099b4a431645c1517f59af023d2c",
+  "text": "Is this the line for foreign visitors?"
+ },
+ "customs/03": {
+  "bytes": 14976,
+  "hash": "309fbcf13fa5973dd692a76f50aaf10896c93ac0",
+  "text": "Here is my passport."
+ },
+ "customs/04": {
+  "bytes": 15696,
+  "hash": "8fbcafef367704a7b37e9318eef6c0a4b387ba3b",
+  "text": "I am here for sightseeing."
+ },
+ "customs/05": {
+  "bytes": 17712,
+  "hash": "1f9eeadd2e0ef6530cee21141116b3822b7b4ee4",
+  "text": "I am here to visit my family."
+ },
+ "customs/06": {
+  "bytes": 16272,
+  "hash": "13c5c5d092c6db20c03644702482b6909d3eaf56",
+  "text": "I will stay for ten days."
+ },
+ "customs/07": {
+  "bytes": 18720,
+  "hash": "058e20685634805b72d3082987238c4efee4d0cd",
+  "text": "I am staying at a hotel in the city."
+ },
+ "customs/08": {
+  "bytes": 15840,
+  "hash": "f9d328c63e49cae5c8456e55e16bce5ecb1ecffe",
+  "text": "Here is my hotel booking."
+ },
+ "customs/09": {
+  "bytes": 15264,
+  "hash": "a215efe8a2a0b8ad3b123d28bb0fc87761b6ac10",
+  "text": "I have a return ticket."
+ },
+ "customs/10": {
+  "bytes": 14832,
+  "hash": "1bd48a80da4d4910c284eb3838094336c6ea38b1",
+  "text": "I am traveling alone."
+ },
+ "customs/11": {
+  "bytes": 17424,
+  "hash": "99ac1cdea6cf0ce613088e36251c10bbf145ec90",
+  "text": "I am traveling with my family."
+ },
+ "customs/12": {
+  "bytes": 20160,
+  "hash": "b97d089269ad669e945c19a3e344237cccef1c88",
+  "text": "This is my first visit to this country."
+ },
+ "customs/13": {
+  "bytes": 12816,
+  "hash": "c3f86359b71411e68496b83249f28fd97d3234f3",
+  "text": "I am a student."
+ },
+ "customs/14": {
+  "bytes": 16704,
+  "hash": "6d409bd534817962c7e8bf03f6a8781063393b32",
+  "text": "I work for a small company."
+ },
+ "customs/15": {
+  "bytes": 15264,
+  "hash": "0356a651986a4fde17a7e24d87eca98bc2e53f8d",
+  "text": "I have nothing to declare."
+ },
+ "customs/16": {
+  "bytes": 16704,
+  "hash": "09f33560b6686ba402b152076c7ba3c372c6a3cd",
+  "text": "Do I need to fill out this form?"
+ },
+ "customs/17": {
+  "bytes": 17136,
+  "hash": "134af629a077149f451b1432b8c708b2bcaa83fd",
+  "text": "Where can I get a landing card?"
+ },
+ "customs/18": {
+  "bytes": 16848,
+  "hash": "6ccf957abe0c1237f88b103a50fa600f9c2b095d",
+  "text": "Where should I put my fingers?"
+ },
+ "customs/19": {
+  "bytes": 14544,
+  "hash": "4e176ccd98d6d6d0ce442c130c74dbf13092f159",
+  "text": "Should I look at the camera?"
+ },
+ "customs/20": {
+  "bytes": 18144,
+  "hash": "8c8d2efa6d2e9696392895189636d146c542126c",
+  "text": "Sorry, could you say that again?"
+ },
+ "customs/21": {
+  "bytes": 17568,
+  "hash": "766b989d6c912fae7548b1e55dd002361aba79c0",
+  "text": "Could you speak a little more slowly?"
+ },
+ "customs/22": {
+  "bytes": 17424,
+  "hash": "1ffc4f49d54609581bd48c5dc6ad582466af8ed6",
+  "text": "These are gifts for my friends."
+ },
+ "customs/23": {
+  "bytes": 18144,
+  "hash": "62d8120a3e320356a399da2a6a8349fdeea60132",
+  "text": "I have some medicine for myself."
+ },
+ "customs/24": {
+  "bytes": 14112,
+  "hash": "82321daf2521e5a160e5f49b59b1c8b218058236",
+  "text": "Is this food allowed?"
+ },
+ "customs/25": {
+  "bytes": 17424,
+  "hash": "6633dd6640bb66df953e87096faf0a698ad1ca77",
+  "text": "Where do I pick up my bags?"
+ },
+ "customs/26": {
+  "bytes": 16560,
+  "hash": "580a89251404b059d6b65d0f00e1a66efc9e3f81",
+  "text": "Do I need to open my bag?"
+ },
+ "customs/27": {
+  "bytes": 16560,
+  "hash": "d5f38c8281f35138fd43592d465ea580deabc915",
+  "text": "Where is the customs exit?"
+ },
+ "customs/28": {
+  "bytes": 14976,
+  "hash": "21ade201d92832280c06f296e397d5c20a5719a8",
+  "text": "I am here on business."
+ },
+ "customs/29": {
+  "bytes": 16272,
+  "hash": "feb8c21d234c935eca1694544a0804928cb367f1",
+  "text": "I am leaving next Friday."
+ },
+ "customs/30": {
+  "bytes": 22752,
+  "hash": "9ebbab0113df5b5c589e7c76c6c2183f51e721ce",
+  "text": "Thank you. Have a good day."
+ },
+ "directions/01": {
+  "bytes": 20160,
+  "hash": "85560d7a5dfc722a86ce2eb1df4e81329eb48bb4",
+  "text": "Excuse me, may I ask you something?"
+ },
+ "directions/02": {
+  "bytes": 18720,
+  "hash": "a3d10a14a8ccb9075f11269927a6129145cbe8b6",
+  "text": "Where is the nearest subway station?"
+ },
+ "directions/03": {
+  "bytes": 18000,
+  "hash": "efe66add51ec54c9a68c11513a64f31fa11a5afe",
+  "text": "How can I get to the city museum?"
+ },
+ "directions/04": {
+  "bytes": 13392,
+  "hash": "8fd92d0104cabba624a93f28206b7fdc763874a6",
+  "text": "Is it far from here?"
+ },
+ "directions/05": {
+  "bytes": 14688,
+  "hash": "cc820c856f0a75d7ca9ea86b55c62a5cc8043979",
+  "text": "Can I get there on foot?"
+ },
+ "directions/06": {
+  "bytes": 17424,
+  "hash": "9964d5a7eb8ddd23293bd4b54382341e43d3bc32",
+  "text": "How long does it take to walk there?"
+ },
+ "directions/07": {
+  "bytes": 15696,
+  "hash": "cff319d23963bcc7551452b93da8478bb6023d1f",
+  "text": "Which way is the main street?"
+ },
+ "directions/08": {
+  "bytes": 18576,
+  "hash": "f2bf04a4ee67a20125336e7efd104b3aad40256f",
+  "text": "Am I going the right way to the station?"
+ },
+ "directions/09": {
+  "bytes": 15264,
+  "hash": "8bf3437ddead034adbf79f3e55fbf6bd7b3ddaac",
+  "text": "Could you show me on the map?"
+ },
+ "directions/10": {
+  "bytes": 15840,
+  "hash": "dd0500e2a005cf445bb51c000677fa34d19b3163",
+  "text": "Is there a bus that goes there?"
+ },
+ "directions/11": {
+  "bytes": 15120,
+  "hash": "2481162c986de0b914c3b06184a595fd226c014f",
+  "text": "Which bus should I take?"
+ },
+ "directions/12": {
+  "bytes": 14688,
+  "hash": "847b41d2f3619e952c3edcb7ae3d06d2373396d0",
+  "text": "Where is the bus stop?"
+ },
+ "directions/13": {
+  "bytes": 14688,
+  "hash": "4c9765eb139c4b348445092a92a4d8b1d9671f1d",
+  "text": "How many stops is it?"
+ },
+ "directions/14": {
+  "bytes": 13824,
+  "hash": "c64b197633e2b423e4c1774f8b53b12807ccfeec",
+  "text": "Where should I get off?"
+ },
+ "directions/15": {
+  "bytes": 16560,
+  "hash": "91d1f655901632825efb13beac7d325abcf0fde5",
+  "text": "Could you tell me when to get off?"
+ },
+ "directions/16": {
+  "bytes": 22032,
+  "hash": "132132a3bcdfbfc7d8c4b26ecd8dcf9f600fd291",
+  "text": "Is this the right platform for the airport train?"
+ },
+ "directions/17": {
+  "bytes": 18720,
+  "hash": "6567582898f6119864d5fc5f69d0869cd55b8275",
+  "text": "Does this train go to Central Station?"
+ },
+ "directions/18": {
+  "bytes": 14256,
+  "hash": "2e0ad2b53c293d4b8d6cc291a1536ea5820b44ea",
+  "text": "I think I am lost."
+ },
+ "directions/19": {
+  "bytes": 18000,
+  "hash": "f629f5265a2604d1ea8feb1a3080ad0f3f177abc",
+  "text": "Could you say that again, please?"
+ },
+ "directions/20": {
+  "bytes": 13968,
+  "hash": "cf5b8d4a1f593e16d4c5a22a847a008458e65f6c",
+  "text": "Is it easy to find?"
+ },
+ "directions/21": {
+  "bytes": 18432,
+  "hash": "a87b150ab0998597ee1dc33ec764c179118dd4a7",
+  "text": "Is it on the left or on the right?"
+ },
+ "directions/22": {
+  "bytes": 16704,
+  "hash": "0c3e1c19739544129a05175a4d4d7aafacaf8304",
+  "text": "Is there a landmark near it?"
+ },
+ "directions/23": {
+  "bytes": 14976,
+  "hash": "f6a0b5f39a37bc68173163637b60aa08b3591e8e",
+  "text": "Is it next to the bank?"
+ },
+ "directions/24": {
+  "bytes": 13824,
+  "hash": "41e0483f053e6cbb4ae949d94a27406f8740857c",
+  "text": "Where is the entrance?"
+ },
+ "directions/25": {
+  "bytes": 16848,
+  "hash": "d319206958cd1ab9521d6cf72f924ef378fc4a5c",
+  "text": "Is there a pharmacy around here?"
+ },
+ "directions/26": {
+  "bytes": 16272,
+  "hash": "87a987aaa1af35b1c73d367c7d2ee557d0010e72",
+  "text": "Where can I find a taxi?"
+ },
+ "directions/27": {
+  "bytes": 15408,
+  "hash": "eacfbc3799685f5a52684e82cfe1555a2dec8b5f",
+  "text": "Could you write it down for me?"
+ },
+ "directions/28": {
+  "bytes": 14400,
+  "hash": "47245c443917f8f15885196bc2c4b43947712e71",
+  "text": "Thank you for your help."
+ },
+ "directions/29": {
+  "bytes": 13104,
+  "hash": "80653977d17aec543a4056919f49915fb41b062e",
+  "text": "Have a nice day."
+ },
+ "directions/30": {
+  "bytes": 20016,
+  "hash": "d02d6f526ddb19e7f413b5f13338f5a3146e9d74",
+  "text": "Sorry, I don't speak English well."
+ },
+ "fastfood/01": {
+  "bytes": 17136,
+  "hash": "76fd019b07fdc82e51e4db2c1f36b806aee47039",
+  "text": "Can I get the number two combo?"
+ },
+ "fastfood/02": {
+  "bytes": 14544,
+  "hash": "49d9054b30dd8723aaff399de1fe96d3815adeed",
+  "text": "Could I make it a large?"
+ },
+ "fastfood/03": {
+  "bytes": 14688,
+  "hash": "8e298fef9b716d3788547127b6ba7ba0e35fc197",
+  "text": "What comes with the set?"
+ },
+ "fastfood/04": {
+  "bytes": 16704,
+  "hash": "6babbbee6a5a4fad02387ad9c28e8a04d81bd7da",
+  "text": "I'll have a double cheeseburger."
+ },
+ "fastfood/05": {
+  "bytes": 19008,
+  "hash": "036065346b5b8706a9f43fdaa39edfd36dfa76f7",
+  "text": "No pickles on mine, please."
+ },
+ "fastfood/06": {
+  "bytes": 15552,
+  "hash": "61d477847b873bd7dea195f76889932ec724ff88",
+  "text": "Could I get extra ketchup?"
+ },
+ "fastfood/07": {
+  "bytes": 14688,
+  "hash": "5541bfd8f23b0d14aa547fb7f85f4a0639eee489",
+  "text": "Is the chicken spicy?"
+ },
+ "fastfood/08": {
+  "bytes": 16272,
+  "hash": "d89bccd10f30ae9ecf3673c6666f7002743958cc",
+  "text": "Can I order at the kiosk?"
+ },
+ "fastfood/09": {
+  "bytes": 17712,
+  "hash": "6b1b9d815818f8691174dbb16be54e176dbb7a2b",
+  "text": "Which counter do I pick up at?"
+ },
+ "fastfood/10": {
+  "bytes": 14832,
+  "hash": "988e498238f4ffa3dd23c1cdcdea5702720f7112",
+  "text": "Is it going to take long?"
+ },
+ "fastfood/11": {
+  "bytes": 12384,
+  "hash": "9645197a4a83bea3e6c32a94fbdf5c319ed9a586",
+  "text": "We're eating here."
+ },
+ "fastfood/12": {
+  "bytes": 14112,
+  "hash": "9f3df983a08369a449315e445d04c536fec7f1df",
+  "text": "I'll eat it on the way."
+ },
+ "fastfood/13": {
+  "bytes": 14832,
+  "hash": "e0503ecbdb6ff33dd8de8cff3f8e4644a96aa1f9",
+  "text": "Can I use this coupon?"
+ },
+ "fastfood/14": {
+  "bytes": 15264,
+  "hash": "5ff9ab05ae5a2829154110755554b447a7a43f7f",
+  "text": "Can I order on the app?"
+ },
+ "fastfood/15": {
+  "bytes": 15264,
+  "hash": "d65f9f93f816c63a81869f54a70b2f20e97c5f33",
+  "text": "Could I get a cup of water?"
+ },
+ "fastfood/16": {
+  "bytes": 15264,
+  "hash": "e2767927f299daf216aa1266a6fac562852f6fbd",
+  "text": "Do you have a veggie burger?"
+ },
+ "fastfood/17": {
+  "bytes": 18576,
+  "hash": "23e0ed7120c59095567d571b698aedfbdf317217",
+  "text": "Could I swap the fries for a salad?"
+ },
+ "fastfood/18": {
+  "bytes": 17280,
+  "hash": "554010283a552033489a1855da639c39246effb5",
+  "text": "One more burger, please."
+ },
+ "fastfood/19": {
+  "bytes": 18432,
+  "hash": "d1ac4f94c88dc672e9c5b2c7f12e6b44d1b83544",
+  "text": "Is there a play area for kids?"
+ },
+ "fastfood/20": {
+  "bytes": 14976,
+  "hash": "042f8313534da95b70dbae3ac24892edb8d5ec22",
+  "text": "Could we get two straws?"
+ },
+ "fastfood/21": {
+  "bytes": 17712,
+  "hash": "7029279a3cb384ecca4dcdf52417ffca35bc4156",
+  "text": "My order is missing the fries."
+ },
+ "fastfood/22": {
+  "bytes": 15552,
+  "hash": "f1697464db83384cd4824084b349d168c3681082",
+  "text": "This isn't what I ordered."
+ },
+ "fastfood/23": {
+  "bytes": 13824,
+  "hash": "7da84c5d13148f92efc8926e2906606ef05fddd0",
+  "text": "Could I get a refund?"
+ },
+ "fastfood/24": {
+  "bytes": 18000,
+  "hash": "086e8fc30b90c0517dc270b4e69be49ee7d31fa1",
+  "text": "There's no ice in the soda machine."
+ },
+ "fastfood/25": {
+  "bytes": 13104,
+  "hash": "a0c7f264f10e529bfc3780607f029bd8bda2800a",
+  "text": "Can we sit anywhere?"
+ },
+ "fastfood/26": {
+  "bytes": 14400,
+  "hash": "dfac2ab5508b2419197baa0f45dc812b8dd236a3",
+  "text": "Could you wipe this table?"
+ },
+ "fastfood/27": {
+  "bytes": 16128,
+  "hash": "3b9c338cccbe857da217ea902d69ad14c810971a",
+  "text": "Is the drive-through open late?"
+ },
+ "fastfood/28": {
+  "bytes": 18000,
+  "hash": "f475bb28f859c94193baa3ecb09a6b4d4f95cb9b",
+  "text": "Could I get a kids' meal with a toy?"
+ },
+ "fastfood/29": {
+  "bytes": 15696,
+  "hash": "89195565bfce75cf93a7c1bc582d144b6676c3bf",
+  "text": "Do you have a breakfast menu?"
+ },
+ "fastfood/30": {
+  "bytes": 15264,
+  "hash": "d473d025e57e646561c600a90c93aab2129db807",
+  "text": "That's all, thank you."
+ },
+ "foodtalk/01": {
+  "bytes": 14688,
+  "hash": "252e3a3f13ff9d19126a1510cfff1cef8f2bc3d4",
+  "text": "This tastes amazing."
+ },
+ "foodtalk/02": {
+  "bytes": 16848,
+  "hash": "92ac50657b4e9de698b1e96e7c76931f7d1906db",
+  "text": "It's a little too salty for me."
+ },
+ "foodtalk/03": {
+  "bytes": 15840,
+  "hash": "880d32c7facdd6d3e72dd5faf3c1cd0fddb4c042",
+  "text": "It's not spicy at all."
+ },
+ "foodtalk/04": {
+  "bytes": 16848,
+  "hash": "f532557b00bc048af86abb52ff416b442e2bb6e4",
+  "text": "It's sweeter than I expected."
+ },
+ "foodtalk/05": {
+  "bytes": 15840,
+  "hash": "57c03da1579cf1645eccdc6aa7950c1eff807be1",
+  "text": "The sauce is really rich."
+ },
+ "foodtalk/06": {
+  "bytes": 16704,
+  "hash": "b5cc09b37f5b468363bfc3ead2514120d4f09c9c",
+  "text": "I love the crispy texture."
+ },
+ "foodtalk/07": {
+  "bytes": 14832,
+  "hash": "666c9977e3525e670c365737d82270c624aab155",
+  "text": "It tastes like chicken."
+ },
+ "foodtalk/08": {
+  "bytes": 15840,
+  "hash": "57f6b989de7c03941fb0b73b177d2a52c998f680",
+  "text": "This is my favorite food."
+ },
+ "foodtalk/09": {
+  "bytes": 18432,
+  "hash": "d2884615f0c09af74a2612a27f676ecfb0f5935c",
+  "text": "I'm not a big fan of mushrooms."
+ },
+ "foodtalk/10": {
+  "bytes": 12960,
+  "hash": "31ed4245bdd6e0e45e980167d23e50ce2f2b8dca",
+  "text": "How does it taste?"
+ },
+ "foodtalk/11": {
+  "bytes": 14400,
+  "hash": "25c80b6e537f9a5148d3f3bd6e66bc47190a3fa4",
+  "text": "It smells amazing."
+ },
+ "foodtalk/12": {
+  "bytes": 14976,
+  "hash": "335294cf7080c90c6aff6c6ef3e44d3e4b8e71cb",
+  "text": "Could you pass me the salt?"
+ },
+ "foodtalk/13": {
+  "bytes": 16128,
+  "hash": "3b26c1078ed7b22f50cce3eec1f1a51718226fa0",
+  "text": "It needs a little more pepper."
+ },
+ "foodtalk/14": {
+  "bytes": 18432,
+  "hash": "07bcba7c4d33ea1d3198985d120a644b4512a1cf",
+  "text": "This is way better than the last one."
+ },
+ "foodtalk/15": {
+  "bytes": 15552,
+  "hash": "f4ddc23bedf300bc284645799f5f14a76c62d0a8",
+  "text": "I could eat this every day."
+ },
+ "foodtalk/16": {
+  "bytes": 14976,
+  "hash": "7afce6b2e9b875e28233e0e124904d13b8f09fd7",
+  "text": "It's too greasy for me."
+ },
+ "foodtalk/17": {
+  "bytes": 14976,
+  "hash": "9c6fee93ae785afe79cb46f5e27a0563afd10cf6",
+  "text": "The meat is so tender."
+ },
+ "foodtalk/18": {
+  "bytes": 16416,
+  "hash": "5f8bc7e693f46ce6f69bd46abac00d4a48150a61",
+  "text": "It's not as good as it looks."
+ },
+ "foodtalk/19": {
+  "bytes": 13536,
+  "hash": "a43e8ca3f62bbe066bb475349d42c3ab52c343f5",
+  "text": "What's in this sauce?"
+ },
+ "foodtalk/20": {
+  "bytes": 15264,
+  "hash": "83cce0d8764139e498f46d2b22f5e060d511c388",
+  "text": "Can you give me the recipe?"
+ },
+ "foodtalk/21": {
+  "bytes": 13392,
+  "hash": "a42209334766c5a3cb3c7177d3858ff40394f045",
+  "text": "How do you make this?"
+ },
+ "foodtalk/22": {
+  "bytes": 16416,
+  "hash": "cce3908ba54030fa4f257894165232622fcb1345",
+  "text": "I'm craving something sweet."
+ },
+ "foodtalk/23": {
+  "bytes": 16272,
+  "hash": "65338c8d1cb23fd2c819d766c1bec5c9c725f954",
+  "text": "Let's try something new today."
+ },
+ "foodtalk/24": {
+  "bytes": 13104,
+  "hash": "d6ad1fb6c04b446378c6aa4ccff989709a239f5d",
+  "text": "I'll try a bite."
+ },
+ "foodtalk/25": {
+  "bytes": 14976,
+  "hash": "3483fbc91256509986128fb2c1f733db6886529c",
+  "text": "It's an acquired taste."
+ },
+ "foodtalk/26": {
+  "bytes": 15408,
+  "hash": "ed26bfae8d9d47cdfedfec7dea35f626d22847f2",
+  "text": "It goes well with rice."
+ },
+ "foodtalk/27": {
+  "bytes": 13392,
+  "hash": "7fd50531ed7b912f1d3f5ecc0ba0c4f5227a10f6",
+  "text": "It's a bit bland."
+ },
+ "foodtalk/28": {
+  "bytes": 18000,
+  "hash": "1068e883f0ab247b9d2c3a0c60f30d8fde25956b",
+  "text": "This is exactly what I wanted."
+ },
+ "foodtalk/29": {
+  "bytes": 11664,
+  "hash": "0da4b2dd3edc076c5c38881dee69dfa86a6bce36",
+  "text": "I'm stuffed."
+ },
+ "foodtalk/30": {
+  "bytes": 16128,
+  "hash": "58a2382dbc77cb2941c80f355b8dc4bcfc97da70",
+  "text": "You should try this sometime."
+ },
+ "groupproject/01": {
+  "bytes": 14832,
+  "hash": "254be399efba7519525fe161e5abe226e7c6f989",
+  "text": "Are we in the same group?"
+ },
+ "groupproject/02": {
+  "bytes": 20592,
+  "hash": "63b22ba1951dca09a697a4054b72d08ae17cc28d",
+  "text": "Let's start by introducing ourselves."
+ },
+ "groupproject/03": {
+  "bytes": 14688,
+  "hash": "2a33b100d3e4b200af7ac82e03e1b5ef0d0238ed",
+  "text": "Who wants to be the leader?"
+ },
+ "groupproject/04": {
+  "bytes": 15408,
+  "hash": "14ab6321277fbaab94ecaa715976eaafdbcb7806",
+  "text": "I can be the note-taker."
+ },
+ "groupproject/05": {
+  "bytes": 15552,
+  "hash": "8ee50ba8a7cc4167949cbd2bf8a311d4379449cd",
+  "text": "How should we divide the work?"
+ },
+ "groupproject/06": {
+  "bytes": 13824,
+  "hash": "e0316f39d260d05a390fbd6b75f42452e0043153",
+  "text": "I'll do the research."
+ },
+ "groupproject/07": {
+  "bytes": 14976,
+  "hash": "887dc25fb6f81eaa6384b030bca93312d4505d3c",
+  "text": "Can you make the slides?"
+ },
+ "groupproject/08": {
+  "bytes": 19584,
+  "hash": "fdb7e4a45187c931b08476c04d4e9a6d325610e6",
+  "text": "Let's meet at the library after school."
+ },
+ "groupproject/09": {
+  "bytes": 15264,
+  "hash": "2f89a99f6236d6a7ee4b2cb4ceed7a09391d2e65",
+  "text": "What should our topic be?"
+ },
+ "groupproject/10": {
+  "bytes": 21168,
+  "hash": "e19b6949d67230b5b09fc74a46d154304a9dcd51",
+  "text": "That's a good idea, but it's too hard."
+ },
+ "groupproject/11": {
+  "bytes": 15408,
+  "hash": "0cbcd213805d527493082a81424636f557b0a374",
+  "text": "I'm not sure about that."
+ },
+ "groupproject/12": {
+  "bytes": 18000,
+  "hash": "c84135cef0f70aa9e84c1cedf0f2ee1ac69fd5b9",
+  "text": "Can we go with my idea instead?"
+ },
+ "groupproject/13": {
+  "bytes": 13248,
+  "hash": "0eccc75c7cfbbc409f05956ebee52b1473348204",
+  "text": "Let's vote on it."
+ },
+ "groupproject/14": {
+  "bytes": 18000,
+  "hash": "739d80524aaaa3a51ccc49f50a09057874648359",
+  "text": "We only have three days left."
+ },
+ "groupproject/15": {
+  "bytes": 19296,
+  "hash": "8de29d201312fbae8af6a5321e0ee69584c60d8e",
+  "text": "Let's set a deadline for each part."
+ },
+ "groupproject/16": {
+  "bytes": 26352,
+  "hash": "839341a15a58580a4daa579d11e85664c2db0339",
+  "text": "Sorry I'm late. Let's get started."
+ },
+ "groupproject/17": {
+  "bytes": 14832,
+  "hash": "56a79629feea43270010b72f15ca7ebd2acf26d8",
+  "text": "Can you send me the file?"
+ },
+ "groupproject/18": {
+  "bytes": 17712,
+  "hash": "92c7bc2e78d2c7fb089056fa80e98916e37a4eba",
+  "text": "I couldn't finish my part yet."
+ },
+ "groupproject/19": {
+  "bytes": 15552,
+  "hash": "70a745eca89348526de98298ff8586d7069a908b",
+  "text": "Can you help me with this part?"
+ },
+ "groupproject/20": {
+  "bytes": 21024,
+  "hash": "75caf6df51de8e6e5350763488b77d323911859a",
+  "text": "Let's check it together before we submit."
+ },
+ "groupproject/21": {
+  "bytes": 13824,
+  "hash": "c923896e270d1d9fe96cdb29350ee80f12b7f764",
+  "text": "Who's going to present?"
+ },
+ "groupproject/22": {
+  "bytes": 21168,
+  "hash": "d140081852fbc1a44a90388d2f9d6054ce451a7e",
+  "text": "I get nervous speaking in front of the class."
+ },
+ "groupproject/23": {
+  "bytes": 19296,
+  "hash": "0829599697f9bad75d4f54d0c0dd805df7c08032",
+  "text": "Just speak slowly and look at us."
+ },
+ "groupproject/24": {
+  "bytes": 17856,
+  "hash": "7a6ae6d0aae3692849962504c9785353da94661d",
+  "text": "Let's practice one more time."
+ },
+ "groupproject/25": {
+  "bytes": 16272,
+  "hash": "b2d8796d08e8728abefcea311909a959f106bdb3",
+  "text": "Our team did a great job."
+ },
+ "groupproject/26": {
+  "bytes": 19152,
+  "hash": "81953896135be1d1a20fa946d9841c4bc23adea0",
+  "text": "One person isn't doing anything."
+ },
+ "groupproject/27": {
+  "bytes": 18000,
+  "hash": "e8c6d669497e90c4014d4d52351ad10d10726281",
+  "text": "Let's talk to the teacher about it."
+ },
+ "groupproject/28": {
+  "bytes": 19728,
+  "hash": "bb303b3e0fa13138fb7f3dad73b3b94e9ae48ee1",
+  "text": "Can we have a little more time, please?"
+ },
+ "groupproject/29": {
+  "bytes": 20160,
+  "hash": "3f8a6f11e25ea67b2716b46abf9c31db4148a31a",
+  "text": "What did the teacher say about the format?"
+ },
+ "groupproject/30": {
+  "bytes": 27504,
+  "hash": "f9eb41378c1dbcfd53bb219ce0c9173fdd4ec3d8",
+  "text": "Good job, everyone. Let's go home."
+ },
+ "hotel/01": {
+  "bytes": 18432,
+  "hash": "84d33b9e2956e51131bb4953a7b0b3aa38a183ff",
+  "text": "I have a reservation under Kim."
+ },
+ "hotel/02": {
+  "bytes": 18432,
+  "hash": "413ad8f690f87164b069a450a7c51f627b2c9c56",
+  "text": "I would like to check in, please."
+ },
+ "hotel/03": {
+  "bytes": 19584,
+  "hash": "8e8ee599f26f8a6b2ad732bfe3b3b5d3110e23a7",
+  "text": "Here is my passport and credit card."
+ },
+ "hotel/04": {
+  "bytes": 19728,
+  "hash": "962e1eb1517069407c5e8e847423996f7573f9f4",
+  "text": "Is breakfast included in the room rate?"
+ },
+ "hotel/05": {
+  "bytes": 17280,
+  "hash": "cd9772fae04a794a0714ffd2dc26c9e9c8fbf398",
+  "text": "What time is breakfast served?"
+ },
+ "hotel/06": {
+  "bytes": 16560,
+  "hash": "378738da887d41537b7e30c5d2ac477265061326",
+  "text": "What is the Wi-Fi password?"
+ },
+ "hotel/07": {
+  "bytes": 15984,
+  "hash": "720abe84a4daeb53d0d56011518fd2877d8464e8",
+  "text": "Which floor is my room on?"
+ },
+ "hotel/08": {
+  "bytes": 14112,
+  "hash": "54eae7664ce2c38636d5dd692164130fcaa60e0d",
+  "text": "Where is the elevator?"
+ },
+ "hotel/09": {
+  "bytes": 16704,
+  "hash": "cf7ad485f66dc90f0d87c2c4c22283ece7ef9c77",
+  "text": "Can I get an extra room key?"
+ },
+ "hotel/10": {
+  "bytes": 16848,
+  "hash": "5b969583479d2b8cab93c3f55cc455d76109fb3a",
+  "text": "Could you help me with my luggage?"
+ },
+ "hotel/11": {
+  "bytes": 17712,
+  "hash": "50871568ac0d75b8880b6027ed1a642df30898cc",
+  "text": "Could I have a room with a nice view?"
+ },
+ "hotel/12": {
+  "bytes": 16704,
+  "hash": "8e99f3f547559b6f692940e92e726b440d688f53",
+  "text": "Can I request a quiet room?"
+ },
+ "hotel/13": {
+  "bytes": 21456,
+  "hash": "baae4d1f374122ea117a506368f9c46b404eb037",
+  "text": "Can we have two extra towels, please?"
+ },
+ "hotel/14": {
+  "bytes": 18864,
+  "hash": "2fd1a79ba2281978af9b375c60d754f310582600",
+  "text": "The air conditioner is not working."
+ },
+ "hotel/15": {
+  "bytes": 19296,
+  "hash": "599562febe950c0d69b01e9a04358a7defadf612",
+  "text": "There is no hot water in the shower."
+ },
+ "hotel/16": {
+  "bytes": 15552,
+  "hash": "c5f0bc8c464f13dc10938512ed7d3a0c30a4bc73",
+  "text": "Could you clean our room today?"
+ },
+ "hotel/17": {
+  "bytes": 19440,
+  "hash": "c70c89836b43d5e21a9221d586a3c7a424bf6c72",
+  "text": "Please do not disturb us this morning."
+ },
+ "hotel/18": {
+  "bytes": 17712,
+  "hash": "71e4d82494ea71737b232af8bc050a9170561bdc",
+  "text": "I locked myself out of my room."
+ },
+ "hotel/19": {
+  "bytes": 17424,
+  "hash": "e61a62c7073c99240a85b3756f37c2bf4d35d450",
+  "text": "Can I order room service now?"
+ },
+ "hotel/20": {
+  "bytes": 14688,
+  "hash": "f36e124dde97d8d1f52be25c18b132b828f9e9c8",
+  "text": "Where is the swimming pool?"
+ },
+ "hotel/21": {
+  "bytes": 19152,
+  "hash": "d965fcb847b4d09d626db41a8f2b0393e425a7b0",
+  "text": "Is there a convenience store nearby?"
+ },
+ "hotel/22": {
+  "bytes": 14976,
+  "hash": "a96810ef26ca6bdb39ffa9706dfdbb76e24655e8",
+  "text": "What time is check-out?"
+ },
+ "hotel/23": {
+  "bytes": 15696,
+  "hash": "cda72a27536b5a1687d09fd9bc0df468effba971",
+  "text": "Can I have a late check-out?"
+ },
+ "hotel/24": {
+  "bytes": 15984,
+  "hash": "468f90a5393b2cf84195763c45ee66ccfb78452d",
+  "text": "I would like to check out now."
+ },
+ "hotel/25": {
+  "bytes": 19008,
+  "hash": "9e6a410c46df8e7b77a941f3ce059337ccbdd0e2",
+  "text": "Can you keep my bags until five?"
+ },
+ "hotel/26": {
+  "bytes": 16128,
+  "hash": "8d87990e012e3b19964d7fca7a8782be6061a133",
+  "text": "Could you call a taxi for me?"
+ },
+ "hotel/27": {
+  "bytes": 16992,
+  "hash": "78d55a6fa18a6c427d5a38c53f45499c70515a6c",
+  "text": "How far is the airport from here?"
+ },
+ "hotel/28": {
+  "bytes": 17712,
+  "hash": "99346498ba2c92c59a833e71f5652ce4f648ab97",
+  "text": "May I have a receipt, please?"
+ },
+ "hotel/29": {
+  "bytes": 17424,
+  "hash": "3ef7b18161a78c493ea08e6362da6afc4535222d",
+  "text": "I left my charger in the room."
+ },
+ "hotel/30": {
+  "bytes": 16992,
+  "hash": "3cae6d55d44a43ca03c09f2a1b05ef13c8a43f7b",
+  "text": "Thank you for the wonderful stay."
+ },
+ "library/01": {
+  "bytes": 20880,
+  "hash": "7e8fff46e7a04f5192ff604c1d6b01fad13edef3",
+  "text": "Excuse me, where is the return desk?"
+ },
+ "library/02": {
+  "bytes": 18288,
+  "hash": "a81d18613d803dd2a6b0fd4a54a1573e50ee9052",
+  "text": "I'd like to borrow these two books."
+ },
+ "library/03": {
+  "bytes": 16848,
+  "hash": "fbf51d573c6d2c02ccef67f3c6199de363e4fff6",
+  "text": "How long can I keep this book?"
+ },
+ "library/04": {
+  "bytes": 14976,
+  "hash": "608069e230996f5ba60850c99e359a851d1cfb16",
+  "text": "Can I renew it online?"
+ },
+ "library/05": {
+  "bytes": 20160,
+  "hash": "b2499f7d036a50b16dbcf8cda13bfbf403030de3",
+  "text": "I'm looking for a book on World War II."
+ },
+ "library/06": {
+  "bytes": 19584,
+  "hash": "e5176b4afb86c65ea209f26151e481deee17e660",
+  "text": "Do you have the second book in this series?"
+ },
+ "library/07": {
+  "bytes": 17424,
+  "hash": "0945c3ae7f481e2eccd1ad9bc6a553f1de83cef5",
+  "text": "Is this book available right now?"
+ },
+ "library/08": {
+  "bytes": 16704,
+  "hash": "9239fffd84603191401264f5baf21418a005e973",
+  "text": "I'd like to reserve this book."
+ },
+ "library/09": {
+  "bytes": 16128,
+  "hash": "4f8b1e1666a8a12ce206042e663d8f1e30bfe34c",
+  "text": "Where is the science section?"
+ },
+ "library/10": {
+  "bytes": 18144,
+  "hash": "dc36538a869ddaf7614dd3366555bba02522e437",
+  "text": "Can you help me find this call number?"
+ },
+ "library/11": {
+  "bytes": 18000,
+  "hash": "b134bc9997edff7c48c29fb08c1cde1f20e6fe42",
+  "text": "Is there a study room I can use?"
+ },
+ "library/12": {
+  "bytes": 22464,
+  "hash": "3d24eda5bd658a3fdaf726ac903acc5dc107b27c",
+  "text": "Do I need a library card to use the computer?"
+ },
+ "library/13": {
+  "bytes": 16128,
+  "hash": "1a32ff2f692d041ac92e5b625811b2298e654c53",
+  "text": "Could I get a library card?"
+ },
+ "library/14": {
+  "bytes": 27216,
+  "hash": "d4016581dd240dc6b8f7f03a45bb5c9acbcce7c5",
+  "text": "I forgot my card. Can I still borrow?"
+ },
+ "library/15": {
+  "bytes": 16272,
+  "hash": "a9e252d7e4a2aadc0dc9b3feedc8c06d8c81bf87",
+  "text": "I'd like to return this book."
+ },
+ "library/16": {
+  "bytes": 24624,
+  "hash": "adc0332d0ddfbd29b9ea011299796d5fe67f9625",
+  "text": "It's a little late. Is there a fine?"
+ },
+ "library/17": {
+  "bytes": 13680,
+  "hash": "35d210ad695967734025c46da2b5f606a498413e",
+  "text": "How much is the fine?"
+ },
+ "library/18": {
+  "bytes": 14976,
+  "hash": "90197b0dc5ba86fdbc68b214b8d09e53a8ecdb4c",
+  "text": "I think I lost a book."
+ },
+ "library/19": {
+  "bytes": 26496,
+  "hash": "e8a15f625b7d79cec285a190db0f61b8b562855f",
+  "text": "Please be quiet. I'm trying to study."
+ },
+ "library/20": {
+  "bytes": 15984,
+  "hash": "47c0866d59852b22fd047a9df884920b92336b39",
+  "text": "Could you turn the volume down?"
+ },
+ "library/21": {
+  "bytes": 14400,
+  "hash": "6556c6d60b7cfac36ae76effa8e3b50d563e4075",
+  "text": "Is it okay to eat here?"
+ },
+ "library/22": {
+  "bytes": 14400,
+  "hash": "ff8f53d08750bcb091bbb533f5f239ceeaaf659b",
+  "text": "This seat is taken."
+ },
+ "library/23": {
+  "bytes": 18864,
+  "hash": "d0adc49f36574ab53bc14cfd1a56f45dfb914dd7",
+  "text": "Can I leave my bag here for a minute?"
+ },
+ "library/24": {
+  "bytes": 20448,
+  "hash": "d6ba485302f1e8aa8dfe3b9116379a34f2b331bf",
+  "text": "Do you have any English books for beginners?"
+ },
+ "library/25": {
+  "bytes": 13824,
+  "hash": "446c9d4af6a902d71592fedf951fb595579e0464",
+  "text": "What do you recommend?"
+ },
+ "library/26": {
+  "bytes": 20880,
+  "hash": "0e1ea85994f5ce30c9fb1d2d3eae6232203bba49",
+  "text": "The library closes at nine, right?"
+ },
+ "library/27": {
+  "bytes": 20304,
+  "hash": "5f7b8c02f418a795553f9a32d5ee1085026932d1",
+  "text": "I need to finish this before it closes."
+ },
+ "library/28": {
+  "bytes": 14400,
+  "hash": "a9eaa31e111995d85f09c2d2630b3f50461596b5",
+  "text": "I'll come back tomorrow."
+ },
+ "library/29": {
+  "bytes": 13824,
+  "hash": "83d77f0034434aec82bbe09a6434c3bb1b39e55b",
+  "text": "Could I use the printer?"
+ },
+ "library/30": {
+  "bytes": 14400,
+  "hash": "47245c443917f8f15885196bc2c4b43947712e71",
+  "text": "Thank you for your help."
+ },
+ "pe/01": {
+  "bytes": 15120,
+  "hash": "bf6cc46ccea5376f99c86177cd65d01edfbe846c",
+  "text": "Do we have PE today?"
+ },
+ "pe/02": {
+  "bytes": 16848,
+  "hash": "d698603af98fe3f85edf924ab4d14ac35fa9180f",
+  "text": "Let's line up, everyone."
+ },
+ "pe/03": {
+  "bytes": 13968,
+  "hash": "2654888b286c99cd5fbf1a509af00480cae0e52c",
+  "text": "What are we doing today?"
+ },
+ "pe/04": {
+  "bytes": 18144,
+  "hash": "edf8d04c55976997541c7be5f5269c5ce40ce8c7",
+  "text": "It's too hot to run outside."
+ },
+ "pe/05": {
+  "bytes": 26784,
+  "hash": "9bc904fb12de71b3d67344c6adf8a1073cee4304",
+  "text": "Can I sit out today? My ankle hurts."
+ },
+ "pe/06": {
+  "bytes": 17424,
+  "hash": "49a8e3529de83c8421ff60b44a78de9598968c9e",
+  "text": "I forgot my PE clothes."
+ },
+ "pe/07": {
+  "bytes": 17712,
+  "hash": "dae0ab6321fc3cceeb475e34d5956256a4febb26",
+  "text": "Can I borrow your extra shorts?"
+ },
+ "pe/08": {
+  "bytes": 18864,
+  "hash": "6b036149567a2d35b1f30f8599555d4d5cbcef66",
+  "text": "Stretch first, then we'll start."
+ },
+ "pe/09": {
+  "bytes": 15552,
+  "hash": "0450012ffa9d31967a2a7f63749525ad841df46d",
+  "text": "How many laps are we doing?"
+ },
+ "pe/10": {
+  "bytes": 14976,
+  "hash": "07f5301bc111a917ddef866c927033ecc8ded8c2",
+  "text": "I'm out of breath already."
+ },
+ "pe/11": {
+  "bytes": 13536,
+  "hash": "2fa260ff1d835f99951ad4bece696b5689ff8dda",
+  "text": "Pass the ball to me!"
+ },
+ "pe/12": {
+  "bytes": 11952,
+  "hash": "449e892cfae0d60d3f0f6bcace40ee908d32a373",
+  "text": "Nice shot!"
+ },
+ "pe/13": {
+  "bytes": 14688,
+  "hash": "1681bee02c5c2e3b82124ca2e928c5ab2061afd7",
+  "text": "Sorry, my bad."
+ },
+ "pe/14": {
+  "bytes": 14400,
+  "hash": "d58a22a0b291c0e95f1f7b6ccfb15284d6461f7d",
+  "text": "That was so close."
+ },
+ "pe/15": {
+  "bytes": 12816,
+  "hash": "c822f48cb299a741f0bc09e1055cf2f5bfe1b671",
+  "text": "Who's on my team?"
+ },
+ "pe/16": {
+  "bytes": 16128,
+  "hash": "6c0df3c5ae76a1e4a39d74a3be4e60a7ac633046",
+  "text": "Let's pick teams fairly."
+ },
+ "pe/17": {
+  "bytes": 14400,
+  "hash": "8eb167b8126763221b53759540ee2a23558bf608",
+  "text": "Can I switch teams?"
+ },
+ "pe/18": {
+  "bytes": 11376,
+  "hash": "c6003a8acb9dccfd05b6bff534febeaac82d4358",
+  "text": "Watch out!"
+ },
+ "pe/19": {
+  "bytes": 23472,
+  "hash": "7551c201814d12644534b06b600eb19faf7ed281",
+  "text": "Are you okay? Can you stand?"
+ },
+ "pe/20": {
+  "bytes": 16848,
+  "hash": "16292a2a9d49c359b3db0322ca7ccb4778e28870",
+  "text": "I think I twisted my ankle."
+ },
+ "pe/21": {
+  "bytes": 15840,
+  "hash": "1e55332cda2325fdda880f168f98c2d6c2e5c469",
+  "text": "Let's take a water break."
+ },
+ "pe/22": {
+  "bytes": 14976,
+  "hash": "7b4fc968331b8743e3b876bf44aa44912700a4e2",
+  "text": "How much time is left?"
+ },
+ "pe/23": {
+  "bytes": 23472,
+  "hash": "3e30392790afcf24c2873c4a1503f5f034434882",
+  "text": "The whistle blew. Game over."
+ },
+ "pe/24": {
+  "bytes": 15264,
+  "hash": "d75bb26ba4e2ebd02b0a6936da6cd7dfc71aad89",
+  "text": "Good game, everyone."
+ },
+ "pe/25": {
+  "bytes": 16704,
+  "hash": "d334cb301ed7174e4291755fa3f3ec059b091318",
+  "text": "Let's clean up the equipment."
+ },
+ "pe/26": {
+  "bytes": 14832,
+  "hash": "e33c3b82a6b1afbdf546dd7dba725bdc749dfb40",
+  "text": "Where do we put the balls?"
+ },
+ "pe/27": {
+  "bytes": 17424,
+  "hash": "513dd021d59c6ad5c37cc83902873096e608e408",
+  "text": "Is the gym open after lunch?"
+ },
+ "pe/28": {
+  "bytes": 23040,
+  "hash": "e3d474c4118f74024a016f9619a93d0e9d9795b3",
+  "text": "Try again. You can do it."
+ },
+ "pe/29": {
+  "bytes": 17856,
+  "hash": "7a6ae6d0aae3692849962504c9785353da94661d",
+  "text": "Let's practice one more time."
+ },
+ "pe/30": {
+  "bytes": 19296,
+  "hash": "ed4ec12d26862c88acdae6d20453c159663e44dd",
+  "text": "I'm so tired, but that was fun."
+ },
+ "sfx_finish": {
+  "bytes": 27072,
+  "hash": "0066b071001031d4fb96bff078233c062ec72163",
+  "text": "Well done! You finished all thirty sentences."
+ },
+ "sfx_great": {
+  "bytes": 11232,
+  "hash": "e87e4f69b7d73c99363abd6f48db6df091288fac",
+  "text": "Great job!"
+ },
+ "sfx_no": {
+  "bytes": 18288,
+  "hash": "ba1047117531b37eca91424d27e4d53d816c250f",
+  "text": "Oops! Try again."
+ },
+ "sfx_yes": {
+  "bytes": 11232,
+  "hash": "85164c98810f5a02095af818208fd08f29db061f",
+  "text": "Yes!"
+ },
+ "streetfood/01": {
+  "bytes": 12384,
+  "hash": "826891dca998fadf9e4b685f41684abe8771b7d8",
+  "text": "What are you selling?"
+ },
+ "streetfood/02": {
+  "bytes": 15264,
+  "hash": "081fb267a6412790bcc96b0b66a5547562f32f58",
+  "text": "How much is one skewer?"
+ },
+ "streetfood/03": {
+  "bytes": 19584,
+  "hash": "9be84321a303500d76f2717eaa2c8d1f3e2ce553",
+  "text": "Two of the spicy ones, please."
+ },
+ "streetfood/04": {
+  "bytes": 14256,
+  "hash": "cb7bcd21d367bead1558a87a38d533d82541ab28",
+  "text": "Is it very spicy?"
+ },
+ "streetfood/05": {
+  "bytes": 15408,
+  "hash": "077aa13a57a1408de9eee0b5c90e0d38e038a4b1",
+  "text": "Can I get it less spicy?"
+ },
+ "streetfood/06": {
+  "bytes": 14256,
+  "hash": "6ec6a0f39227ba0eca747bdca0c50e25d6161746",
+  "text": "What's inside this?"
+ },
+ "streetfood/07": {
+  "bytes": 14544,
+  "hash": "d62cf7d30b887f93d8d0a1ee4b0eaa44269032ad",
+  "text": "Is this vegetarian?"
+ },
+ "streetfood/08": {
+  "bytes": 16416,
+  "hash": "904e275cc23888d43191a5001403e213fd7a2fb0",
+  "text": "Could I get it without the sauce?"
+ },
+ "streetfood/09": {
+  "bytes": 20016,
+  "hash": "d516ee42ccd5c1c9e0db427a349e7a9cde609fb0",
+  "text": "One cup of tteokbokki, please."
+ },
+ "streetfood/10": {
+  "bytes": 14400,
+  "hash": "ffe5680c3858a1b8f99d85ad0d08d3ae18d020b1",
+  "text": "Could you cut it in half?"
+ },
+ "streetfood/11": {
+  "bytes": 14400,
+  "hash": "0427742d95d5c882d20b3d0c18f60af100493530",
+  "text": "Can I have a wet wipe?"
+ },
+ "streetfood/12": {
+  "bytes": 13968,
+  "hash": "2bb2947ab476ede811d37d30985442a5da14b7ba",
+  "text": "I'll pay in cash."
+ },
+ "streetfood/13": {
+  "bytes": 15552,
+  "hash": "f7f6a782554031871ea1e84e15a3609890220afb",
+  "text": "Can I tap my card here?"
+ },
+ "streetfood/14": {
+  "bytes": 15984,
+  "hash": "cd910eb1ae7dff3ded4eb3be6845eda7f2bb4aae",
+  "text": "Where should I throw this away?"
+ },
+ "streetfood/15": {
+  "bytes": 15552,
+  "hash": "b43b3239f32217b685e6e13f30458598e19f844a",
+  "text": "Is this safe to eat raw?"
+ },
+ "streetfood/16": {
+  "bytes": 13680,
+  "hash": "0e4ae9cc8d4b62ca34594e08e2e652e87f8f9690",
+  "text": "How do I eat this?"
+ },
+ "streetfood/17": {
+  "bytes": 14400,
+  "hash": "26796f14c561f40e155421169f85d24d33977175",
+  "text": "Could I get it in a cup?"
+ },
+ "streetfood/18": {
+  "bytes": 24192,
+  "hash": "31bbf7c172d6aa69c3395bf4f666beb05476ae0d",
+  "text": "It's hot! I burned my tongue."
+ },
+ "streetfood/19": {
+  "bytes": 20880,
+  "hash": "c4b314b7f308e225a31361528ff563d83933d944",
+  "text": "This is the best hotteok I've ever had."
+ },
+ "streetfood/20": {
+  "bytes": 14256,
+  "hash": "0bdaa6e5705c0be4a817ff1fc75b1d93482e0b9c",
+  "text": "Will you be here tomorrow?"
+ },
+ "streetfood/21": {
+  "bytes": 15408,
+  "hash": "45b62bac672f6ab43df1773c4c1e3ee953137098",
+  "text": "Could I get one more of these?"
+ },
+ "streetfood/22": {
+  "bytes": 19440,
+  "hash": "dbccfa286c168496b38f1bbb14acee41751abee1",
+  "text": "It's cheaper if I buy three, right?"
+ },
+ "streetfood/23": {
+  "bytes": 14112,
+  "hash": "61a72e6b2bf9441b9bb41d4f24507ed07d11cfd3",
+  "text": "Can I try a sample?"
+ },
+ "streetfood/24": {
+  "bytes": 15552,
+  "hash": "6921f7ffc058daea3cb65ce22cf7ea76688931b1",
+  "text": "The line is really long."
+ },
+ "streetfood/25": {
+  "bytes": 14400,
+  "hash": "c581b8d228716bfb240709a3dc038766186a0d11",
+  "text": "Do you sell drinks too?"
+ },
+ "streetfood/26": {
+  "bytes": 18000,
+  "hash": "b25acaef3dfa2537a7d5cc26515a5051e4e975e3",
+  "text": "Could you put them in separate bags?"
+ },
+ "streetfood/27": {
+  "bytes": 14976,
+  "hash": "4127b35901a2853dc9aade1ab3a87fe03eb7cf18",
+  "text": "I'll come back for more."
+ },
+ "streetfood/28": {
+  "bytes": 18432,
+  "hash": "85918318abf2a904c38c1d45bcc17ccbab9dc014",
+  "text": "This is perfect for a cold day."
+ },
+ "streetfood/29": {
+  "bytes": 20880,
+  "hash": "a176b393d8fd446fbb4a0231587a16e4695db35d",
+  "text": "Street food is the best part of traveling."
+ },
+ "streetfood/30": {
+  "bytes": 17712,
+  "hash": "04c2f04663b31cb68be45343065d930041f797e4",
+  "text": "Is there a mild one for kids?"
+ }
+}

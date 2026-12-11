@@ -1,0 +1,197 @@
+{
+ "num": 41,
+ "id": "firstwork",
+ "title_ko": "회사 첫 출근",
+ "title_en": "First Day at Work",
+ "emoji": "💼",
+ "category": "직장",
+ "color": "#E0F2FE",
+ "ink": "#0369A1",
+ "active": true,
+ "icon": "assets/icons/topic_41.png",
+ "img_dir": "assets/img/firstwork",
+ "audio_dir": "assets/audio/firstwork",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Good morning. I'm the new hire.",
+   "ko": "안녕하세요. 신입사원입니다."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Today is my first day here.",
+   "ko": "오늘 제 첫 출근이에요."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Where is the HR office?",
+   "ko": "인사팀이 어디에 있나요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "I'm here for orientation.",
+   "ko": "오리엔테이션 때문에 왔습니다."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Please fill out these forms.",
+   "ko": "이 서류들을 작성해 주세요."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Do you need my ID card?",
+   "ko": "신분증이 필요한가요?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Your desk is next to mine.",
+   "ko": "네 자리는 내 옆이에요."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Let me show you around.",
+   "ko": "사무실 구경시켜 줄게요."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "This is the break room.",
+   "ko": "여기가 휴게실이에요."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "The printer is down the hall.",
+   "ko": "프린터는 복도 끝에 있어요."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "How do I log in to the system?",
+   "ko": "시스템은 어떻게 로그인해요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "My password isn't working.",
+   "ko": "비밀번호가 안 돼요."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "You'll get an email with your account.",
+   "ko": "계정 안내 메일이 갈 거예요."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Let me introduce you to the team.",
+   "ko": "팀원들 소개해 드릴게요."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Nice to meet you. I'm looking forward to working with you.",
+   "ko": "만나서 반갑습니다. 잘 부탁드립니다."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "What time does the team meeting start?",
+   "ko": "팀 회의는 몇 시에 시작해요?"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "It's at ten every Monday.",
+   "ko": "매주 월요일 10시예요."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "Who should I ask if I have a question?",
+   "ko": "궁금한 게 있으면 누구한테 물어보면 돼요?"
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Just ask me anytime.",
+   "ko": "언제든 저한테 물어보세요."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Where can I get lunch?",
+   "ko": "점심은 어디서 먹어요?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "There's a good place downstairs.",
+   "ko": "아래층에 괜찮은 곳이 있어요."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Do you want to join us?",
+   "ko": "같이 갈래요?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "I'll take notes during the meeting.",
+   "ko": "회의 중에 메모할게요."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Could you say that again, please?",
+   "ko": "다시 한 번 말씀해 주시겠어요?"
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "I'm still learning, so please bear with me.",
+   "ko": "아직 배우는 중이라 양해 부탁드려요."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Sorry, I didn't catch that.",
+   "ko": "죄송해요, 못 들었어요."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Could you send me the file?",
+   "ko": "파일 좀 보내 주시겠어요?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "I'll finish it by the end of the day.",
+   "ko": "오늘 퇴근 전까지 마치겠습니다."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "What time do we usually leave?",
+   "ko": "보통 몇 시에 퇴근해요?"
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Thank you for your help today.",
+   "ko": "오늘 도와주셔서 감사합니다."
+  }
+ ]
+}

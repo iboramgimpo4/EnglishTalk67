@@ -1,0 +1,197 @@
+{
+ "num": 27,
+ "id": "fastfood",
+ "title_ko": "패스트푸드점",
+ "title_en": "At a Fast Food Place",
+ "emoji": "🍔",
+ "category": "식당",
+ "color": "#FEE2E2",
+ "ink": "#B91C1C",
+ "active": true,
+ "icon": "assets/icons/topic_27.png",
+ "img_dir": "assets/img/fastfood",
+ "audio_dir": "assets/audio/fastfood",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Can I get the number two combo?",
+   "ko": "2번 콤보 세트로 주세요."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Could I make it a large?",
+   "ko": "라지로 바꿔 주시겠어요?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "What comes with the set?",
+   "ko": "세트에는 뭐가 들어 있어요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "I'll have a double cheeseburger.",
+   "ko": "더블 치즈버거로 할게요."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "No pickles on mine, please.",
+   "ko": "제 건 피클은 빼 주세요."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Could I get extra ketchup?",
+   "ko": "케첩 더 주시겠어요?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Is the chicken spicy?",
+   "ko": "이 치킨은 매워요?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Can I order at the kiosk?",
+   "ko": "키오스크에서 주문해도 되나요?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Which counter do I pick up at?",
+   "ko": "어느 카운터에서 받아요?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Is it going to take long?",
+   "ko": "오래 걸려요?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "We're eating here.",
+   "ko": "여기서 먹을게요."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "I'll eat it on the way.",
+   "ko": "가면서 먹을게요."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Can I use this coupon?",
+   "ko": "이 쿠폰 쓸 수 있어요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Can I order on the app?",
+   "ko": "앱으로 주문해도 돼요?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Could I get a cup of water?",
+   "ko": "물 한 컵 주시겠어요?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Do you have a veggie burger?",
+   "ko": "베지 버거 있어요?"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Could I swap the fries for a salad?",
+   "ko": "감자튀김 대신 샐러드로 바꿀 수 있어요?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "One more burger, please.",
+   "ko": "버거 하나 더 주세요."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Is there a play area for kids?",
+   "ko": "아이들이 놀 곳이 있나요?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Could we get two straws?",
+   "ko": "빨대 두 개 주시겠어요?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "My order is missing the fries.",
+   "ko": "제 주문에 감자튀김이 빠졌어요."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "This isn't what I ordered.",
+   "ko": "이건 제가 주문한 게 아니에요."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Could I get a refund?",
+   "ko": "환불받을 수 있을까요?"
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "There's no ice in the soda machine.",
+   "ko": "음료 기계에 얼음이 없어요."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Can we sit anywhere?",
+   "ko": "아무 데나 앉아도 되나요?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Could you wipe this table?",
+   "ko": "이 테이블 좀 닦아 주시겠어요?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Is the drive-through open late?",
+   "ko": "드라이브스루는 늦게까지 해요?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Could I get a kids' meal with a toy?",
+   "ko": "장난감 들어 있는 어린이 세트 주세요."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Do you have a breakfast menu?",
+   "ko": "아침 메뉴 있어요?"
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "That's all, thank you.",
+   "ko": "그게 다예요, 감사합니다."
+  }
+ ]
+}

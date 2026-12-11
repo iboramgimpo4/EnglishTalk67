@@ -1,0 +1,190 @@
+{
+ "num": 56,
+ "id": "pets",
+ "title_ko": "반려동물",
+ "title_en": "Pets",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a cute brown puppy with a red collar sitting next to a gray tabby cat, a small steel pet bowl and a red tennis ball arranged together, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, soft natural daylight, no text, no letters, no numbers, no logos, no watermark, and nothing readable on any sign, pet food bag, poster or phone screen. Everyday Korean settings: a cozy apartment living room with a low sofa, a sunny neighborhood park with a walking path, a small animal clinic and a pet shop aisle. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a light beige coat outdoors and a cream sweater at home. Her pets are a friendly medium-sized brown mixed-breed dog with a red collar and a gray tabby cat. Other people are a Korean man in his thirties with a small white dog and a veterinarian in a white coat.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "I have a dog at home.",
+   "ko": "우리 집에는 강아지가 있어요.",
+   "img_prompt": "the woman sitting on her living room floor with a friendly brown mixed-breed dog beside her, hand on its back"
+  },
+  {
+   "idx": 2,
+   "en": "What kind of dog is this?",
+   "ko": "이 강아지 무슨 종이에요?",
+   "img_prompt": "the woman crouching in the park asking a man holding a small white dog, both looking at the dog"
+  },
+  {
+   "idx": 3,
+   "en": "He's a two-year-old golden retriever.",
+   "ko": "두 살 된 골든 리트리버예요.",
+   "img_prompt": "a young golden retriever sitting on the grass in the park with the woman holding its leash"
+  },
+  {
+   "idx": 4,
+   "en": "Your dog is so cute.",
+   "ko": "강아지 정말 귀여워요.",
+   "img_prompt": "the woman smiling down at the small white dog in the man's arms on the park path"
+  },
+  {
+   "idx": 5,
+   "en": "Can I pet your dog?",
+   "ko": "강아지 만져 봐도 돼요?",
+   "img_prompt": "close-up of the woman's hand gently stroking the head of a small fluffy white dog looking up at her, the dog's owner in a dark jacket kneeling behind out of focus, green park background"
+  },
+  {
+   "idx": 6,
+   "en": "He's friendly, so you can pet him.",
+   "ko": "얘는 순해서 만져도 돼요.",
+   "img_prompt": "the brown dog wagging its tail while the woman pets its head in the living room"
+  },
+  {
+   "idx": 7,
+   "en": "Does he bite?",
+   "ko": "얘가 물어요?",
+   "img_prompt": "the woman keeping a little distance from an unknown dog on the street, asking its owner"
+  },
+  {
+   "idx": 8,
+   "en": "How often do you walk him?",
+   "ko": "산책은 얼마나 자주 해요?",
+   "img_prompt": "the woman walking the brown dog on a park path, talking with another dog owner beside her"
+  },
+  {
+   "idx": 9,
+   "en": "I walk him twice a day before work and after dinner.",
+   "ko": "출근 전이랑 저녁 먹고 하루 두 번 산책해요.",
+   "img_prompt": "the woman in a beige coat walking the dog on a quiet morning street, leash in hand"
+  },
+  {
+   "idx": 10,
+   "en": "He needs to go outside right now.",
+   "ko": "얘 지금 당장 나가야 해.",
+   "img_prompt": "the dog standing at the front door looking back at the woman, leash hanging on the hook"
+  },
+  {
+   "idx": 11,
+   "en": "Should I feed the cat now?",
+   "ko": "고양이 밥 지금 줘야 해?",
+   "img_prompt": "the woman holding a scoop of cat food over a bowl while the gray tabby cat waits by her feet"
+  },
+  {
+   "idx": 12,
+   "en": "Don't give him food from the table.",
+   "ko": "식탁 음식은 주지 마.",
+   "img_prompt": "the dog sitting beside the dining table looking up at the woman, her hand raised gently"
+  },
+  {
+   "idx": 13,
+   "en": "The cat is sleeping in the sun.",
+   "ko": "고양이가 햇볕에서 자고 있어.",
+   "img_prompt": "the gray tabby cat curled up asleep in a patch of sunlight on the living room floor"
+  },
+  {
+   "idx": 14,
+   "en": "She only eats one kind of cat food.",
+   "ko": "얘는 한 가지 사료만 먹어.",
+   "img_prompt": "the cat eating from a bowl while the woman watches, an open bag of pet food beside"
+  },
+  {
+   "idx": 15,
+   "en": "I need to change the water in his bowl.",
+   "ko": "물그릇 물을 갈아 줘야 해.",
+   "img_prompt": "the woman rinsing a steel pet bowl at the kitchen sink, fresh water running"
+  },
+  {
+   "idx": 16,
+   "en": "We should take him to the vet for a checkup.",
+   "ko": "건강검진을 위해 병원에 데려가야 해.",
+   "img_prompt": "the woman holding the dog on an examination table while a vet in a white coat listens with a stethoscope"
+  },
+  {
+   "idx": 17,
+   "en": "He had his shots last month.",
+   "ko": "지난달에 예방접종했어요.",
+   "img_prompt": "the vet examining the dog's ear while the woman stands beside the table, calm clinic room"
+  },
+  {
+   "idx": 18,
+   "en": "My dog is scared of thunder.",
+   "ko": "우리 강아지는 천둥을 무서워해.",
+   "img_prompt": "the dog trembling on the living room floor while rain streaks the window, the woman comforting it"
+  },
+  {
+   "idx": 19,
+   "en": "She hides under the bed when it rains.",
+   "ko": "비가 오면 침대 밑에 숨어요.",
+   "img_prompt": "the cat peeking out from under the bed, the woman kneeling on the floor to look"
+  },
+  {
+   "idx": 20,
+   "en": "The puppy chewed my slipper again.",
+   "ko": "강아지가 또 내 슬리퍼를 갉았어.",
+   "img_prompt": "the woman holding up a chewed slipper with the puppy sitting innocently nearby"
+  },
+  {
+   "idx": 21,
+   "en": "I'm teaching him to sit and stay.",
+   "ko": "앉아랑 기다려를 가르치는 중이에요.",
+   "img_prompt": "the woman kneeling in the living room with a treat, the dog sitting and watching her hand"
+  },
+  {
+   "idx": 22,
+   "en": "He waits by the door when I come home.",
+   "ko": "집에 오면 문 앞에서 기다려요.",
+   "img_prompt": "the dog sitting by the apartment front door wagging its tail as the woman steps in"
+  },
+  {
+   "idx": 23,
+   "en": "We're looking for a dog sitter for the weekend.",
+   "ko": "주말에 맡길 사람을 찾고 있어요.",
+   "img_prompt": "the woman showing a neighbor a calendar on the wall while the dog sits at their feet"
+  },
+  {
+   "idx": 24,
+   "en": "Can I bring my dog to the park?",
+   "ko": "공원에 강아지 데리고 가도 돼요?",
+   "img_prompt": "the woman at the park entrance with the dog on a leash, reading a blank sign board"
+  },
+  {
+   "idx": 25,
+   "en": "Is there a pet fee for this apartment?",
+   "ko": "이 아파트는 반려동물 추가 요금이 있어요?",
+   "img_prompt": "the woman talking with a landlord in an empty apartment, the dog sitting beside her"
+  },
+  {
+   "idx": 26,
+   "en": "Do you sell dog food and treats?",
+   "ko": "강아지 사료랑 간식 파세요?",
+   "img_prompt": "the woman in a pet shop aisle looking at shelves of pet food bags and treats, employee nearby"
+  },
+  {
+   "idx": 27,
+   "en": "The cat likes to sit on my lap.",
+   "ko": "고양이는 내 무릎에 앉는 걸 좋아해.",
+   "img_prompt": "the gray tabby cat curled on the woman's lap as she sits on the sofa reading"
+  },
+  {
+   "idx": 28,
+   "en": "Bathing him is not easy.",
+   "ko": "얘 목욕시키기가 쉽지 않아.",
+   "img_prompt": "the wet dog in a bathroom tub shaking water while the woman in a T-shirt holds a shower hose"
+  },
+  {
+   "idx": 29,
+   "en": "I can't imagine my life without my dog.",
+   "ko": "강아지 없는 내 삶은 상상이 안 돼.",
+   "img_prompt": "the woman hugging the brown dog on the living room floor, both calm in the afternoon light"
+  },
+  {
+   "idx": 30,
+   "en": "Pets make the house feel warmer.",
+   "ko": "반려동물이 있으면 집이 더 따뜻하게 느껴져.",
+   "img_prompt": "the woman on the sofa with the dog at her feet and the cat on the armrest, warm lamplight"
+  }
+ ]
+}

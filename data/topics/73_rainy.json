@@ -1,0 +1,197 @@
+{
+ "num": 73,
+ "id": "rainy",
+ "title_ko": "비 오는 날",
+ "title_en": "A Rainy Day",
+ "emoji": "☔",
+ "category": "날씨",
+ "color": "#E0F2FE",
+ "ink": "#0369A1",
+ "active": true,
+ "icon": "assets/icons/topic_73.png",
+ "img_dir": "assets/img/rainy",
+ "audio_dir": "assets/audio/rainy",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "It's been raining since morning.",
+   "ko": "아침부터 비가 와."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Did you bring your umbrella?",
+   "ko": "우산 가져왔어?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "I left my umbrella at home.",
+   "ko": "우산을 집에 두고 왔어."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Let's share my umbrella.",
+   "ko": "내 우산 같이 쓰자."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "The rain is getting heavier.",
+   "ko": "비가 점점 세지고 있어."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "It's just a light drizzle, no umbrella needed.",
+   "ko": "그냥 이슬비야, 우산 필요 없어."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "I'm soaked through.",
+   "ko": "나 완전히 젖었어."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "My shoes are all wet.",
+   "ko": "신발이 다 젖었어."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Watch out for that puddle.",
+   "ko": "저 웅덩이 조심해."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Let's wait here until the rain stops.",
+   "ko": "비 그칠 때까지 여기서 기다리자."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Do you think it will clear up this afternoon?",
+   "ko": "오후에 갤 것 같아?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "The forecast says it will rain all weekend.",
+   "ko": "주말 내내 비가 온대."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "I should buy an umbrella on the way home.",
+   "ko": "집에 가는 길에 우산을 사야겠어."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "My umbrella keeps turning inside out.",
+   "ko": "우산이 자꾸 뒤집혀."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "The subway is crowded when it rains.",
+   "ko": "비가 오면 지하철이 붐벼."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Let's take a taxi instead of walking.",
+   "ko": "걷지 말고 택시 타자."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "The streets are slippery after the rain.",
+   "ko": "비 온 뒤라 길이 미끄러워."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "Don't run in the rain. You'll slip.",
+   "ko": "비 오는데 뛰지 마. 넘어져."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "I love the smell after it rains.",
+   "ko": "비 온 뒤 냄새가 좋아."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "It's raining hard. Let's stay in.",
+   "ko": "비가 많이 와. 집에 있자."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "I'll give your umbrella back tomorrow.",
+   "ko": "네 우산 내일 돌려줄게."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "My umbrella is drying by the door.",
+   "ko": "우산은 문 옆에서 말리고 있어."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Put on your raincoat before we go out.",
+   "ko": "나가기 전에 우비 입어."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "I like listening to the rain at night.",
+   "ko": "밤에 빗소리 듣는 게 좋아."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Rainy days make me sleepy.",
+   "ko": "비 오는 날은 졸려."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "I forgot my umbrella in the taxi.",
+   "ko": "택시에 우산을 두고 내렸어."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Look, there's a rainbow!",
+   "ko": "봐, 무지개다!"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Let's not go hiking in this rain.",
+   "ko": "이 비에 등산은 가지 말자."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "My pants got muddy because of the rain.",
+   "ko": "비 때문에 바지에 흙이 묻었어."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Bring an umbrella just in case.",
+   "ko": "혹시 모르니 우산 챙겨."
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "num": 32,
+ "id": "inclass",
+ "title_ko": "수업 시간",
+ "title_en": "In Class",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature classroom desk scene of an open blank notebook with a yellow pencil and an eraser, a shiny red apple beside them, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no logos, no watermark. Bright Korean middle school classroom with rows of wooden desks, a large blank whiteboard, tall windows and morning light. The recurring subject is a Korean girl about fifteen years old with shoulder-length dark hair, wearing a navy school blazer over a white shirt.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "May I come in?",
+   "ko": "들어가도 될까요?",
+   "img_prompt": "the girl standing at the open classroom door with her hand on the frame, the teacher at the front of the room turning toward her"
+  },
+  {
+   "idx": 2,
+   "en": "Sorry I'm late.",
+   "ko": "늦어서 죄송합니다.",
+   "img_prompt": "the girl bowing slightly at the classroom door, the teacher looking at her from the front of the room"
+  },
+  {
+   "idx": 3,
+   "en": "Could you repeat that, please?",
+   "ko": "다시 한번 말씀해 주시겠어요?",
+   "img_prompt": "the girl at her desk raising her hand slightly, the teacher standing by the blank whiteboard facing the class"
+  },
+  {
+   "idx": 4,
+   "en": "I didn't catch that.",
+   "ko": "잘 못 들었어요.",
+   "img_prompt": "the girl at her desk tilting her head toward the teacher, a classmate at the next desk glancing at her"
+  },
+  {
+   "idx": 5,
+   "en": "What page are we on?",
+   "ko": "몇 쪽이에요?",
+   "img_prompt": "the girl leaning toward her classmate's open textbook at the next desk, the page text unreadable and out of focus"
+  },
+  {
+   "idx": 6,
+   "en": "Could you explain it again?",
+   "ko": "다시 설명해 주시겠어요?",
+   "img_prompt": "the teacher at the whiteboard gesturing with a marker, the girl watching attentively from her desk"
+  },
+  {
+   "idx": 7,
+   "en": "I don't understand this part.",
+   "ko": "이 부분이 이해가 안 돼요.",
+   "img_prompt": "the girl pointing at a page of her textbook with a pencil, looking up at the teacher who is bending toward her desk"
+  },
+  {
+   "idx": 8,
+   "en": "Can I ask a question?",
+   "ko": "질문 하나 해도 될까요?",
+   "img_prompt": "the girl raising her hand at her desk, the teacher nodding from the front of the classroom"
+  },
+  {
+   "idx": 9,
+   "en": "How do you spell that?",
+   "ko": "철자가 어떻게 되나요?",
+   "img_prompt": "the girl writing in her notebook with a pencil and looking up at the teacher"
+  },
+  {
+   "idx": 10,
+   "en": "What does this word mean?",
+   "ko": "이 단어가 무슨 뜻이에요?",
+   "img_prompt": "close view of the girl's finger on a line of her textbook, the teacher leaning in beside her desk"
+  },
+  {
+   "idx": 11,
+   "en": "May I go to the restroom?",
+   "ko": "화장실 좀 다녀와도 될까요?",
+   "img_prompt": "the girl standing beside her desk with her hand raised, the teacher at the front nodding"
+  },
+  {
+   "idx": 12,
+   "en": "Could I borrow a pencil?",
+   "ko": "연필 좀 빌려도 될까요?",
+   "img_prompt": "the girl whispering to a classmate who is handing her a pencil across the desks"
+  },
+  {
+   "idx": 13,
+   "en": "I forgot my textbook.",
+   "ko": "교과서를 안 가져왔어요.",
+   "img_prompt": "the girl looking at the empty space on her desk where her textbook should be, her classmate's open book beside her"
+  },
+  {
+   "idx": 14,
+   "en": "Can I share with Jisu?",
+   "ko": "지수랑 같이 봐도 될까요?",
+   "img_prompt": "two girls leaning over one open textbook at a shared desk"
+  },
+  {
+   "idx": 15,
+   "en": "Should I write this down?",
+   "ko": "이거 받아 적어야 해요?",
+   "img_prompt": "the girl holding her pencil above an open notebook and looking at the teacher"
+  },
+  {
+   "idx": 16,
+   "en": "Do we have to do this in pairs?",
+   "ko": "이거 둘씩 짝지어 해야 해요?",
+   "img_prompt": "students turning their desks together in pairs, the girl and her partner facing each other with a worksheet between them"
+  },
+  {
+   "idx": 17,
+   "en": "What's the answer to number three?",
+   "ko": "3번 답이 뭐예요?",
+   "img_prompt": "the girl whispering toward her classmate's worksheet, both looking down at the paper, the text unreadable"
+  },
+  {
+   "idx": 18,
+   "en": "Is this going to be on the test?",
+   "ko": "이거 시험에 나와요?",
+   "img_prompt": "the girl asking the teacher, who is standing beside her desk holding a book"
+  },
+  {
+   "idx": 19,
+   "en": "When is the assignment due?",
+   "ko": "과제 언제까지예요?",
+   "img_prompt": "the teacher holding up a sheet of paper and pointing at a small desk calendar, its numbers soft and unreadable, the girl watching"
+  },
+  {
+   "idx": 20,
+   "en": "Could you write it on the board?",
+   "ko": "칠판에 써 주시겠어요?",
+   "img_prompt": "the teacher turning toward the whiteboard with a marker in hand, the girl watching from her desk"
+  },
+  {
+   "idx": 21,
+   "en": "I'm not finished yet.",
+   "ko": "아직 다 못 했어요.",
+   "img_prompt": "the girl still writing on her worksheet while classmates around her are putting down their pencils"
+  },
+  {
+   "idx": 22,
+   "en": "Can I have more time?",
+   "ko": "시간 좀 더 주실 수 있어요?",
+   "img_prompt": "the girl holding her worksheet up slightly toward the teacher, a round clock on the wall behind her"
+  },
+  {
+   "idx": 23,
+   "en": "Here's my worksheet.",
+   "ko": "학습지 여기 있습니다.",
+   "img_prompt": "the girl handing a sheet of paper to the teacher at her desk"
+  },
+  {
+   "idx": 24,
+   "en": "I left my homework at home.",
+   "ko": "숙제를 집에 두고 왔어요.",
+   "img_prompt": "the girl talking to the teacher at her desk with her hands clasped, an empty notebook open in front of her"
+  },
+  {
+   "idx": 25,
+   "en": "Could I hand it in tomorrow?",
+   "ko": "내일 내도 될까요?",
+   "img_prompt": "the girl asking the teacher at the front of the classroom, holding her notebook with both hands"
+  },
+  {
+   "idx": 26,
+   "en": "Can I open the window?",
+   "ko": "창문 열어도 될까요?",
+   "img_prompt": "the girl standing by the classroom window with her hand on the frame, the curtain moving in the breeze"
+  },
+  {
+   "idx": 27,
+   "en": "Could you speak a little slower?",
+   "ko": "조금 천천히 말씀해 주시겠어요?",
+   "img_prompt": "the girl at her desk looking at the teacher with a slightly puzzled expression, one hand half raised"
+  },
+  {
+   "idx": 28,
+   "en": "What's our homework today?",
+   "ko": "오늘 숙제가 뭐예요?",
+   "img_prompt": "students packing their bags at the end of class, the girl asking the teacher near the door"
+  },
+  {
+   "idx": 29,
+   "en": "See you next class.",
+   "ko": "다음 수업 때 봐요.",
+   "img_prompt": "the girl waving to her classmates at the classroom door as students leave"
+  },
+  {
+   "idx": 30,
+   "en": "Thank you for the lesson.",
+   "ko": "수업 감사합니다.",
+   "img_prompt": "the girl bowing slightly to the teacher at the front of the classroom, the teacher smiling back"
+  }
+ ]
+}

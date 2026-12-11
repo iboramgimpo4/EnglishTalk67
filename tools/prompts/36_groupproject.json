@@ -1,0 +1,190 @@
+{
+ "num": 36,
+ "id": "groupproject",
+ "title_ko": "조별 과제",
+ "title_en": "A Group Project",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature still life on a warm wooden classroom desk: a large blank poster sheet, four small bundles of colorful sticky notes, a few sharpened pencils and a closed notebook arranged neatly, glossy gold ring, soft warm studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no logos, no watermark. A bright Korean middle school classroom in the afternoon, desks pushed together in groups, open notebooks, a closed laptop and a blank whiteboard in the background. The recurring subject is a Korean middle school girl about fourteen years old with a black ponytail, wearing a white blouse, a navy blazer and a gray cardigan. Two or three Korean classmates in the same uniform are with her.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Are we in the same group?",
+   "ko": "우리 같은 조야?",
+   "img_prompt": "four students in school uniform standing together between the desks, the girl asking with a raised eyebrow while a boy nods"
+  },
+  {
+   "idx": 2,
+   "en": "Let's start by introducing ourselves.",
+   "ko": "먼저 자기소개부터 하자.",
+   "img_prompt": "the group of four sitting around a pushed-together desk, each turning to the others with a friendly smile, the girl gesturing toward herself"
+  },
+  {
+   "idx": 3,
+   "en": "Who wants to be the leader?",
+   "ko": "조장은 누가 할래?",
+   "img_prompt": "the girl pointing at a shy classmate who is slowly raising his hand, the others laughing and nodding at the desk"
+  },
+  {
+   "idx": 4,
+   "en": "I can be the note-taker.",
+   "ko": "내가 기록 맡을게.",
+   "img_prompt": "the girl holding a notebook and pen up with a confident smile, taking notes while a teammate talks beside her"
+  },
+  {
+   "idx": 5,
+   "en": "How should we divide the work?",
+   "ko": "역할은 어떻게 나눌까?",
+   "img_prompt": "the group leaning over one sheet of paper on the desk, the girl drawing lines on it with her finger to divide the page into sections"
+  },
+  {
+   "idx": 6,
+   "en": "I'll do the research.",
+   "ko": "나는 자료 조사할게.",
+   "img_prompt": "the girl sitting at a laptop with headphones around her neck, an open notebook beside her, the laptop screen angled away from the camera"
+  },
+  {
+   "idx": 7,
+   "en": "Can you make the slides?",
+   "ko": "너가 슬라이드 만들 수 있어?",
+   "img_prompt": "a boy working at the laptop while the girl leans in and points at the screen, the screen glare hiding its content"
+  },
+  {
+   "idx": 8,
+   "en": "Let's meet at the library after school.",
+   "ko": "방과 후에 도서관에서 만나자.",
+   "img_prompt": "four students with backpacks walking through the school corridor toward the library door, the girl waving the others to follow"
+  },
+  {
+   "idx": 9,
+   "en": "What should our topic be?",
+   "ko": "주제는 뭐로 할까?",
+   "img_prompt": "the group at a table with a large blank poster paper, the girl shrugging with open hands, the others thinking"
+  },
+  {
+   "idx": 10,
+   "en": "That's a good idea, but it's too hard.",
+   "ko": "좋은 생각인데 너무 어려워.",
+   "img_prompt": "the girl nodding thoughtfully with one hand raised as a classmate explains with a marker in his hand"
+  },
+  {
+   "idx": 11,
+   "en": "I'm not sure about that.",
+   "ko": "그건 잘 모르겠어.",
+   "img_prompt": "the girl frowning slightly and tilting her head, a classmate across the desk looking disappointed"
+  },
+  {
+   "idx": 12,
+   "en": "Can we go with my idea instead?",
+   "ko": "대신 내 아이디어로 하면 안 될까?",
+   "img_prompt": "the girl pressing her palms together in a playful pleading gesture toward her teammates at the desk"
+  },
+  {
+   "idx": 13,
+   "en": "Let's vote on it.",
+   "ko": "투표로 정하자.",
+   "img_prompt": "four hands raised around the desk, the girl counting on her fingers, small folded slips of paper scattered on the table"
+  },
+  {
+   "idx": 14,
+   "en": "We only have three days left.",
+   "ko": "우리 사흘밖에 안 남았어.",
+   "img_prompt": "the girl holding up three fingers with a worried face while two teammates lean in over the desk"
+  },
+  {
+   "idx": 15,
+   "en": "Let's set a deadline for each part.",
+   "ko": "각자 마감일을 정하자.",
+   "img_prompt": "the girl tapping her wristwatch and pointing at a shared sheet on the desk while teammates write in their planners"
+  },
+  {
+   "idx": 16,
+   "en": "Sorry I'm late. Let's get started.",
+   "ko": "늦어서 미안. 시작하자.",
+   "img_prompt": "the girl hurrying in through the classroom door with her bag half off her shoulder, the group already seated and turning to her"
+  },
+  {
+   "idx": 17,
+   "en": "Can you send me the file?",
+   "ko": "파일 나한테 보내 줄 수 있어?",
+   "img_prompt": "the girl holding out her phone toward a teammate opening a file on his laptop, both looking at each other, screens tilted away"
+  },
+  {
+   "idx": 18,
+   "en": "I couldn't finish my part yet.",
+   "ko": "내 부분을 아직 못 끝냈어.",
+   "img_prompt": "a teammate with his head in one hand looking sorry, the girl sitting beside him with a patient expression, half-finished notes between them"
+  },
+  {
+   "idx": 19,
+   "en": "Can you help me with this part?",
+   "ko": "이 부분 좀 도와줄 수 있어?",
+   "img_prompt": "the girl pulling her chair next to a teammate to look at his notebook, pointing at a paragraph with her pencil"
+  },
+  {
+   "idx": 20,
+   "en": "Let's check it together before we submit.",
+   "ko": "내기 전에 같이 확인하자.",
+   "img_prompt": "all four students standing around the desk reading a printed report together, the girl flipping the pages, heads close"
+  },
+  {
+   "idx": 21,
+   "en": "Who's going to present?",
+   "ko": "발표는 누가 할 거야?",
+   "img_prompt": "the girl pointing at a shy classmate and then toward the front of the room with a questioning face"
+  },
+  {
+   "idx": 22,
+   "en": "I get nervous speaking in front of the class.",
+   "ko": "반 앞에서 말하려면 긴장돼.",
+   "img_prompt": "the girl standing at the front of the classroom gripping her notes, a nervous smile, rows of empty chairs and the blank whiteboard behind her"
+  },
+  {
+   "idx": 23,
+   "en": "Just speak slowly and look at us.",
+   "ko": "천천히 말하고 우리를 보면 돼.",
+   "img_prompt": "teammates sitting in the front row giving her thumbs up while the girl at the front takes a breath and relaxes"
+  },
+  {
+   "idx": 24,
+   "en": "Let's practice one more time.",
+   "ko": "한 번만 더 연습하자.",
+   "img_prompt": "the group standing in a row at the back of the classroom rehearsing, the girl gesturing as she speaks while the others listen"
+  },
+  {
+   "idx": 25,
+   "en": "Our team did a great job.",
+   "ko": "우리 조 정말 잘했어.",
+   "img_prompt": "the four students giving each other high fives and fist bumps beside the desk with big smiles"
+  },
+  {
+   "idx": 26,
+   "en": "One person isn't doing anything.",
+   "ko": "한 명이 아무것도 안 하고 있어.",
+   "img_prompt": "one classmate slumped in his chair staring at his phone while the other three work, the girl glancing at him with a worried look"
+  },
+  {
+   "idx": 27,
+   "en": "Let's talk to the teacher about it.",
+   "ko": "선생님께 그걸 말씀드리자.",
+   "img_prompt": "the girl walking toward the teacher's desk with a teammate, the teacher looking up from a stack of papers"
+  },
+  {
+   "idx": 28,
+   "en": "Can we have a little more time, please?",
+   "ko": "시간을 조금만 더 주시겠어요?",
+   "img_prompt": "the girl talking to the teacher at the front desk with a hopeful expression and clasped hands"
+  },
+  {
+   "idx": 29,
+   "en": "What did the teacher say about the format?",
+   "ko": "형식에 대해 선생님이 뭐라고 하셨어?",
+   "img_prompt": "the girl holding up a plain printed handout and asking a teammate, the handout seen from the back with no readable letters"
+  },
+  {
+   "idx": 30,
+   "en": "Good job, everyone. Let's go home.",
+   "ko": "다들 수고했어. 집에 가자.",
+   "img_prompt": "the four students walking out of the classroom together with backpacks, the girl stretching her arms, warm evening light through the windows"
+  }
+ ]
+}

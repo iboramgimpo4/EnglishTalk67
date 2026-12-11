@@ -1,0 +1,197 @@
+{
+ "num": 53,
+ "id": "chores",
+ "title_ko": "집안일",
+ "title_en": "Household Chores",
+ "emoji": "🧹",
+ "category": "생활",
+ "color": "#EDE9FE",
+ "ink": "#6D28D9",
+ "active": true,
+ "icon": "assets/icons/topic_53.png",
+ "img_dir": "assets/img/chores",
+ "audio_dir": "assets/audio/chores",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Whose turn is it to do the dishes?",
+   "ko": "설거지는 오늘 누구 차례예요?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "I'll do the laundry, you vacuum.",
+   "ko": "내가 빨래할게, 너는 청소기 돌려."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "The trash needs to be taken out.",
+   "ko": "쓰레기를 버려야 해요."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "It's recycling day tomorrow.",
+   "ko": "내일이 재활용 수거일이에요."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Could you hang the laundry out to dry?",
+   "ko": "빨래 좀 널어 줄래요?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "The laundry is done.",
+   "ko": "빨래 다 됐어요."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Let's fold these clothes together.",
+   "ko": "이 옷 같이 개어요."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "These shirts need ironing.",
+   "ko": "이 셔츠들은 다림질을 해야 해요."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "I already cleaned the bathroom.",
+   "ko": "욕실은 벌써 청소했어요."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Can you water the plants?",
+   "ko": "화분에 물 좀 줄래요?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "The floor is covered in hair.",
+   "ko": "바닥에 머리카락이 잔뜩 붙어 있어요."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Let's do the dishes before we go to bed.",
+   "ko": "자기 전에 설거지부터 하자."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Please put your socks in the basket.",
+   "ko": "양말은 바구니에 넣어 줘."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "I'll take the trash out on my way.",
+   "ko": "나가는 길에 쓰레기 버릴게요."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Did you clean the kitchen counter?",
+   "ko": "부엌 조리대는 닦았어요?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "We're running out of dish soap.",
+   "ko": "주방세제가 거의 다 떨어졌어요."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Could you buy more detergent?",
+   "ko": "세제 좀 더 사다 줄래요?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "The sink is clogged again.",
+   "ko": "싱크대가 또 막혔어요."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "I'll sweep the floor after dinner.",
+   "ko": "저녁 먹고 바닥 쓸게요."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Let's split the chores this week.",
+   "ko": "이번 주는 집안일을 나눠서 해요."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "I did my share yesterday.",
+   "ko": "나는 어제 내 몫은 했어."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Please make your bed in the morning.",
+   "ko": "아침에 이불 좀 정리해 줘."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "The fridge smells a little strange.",
+   "ko": "냉장고에서 이상한 냄새가 조금 나요."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Can you help me move the mattress?",
+   "ko": "매트리스 옮기는 것 좀 도와줄래요?"
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "I'll tidy up the living room now.",
+   "ko": "지금 거실 좀 정리할게요."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Don't forget to change the sheets.",
+   "ko": "시트 갈아 놓는 거 잊지 마."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "The dust has piled up everywhere.",
+   "ko": "온 집에 먼지가 쌓였어요."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Let's clean up and call it a day.",
+   "ko": "정리하고 오늘은 이만 마무리하자."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Sorry, the dishes are still in the sink.",
+   "ko": "미안, 설거지가 아직 싱크대에 있어."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Thanks for helping with the housework.",
+   "ko": "집안일 도와줘서 고마워."
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "num": 33,
+ "id": "homework",
+ "title_ko": "숙제와 과제",
+ "title_en": "Homework",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of an open notebook with blank pages, a sharpened pencil and a neat stack of books with plain covers on a wooden desk, a small eraser beside them, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no numbers, no logos, no watermark. The recurring subjects are two Korean middle school students around fourteen: a girl with long dark hair in a low ponytail wearing a navy zip-up hoodie over a white T-shirt, and a boy with short black hair wearing a light gray hoodie. Everyday Korean middle school life in soft natural light: a classroom, a bedroom study desk, a school library, a school hallway and quiet streets after school. Every notebook page, worksheet, planner, book cover, whiteboard and screen is blank or too blurred to read.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "What's our homework today?",
+   "ko": "오늘 숙제가 뭐야?",
+   "img_prompt": "the girl turning around at her classroom desk to ask the boy behind her, her open notebook blank in front of her"
+  },
+  {
+   "idx": 2,
+   "en": "Did you write down the homework?",
+   "ko": "숙제 뭐였는지 적어 뒀어?",
+   "img_prompt": "the girl holding up a blank open planner toward the boy in the school hallway, lockers behind them"
+  },
+  {
+   "idx": 3,
+   "en": "I forgot my homework notebook at home.",
+   "ko": "숙제 공책을 집에 두고 왔어.",
+   "img_prompt": "the girl holding both empty palms up in front of her with a sheepish apologetic smile, the boy looking at her empty hands beside her in the school hallway"
+  },
+  {
+   "idx": 4,
+   "en": "How much homework do we have?",
+   "ko": "숙제가 얼마나 있어?",
+   "img_prompt": "the two students walking down the school hallway with backpacks, the girl counting on her fingers"
+  },
+  {
+   "idx": 5,
+   "en": "I already finished my homework.",
+   "ko": "나는 숙제 다 했어.",
+   "img_prompt": "the girl at a home study desk closing a blank notebook with a satisfied smile, warm evening lamp light"
+  },
+  {
+   "idx": 6,
+   "en": "I'm still working on my math homework.",
+   "ko": "나는 아직 수학 숙제 하고 있어.",
+   "img_prompt": "the girl at her desk holding a pencil over a blank worksheet, a compass and ruler and open math book beside her"
+  },
+  {
+   "idx": 7,
+   "en": "Can I copy your notes?",
+   "ko": "네 필기 좀 베껴도 돼?",
+   "img_prompt": "the girl leaning over the boy's desk where his open blank notebook lies, the boy holding his notebook toward her"
+  },
+  {
+   "idx": 8,
+   "en": "Could you help me with this problem?",
+   "ko": "이 문제 좀 도와줄 수 있어?",
+   "img_prompt": "the girl pointing at a blank worksheet while the boy leans in to look, both at a classroom desk"
+  },
+  {
+   "idx": 9,
+   "en": "I don't understand this question.",
+   "ko": "이 문제가 이해가 안 돼.",
+   "img_prompt": "the girl frowning at her blank worksheet with a pencil in hand, the boy pointing at the page beside her"
+  },
+  {
+   "idx": 10,
+   "en": "What do we have to do for the science project?",
+   "ko": "과학 과제는 뭘 해야 해?",
+   "img_prompt": "the two students in a science lab beside a handmade clay volcano and a plain blank poster board"
+  },
+  {
+   "idx": 11,
+   "en": "When is the assignment due?",
+   "ko": "과제 언제까지 내야 해?",
+   "img_prompt": "the girl standing at the teacher's desk asking, the teacher holding a blank sheet of paper, classroom behind"
+  },
+  {
+   "idx": 12,
+   "en": "Is it okay if I turn it in tomorrow?",
+   "ko": "내일 내도 될까요?",
+   "img_prompt": "the girl holding a plain folder with a worried face at the teacher's desk, the teacher listening kindly"
+  },
+  {
+   "idx": 13,
+   "en": "I stayed up late doing my homework.",
+   "ko": "숙제하느라 어젯밤 늦게까지 깨어 있었어.",
+   "img_prompt": "the girl yawning at her desk late at night, blank papers scattered around, a small lamp and a clock with a plain face"
+  },
+  {
+   "idx": 14,
+   "en": "Let's do our homework together.",
+   "ko": "같이 숙제하자.",
+   "img_prompt": "the two students sitting side by side at a table with blank notebooks in an after-school study room"
+  },
+  {
+   "idx": 15,
+   "en": "Can we study at the library after school?",
+   "ko": "방과 후에 도서관에서 공부해도 돼?",
+   "img_prompt": "the two students walking into a bright school library between tall bookshelves with plain spines"
+  },
+  {
+   "idx": 16,
+   "en": "I left my textbook at school.",
+   "ko": "교과서를 학교에 두고 왔어.",
+   "img_prompt": "the girl at home opening her empty backpack on the floor, an empty desk behind her in the evening"
+  },
+  {
+   "idx": 17,
+   "en": "Do we need to print this out?",
+   "ko": "이거 프린트해야 해?",
+   "img_prompt": "the girl at a home printer holding a blank sheet coming out of it, the boy leaning in beside her"
+  },
+  {
+   "idx": 18,
+   "en": "How long does this homework take?",
+   "ko": "이 숙제 얼마나 걸려?",
+   "img_prompt": "the girl looking up at a wall clock with a plain face while holding a pen, the boy at the table behind her"
+  },
+  {
+   "idx": 19,
+   "en": "I have to write a book report by Friday.",
+   "ko": "금요일까지 독후감을 써야 해.",
+   "img_prompt": "the girl writing on blank lined paper beside a closed book with a plain cover at her desk"
+  },
+  {
+   "idx": 20,
+   "en": "Can I borrow a pencil?",
+   "ko": "연필 좀 빌릴 수 있어?",
+   "img_prompt": "the girl holding out her empty open hand toward a smiling classmate who is handing her a pencil in the classroom"
+  },
+  {
+   "idx": 21,
+   "en": "My printer isn't working.",
+   "ko": "우리 집 프린터가 안 돼.",
+   "img_prompt": "the boy tapping a home printer with a blank sheet stuck in it, the girl watching with her hands on her hips"
+  },
+  {
+   "idx": 22,
+   "en": "I finished it, but I'm not sure it's right.",
+   "ko": "다 했는데 맞는지 잘 모르겠어.",
+   "img_prompt": "the girl holding up a blank worksheet with a doubtful expression toward the boy at the desk"
+  },
+  {
+   "idx": 23,
+   "en": "Should we check the answers together?",
+   "ko": "답 같이 확인해 볼까?",
+   "img_prompt": "the two students with their heads together over a blank worksheet and a pencil on a classroom desk"
+  },
+  {
+   "idx": 24,
+   "en": "I need to redo this part.",
+   "ko": "이 부분은 다시 해야 해.",
+   "img_prompt": "the girl erasing a blank page with a pink eraser, eraser crumbs on her desk, the boy beside her"
+  },
+  {
+   "idx": 25,
+   "en": "Thanks for helping me with my homework.",
+   "ko": "숙제 도와줘서 고마워.",
+   "img_prompt": "the girl smiling and bowing slightly to the boy in the school hallway, notebooks in their hands"
+  },
+  {
+   "idx": 26,
+   "en": "I'll send you the file tonight.",
+   "ko": "오늘 밤에 파일 보내 줄게.",
+   "img_prompt": "the girl holding a laptop with a dark blank screen on her bed at night, talking to the boy in a video call on a phone screen that is dark"
+  },
+  {
+   "idx": 27,
+   "en": "Did you submit your assignment online?",
+   "ko": "과제 온라인으로 제출했어?",
+   "img_prompt": "the boy at a laptop with a dark blank screen in the school library, the girl leaning over his shoulder"
+  },
+  {
+   "idx": 28,
+   "en": "I couldn't finish all of it.",
+   "ko": "다 못 끝냈어.",
+   "img_prompt": "the girl at the classroom door holding a half-filled blank notebook, apologetic toward the teacher"
+  },
+  {
+   "idx": 29,
+   "en": "The teacher gave us too much homework.",
+   "ko": "선생님이 숙제를 너무 많이 내주셨어.",
+   "img_prompt": "the two students walking home with heavy backpacks and tired faces on a sunset street"
+  },
+  {
+   "idx": 30,
+   "en": "Let's take a short break and finish it later.",
+   "ko": "잠깐 쉬었다가 이따 마저 하자.",
+   "img_prompt": "the girl stretching with her arms up at her desk while the boy leans back in his chair, snacks on the table"
+  }
+ ]
+}

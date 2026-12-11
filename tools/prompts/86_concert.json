@@ -1,0 +1,190 @@
+{
+ "num": 86,
+ "id": "concert",
+ "title_ko": "콘서트",
+ "title_en": "At a Concert",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature black stage microphone on a short stand beside a glowing white light stick and a small folded wristband, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no numbers, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, colorful stage lighting with deep shadows and bright spotlight beams, no text, no letters, no numbers, no logos, no watermark, and nothing readable on any poster, ticket, banner, shirt, wristband, screen or phone screen. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a black cropped jacket over a plain white tee, black jeans and sneakers, with a small canvas tote bag. Her close friend is a Korean woman in her mid-twenties with a short bob in a soft lavender hoodie. Settings: the plaza and glass doors of a large indoor arena in the evening, a bag-check gate with metal barriers, a merchandise booth with rows of plain black shirts and light sticks, a crowded standing floor with the tall stage ahead, tiered seats close to the stage, a wide concourse with drink counters, and the subway station entrance outside the venue at night. Frame each photo as a medium shot from the waist up with her face clearly visible and in focus, and keep her face and expression the main subject of the frame.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Have you heard that the band is coming here?",
+   "ko": "그 밴드가 여기 온다는데 들었어?",
+   "img_prompt": "the woman sitting at a small kitchen table holding a phone to her ear wide-eyed, a laptop open in front of her against the wall, an empty mug beside the keyboard"
+  },
+  {
+   "idx": 2,
+   "en": "I got two tickets for Friday night.",
+   "ko": "금요일 밤 표 두 장 구했어.",
+   "img_prompt": "the woman standing in a bright living room holding up her phone with a proud grin, her friend peeking at the screen over her shoulder, a sofa and plant behind them"
+  },
+  {
+   "idx": 3,
+   "en": "The tickets sold out in five minutes.",
+   "ko": "표가 5분 만에 매진됐어.",
+   "img_prompt": "the woman sitting on a bed looking at her phone with a shocked expression, one hand over her mouth, laptop and a lamp on the nightstand beside her"
+  },
+  {
+   "idx": 4,
+   "en": "Ticket prices went up this year.",
+   "ko": "올해 티켓 가격이 올랐어.",
+   "img_prompt": "the woman and her friend standing at the arena box office window talking with a staff member inside, the glass between them and warm lights above"
+  },
+  {
+   "idx": 5,
+   "en": "Where is the venue?",
+   "ko": "공연장이 어디야?",
+   "img_prompt": "the woman standing on a city sidewalk at dusk looking at her phone and around at the large curved arena building across the street, a few people walking past"
+  },
+  {
+   "idx": 6,
+   "en": "Let's meet at the main gate at six.",
+   "ko": "6시에 정문에서 만나자.",
+   "img_prompt": "the woman waiting near the wide glass main gate of the arena with her phone in hand, evening light on the plaza, other concertgoers milling about"
+  },
+  {
+   "idx": 7,
+   "en": "Do we need to print the tickets?",
+   "ko": "티켓을 출력해야 해?",
+   "img_prompt": "the woman at a small print kiosk in the arena lobby holding a paper slip and looking at a staff member beside the counter"
+  },
+  {
+   "idx": 8,
+   "en": "Can I bring my own water bottle?",
+   "ko": "물병 가져가도 돼?",
+   "img_prompt": "the woman holding a clear plastic water bottle up toward a security staff member at the bag-check gate, a metal barrier and open bag tray between them"
+  },
+  {
+   "idx": 9,
+   "en": "They won't let you take in a big bag.",
+   "ko": "큰 가방은 못 들고 들어가.",
+   "img_prompt": "the woman pointing at her friend's large tote bag while a security staff member shakes his head at the gate, a signboard-less barrier lane beside them"
+  },
+  {
+   "idx": 10,
+   "en": "Let's buy a light stick before the show.",
+   "ko": "공연 전에 응원봉 사자.",
+   "img_prompt": "the woman at the merchandise booth holding up a glowing white light stick with a happy face, a row of plain black shirts hanging behind the counter"
+  },
+  {
+   "idx": 11,
+   "en": "How much is the official T-shirt?",
+   "ko": "공식 티셔츠 얼마예요?",
+   "img_prompt": "the woman holding a folded black shirt up against herself and asking the booth staff, a small card reader and stacked shirts on the table"
+  },
+  {
+   "idx": 12,
+   "en": "The line for merchandise is really long.",
+   "ko": "굿즈 줄이 정말 길어.",
+   "img_prompt": "the woman standing at the back of a long queue of concertgoers in the concourse, leaning to look toward the booth far ahead, her friend behind her"
+  },
+  {
+   "idx": 13,
+   "en": "Our seats are near the stage.",
+   "ko": "우리 자리가 무대 가까이야.",
+   "img_prompt": "the woman and her friend walking down the steps of the tiered seats toward the front, the tall stage and its lights rising ahead of them"
+  },
+  {
+   "idx": 14,
+   "en": "Is the standing area very crowded?",
+   "ko": "스탠딩석은 많이 붐벼?",
+   "img_prompt": "the woman standing at the edge of the packed standing floor looking in, a sea of heads and raised phones ahead of her, stage lights in the distance"
+  },
+  {
+   "idx": 15,
+   "en": "I can barely see over the tall people.",
+   "ko": "키 큰 사람들 때문에 잘 안 보여.",
+   "img_prompt": "the woman standing on her toes and craning her neck in the standing crowd, the stage partly blocked by taller people in front of her"
+  },
+  {
+   "idx": 16,
+   "en": "The opening act was surprisingly good.",
+   "ko": "오프닝 공연이 의외로 좋았어.",
+   "img_prompt": "the woman clapping with a delighted expression while looking toward the lit stage, her friend beside her also clapping, purple and blue lights washing over them"
+  },
+  {
+   "idx": 17,
+   "en": "The bass is so loud that the floor shakes.",
+   "ko": "베이스가 너무 커서 바닥이 울려.",
+   "img_prompt": "the woman laughing and pressing a hand to the floor of the standing area, colorful beams sweeping over the crowd, the stage glowing behind"
+  },
+  {
+   "idx": 18,
+   "en": "Everyone sang along to this song.",
+   "ko": "다들 이 노래를 같이 불렀어.",
+   "img_prompt": "the woman singing with her eyes half closed and one arm raised in the crowd, many other people around her also singing with mouths open, lights above"
+  },
+  {
+   "idx": 19,
+   "en": "Take a video of the encore for me.",
+   "ko": "앙코르는 나 대신 영상 찍어 줘.",
+   "img_prompt": "the woman handing her phone to her friend and pointing at the stage, her friend already lifting the phone up, bright stage lights in the background"
+  },
+  {
+   "idx": 20,
+   "en": "Please don't push.",
+   "ko": "밀지 말아 주세요.",
+   "img_prompt": "the woman holding one hand up politely toward the crowd behind her in the standing area, an uncomfortable but calm expression, people close around her"
+  },
+  {
+   "idx": 21,
+   "en": "I lost my friend in the crowd.",
+   "ko": "사람들 사이에서 친구를 잃어버렸어.",
+   "img_prompt": "the woman standing on tiptoe looking around anxiously in the middle of a dense crowd, phone at her ear, colorful lights blurred above the heads"
+  },
+  {
+   "idx": 22,
+   "en": "Let's stay at the back where there's more space.",
+   "ko": "사람 적은 뒤쪽에 있자.",
+   "img_prompt": "the woman and her friend standing comfortably at the back of the standing floor with space around them, the stage glowing far ahead beyond the crowd"
+  },
+  {
+   "idx": 23,
+   "en": "My ears are still ringing.",
+   "ko": "아직도 귀가 울려.",
+   "img_prompt": "the woman pressing one palm against her ear and speaking to her friend in the bright concourse after the show, a crowd flowing past them"
+  },
+  {
+   "idx": 24,
+   "en": "The singer sounded even better live.",
+   "ko": "가수가 라이브로 들으니 더 좋았어.",
+   "img_prompt": "the woman talking with sparkling eyes and both hands gesturing to her friend in the concourse, the arena doors and other concertgoers behind"
+  },
+  {
+   "idx": 25,
+   "en": "They played my favorite song as the last one.",
+   "ko": "마지막 곡으로 내가 제일 좋아하는 노래를 해 줬어.",
+   "img_prompt": "the woman with both hands pressed to her cheeks in delight while looking at the stage during the final song, confetti falling through the light beams"
+  },
+  {
+   "idx": 26,
+   "en": "The show ended later than we thought.",
+   "ko": "공연이 생각보다 늦게 끝났어.",
+   "img_prompt": "the woman checking the time on her phone with a tired smile while walking out through the wide arena doors into the night, her friend beside her yawning"
+  },
+  {
+   "idx": 27,
+   "en": "I'm glad we came early.",
+   "ko": "일찍 온 게 잘한 일이야.",
+   "img_prompt": "the woman standing near the front of the tiered seats with a satisfied smile, pointing at the close view of the stage, her friend nodding beside her"
+  },
+  {
+   "idx": 28,
+   "en": "What time does the last train leave?",
+   "ko": "막차가 몇 시에 있어?",
+   "img_prompt": "the woman at a subway station entrance at night looking at her phone with a worried expression, the stairway down and a crowd of concertgoers around her"
+  },
+  {
+   "idx": 29,
+   "en": "Let's take a photo in front of the venue.",
+   "ko": "공연장 앞에서 사진 찍자.",
+   "img_prompt": "the woman and her friend standing close together in front of the lit arena building at night, the woman holding her phone up at arm's length for a selfie, both smiling"
+  },
+  {
+   "idx": 30,
+   "en": "I'm already waiting for the next tour.",
+   "ko": "벌써 다음 투어가 기다려져.",
+   "img_prompt": "the woman walking along the night street away from the arena with her tote bag on her shoulder, looking back at the glowing building with a happy smile"
+  }
+ ]
+}

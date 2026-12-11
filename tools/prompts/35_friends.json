@@ -1,0 +1,190 @@
+{
+ "num": 35,
+ "id": "friends",
+ "title_ko": "친구 사귀기",
+ "title_en": "Making Friends",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of two teenagers' hands in a friendly handshake, colorful woven friendship bracelets on both wrists, a soft warm glow behind them, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no numbers, no logos, no watermark. The recurring subjects are two Korean middle school students around fourteen: a girl with long dark hair in a low ponytail wearing a navy zip-up hoodie over a white T-shirt, and a boy with short black hair wearing a light gray hoodie. Warm everyday Korean middle school life in soft natural light: a classroom, a school hallway, a cafeteria, a school yard, a bus stop and tree-lined streets. Every sign, notice board, poster, book cover and phone screen is blank or too blurred to read.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Hi, I'm Mina. Nice to meet you.",
+   "ko": "안녕, 나는 미나야. 만나서 반가워.",
+   "img_prompt": "the girl introducing herself in a classroom with her hand out to a seated classmate, both smiling"
+  },
+  {
+   "idx": 2,
+   "en": "What's your name?",
+   "ko": "이름이 뭐야?",
+   "img_prompt": "the girl smiling and asking in the school hallway while the boy points at himself"
+  },
+  {
+   "idx": 3,
+   "en": "I'm new here.",
+   "ko": "나 여기 새로 왔어.",
+   "img_prompt": "the girl standing in a classroom doorway with her backpack, classmates turning to look at her"
+  },
+  {
+   "idx": 4,
+   "en": "Do you want to sit with us?",
+   "ko": "우리랑 같이 앉을래?",
+   "img_prompt": "the girl in the cafeteria gesturing to an empty seat at a table where two students are sitting"
+  },
+  {
+   "idx": 5,
+   "en": "What class are you in?",
+   "ko": "몇 반이야?",
+   "img_prompt": "two girls talking in the school hallway in front of classroom doors with plain number-free plates"
+  },
+  {
+   "idx": 6,
+   "en": "Where are you from?",
+   "ko": "어디서 왔어?",
+   "img_prompt": "the girl and boy sitting on a bench in the school yard, the girl tilting her head curiously"
+  },
+  {
+   "idx": 7,
+   "en": "How old are you?",
+   "ko": "몇 살이야?",
+   "img_prompt": "two girls on the school playground facing each other, one holding up three fingers with a curious grin and the other laughing"
+  },
+  {
+   "idx": 8,
+   "en": "Do you play any sports?",
+   "ko": "운동 같은 거 해?",
+   "img_prompt": "the boy holding a basketball and asking the girl at the outdoor school court, backboard behind"
+  },
+  {
+   "idx": 9,
+   "en": "What do you do after school?",
+   "ko": "방과 후에 뭐 해?",
+   "img_prompt": "the girl walking out of the school gate with a friend, talking as they go"
+  },
+  {
+   "idx": 10,
+   "en": "Do you like K-pop?",
+   "ko": "K-pop 좋아해?",
+   "img_prompt": "two girls sharing earphones on a bench, smiling at each other"
+  },
+  {
+   "idx": 11,
+   "en": "Me too!",
+   "ko": "나도 그래!",
+   "img_prompt": "two girls high-fiving excitedly in the school hallway"
+  },
+  {
+   "idx": 12,
+   "en": "Can I have your number?",
+   "ko": "네 번호 알려 줄 수 있어?",
+   "img_prompt": "the girl holding a phone with a dark blank screen toward the other girl in the hallway"
+  },
+  {
+   "idx": 13,
+   "en": "Let's hang out sometime.",
+   "ko": "언제 한번 같이 놀자.",
+   "img_prompt": "two students at a bus stop, the girl gesturing casually, warm afternoon light"
+  },
+  {
+   "idx": 14,
+   "en": "Do you want to join us for lunch?",
+   "ko": "우리랑 같이 점심 먹을래?",
+   "img_prompt": "the girl at the classroom entrance inviting the boy in with a lunch tray in her hand"
+  },
+  {
+   "idx": 15,
+   "en": "Come meet my friends.",
+   "ko": "내 친구들 소개해 줄게.",
+   "img_prompt": "the girl leading the boy by the sleeve toward a group of students in the school yard"
+  },
+  {
+   "idx": 16,
+   "en": "This is my friend Joon.",
+   "ko": "이쪽은 내 친구 준이야.",
+   "img_prompt": "the girl introducing the boy to another boy with an open hand gesture in the hallway"
+  },
+  {
+   "idx": 17,
+   "en": "We have a lot in common.",
+   "ko": "우리 공통점이 참 많아.",
+   "img_prompt": "two boys laughing together at a classroom desk with two identical blank notebooks in front of them"
+  },
+  {
+   "idx": 18,
+   "en": "You're really funny.",
+   "ko": "너 진짜 웃기다.",
+   "img_prompt": "the girl laughing with her hand over her mouth while the boy makes a funny face in the cafeteria"
+  },
+  {
+   "idx": 19,
+   "en": "Thanks for showing me around.",
+   "ko": "학교 안내해 줘서 고마워.",
+   "img_prompt": "the new girl and her guide walking through a school corridor past rows of lockers"
+  },
+  {
+   "idx": 20,
+   "en": "I'm sorry, I forgot your name.",
+   "ko": "미안, 네 이름을 깜빡했어.",
+   "img_prompt": "the boy scratching his head apologetically while the girl smiles forgivingly in the hallway"
+  },
+  {
+   "idx": 21,
+   "en": "Could you say that again?",
+   "ko": "다시 한번 말해 줄래?",
+   "img_prompt": "the girl leaning in with a hand cupped to her ear while the boy repeats himself in a noisy cafeteria"
+  },
+  {
+   "idx": 22,
+   "en": "Do you want to come to my birthday party?",
+   "ko": "내 생일 파티에 올래?",
+   "img_prompt": "the girl handing a plain blank envelope to a friend at the school gate, both hopeful"
+  },
+  {
+   "idx": 23,
+   "en": "Let's walk home together.",
+   "ko": "같이 집에 가자.",
+   "img_prompt": "two students walking down a tree-lined street with backpacks in the late afternoon sun"
+  },
+  {
+   "idx": 24,
+   "en": "I'll text you later.",
+   "ko": "이따 문자할게.",
+   "img_prompt": "the girl waving with a phone in her hand at the school gate in the evening, screen dark"
+  },
+  {
+   "idx": 25,
+   "en": "See you tomorrow!",
+   "ko": "내일 보자!",
+   "img_prompt": "two students waving at each other as they walk away in opposite directions from the school gate"
+  },
+  {
+   "idx": 26,
+   "en": "It was nice talking to you.",
+   "ko": "이야기 나눠서 좋았어.",
+   "img_prompt": "the girl and boy smiling at each other in an empty classroom after school, chairs pushed in"
+  },
+  {
+   "idx": 27,
+   "en": "Let's take a selfie together.",
+   "ko": "우리 같이 셀카 찍자.",
+   "img_prompt": "two girls posing close together while one holds a phone up, the screen dark and blank"
+  },
+  {
+   "idx": 28,
+   "en": "Don't be shy.",
+   "ko": "부끄러워하지 마.",
+   "img_prompt": "the girl encouraging a shy new student who peeks from behind a classroom doorway"
+  },
+  {
+   "idx": 29,
+   "en": "I'm glad we became friends.",
+   "ko": "우리 친구가 되어서 정말 좋아.",
+   "img_prompt": "two girls walking arm in arm down the school hallway, both smiling brightly"
+  },
+  {
+   "idx": 30,
+   "en": "Let's keep in touch.",
+   "ko": "계속 연락하자.",
+   "img_prompt": "two students sitting on the school steps holding their phones with dark blank screens, smiling at each other"
+  }
+ ]
+}

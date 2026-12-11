@@ -1,0 +1,190 @@
+{
+ "num": 39,
+ "id": "afterschool",
+ "title_ko": "방과 후 활동",
+ "title_en": "After-School Activities",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a wooden artist's palette with dabs of colorful paint, two paintbrushes, a folded navy apron and a small soccer ball arranged together, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no numbers, no logos, no watermark. The recurring subjects are two Korean middle school students around fourteen: a girl with long dark hair in a low ponytail wearing a navy zip-up hoodie over a white T-shirt, and a boy with short black hair wearing a light gray hoodie. Korean middle school after-school hours in soft late-afternoon light: an art room, a music room, a computer room, a school gym, a school yard and a hallway with club sign-up boards. Every sign, notice board, poster, book cover, screen, sheet music stand and phone screen is blank or too blurred to read, and every clock has a plain face without numbers.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Are you going to the art club today?",
+   "ko": "오늘 미술 동아리 갈 거야?",
+   "img_prompt": "the girl and the boy walking down a hallway after class, the girl holding a blank club flyer and looking at him"
+  },
+  {
+   "idx": 2,
+   "en": "I signed up for the coding class.",
+   "ko": "나 코딩 수업 신청했어.",
+   "img_prompt": "the girl sitting at a computer in the computer room while the boy leans over to look at her blank screen"
+  },
+  {
+   "idx": 3,
+   "en": "Which after-school activity do you want to join?",
+   "ko": "방과 후 활동 뭐 신청할 거야?",
+   "img_prompt": "the girl standing in front of a hallway bulletin board with blank sign-up sheets, a pen in her hand, thinking"
+  },
+  {
+   "idx": 4,
+   "en": "Can I still sign up?",
+   "ko": "아직 신청할 수 있어?",
+   "img_prompt": "the girl asking a teacher seated at a desk in the art room, the teacher nodding with a blank clipboard in hand"
+  },
+  {
+   "idx": 5,
+   "en": "The sign-up sheet is on the board.",
+   "ko": "신청서는 게시판에 있어.",
+   "img_prompt": "close view of a hand pinning a blank sign-up sheet onto a cork board in a school hallway"
+  },
+  {
+   "idx": 6,
+   "en": "What time does it start?",
+   "ko": "몇 시에 시작해?",
+   "img_prompt": "the girl and the boy looking up at a round wall clock with a plain face in the hallway"
+  },
+  {
+   "idx": 7,
+   "en": "It starts at four thirty.",
+   "ko": "4시 30분에 시작해.",
+   "img_prompt": "the boy pointing at his plain-faced wristwatch while the girl pulls her backpack onto her shoulder"
+  },
+  {
+   "idx": 8,
+   "en": "Do we have to pay for the materials?",
+   "ko": "재료비 내야 해?",
+   "img_prompt": "the girl at a small school supply counter counting coins while the shopkeeper puts paint tubes into a paper bag"
+  },
+  {
+   "idx": 9,
+   "en": "Bring your own pencils and an apron.",
+   "ko": "연필이랑 앞치마는 직접 가져와.",
+   "img_prompt": "the girl laying out pencils and a folded navy apron on an art room table"
+  },
+  {
+   "idx": 10,
+   "en": "Sorry I'm late. The bus was delayed.",
+   "ko": "늦어서 미안. 버스가 늦었어.",
+   "img_prompt": "the girl hurrying through the school gate out of breath with her backpack, the boy waving from an art room window"
+  },
+  {
+   "idx": 11,
+   "en": "Where should I sit?",
+   "ko": "어디에 앉으면 돼?",
+   "img_prompt": "the girl standing in the art room doorway looking at empty seats, the teacher gesturing toward an empty chair"
+  },
+  {
+   "idx": 12,
+   "en": "Can you show me how to do this?",
+   "ko": "이거 어떻게 하는지 보여 줄래?",
+   "img_prompt": "the girl crouching beside the boy at his easel as he points at his canvas"
+  },
+  {
+   "idx": 13,
+   "en": "Mix the paint a little more.",
+   "ko": "물감을 조금 더 섞어 봐.",
+   "img_prompt": "close view of the girl's hands mixing blue and white paint on a palette, the boy's brush beside hers"
+  },
+  {
+   "idx": 14,
+   "en": "That looks really good.",
+   "ko": "그거 정말 잘 됐다.",
+   "img_prompt": "the girl holding up a finished painting of a vase while the boy claps"
+  },
+  {
+   "idx": 15,
+   "en": "I'm not good at drawing, though.",
+   "ko": "근데 나 그림 잘 못 그려.",
+   "img_prompt": "the girl shrugging with a shy smile in front of her own half-finished drawing"
+  },
+  {
+   "idx": 16,
+   "en": "Let's practice together after class.",
+   "ko": "수업 끝나고 같이 연습하자.",
+   "img_prompt": "the girl and the boy sitting side by side at a table after class, drawing in blank sketchbooks"
+  },
+  {
+   "idx": 17,
+   "en": "My mom is picking me up at six.",
+   "ko": "엄마가 6시에 데리러 와.",
+   "img_prompt": "the girl looking at her blank phone screen in the hallway, a car waiting outside the window"
+  },
+  {
+   "idx": 18,
+   "en": "Can I leave early today?",
+   "ko": "오늘 일찍 가도 돼요?",
+   "img_prompt": "the girl raising her hand toward the teacher at the front of the art room"
+  },
+  {
+   "idx": 19,
+   "en": "I have to go to my academy.",
+   "ko": "학원에 가야 해.",
+   "img_prompt": "the girl walking out of the school gate with her academy bag while the boy waves behind her"
+  },
+  {
+   "idx": 20,
+   "en": "Is it okay if I miss next week?",
+   "ko": "다음 주에 빠져도 괜찮아요?",
+   "img_prompt": "the girl talking with the teacher at the door of the art room, the teacher holding a blank schedule sheet"
+  },
+  {
+   "idx": 21,
+   "en": "We have a performance at the end of the term.",
+   "ko": "학기 말에 발표회가 있어.",
+   "img_prompt": "students on a small stage in the school auditorium, the girl standing in front with a microphone"
+  },
+  {
+   "idx": 22,
+   "en": "Can we choose our own song?",
+   "ko": "우리가 곡을 직접 고를 수 있어요?",
+   "img_prompt": "the girl and the boy looking at a blank song list on a music stand in the music room"
+  },
+  {
+   "idx": 23,
+   "en": "Let's meet in the music room at lunch.",
+   "ko": "점심시간에 음악실에서 만나자.",
+   "img_prompt": "the girl and the boy meeting in the music room at lunch, the boy carrying a guitar case"
+  },
+  {
+   "idx": 24,
+   "en": "The club room is locked.",
+   "ko": "동아리방이 잠겨 있어.",
+   "img_prompt": "the girl trying the door handle of a club room in the hallway while the boy stands beside her"
+  },
+  {
+   "idx": 25,
+   "en": "Do you know the password for the door?",
+   "ko": "문 비밀번호 알아?",
+   "img_prompt": "the boy peering at a smooth blank lock panel beside the club room door while the girl crouches next to him"
+  },
+  {
+   "idx": 26,
+   "en": "I left my bag in the classroom.",
+   "ko": "가방을 교실에 두고 왔어.",
+   "img_prompt": "the girl running back into an empty classroom to grab her backpack from a chair"
+  },
+  {
+   "idx": 27,
+   "en": "Let's clean up before we go.",
+   "ko": "가기 전에 정리하자.",
+   "img_prompt": "the girl and the boy stacking chairs and wiping a table in the art room"
+  },
+  {
+   "idx": 28,
+   "en": "Same time next week?",
+   "ko": "다음 주에도 같은 시간에?",
+   "img_prompt": "the girl and the boy walking out of the school gate together in the late afternoon, the boy holding up four fingers"
+  },
+  {
+   "idx": 29,
+   "en": "Thanks for helping me today.",
+   "ko": "오늘 도와줘서 고마워.",
+   "img_prompt": "the girl bowing slightly to the boy with a grateful smile outside the school, holding her painting"
+  },
+  {
+   "idx": 30,
+   "en": "See you at the club tomorrow.",
+   "ko": "내일 동아리에서 보자.",
+   "img_prompt": "the girl waving to the boy at the club room door in a bright morning hallway"
+  }
+ ]
+}

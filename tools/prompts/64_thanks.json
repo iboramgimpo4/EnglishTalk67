@@ -1,0 +1,188 @@
+{
+ "num": 64,
+ "id": "thanks",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones and textures, shot on a full-frame camera with a 35mm lens, shallow depth of field, warm natural light, no text, no letters, no logos, no watermark. The recurring main subject is a Korean woman in her early twenties with long dark hair, wearing a beige trench coat over a white shirt. Supporting people: a young Korean man with short black hair in a navy zip jacket, a young Korean woman with a chin-length bob in a green wool coat, and a Korean woman in her fifties with glasses and a gray cardigan. Everyday Korean settings such as homes, cafes, offices, streets and shops. All screens, cards, papers and signs are blank or blurred.",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature folded cream thank-you card with a small glossy red heart and two tiny pink roses on a soft blush ribbon, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Thanks a lot for helping me out.",
+   "ko": "도와줘서 정말 고마워.",
+   "img_prompt": "the woman bowing her head slightly with a grateful smile to the man beside an open car trunk full of moving boxes in a parking lot"
+  },
+  {
+   "idx": 2,
+   "en": "I really appreciate it.",
+   "ko": "정말 감사하게 생각해.",
+   "img_prompt": "the woman holding both hands of the older woman with glasses warmly in an office lobby, both smiling"
+  },
+  {
+   "idx": 3,
+   "en": "Thanks for waiting for me.",
+   "ko": "기다려 줘서 고마워.",
+   "img_prompt": "the woman arriving out of breath at a cafe table where her friend waits with two coffee cups, coat still on, apologetic smile"
+  },
+  {
+   "idx": 4,
+   "en": "Thank you for the lovely gift.",
+   "ko": "예쁜 선물 정말 고마워.",
+   "img_prompt": "the woman on a sofa unfolding a soft knitted scarf from an open gift box, the friend beside her watching with a pleased smile"
+  },
+  {
+   "idx": 5,
+   "en": "I don't know what I'd do without you.",
+   "ko": "네가 없으면 어떻게 할지 모르겠어.",
+   "img_prompt": "the woman hugging her friend tightly under one umbrella on a rainy street at night, wet pavement reflecting lights"
+  },
+  {
+   "idx": 6,
+   "en": "Thanks for filling in for me yesterday.",
+   "ko": "어제 대신 일해 줘서 고마워.",
+   "img_prompt": "the woman handing a takeaway coffee cup to the man at his office desk stacked with folders, grateful expression"
+  },
+  {
+   "idx": 7,
+   "en": "Thank you for listening to me.",
+   "ko": "내 얘기 들어 줘서 고마워.",
+   "img_prompt": "the woman dabbing a tear with a tissue on a night park bench, her friend's hand resting on her arm"
+  },
+  {
+   "idx": 8,
+   "en": "I'm grateful for everything you've done.",
+   "ko": "해 주신 모든 것에 감사드려요.",
+   "img_prompt": "the woman bowing politely at an apartment door holding a box of fruit, the older woman with glasses receiving it with both hands"
+  },
+  {
+   "idx": 9,
+   "en": "Thanks for the ride home.",
+   "ko": "집까지 태워 줘서 고마워.",
+   "img_prompt": "the woman stepping out of a car at night in front of an apartment gate, waving back through the open window to the man at the wheel"
+  },
+  {
+   "idx": 10,
+   "en": "Thank you for being so patient.",
+   "ko": "그렇게 기다려 주셔서 감사해요.",
+   "img_prompt": "the woman at a service counter handing documents to the calm older woman with glasses, an apologetic grateful smile"
+  },
+  {
+   "idx": 11,
+   "en": "That means a lot to me.",
+   "ko": "그 말 정말 큰 힘이 돼.",
+   "img_prompt": "the woman holding a blank handwritten card with both hands, visibly touched, in a bright classroom after hours"
+  },
+  {
+   "idx": 12,
+   "en": "Thanks for the delicious meal.",
+   "ko": "맛있는 밥 잘 먹었어.",
+   "img_prompt": "the woman leaning back from an emptied dinner table in a home, hand on her stomach with a satisfied smile, a mother with short permed hair clearing plates"
+  },
+  {
+   "idx": 13,
+   "en": "Thank you for inviting me.",
+   "ko": "초대해 줘서 고마워.",
+   "img_prompt": "the woman arriving at a small house party holding a covered dish, the friend welcoming her at the open door with a hug"
+  },
+  {
+   "idx": 14,
+   "en": "I owe you one.",
+   "ko": "신세 졌어, 다음에 꼭 갚을게.",
+   "img_prompt": "the woman bumping fists with the man in a garage workshop, he holds a wrench, both grinning"
+  },
+  {
+   "idx": 15,
+   "en": "Thanks for the tip.",
+   "ko": "팁 고마워.",
+   "img_prompt": "the woman taking notes in a small notebook while the man explains over an unfolded map on a cafe table, daylight"
+  },
+  {
+   "idx": 16,
+   "en": "Thanks for letting me know.",
+   "ko": "알려 줘서 고마워.",
+   "img_prompt": "the woman at a home desk in the evening reading something on her phone with a grateful smile, screen turned away, warm table lamp and a mug"
+  },
+  {
+   "idx": 17,
+   "en": "I'm so thankful you're here.",
+   "ko": "네가 여기 있어서 정말 다행이야.",
+   "img_prompt": "the woman holding her friend's arm in a quiet hospital waiting room, both sitting close, soft light through blinds"
+  },
+  {
+   "idx": 18,
+   "en": "Thanks for cheering me up.",
+   "ko": "기운 내라고 해 줘서 고마워.",
+   "img_prompt": "the friend making a playful silly face to cheer up the woman on a living room sofa, a cup of tea in the woman's hand, both laughing"
+  },
+  {
+   "idx": 19,
+   "en": "Thank you for your hard work.",
+   "ko": "수고 많으셨어요.",
+   "img_prompt": "the woman handing a small box of snacks to a delivery courier in a building lobby, both in work clothes, evening"
+  },
+  {
+   "idx": 20,
+   "en": "Thanks for believing in me.",
+   "ko": "날 믿어 줘서 고마워.",
+   "img_prompt": "the woman standing gratefully before a gray-haired mentor in a suit across a broad wooden desk in a wood-paneled office, plain wall without picture frames, low afternoon light"
+  },
+  {
+   "idx": 21,
+   "en": "Thank you for the warm welcome.",
+   "ko": "따뜻하게 맞아 줘서 고마워요.",
+   "img_prompt": "the woman arriving with a suitcase at a rural guesthouse entrance where an elderly couple welcomes her with smiles"
+  },
+  {
+   "idx": 22,
+   "en": "I appreciate you always being there.",
+   "ko": "항상 내 곁에 있어 줘서 고마워.",
+   "img_prompt": "the woman and her friend sitting on a rooftop at sunset with their shoulders touching, city skyline behind"
+  },
+  {
+   "idx": 23,
+   "en": "Thanks a million!",
+   "ko": "정말정말 고마워!",
+   "img_prompt": "the woman hugging the man outside a building in happy excitement, he laughs, afternoon street"
+  },
+  {
+   "idx": 24,
+   "en": "Thank you for the beautiful flowers.",
+   "ko": "예쁜 꽃 정말 고마워.",
+   "img_prompt": "the woman at her office desk holding a bouquet of pink and white flowers close to her nose, smiling with eyes closed"
+  },
+  {
+   "idx": 25,
+   "en": "Thanks for helping me move.",
+   "ko": "이사 도와줘서 고마워.",
+   "img_prompt": "the woman and the man carrying a small sofa into an empty new apartment, cardboard boxes around, both laughing and sweaty"
+  },
+  {
+   "idx": 26,
+   "en": "I couldn't have done it without you.",
+   "ko": "네가 없었으면 못 했을 거야.",
+   "img_prompt": "the woman in a ceramics studio presenting a finished glazed bowl to her friend, shelves of pottery behind, grateful smile"
+  },
+  {
+   "idx": 27,
+   "en": "Thank you for keeping my secret.",
+   "ko": "비밀 지켜 줘서 고마워.",
+   "img_prompt": "the woman pressing a finger to her lips with a playful wink to her friend between tall library bookshelves"
+  },
+  {
+   "idx": 28,
+   "en": "Thanks for making time for me.",
+   "ko": "시간 내 줘서 고마워.",
+   "img_prompt": "the woman greeting the older woman with glasses who arrives at a quiet restaurant table with a tote bag, both sitting down"
+  },
+  {
+   "idx": 29,
+   "en": "Thank you for the kind words.",
+   "ko": "따뜻한 말씀 고마워요.",
+   "img_prompt": "the woman on an apartment balcony at night holding a phone to her ear, smiling softly with a blanket over her shoulders"
+  },
+  {
+   "idx": 30,
+   "en": "I really can't thank you enough.",
+   "ko": "정말 어떻게 감사해야 할지 모르겠어.",
+   "img_prompt": "the woman bowing deeply to the man and the older woman with glasses at an office entrance, both smiling and waving it off"
+  }
+ ]
+}

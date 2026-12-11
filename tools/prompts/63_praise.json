@@ -1,0 +1,188 @@
+{
+ "num": 63,
+ "id": "praise",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones and textures, shot on a full-frame camera with a 35mm lens, shallow depth of field, soft natural light, no text, no letters, no logos, no watermark. The recurring main subject is a Korean woman in her early twenties with long dark hair, wearing a beige trench coat over a white shirt. Supporting people: a young Korean man with short black hair in a navy zip jacket, a young Korean woman with a chin-length bob in a green wool coat, and a Korean woman in her fifties with glasses and a gray cardigan. Everyday Korean settings such as cafes, offices, apartments, parks and shops. All screens, papers, notebooks and signs are blank or blurred.",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature glossy golden hand giving a thumbs-up, a few tiny sparkling stars around it and a small soft mint-green ribbon at the base, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "You did a great job on the presentation.",
+   "ko": "발표 정말 잘했어.",
+   "img_prompt": "the woman clapping lightly toward the older woman with glasses in a bright meeting room, laptop and a blank presentation screen behind them, papers on the table"
+  },
+  {
+   "idx": 2,
+   "en": "I love your new haircut.",
+   "ko": "새 머리 스타일 정말 마음에 들어.",
+   "img_prompt": "the woman touching the freshly cut bob of her friend with a pleased smile in a sunlit cafe, both sitting close with coffee cups"
+  },
+  {
+   "idx": 3,
+   "en": "That dress looks amazing on you.",
+   "ko": "그 드레스 정말 잘 어울려.",
+   "img_prompt": "the friend in a flowing floral dress turning in front of a clothing store mirror, the woman smiling behind her with a shopping bag"
+  },
+  {
+   "idx": 4,
+   "en": "You have a great sense of humor.",
+   "ko": "너는 유머 감각이 정말 좋아.",
+   "img_prompt": "friends at a dinner table bursting into laughter, the man in the navy jacket mid-joke, the woman laughing with a hand over her mouth"
+  },
+  {
+   "idx": 5,
+   "en": "Your English is getting so much better.",
+   "ko": "네 영어 실력이 많이 늘었어.",
+   "img_prompt": "the woman leaning over her friend's open English workbook in a quiet study cafe, impressed, pencil and highlighter beside the book"
+  },
+  {
+   "idx": 6,
+   "en": "Your kimchi is honestly the best.",
+   "ko": "네 김치는 정말 최고야.",
+   "img_prompt": "the woman tasting kimchi from a small dish with chopsticks in a home kitchen, eyes wide with delight, the older woman with glasses smiling beside her"
+  },
+  {
+   "idx": 7,
+   "en": "You're such a good cook.",
+   "ko": "너 정말 요리를 잘한다.",
+   "img_prompt": "the woman standing beside the friend who is stirring a steaming pot in a tidy warm kitchen, both smiling, vegetables on the counter"
+  },
+  {
+   "idx": 8,
+   "en": "Your drawing is beautiful.",
+   "ko": "네 그림 정말 예쁘다.",
+   "img_prompt": "the woman looking closely at an open sketchbook with a pencil landscape drawing held by the man, art room with easels and daylight"
+  },
+  {
+   "idx": 9,
+   "en": "I really admire your patience.",
+   "ko": "너의 인내심이 정말 존경스러워.",
+   "img_prompt": "the woman glancing admiringly at the man who calmly reads a book on a bench in a long quiet ticket hall, people waiting in line behind"
+  },
+  {
+   "idx": 10,
+   "en": "You always make people feel comfortable.",
+   "ko": "너는 항상 사람들을 편하게 해 줘.",
+   "img_prompt": "a small home gathering where the friend with the bob chats warmly with a shy new guest, the woman watching from the side with a soft smile"
+  },
+  {
+   "idx": 11,
+   "en": "What a lovely voice you have!",
+   "ko": "목소리가 정말 좋네요!",
+   "img_prompt": "the friend singing into a microphone in a cozy living room karaoke setup, the woman clapping and laughing on the sofa"
+  },
+  {
+   "idx": 12,
+   "en": "That's a brilliant idea.",
+   "ko": "그거 정말 기발한 생각이야.",
+   "img_prompt": "the woman pointing excitedly at a sketched note on a cafe table covered with colored sticky notes, the man leaning in with a grin"
+  },
+  {
+   "idx": 13,
+   "en": "You're doing better than you think.",
+   "ko": "너는 생각보다 잘하고 있어.",
+   "img_prompt": "the woman sitting beside her friend at a laptop in a public library, one hand on the friend's shoulder, encouraging expression, bookshelves behind"
+  },
+  {
+   "idx": 14,
+   "en": "You make everything look easy.",
+   "ko": "너는 뭐든 쉽게 해내는 것 같아.",
+   "img_prompt": "the man casually flipping food in a pan over a camping stove with one hand, the woman watching with an impressed amused smile, outdoor campsite at dusk"
+  },
+  {
+   "idx": 15,
+   "en": "You're so good with kids.",
+   "ko": "너는 아이들을 정말 잘 다뤄.",
+   "img_prompt": "the friend crouching to eye level with a small child in a park, laughing, the woman watching from a nearby bench with a warm smile"
+  },
+  {
+   "idx": 16,
+   "en": "Your room is so cozy.",
+   "ko": "네 방 정말 아늑하다.",
+   "img_prompt": "the woman looking around a small cozy bedroom with fairy lights, plants and a floor cushion, the friend standing by the window pleased"
+  },
+  {
+   "idx": 17,
+   "en": "You look really happy today.",
+   "ko": "오늘 정말 행복해 보인다.",
+   "img_prompt": "the woman and her friend walking a sunny street with takeaway coffee cups, the friend beaming with a wide smile"
+  },
+  {
+   "idx": 18,
+   "en": "That suit fits you perfectly.",
+   "ko": "그 정장 정말 잘 맞는다.",
+   "img_prompt": "the man in a navy suit adjusting his cuff in front of a tailor shop mirror, the woman giving an approving nod from the side"
+  },
+  {
+   "idx": 19,
+   "en": "You have a good eye for design.",
+   "ko": "너는 디자인 보는 눈이 좋아.",
+   "img_prompt": "the woman and her friend at a desk covered with printed posters and color swatches, the woman holding up one poster approvingly"
+  },
+  {
+   "idx": 20,
+   "en": "Your pronunciation is excellent.",
+   "ko": "발음이 정말 좋아.",
+   "img_prompt": "the woman and her friend wearing headphones in a small language study room with a microphone and textbook, the woman impressed"
+  },
+  {
+   "idx": 21,
+   "en": "You handled that really well.",
+   "ko": "그 상황 정말 잘 처리했어.",
+   "img_prompt": "the woman and the older woman with glasses talking in an office corridor after a meeting, the woman reassuring her with a hand gesture"
+  },
+  {
+   "idx": 22,
+   "en": "I like the way you think.",
+   "ko": "너의 생각 방식이 정말 좋아.",
+   "img_prompt": "the woman and the man on a park bench at golden hour in a deep conversation, the woman nodding with a small smile"
+  },
+  {
+   "idx": 23,
+   "en": "You've been working so hard lately.",
+   "ko": "요즘 정말 열심히 하더라.",
+   "img_prompt": "the woman setting a cup of coffee beside her friend's desk piled with papers in a dim office at night, desk lamp glowing"
+  },
+  {
+   "idx": 24,
+   "en": "Your Korean sounds natural.",
+   "ko": "네 한국어 정말 자연스러워.",
+   "img_prompt": "the woman talking with a young foreign exchange student with light brown hair in a campus courtyard, both smiling, notebooks in hand"
+  },
+  {
+   "idx": 25,
+   "en": "You're the funniest person I know.",
+   "ko": "너는 내가 아는 가장 웃긴 사람이야.",
+   "img_prompt": "the woman and the man laughing hard on a street at night under warm shop lights, the man doubled over"
+  },
+  {
+   "idx": 26,
+   "en": "This song is perfect for your voice.",
+   "ko": "이 노래는 네 목소리에 딱이야.",
+   "img_prompt": "the woman sitting on the floor beside a bluetooth speaker in a living room, gesturing toward it, the friend smiling and singing along"
+  },
+  {
+   "idx": 27,
+   "en": "You have a big heart.",
+   "ko": "너는 마음이 참 넓다.",
+   "img_prompt": "the friend handing a bag of food to an elderly street vendor, the woman watching from a few steps behind with a proud smile, morning market street"
+  },
+  {
+   "idx": 28,
+   "en": "Your handwriting is so neat.",
+   "ko": "글씨 정말 깔끔하다.",
+   "img_prompt": "close view of the woman holding up a handwritten notebook page, the friend's neat writing visible as soft blur, pens and a mug on the desk"
+  },
+  {
+   "idx": 29,
+   "en": "You're a natural at this.",
+   "ko": "너는 이거 정말 타고났어.",
+   "img_prompt": "the woman watching her friend shape a bowl at a pottery wheel in a bright studio, clay on both hands, admiring smile"
+  },
+  {
+   "idx": 30,
+   "en": "You have real talent.",
+   "ko": "너는 진짜 재능이 있어.",
+   "img_prompt": "the woman standing before a small gallery wall of framed black-and-white photographs, turning to the man beside her with admiration"
+  }
+ ]
+}

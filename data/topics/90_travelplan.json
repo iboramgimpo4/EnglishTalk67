@@ -1,0 +1,197 @@
+{
+ "num": 90,
+ "id": "travelplan",
+ "title_ko": "여행 계획",
+ "title_en": "Planning a Trip",
+ "emoji": "🗺️",
+ "category": "여가",
+ "color": "#FEF3C7",
+ "ink": "#B45309",
+ "active": true,
+ "icon": "assets/icons/topic_90.png",
+ "img_dir": "assets/img/travelplan",
+ "audio_dir": "assets/audio/travelplan",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Where should we go this summer?",
+   "ko": "이번 여름에 어디 갈까?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Let's plan a trip together.",
+   "ko": "같이 여행 계획 세우자."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "I only have three days off.",
+   "ko": "나는 쉬는 날이 사흘밖에 없어."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Which dates work for you?",
+   "ko": "너는 며칠이 괜찮아?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Let's go in early August.",
+   "ko": "8월 초에 가자."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "How much do you want to spend?",
+   "ko": "얼마 정도 쓸 생각이야?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "The flight is cheaper at night.",
+   "ko": "밤 비행기가 더 싸."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Should we take the train instead?",
+   "ko": "대신 기차 타는 게 어때?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "I'll look at hotels tonight.",
+   "ko": "오늘 밤에 호텔 알아볼게."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Let's compare a few cities first.",
+   "ko": "먼저 몇 개 도시를 비교해 보자."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "I found a cheap flight.",
+   "ko": "싼 항공편 찾았어."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "We need to book before prices go up.",
+   "ko": "가격 오르기 전에 예약해야 해."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Do we need a visa for that country?",
+   "ko": "그 나라에 비자 필요해?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "How many hours does it take to get there?",
+   "ko": "거기까지 몇 시간 걸려?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Let's make a list of places to see.",
+   "ko": "볼 곳 목록을 만들자."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "We can't do everything in two days.",
+   "ko": "이틀 만에 다 할 수는 없어."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "What do you want to see most?",
+   "ko": "제일 보고 싶은 게 뭐야?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "Should we rent a car there?",
+   "ko": "거기서 렌터카 빌릴까?"
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Let's keep the first day free.",
+   "ko": "첫날은 비워 두자."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "I'll check the weather for next week.",
+   "ko": "다음 주 날씨 좀 확인해 볼게."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "What should I pack?",
+   "ko": "뭐 챙겨야 해?"
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Don't forget your passport.",
+   "ko": "여권 챙기는 거 잊지 마."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Bring comfortable shoes for walking.",
+   "ko": "많이 걸을 테니 편한 신발 챙겨."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Should we buy travel insurance?",
+   "ko": "여행자 보험 들까?"
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "I need to exchange some money.",
+   "ko": "환전을 좀 해야 해."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Let's split the cost in half.",
+   "ko": "비용은 반씩 나누자."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Send me the plan in the group chat.",
+   "ko": "단톡방에 계획 보내 줘."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Let's book the hotel today.",
+   "ko": "오늘 호텔 예약하자."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "What time should we leave?",
+   "ko": "몇 시에 출발할까?"
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "I can't wait for this trip.",
+   "ko": "이번 여행이 너무 기대돼."
+  }
+ ]
+}

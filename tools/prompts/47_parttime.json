@@ -1,0 +1,190 @@
+{
+ "num": 47,
+ "id": "parttime",
+ "title_ko": "아르바이트",
+ "title_en": "A Part-Time Job",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a brown canvas apron, a stainless espresso cup and a small tray with a pastry, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, warm natural light, no text, no letters, no logos, no watermark, blank screens, blank signs and a blank name tag. The setting is a small cozy independent cafe in Seoul with a wooden counter, a stainless espresso machine, a glass pastry case, shelves of cups, warm pendant lights and a few window tables. The recurring subject is a Korean college student woman in her early twenties with a black ponytail, wearing a brown canvas apron over a white shirt and a plain paper cap, her name tag left blank. The cafe manager is a Korean man in his thirties in a black shirt and the same brown apron, and one other young part-timer works beside her.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Are you hiring right now?",
+   "ko": "지금 직원 구해요?",
+   "img_prompt": "the young woman standing at the cafe counter in her jacket, leaning slightly in to ask the manager who is behind the espresso machine"
+  },
+  {
+   "idx": 2,
+   "en": "We have an application form at the counter.",
+   "ko": "카운터에 지원서 있어요.",
+   "img_prompt": "the manager pointing toward a small stack of blank papers on the wooden counter while the woman looks where he points"
+  },
+  {
+   "idx": 3,
+   "en": "Can I fill it out here?",
+   "ko": "여기에서 작성해도 돼요?",
+   "img_prompt": "the woman holding a pen over a blank form at a window table, looking up at the manager passing by with a tray"
+  },
+  {
+   "idx": 4,
+   "en": "Do you have any experience?",
+   "ko": "일해 본 경험 있어요?",
+   "img_prompt": "the manager standing beside her table with his arms crossed and a friendly face, the woman answering with the pen still in her hand"
+  },
+  {
+   "idx": 5,
+   "en": "I worked part-time at a bakery last year.",
+   "ko": "작년에 빵집에서 아르바이트했어요.",
+   "img_prompt": "the woman explaining with both hands shaping an invisible loaf, the manager listening with interest"
+  },
+  {
+   "idx": 6,
+   "en": "Which days can you work?",
+   "ko": "무슨 요일 일할 수 있어요?",
+   "img_prompt": "the manager tapping a blank weekly schedule sheet on the counter, the woman looking at it and deciding"
+  },
+  {
+   "idx": 7,
+   "en": "I'm free after class on weekdays.",
+   "ko": "평일에는 수업 끝나고 시간 돼요.",
+   "img_prompt": "the woman pointing at the schedule sheet with the pen, a backpack leaning against her chair"
+  },
+  {
+   "idx": 8,
+   "en": "Can you start this week?",
+   "ko": "이번 주부터 시작할 수 있어요?",
+   "img_prompt": "the manager asking with an encouraging nod, the woman nodding back with a bright expression"
+  },
+  {
+   "idx": 9,
+   "en": "What's the hourly wage?",
+   "ko": "시급이 어떻게 돼요?",
+   "img_prompt": "the woman asking the question at the counter, the manager holding up his fingers to answer"
+  },
+  {
+   "idx": 10,
+   "en": "You get paid more on weekends.",
+   "ko": "주말은 시급이 더 높아요.",
+   "img_prompt": "the manager explaining with a gesture toward the weekend column of the schedule, the woman listening closely"
+  },
+  {
+   "idx": 11,
+   "en": "What time does the morning shift start?",
+   "ko": "오전 근무는 몇 시에 시작해요?",
+   "img_prompt": "the woman in apron and cap arriving at the cafe door in the morning, the manager unlocking it from inside"
+  },
+  {
+   "idx": 12,
+   "en": "Be here by eight, please.",
+   "ko": "8시까지 나와 주세요.",
+   "img_prompt": "the manager pointing at the round wall clock above the counter while the woman follows his finger"
+  },
+  {
+   "idx": 13,
+   "en": "Is there a break during the shift?",
+   "ko": "근무 중에 쉬는 시간 있어요?",
+   "img_prompt": "the young woman in apron asking the other part-timer behind the counter while wiping a cup"
+  },
+  {
+   "idx": 14,
+   "en": "You get a thirty-minute break.",
+   "ko": "30분 휴식 시간이 있어요.",
+   "img_prompt": "the other part-timer answering while holding up three fingers, both of them half-smiling behind the counter"
+  },
+  {
+   "idx": 15,
+   "en": "Here's your apron and cap.",
+   "ko": "앞치마와 모자 여기 있어요.",
+   "img_prompt": "the manager handing a folded brown apron and a plain paper cap across the counter to the young woman"
+  },
+  {
+   "idx": 16,
+   "en": "What should I do first?",
+   "ko": "뭐부터 하면 돼요?",
+   "img_prompt": "the young woman tying her apron at the back, looking at the manager for instructions, the empty cafe behind her"
+  },
+  {
+   "idx": 17,
+   "en": "Just watch how I make it.",
+   "ko": "제가 만드는 거 보세요.",
+   "img_prompt": "the manager at the espresso machine with a portafilter in hand, the young woman standing close and watching intently"
+  },
+  {
+   "idx": 18,
+   "en": "How do I use this machine?",
+   "ko": "이 기계는 어떻게 써요?",
+   "img_prompt": "the young woman with her hand on the steam wand, turning to the manager beside her"
+  },
+  {
+   "idx": 19,
+   "en": "Could you wipe the tables?",
+   "ko": "테이블 좀 닦아 줄래요?",
+   "img_prompt": "the young woman holding a damp cloth and a small spray bottle, looking toward the window tables"
+  },
+  {
+   "idx": 20,
+   "en": "I dropped a cup. I'm sorry.",
+   "ko": "컵을 떨어뜨렸어요. 죄송합니다.",
+   "img_prompt": "the young woman crouching with a cloth over broken shards of a white cup on the floor, apologizing to the manager standing over her"
+  },
+  {
+   "idx": 21,
+   "en": "Don't worry. It happens.",
+   "ko": "괜찮아요. 그럴 수 있죠.",
+   "img_prompt": "the manager kneeling down to help pick up the pieces with a reassuring expression, the young woman still apologetic"
+  },
+  {
+   "idx": 22,
+   "en": "Can I switch shifts with someone?",
+   "ko": "다른 사람이랑 근무를 바꿀 수 있어요?",
+   "img_prompt": "the young woman holding her phone to her ear behind the counter, talking to the manager who is weighing coffee beans"
+  },
+  {
+   "idx": 23,
+   "en": "I need Saturday off next week.",
+   "ko": "다음 주 토요일은 쉬어야 해요.",
+   "img_prompt": "the young woman speaking to the manager at the counter with an apologetic look, a textbook visible in her open bag"
+  },
+  {
+   "idx": 24,
+   "en": "The afternoon shift is always busy.",
+   "ko": "오후 근무는 항상 바빠.",
+   "img_prompt": "the two young part-timers rushing behind the counter with a line of customers at the register, cups crowding the machine"
+  },
+  {
+   "idx": 25,
+   "en": "When is payday?",
+   "ko": "월급은 언제 나와요?",
+   "img_prompt": "the young woman at the counter with her phone in hand, asking the manager who is checking something in a small notebook"
+  },
+  {
+   "idx": 26,
+   "en": "It's on the tenth of every month.",
+   "ko": "매달 10일이에요.",
+   "img_prompt": "the manager answering while tapping a date on a plain wall calendar whose pages are blank and unmarked, the woman nodding"
+  },
+  {
+   "idx": 27,
+   "en": "Are you covering my shift tonight?",
+   "ko": "오늘 저녁 내 근무 대신 서 주는 거야?",
+   "img_prompt": "the young woman in her jacket at the counter, asking the other part-timer who is already tying on an apron"
+  },
+  {
+   "idx": 28,
+   "en": "I'm going to quit next month.",
+   "ko": "다음 달에 그만두려고 해.",
+   "img_prompt": "the young woman talking quietly with the other part-timer in the back corner of the cafe, both leaning against the counter"
+  },
+  {
+   "idx": 29,
+   "en": "Thank you for everything.",
+   "ko": "그동안 정말 고마웠어요.",
+   "img_prompt": "the young woman bowing slightly to the manager with both hands in front of her, her apron folded on the counter"
+  },
+  {
+   "idx": 30,
+   "en": "I learned a lot from this job.",
+   "ko": "이 일에서 많이 배웠어.",
+   "img_prompt": "the young woman walking out of the cafe in the evening, looking back over her shoulder at the warm lit window with a small smile"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "num": 59,
+ "id": "birthday",
+ "title_ko": "생일 파티",
+ "title_en": "A Birthday Party",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature two-layer birthday cake with white frosting, pink rosettes and three lit gold candles, a few glossy pastel balloons floating beside it and a small wrapped gift box, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no logos, no watermark. A cozy Korean apartment living room decorated for a birthday: paper garlands, clusters of pastel balloons, a low table with a frosted cake and wrapped gifts, warm string lights and a fabric sofa. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a beige trench coat over a white shirt, hosting the party. Guests: a young Korean man with short black hair in a navy zip jacket, a young Korean woman with a chin-length bob in a green wool coat, and a father in his fifties with glasses in a striped shirt.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Happy birthday!",
+   "ko": "생일 축하해!",
+   "img_prompt": "confetti in the air and a cake with lit candles in front of the laughing woman, the guests clapping around the table"
+  },
+  {
+   "idx": 2,
+   "en": "Thank you for coming.",
+   "ko": "와 줘서 고마워.",
+   "img_prompt": "the woman at the apartment door welcoming a guest with a one-armed hug, warm string lights and balloons behind her"
+  },
+  {
+   "idx": 3,
+   "en": "We're throwing a surprise party for Dad.",
+   "ko": "아빠 깜짝 파티를 열 거야.",
+   "img_prompt": "the woman and the friend whispering by the door with balloons in hand, the father visible down the hallway walking toward them unaware"
+  },
+  {
+   "idx": 4,
+   "en": "Did you get the invitation?",
+   "ko": "초대장 받았어?",
+   "img_prompt": "the woman handing a small folded paper invitation card to the friend at a cafe table, envelopes scattered beside their cups"
+  },
+  {
+   "idx": 5,
+   "en": "The party starts at seven.",
+   "ko": "파티는 7시에 시작해.",
+   "img_prompt": "the woman pointing at the wall clock while carrying a stack of paper plates, the friend arriving at the door with a bag"
+  },
+  {
+   "idx": 6,
+   "en": "Can you help me decorate?",
+   "ko": "장식하는 것 좀 도와줄래?",
+   "img_prompt": "the woman and the friend standing on chairs hanging a paper garland along the living room wall, tape in her mouth"
+  },
+  {
+   "idx": 7,
+   "en": "Where should we put the balloons?",
+   "ko": "풍선은 어디에 달까?",
+   "img_prompt": "the woman holding a bunch of pastel balloons up toward the ceiling with a questioning smile, scanning the room"
+  },
+  {
+   "idx": 8,
+   "en": "I ordered the cake yesterday.",
+   "ko": "어제 케이크를 주문했어.",
+   "img_prompt": "the woman at a bakery counter receiving a white cake box tied with ribbon from a baker in an apron"
+  },
+  {
+   "idx": 9,
+   "en": "Let's light the candles.",
+   "ko": "초에 불을 붙이자.",
+   "img_prompt": "the woman touching a match to a candle on the cake while the friend cups a hand beside it to shield the flame"
+  },
+  {
+   "idx": 10,
+   "en": "Make a wish and blow out the candles.",
+   "ko": "소원 빌고 초 끄세요.",
+   "img_prompt": "the father leaning over the cake with his eyes closed and cheeks round while the woman and guests smile behind him"
+  },
+  {
+   "idx": 11,
+   "en": "How old are you now?",
+   "ko": "이제 몇 살이야?",
+   "img_prompt": "the woman holding up both hands with fingers spread in front of the seated guest, teasing grin, cake on the table"
+  },
+  {
+   "idx": 12,
+   "en": "I can't believe you're already twenty.",
+   "ko": "벌써 스무 살이라니 믿기지 않아.",
+   "img_prompt": "the woman laughing in disbelief at the dining table with one hand on her forehead, the guest grinning across from her"
+  },
+  {
+   "idx": 13,
+   "en": "Here's a little something for you.",
+   "ko": "작은 선물이야.",
+   "img_prompt": "the woman holding out a wrapped gift box with both hands toward the guest, ribbon curled on top"
+  },
+  {
+   "idx": 14,
+   "en": "Can I open it now?",
+   "ko": "지금 열어 봐도 돼?",
+   "img_prompt": "the guest with the gift box half unwrapped on her lap looking up with a bright questioning face, the woman nodding"
+  },
+  {
+   "idx": 15,
+   "en": "I love it! Thank you so much.",
+   "ko": "너무 마음에 들어! 정말 고마워.",
+   "img_prompt": "the guest hugging a soft knit scarf against her cheek with a delighted expression, torn wrapping paper on the sofa beside her"
+  },
+  {
+   "idx": 16,
+   "en": "Let's take a group photo.",
+   "ko": "다 같이 단체 사진 찍자.",
+   "img_prompt": "the guests crowding together behind the sofa toward a phone propped on a tripod, the woman leaning in at the edge"
+  },
+  {
+   "idx": 17,
+   "en": "Sing along with us!",
+   "ko": "다 같이 노래 부르자!",
+   "img_prompt": "the guests around the table clapping and singing with open mouths while the woman conducts them with both hands"
+  },
+  {
+   "idx": 18,
+   "en": "Cut the cake, please.",
+   "ko": "케이크 좀 잘라 줘.",
+   "img_prompt": "the woman handing a knife to the father over the cake, plates stacked at the end of the table"
+  },
+  {
+   "idx": 19,
+   "en": "Who wants more cake?",
+   "ko": "케이크 더 먹을 사람?",
+   "img_prompt": "the woman holding out the cake knife toward the guests with a raised eyebrow, plates with crumbs on the table"
+  },
+  {
+   "idx": 20,
+   "en": "There's plenty of food, help yourself.",
+   "ko": "음식 많으니까 많이 먹어.",
+   "img_prompt": "the woman gesturing at the table loaded with dishes while a guest reaches for a serving spoon"
+  },
+  {
+   "idx": 21,
+   "en": "The party was so much fun.",
+   "ko": "파티 정말 즐거웠어.",
+   "img_prompt": "the guests chatting on the sofa with plates on their laps, the woman leaning back with a relaxed happy smile"
+  },
+  {
+   "idx": 22,
+   "en": "Thanks for the lovely evening.",
+   "ko": "멋진 저녁 고마웠어.",
+   "img_prompt": "the woman seeing the last guest off at the door with a wave, balloons and garlands behind her in the dim apartment"
+  },
+  {
+   "idx": 23,
+   "en": "Sorry I couldn't come to your party.",
+   "ko": "네 파티에 못 가서 미안해.",
+   "img_prompt": "the woman sitting on the sofa with her phone at her ear and a sincerely sorry expression, one hand at the back of her neck, balloons, a cake and a ribboned gift box around her"
+  },
+  {
+   "idx": 24,
+   "en": "I left your gift at home.",
+   "ko": "네 선물을 집에 두고 왔어.",
+   "img_prompt": "the woman arriving at a restaurant table empty handed with a sheepish grimace, the guest already seated and laughing"
+  },
+  {
+   "idx": 25,
+   "en": "Let's have dinner for your birthday next week.",
+   "ko": "다음 주에 생일 기념으로 저녁 먹자.",
+   "img_prompt": "the woman and the friend at a quiet restaurant table with menus lying flat and a small candle between them"
+  },
+  {
+   "idx": 26,
+   "en": "The candles won't stay lit.",
+   "ko": "초가 자꾸 꺼져.",
+   "img_prompt": "the woman striking another match at the cake while one candle smokes out, the guests laughing around the table"
+  },
+  {
+   "idx": 27,
+   "en": "Everyone hide, she's coming!",
+   "ko": "다들 숨어, 그분 오셔!",
+   "img_prompt": "the woman pressing a finger to her lips at the half-open door, guests crouched behind the sofa in the dark with the lights off"
+  },
+  {
+   "idx": 28,
+   "en": "Blow them all out in one breath.",
+   "ko": "한 번에 초 다 끄세요.",
+   "img_prompt": "the father leaning toward the cake with full cheeks and a camera flash lighting the room, the woman's phone raised to record"
+  },
+  {
+   "idx": 29,
+   "en": "Let's celebrate with some music.",
+   "ko": "음악 틀고 축하하자.",
+   "img_prompt": "the woman holding a small speaker above her head while the guests dance in the living room, balloons drifting around them"
+  },
+  {
+   "idx": 30,
+   "en": "Text me the photos later.",
+   "ko": "사진은 나중에 문자로 보내 줘.",
+   "img_prompt": "the woman and the friend sitting on the sofa looking at her phone together, balloons and garlands in the background"
+  }
+ ]
+}

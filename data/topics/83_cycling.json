@@ -1,0 +1,197 @@
+{
+ "num": 83,
+ "id": "cycling",
+ "title_ko": "자전거",
+ "title_en": "Riding a Bike",
+ "emoji": "🚲",
+ "category": "스포츠",
+ "color": "#DCFCE7",
+ "ink": "#15803D",
+ "active": true,
+ "icon": "assets/icons/topic_83.png",
+ "img_dir": "assets/img/cycling",
+ "audio_dir": "assets/audio/cycling",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Let's ride our bikes along the river.",
+   "ko": "강변을 따라 자전거 타자."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Can I borrow your bike for an hour?",
+   "ko": "네 자전거 한 시간만 빌려도 돼?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "My front tire is flat.",
+   "ko": "앞바퀴에 바람이 빠졌어."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "I need to pump up the tires.",
+   "ko": "바퀴에 바람 좀 넣어야 해."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "My chain keeps coming off.",
+   "ko": "체인이 자꾸 빠져."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "The brakes feel too loose.",
+   "ko": "브레이크가 너무 헐거운 것 같아."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Can you fix a flat tire?",
+   "ko": "펑크 난 타이어 고칠 수 있어요?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "How much is it to rent a bike for a day?",
+   "ko": "자전거 하루 빌리는 데 얼마예요?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Do I need to leave my ID for the rental?",
+   "ko": "자전거 빌릴 때 신분증 맡겨야 해요?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Put on your helmet before you ride.",
+   "ko": "타기 전에 헬멧 써."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Watch out for cars when you turn left.",
+   "ko": "왼쪽으로 돌 때 차 조심해."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Don't ride on the sidewalk.",
+   "ko": "인도에서 타면 안 돼."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Ring your bell if people are in the way.",
+   "ko": "사람들이 앞에 있으면 벨 울려."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "My seat is too low.",
+   "ko": "안장이 너무 낮아."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Can you raise the saddle a little?",
+   "ko": "안장을 조금 올려 줄래?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Let's take the riverside bike path.",
+   "ko": "강변 자전거길로 가자."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Shift to a lower gear on the hill.",
+   "ko": "오르막에서는 기어를 낮춰."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "My legs are burning on this hill.",
+   "ko": "이 언덕에서 다리가 터질 것 같아."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Let's stop at the convenience store for water.",
+   "ko": "편의점에 들러서 물 사자."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "I'll race you to the bridge.",
+   "ko": "저 다리까지 내가 이길게."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "Slow down on the downhill.",
+   "ko": "내리막에서는 속도 줄여."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "The path is crowded with people today.",
+   "ko": "오늘 길에 사람이 많네."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "How far did we ride?",
+   "ko": "우리 얼마나 탔어?"
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "We rode about twenty kilometers.",
+   "ko": "우리 이십 킬로미터쯤 탔어."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Let's lock the bikes here.",
+   "ko": "여기에 자전거 세워 두자."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Where can we park the bikes?",
+   "ko": "자전거는 어디에 세워?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "It's getting dark. Turn on your light.",
+   "ko": "어두워지네. 라이트 켜."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "My hands are freezing without gloves.",
+   "ko": "장갑 없이 타니까 손이 얼어."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Let's stretch before we go home.",
+   "ko": "집에 가기 전에 스트레칭하자."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Let's do this again next weekend.",
+   "ko": "다음 주말에 또 타자."
+  }
+ ]
+}

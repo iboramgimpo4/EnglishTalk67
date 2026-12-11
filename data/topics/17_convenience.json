@@ -1,0 +1,197 @@
+{
+ "num": 17,
+ "id": "convenience",
+ "title_ko": "편의점에서",
+ "title_en": "At the Convenience Store",
+ "emoji": "🏪",
+ "category": "쇼핑",
+ "color": "#E0F2FE",
+ "ink": "#0369A1",
+ "active": true,
+ "icon": "assets/icons/topic_17.png",
+ "img_dir": "assets/img/convenience",
+ "audio_dir": "assets/audio/convenience",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Is this store open all night?",
+   "ko": "이 편의점 밤새 열어요?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Where can I find the instant noodles?",
+   "ko": "컵라면은 어디에 있어요?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Do you have hot water for the noodles?",
+   "ko": "라면 끓일 뜨거운 물 있어요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Can I use the microwave?",
+   "ko": "전자레인지 써도 되나요?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Could you heat this up for me?",
+   "ko": "이거 좀 데워 주시겠어요?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "How many minutes should I heat it?",
+   "ko": "몇 분 돌려야 돼요?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Where are the chopsticks and spoons?",
+   "ko": "젓가락이랑 숟가락은 어디에 있어요?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Is there a table where I can eat?",
+   "ko": "먹을 수 있는 자리 있어요?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "I'd like a bottle of water, please.",
+   "ko": "생수 한 병 주세요."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Do you have cold drinks?",
+   "ko": "찬 음료 있어요?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Where is the coffee machine?",
+   "ko": "커피 머신은 어디에 있어요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "How much is this coffee?",
+   "ko": "이 커피 얼마예요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Can I pay at the counter?",
+   "ko": "계산은 카운터에서 해요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Do you sell phone chargers?",
+   "ko": "휴대폰 충전기 파나요?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "My phone is dead. Is there a charger I can borrow?",
+   "ko": "핸드폰이 꺼졌는데 충전기 빌릴 수 있어요?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Do you have an umbrella?",
+   "ko": "우산 있어요?"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Do you sell batteries?",
+   "ko": "건전지 팔아요?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "Can I top up my transit card here?",
+   "ko": "교통카드 충전할 수 있어요?"
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Is there an ATM nearby?",
+   "ko": "근처에 ATM 있어요?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Do I need to show my ID?",
+   "ko": "신분증 보여 드려야 해요?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "Where do I throw away the trash?",
+   "ko": "쓰레기는 어디에 버려요?"
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Can I eat this outside?",
+   "ko": "이거 밖에서 먹어도 되나요?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Do you have any hot snacks?",
+   "ko": "따뜻한 간식 있나요?"
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Is this the only brand you have?",
+   "ko": "이 브랜드밖에 없어요?"
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Just these two, please.",
+   "ko": "이거 두 개만 주세요."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Can I return this tomorrow?",
+   "ko": "이거 내일 반품할 수 있어요?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Is there a restroom I can use?",
+   "ko": "화장실 좀 써도 될까요?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Can I have a straw?",
+   "ko": "빨대 하나 주시겠어요?"
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Thank you, that's all.",
+   "ko": "감사합니다, 그게 다예요."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "This convenience store is really handy.",
+   "ko": "이 편의점은 정말 편리하네요."
+  }
+ ]
+}

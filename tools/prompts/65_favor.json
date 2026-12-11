@@ -1,0 +1,188 @@
+{
+ "num": 65,
+ "id": "favor",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones and textures, shot on a full-frame camera with a 35mm lens, shallow depth of field, soft natural light, no text, no letters, no logos, no watermark. The recurring main subject is a Korean woman in her early twenties with long dark hair, wearing a beige trench coat over a white shirt. Supporting people: a young Korean man with short black hair in a navy zip jacket, a young Korean woman with a chin-length bob in a green wool coat, and a Korean woman in her fifties with glasses and a gray cardigan. Everyday Korean settings such as apartments, cafes, offices, streets, shops and schools. All screens, boards, papers and signs are blank or blurred.",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature pair of open hands, one passing a small sealed cream envelope to the other, a soft light-blue ribbon loop beneath them, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Could you do me a favor?",
+   "ko": "부탁 하나 들어줄 수 있어?",
+   "img_prompt": "the woman leaning toward her friend across a cafe table with a hopeful apologetic smile, hands clasped together on the table"
+  },
+  {
+   "idx": 2,
+   "en": "Can I ask you for a small favor?",
+   "ko": "작은 부탁 하나 해도 될까?",
+   "img_prompt": "the woman standing at the man's office desk holding a small sticky note, hesitant smile, monitor turned away"
+  },
+  {
+   "idx": 3,
+   "en": "Would you mind opening the window?",
+   "ko": "창문 좀 열어 줄래요?",
+   "img_prompt": "the woman pointing toward a closed window in a warm stuffy office, the older woman with glasses turning from her desk"
+  },
+  {
+   "idx": 4,
+   "en": "Could you turn down the TV a little?",
+   "ko": "TV 소리 좀 줄여 줄래?",
+   "img_prompt": "the woman on a living room sofa holding a book, gesturing toward the television while the man holds the remote, evening lamplight"
+  },
+  {
+   "idx": 5,
+   "en": "Could you watch my bag for a minute?",
+   "ko": "내 가방 잠깐만 봐 줄래?",
+   "img_prompt": "the woman setting her canvas tote bag down beside her friend at a cafe and pointing toward the back of the room"
+  },
+  {
+   "idx": 6,
+   "en": "Could you hand me a napkin?",
+   "ko": "냅킨 좀 건네줄래?",
+   "img_prompt": "the woman reaching out at a dinner table while the man hands her a folded paper napkin, dishes between them"
+  },
+  {
+   "idx": 7,
+   "en": "Can I borrow your umbrella?",
+   "ko": "우산 좀 빌릴 수 있어?",
+   "img_prompt": "the woman at a shop entrance looking out at rain, her friend holding out a folded umbrella with a smile"
+  },
+  {
+   "idx": 8,
+   "en": "Could I borrow your charger for ten minutes?",
+   "ko": "충전기 10분만 빌려도 될까?",
+   "img_prompt": "the woman pointing at a wall outlet beside a library desk, her friend unwinding a white charging cable from her bag"
+  },
+  {
+   "idx": 9,
+   "en": "Could you help me carry these boxes upstairs?",
+   "ko": "이 상자들 위층으로 옮기는 것 좀 도와줄래?",
+   "img_prompt": "the woman with a cardboard box in her arms on an apartment stairwell landing, the man climbing toward her with a grin"
+  },
+  {
+   "idx": 10,
+   "en": "Would you mind saving my seat?",
+   "ko": "내 자리 좀 맡아 줄래요?",
+   "img_prompt": "the woman draping her jacket over a lecture hall chair, asking her friend in the next seat who nods"
+  },
+  {
+   "idx": 11,
+   "en": "Could you let me know when you're free?",
+   "ko": "시간 될 때 알려 줄래?",
+   "img_prompt": "the woman holding a small paper planner in an office hallway, the older woman with glasses checking her phone calendar"
+  },
+  {
+   "idx": 12,
+   "en": "Can you keep a secret?",
+   "ko": "비밀 지켜 줄 수 있어?",
+   "img_prompt": "the woman whispering into her friend's ear with a hand cupped in a school corridor, lockers behind them"
+  },
+  {
+   "idx": 13,
+   "en": "Could you remind me to call my mom tonight?",
+   "ko": "오늘 밤에 엄마한테 전화하라고 알려 줄래?",
+   "img_prompt": "the woman on a sofa holding her phone, the man beside her setting an alarm on his own phone, living room evening"
+  },
+  {
+   "idx": 14,
+   "en": "Would you mind walking me home?",
+   "ko": "집까지 같이 걸어 줄래요?",
+   "img_prompt": "the woman gesturing down a quiet residential street at dusk, the man beside her nodding, street lamps coming on"
+  },
+  {
+   "idx": 15,
+   "en": "Could you help me with my move on Saturday?",
+   "ko": "이번 토요일 이사 좀 도와줄래?",
+   "img_prompt": "the woman taping a cardboard box in a half-packed room, asking the man who holds a roll of tape"
+  },
+  {
+   "idx": 16,
+   "en": "Can you pick up some milk on your way home?",
+   "ko": "집에 오는 길에 우유 좀 사다 줄래?",
+   "img_prompt": "the woman on the phone in a kitchen with the refrigerator door open and an empty shelf visible"
+  },
+  {
+   "idx": 17,
+   "en": "Could you water my plants while I'm away?",
+   "ko": "내가 없는 동안 화분에 물 좀 줘 줄래?",
+   "img_prompt": "the woman handing house keys to her friend by a sunny window full of potted plants, a small watering can on the sill"
+  },
+  {
+   "idx": 18,
+   "en": "Would you mind feeding my cat this weekend?",
+   "ko": "이번 주말에 고양이 밥 좀 줘 줄래요?",
+   "img_prompt": "the woman holding a gray cat in her kitchen, her friend holding a bag of cat food and smiling"
+  },
+  {
+   "idx": 19,
+   "en": "Could you give me a ride to the station?",
+   "ko": "역까지 태워 줄래?",
+   "img_prompt": "the woman with a rolling suitcase at the curb, the man opening the passenger door of his car for her"
+  },
+  {
+   "idx": 20,
+   "en": "Can you wait a little longer?",
+   "ko": "조금만 더 기다려 줄래?",
+   "img_prompt": "the woman at a ticket counter with an open wallet, asking the clerk to wait while she searches her card"
+  },
+  {
+   "idx": 21,
+   "en": "It's too noisy. I can't hear you.",
+   "ko": "너무 시끄러워서 잘 안 들려.",
+   "img_prompt": "the woman leaning in with a hand cupped to her ear at a noisy crowded restaurant, her friend across the table leaning closer to repeat"
+  },
+  {
+   "idx": 22,
+   "en": "Is it okay if I use your bathroom?",
+   "ko": "화장실 좀 써도 될까요?",
+   "img_prompt": "the woman half out of her coat at a friend's apartment door, the friend gesturing inside with a smile"
+  },
+  {
+   "idx": 23,
+   "en": "Can I join your game?",
+   "ko": "나도 게임에 끼어도 돼?",
+   "img_prompt": "the woman approaching a cafe table where two friends play a board game, hopeful expression, chair in hand"
+  },
+  {
+   "idx": 24,
+   "en": "Could you check my essay?",
+   "ko": "내 에세이 좀 봐 줄래?",
+   "img_prompt": "the woman handing printed pages to the older woman with glasses at a desk with a red pen, classroom afternoon"
+  },
+  {
+   "idx": 25,
+   "en": "Would you mind explaining that one more time?",
+   "ko": "그거 한 번만 더 설명해 줄래요?",
+   "img_prompt": "the woman seated with a notebook while the man points at simple shapes drawn on a whiteboard, office study room"
+  },
+  {
+   "idx": 26,
+   "en": "Could you hold the elevator, please?",
+   "ko": "엘리베이터 좀 잡아 줘요!",
+   "img_prompt": "the woman hurrying down an apartment corridor toward an elevator where the man holds the door open"
+  },
+  {
+   "idx": 27,
+   "en": "Can you cover my shift tomorrow?",
+   "ko": "내일 내 근무 대신 맡아 줄래?",
+   "img_prompt": "the woman in a cafe apron with hands together asking the man in the same apron in the staff area, espresso machine behind"
+  },
+  {
+   "idx": 28,
+   "en": "Could you keep it down a bit?",
+   "ko": "조금만 조용히 해 줄래?",
+   "img_prompt": "the woman in a library study area gesturing with an apologetic smile to two young students chatting at the next table"
+  },
+  {
+   "idx": 29,
+   "en": "Could you give me some advice?",
+   "ko": "조언 좀 해 줄래?",
+   "img_prompt": "the woman with a worried expression on a park bench, the older woman with glasses listening attentively beside her"
+  },
+  {
+   "idx": 30,
+   "en": "Thanks in advance for your help.",
+   "ko": "미리 고마워.",
+   "img_prompt": "the woman at a bus stop in morning light typing on her phone with a small smile, backpack on her shoulder"
+  }
+ ]
+}

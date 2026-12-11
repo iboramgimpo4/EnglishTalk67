@@ -1,0 +1,190 @@
+{
+ "num": 54,
+ "id": "cooking",
+ "title_ko": "요리하기",
+ "title_en": "Cooking",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a black frying pan with a sunny-side-up egg, a wooden spatula, a small steel pot of soup, a red tomato and a sprig of green herbs arranged together, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, warm soft daylight from a window, no text, no letters, no numbers, no logos, no watermark, and nothing readable on any package, label, recipe card, phone screen or cookbook. A small tidy Korean apartment kitchen with white cabinets, a gas stove, a wooden cutting board, stainless steel pots and a window over the sink. The recurring subject is a Korean woman in her early twenties with long dark hair in a loose ponytail, wearing a cream knit sweater with the sleeves pushed up and a light gray apron. Her mother is a Korean woman in her fifties with short permed hair, and her friend is a Korean woman of the same age with a short bob.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "I'm going to cook dinner at home tonight.",
+   "ko": "오늘 저녁은 집에서 해 먹을 거예요.",
+   "img_prompt": "the woman standing at the kitchen counter laying out vegetables and a cutting board, apron on, evening light"
+  },
+  {
+   "idx": 2,
+   "en": "Do we have all the ingredients for this recipe?",
+   "ko": "이 요리 재료가 다 있어?",
+   "img_prompt": "the woman opening the refrigerator and looking inside at shelves of fresh food, her mother nearby"
+  },
+  {
+   "idx": 3,
+   "en": "Let me check the recipe one more time.",
+   "ko": "레시피를 한 번 더 확인해 볼게.",
+   "img_prompt": "the woman holding a blank recipe card and reading it closely, ingredients spread on the counter"
+  },
+  {
+   "idx": 4,
+   "en": "Could you chop the onions for me?",
+   "ko": "양파 좀 썰어 줄래?",
+   "img_prompt": "her mother cutting onions on a wooden board while the woman washes vegetables at the sink"
+  },
+  {
+   "idx": 5,
+   "en": "Cut the vegetables into small pieces.",
+   "ko": "채소를 작게 잘라 주세요.",
+   "img_prompt": "close view of hands with a kitchen knife cutting carrots and zucchini into small pieces on a board"
+  },
+  {
+   "idx": 6,
+   "en": "Boil some water in a big pot.",
+   "ko": "큰 냄비에 물을 끓여.",
+   "img_prompt": "the woman pouring water from a kettle into a large stainless steel pot on the gas stove"
+  },
+  {
+   "idx": 7,
+   "en": "How long should I boil the noodles?",
+   "ko": "면은 얼마나 삶아야 해?",
+   "img_prompt": "the woman lifting noodles with chopsticks out of a boiling pot, steam rising"
+  },
+  {
+   "idx": 8,
+   "en": "Turn down the heat a little.",
+   "ko": "불을 조금 줄여.",
+   "img_prompt": "the woman turning the gas stove knob down while a pot simmers with a lid half open"
+  },
+  {
+   "idx": 9,
+   "en": "The pan is too hot.",
+   "ko": "팬이 너무 뜨거워.",
+   "img_prompt": "a smoking frying pan on the burner with the woman stepping back and holding a spatula"
+  },
+  {
+   "idx": 10,
+   "en": "Add a spoonful of salt.",
+   "ko": "소금 한 숟가락 넣어.",
+   "img_prompt": "the woman sprinkling salt from a small spoon into a simmering pot of soup"
+  },
+  {
+   "idx": 11,
+   "en": "Stir it slowly so it doesn't burn.",
+   "ko": "타지 않게 천천히 저어.",
+   "img_prompt": "her mother stirring a thick sauce in a pan with a wooden spoon, calm steady motion"
+  },
+  {
+   "idx": 12,
+   "en": "Let it cook for ten more minutes.",
+   "ko": "10분만 더 익혀.",
+   "img_prompt": "the woman setting a small kitchen timer on the counter beside a covered pot"
+  },
+  {
+   "idx": 13,
+   "en": "Cover the pot with a lid.",
+   "ko": "냄비에 뚜껑을 덮어.",
+   "img_prompt": "the woman placing a glass lid on a steaming pot, condensation on the glass"
+  },
+  {
+   "idx": 14,
+   "en": "Preheat the oven to 180 degrees.",
+   "ko": "오븐을 180도로 예열해 주세요.",
+   "img_prompt": "the woman turning the oven dial in a built-in kitchen oven, blue flame light inside"
+  },
+  {
+   "idx": 15,
+   "en": "Put the tray in the middle of the oven.",
+   "ko": "오븐 가운데에 팬을 넣어.",
+   "img_prompt": "the woman sliding a baking tray of vegetables into the middle rack of the oven"
+  },
+  {
+   "idx": 16,
+   "en": "It smells really good in here.",
+   "ko": "여기 좋은 냄새가 나네.",
+   "img_prompt": "the woman closing her eyes and smiling while steam rises from a pot on the stove"
+  },
+  {
+   "idx": 17,
+   "en": "Taste it and tell me if it needs more salt.",
+   "ko": "맛보고 소금이 더 필요한지 말해 줘.",
+   "img_prompt": "her mother tasting soup from a ladle, the woman watching and waiting"
+  },
+  {
+   "idx": 18,
+   "en": "It needs a little more sugar.",
+   "ko": "설탕이 조금 더 필요해.",
+   "img_prompt": "the woman adding sugar from a small bowl into a pan of simmering sauce"
+  },
+  {
+   "idx": 19,
+   "en": "I think I added too much pepper.",
+   "ko": "후추를 너무 많이 넣은 것 같아.",
+   "img_prompt": "the woman frowning at a dish on the counter with a pepper grinder beside it"
+  },
+  {
+   "idx": 20,
+   "en": "Something is burning on the stove.",
+   "ko": "가스레인지에서 뭔가 타고 있어.",
+   "img_prompt": "thin smoke rising from a pan on the stove, the woman hurrying over with a spatula"
+  },
+  {
+   "idx": 21,
+   "en": "I burned the first pancake.",
+   "ko": "첫 팬케이크를 태웠어.",
+   "img_prompt": "the woman holding up a dark burnt pancake on a spatula over a griddle, a stack of good ones beside"
+  },
+  {
+   "idx": 22,
+   "en": "Don't worry, it still tastes fine.",
+   "ko": "걱정 마, 그래도 맛은 괜찮아.",
+   "img_prompt": "her mother laughing and taking a bite of pancake, the woman smiling shyly"
+  },
+  {
+   "idx": 23,
+   "en": "Can you hand me a bigger bowl?",
+   "ko": "더 큰 그릇 좀 줘.",
+   "img_prompt": "the woman reaching across the counter toward a large mixing bowl held by her mother"
+  },
+  {
+   "idx": 24,
+   "en": "Mix the eggs and milk together.",
+   "ko": "달걀과 우유를 함께 섞어.",
+   "img_prompt": "the woman and her mother standing side by side at the kitchen counter, beating eggs and milk together in a large glass bowl with a whisk, both smiling, fully framed from the waist up with space above their heads"
+  },
+  {
+   "idx": 25,
+   "en": "This is my first time making this dish.",
+   "ko": "이 요리는 처음 만들어 봐.",
+   "img_prompt": "the woman concentrating on a cookbook propped open beside the stove with a pan in front of her"
+  },
+  {
+   "idx": 26,
+   "en": "Where did you learn to cook this?",
+   "ko": "이거 어디서 배웠어?",
+   "img_prompt": "the woman and her mother talking across the kitchen counter with a finished dish between them"
+  },
+  {
+   "idx": 27,
+   "en": "Cooking together is more fun.",
+   "ko": "같이 요리하니까 더 재밌다.",
+   "img_prompt": "the woman and her mother side by side at the counter, both laughing while chopping vegetables"
+  },
+  {
+   "idx": 28,
+   "en": "Let's clean the pans after we eat.",
+   "ko": "먹고 나서 팬을 씻자.",
+   "img_prompt": "the woman and her mother sitting at a small dining table with a finished meal, dirty pans visible in the kitchen behind"
+  },
+  {
+   "idx": 29,
+   "en": "There's enough left for tomorrow's lunch.",
+   "ko": "내일 점심으로 먹을 만큼 남았어.",
+   "img_prompt": "the woman spooning leftover food into a glass container on the counter"
+  },
+  {
+   "idx": 30,
+   "en": "I want to try making bread next time.",
+   "ko": "다음엔 빵을 만들어 보고 싶어.",
+   "img_prompt": "the woman looking at a loaf of fresh bread on the counter, flour dusted on her hands"
+  }
+ ]
+}

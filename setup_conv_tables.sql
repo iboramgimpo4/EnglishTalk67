@@ -1,0 +1,144 @@
+-- ============================================================
+--  말하기 영어 90 · Supabase 테이블
+--  기존 단어장 프로젝트(SNword2000, lrshkvzgbxefanylvbrw)에 그대로 추가한다.
+--  Supabase 대시보드 → SQL Editor → 아래 전체를 붙여 넣고 RUN.
+--  (실행 전에 백업을 권장합니다. 테이블 이름은 모두 conv_ 로 시작해
+--   words / profiles / progress 등 기존 단어장 테이블은 건드리지 않습니다.)
+-- ============================================================
+
+begin;
+
+-- ── 1. 학습 진행: 학생 × 토픽 × 학습종류 한 줄 ──────────────
+create table if not exists public.conv_progress (
+  id          bigserial primary key,
+  learner     text not null check (char_length(learner) between 1 and 20),
+  user_id     uuid references public.profiles(id) on delete set null,
+  topic_id    text not null,
+  kind        text not null check (kind in ('practice','match','find','read','order','quiz')),
+  best        numeric(6,4),                       -- 0~1 비율 또는 점수
+  detail      jsonb not null default '{}'::jsonb, -- 세트 수, 오답 수 등
+  created_at  timestamptz not null default now(),
+  updated_at  timestamptz not null default now(),
+  unique (learner, topic_id, kind)
+);
+
+create index if not exists conv_progress_user_idx  on public.conv_progress (user_id);
+create index if not exists conv_progress_topic_idx on public.conv_progress (topic_id);
+
+-- ── 2. 퀴즈 결과 한 판씩 기록 ────────────────────────────
+create table if not exists public.conv_quiz_results (
+  id          bigserial primary key,
+  learner     text not null,
+  user_id     uuid references public.profiles(id) on delete set null,
+  topic_id    text not null,
+  score       int  not null default 0,
+  total       int  not null default 10,
+  percent     int,
+  answers     jsonb not null default '[]'::jsonb,  -- [{idx, ok}, ...]
+  created_at  timestamptz not null default now()
+);
+
+create index if not exists conv_quiz_results_user_idx on public.conv_quiz_results (user_id, created_at desc);
+create index if not exists conv_quiz_results_topic_idx on public.conv_quiz_results (topic_id);
+
+-- ── 3. 구문 연습(따라 말하기) 기록 ───────────────────────
+create table if not exists public.conv_practice_log (
+  id          bigserial primary key,
+  learner     text not null,
+  user_id     uuid references public.profiles(id) on delete set null,
+  topic_id    text not null,
+  rounds      int not null default 4,     -- 따라 말하기 4회(2회 × 2바퀴)
+  sentences   int not null default 30,
+  seconds     int,
+  created_at  timestamptz not null default now()
+);
+
+-- ── 4. updated_at 자동 갱신 ─────────────────────────────
+create or replace function public.conv_touch_updated_at()
+returns trigger
+language plpgsql
+as $$
+begin
+  new.updated_at = now();
+  return new;
+end;
+$$;
+
+drop trigger if exists conv_progress_touch on public.conv_progress;
+create trigger conv_progress_touch
+before update on public.conv_progress
+for each row execute function public.conv_touch_updated_at();
+
+-- ── 5. 행 수준 보안(RLS) ────────────────────────────────
+alter table public.conv_progress     enable row level security;
+alter table public.conv_quiz_results enable row level security;
+alter table public.conv_practice_log enable row level security;
+
+-- 5-1. 학생: 자기 기록만 (단어장과 같은 Supabase Auth 로그인 사용)
+drop policy if exists conv_progress_own on public.conv_progress;
+create policy conv_progress_own on public.conv_progress
+  for all to authenticated
+  using (user_id = auth.uid())
+  with check (user_id = auth.uid());
+
+drop policy if exists conv_quiz_own on public.conv_quiz_results;
+create policy conv_quiz_own on public.conv_quiz_results
+  for all to authenticated
+  using (user_id = auth.uid())
+  with check (user_id = auth.uid());
+
+drop policy if exists conv_practice_own on public.conv_practice_log;
+create policy conv_practice_own on public.conv_practice_log
+  for all to authenticated
+  using (user_id = auth.uid())
+  with check (user_id = auth.uid());
+
+-- 5-2. 관리자(단어장 profiles.is_admin = true): 전체 읽기
+drop policy if exists conv_progress_admin_read on public.conv_progress;
+create policy conv_progress_admin_read on public.conv_progress
+  for select to authenticated
+  using (exists (select 1 from public.profiles p where p.id = auth.uid() and p.is_admin));
+
+drop policy if exists conv_quiz_admin_read on public.conv_quiz_results;
+create policy conv_quiz_admin_read on public.conv_quiz_results
+  for select to authenticated
+  using (exists (select 1 from public.profiles p where p.id = auth.uid() and p.is_admin));
+
+drop policy if exists conv_practice_admin_read on public.conv_practice_log;
+create policy conv_practice_admin_read on public.conv_practice_log
+  for select to authenticated
+  using (exists (select 1 from public.profiles p where p.id = auth.uid() and p.is_admin));
+
+-- 5-3. (선택) 로그인 없이 '이름'만으로 저장하는 교실용 설정
+--      프로토타입을 교실에서 바로 쓰려면 아래 3줄의 주석을 풀어 실행하세요.
+--      이름만 알면 누구나 그 기록을 읽고 쓸 수 있으므로, 정식 배포 전에는
+--      다시 지우고 Supabase Auth 로그인으로 바꾸는 것을 권합니다.
+-- create policy conv_progress_class on public.conv_progress     for all to anon using (true) with check (true);
+-- create policy conv_quiz_class     on public.conv_quiz_results for all to anon using (true) with check (true);
+-- create policy conv_practice_class on public.conv_practice_log for all to anon using (true) with check (true);
+
+-- ── 6. 선생님용 요약 뷰 ─────────────────────────────────
+create or replace view public.conv_topic_summary
+with (security_invoker = true) as
+select
+  learner,
+  topic_id,
+  bool_or(kind = 'practice')                                as practiced,
+  max(case when kind = 'quiz'   then best end)              as quiz_best,
+  max(case when kind = 'match'  then best end)              as match_best,
+  max(case when kind = 'read'   then best end)              as read_best,
+  max(updated_at)                                           as last_at
+from public.conv_progress
+group by learner, topic_id;
+
+grant select on public.conv_topic_summary to authenticated;
+
+commit;
+
+-- ============================================================
+-- 적용 후 할 일
+-- 1) 프로토타입 config.js 의 supabase.enabled 를 true 로 바꾼다.
+-- 2) 페이지에 supabase-js 를 싣는다(예:
+--    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>).
+-- 3) 로그인 없이 쓰려면 위 5-3 주석을 풀어 anon 정책을 만든다.
+-- ============================================================

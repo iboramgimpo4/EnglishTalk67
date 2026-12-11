@@ -1,0 +1,190 @@
+{
+ "num": 49,
+ "id": "postoffice",
+ "title_ko": "우체국에서",
+ "title_en": "At the Post Office",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a red Korean postbox, a small brown cardboard parcel tied with string and a blank postage stamp with perforated edges, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no numbers, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, soft winter daylight, no text, no letters, no logos, no watermark, and absolutely no legible writing on any sign, screen, form or paper. A Korean post office in a Seoul neighborhood: wooden service counters, shelves of brown parcel boxes, a parcel scale, blank stamp sheets in a display case and a self-service packing table, clerks in light blue postal uniforms without badges. The recurring subject is a Korean woman in her early thirties with shoulder-length wavy dark brown hair, wearing a cream wool coat over a white blouse and carrying a small black leather bag.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Where's the post office?",
+   "ko": "우체국이 어디예요?",
+   "img_prompt": "the woman on a snowy Seoul street asking a passerby with a shopping bag, a red postbox on the sidewalk between them"
+  },
+  {
+   "idx": 2,
+   "en": "I'd like to send this package.",
+   "ko": "이 소포를 보내고 싶어요.",
+   "img_prompt": "the woman setting a taped brown cardboard box on the counter in front of a postal clerk"
+  },
+  {
+   "idx": 3,
+   "en": "How much is it to send this to Busan?",
+   "ko": "이거 부산으로 보내는 데 얼마예요?",
+   "img_prompt": "the clerk placing the brown box on a metal scale while the woman watches from the other side of the counter"
+  },
+  {
+   "idx": 4,
+   "en": "Can I send this as regular mail?",
+   "ko": "보통 우편으로 보낼 수 있나요?",
+   "img_prompt": "the clerk sticking a blank label onto a padded envelope, the woman leaning forward at the counter"
+  },
+  {
+   "idx": 5,
+   "en": "It's fragile, so please pack it carefully.",
+   "ko": "깨지기 쉬우니 조심히 포장해 주세요.",
+   "img_prompt": "the clerk wrapping a small glass jar in bubble wrap on the counter, the woman watching with a concerned face"
+  },
+  {
+   "idx": 6,
+   "en": "Could I buy a box and some bubble wrap?",
+   "ko": "박스랑 뽁뽁이를 살 수 있어요?",
+   "img_prompt": "the woman reaching for a brown cardboard box on a shelf stacked with boxes, a roll of bubble wrap under her arm"
+  },
+  {
+   "idx": 7,
+   "en": "How long will it take to arrive?",
+   "ko": "도착하는 데 얼마나 걸려요?",
+   "img_prompt": "the clerk pointing at her monitor while the woman listens, a parcel between them on the counter"
+  },
+  {
+   "idx": 8,
+   "en": "I'd like to send this by express.",
+   "ko": "이거 빠른우편으로 보내고 싶어요.",
+   "img_prompt": "the woman handing a slim express envelope to the clerk across the counter"
+  },
+  {
+   "idx": 9,
+   "en": "Could you check the address on this envelope?",
+   "ko": "이 봉투에 쓴 주소 좀 봐 주시겠어요?",
+   "img_prompt": "the clerk holding a white envelope up and examining it, the woman leaning in beside the counter"
+  },
+  {
+   "idx": 10,
+   "en": "I'd like to send a registered letter.",
+   "ko": "등기 우편을 보내고 싶어요.",
+   "img_prompt": "the clerk writing on a form with a pen while the woman waits, a white letter on the counter"
+  },
+  {
+   "idx": 11,
+   "en": "I need to buy stamps for this postcard.",
+   "ko": "이 엽서에 붙일 우표를 사고 싶어요.",
+   "img_prompt": "the woman at a display counter holding a postcard, sheets of blank stamps arranged in a glass case below"
+  },
+  {
+   "idx": 12,
+   "en": "What's the postage for a letter to Canada?",
+   "ko": "캐나다로 가는 편지 우표가 얼마예요?",
+   "img_prompt": "the clerk fanning out several blank stamps in her hand for the woman to choose"
+  },
+  {
+   "idx": 13,
+   "en": "I'd like to send this by EMS to Japan.",
+   "ko": "이거 EMS로 일본에 보내고 싶어요.",
+   "img_prompt": "the woman filling in a blank customs form at a small table with a pen, a parcel and her bag beside her"
+  },
+  {
+   "idx": 14,
+   "en": "Do I need to fill out a customs form?",
+   "ko": "세관 신고서를 써야 하나요?",
+   "img_prompt": "the clerk holding a blank form toward the woman and pointing at the top line"
+  },
+  {
+   "idx": 15,
+   "en": "Could you help me track my parcel?",
+   "ko": "택배 조회 좀 도와주시겠어요?",
+   "img_prompt": "the woman showing her phone screen to the clerk across the counter, the screen blurred"
+  },
+  {
+   "idx": 16,
+   "en": "My package hasn't arrived yet.",
+   "ko": "소포가 아직 도착하지 않았어요.",
+   "img_prompt": "the woman at the counter with a worried expression while the clerk checks her computer"
+  },
+  {
+   "idx": 17,
+   "en": "I'd like to pick up a package.",
+   "ko": "소포를 찾으러 왔어요.",
+   "img_prompt": "the clerk carrying a brown parcel to the pickup window where the woman waits with her bag"
+  },
+  {
+   "idx": 18,
+   "en": "This is the notice I got.",
+   "ko": "이 안내문을 받았어요.",
+   "img_prompt": "the woman holding a small white slip of paper out toward the clerk at the window"
+  },
+  {
+   "idx": 19,
+   "en": "Can someone else pick it up for me?",
+   "ko": "다른 사람이 대신 찾아가도 되나요?",
+   "img_prompt": "the woman speaking with the clerk at the window, gesturing with her phone in her other hand"
+  },
+  {
+   "idx": 20,
+   "en": "I'd like to send money through the post office.",
+   "ko": "우체국에서 송금하고 싶어요.",
+   "img_prompt": "the woman at the counter with Korean won bills and a blank transfer form in front of the clerk"
+  },
+  {
+   "idx": 21,
+   "en": "Which window do I go to?",
+   "ko": "어느 창구로 가야 해요?",
+   "img_prompt": "the woman standing in the post office lobby while a clerk points across the hall toward a numbered window"
+  },
+  {
+   "idx": 22,
+   "en": "Is this window open until five?",
+   "ko": "이 창구는 다섯 시까지 해요?",
+   "img_prompt": "the woman at the counter glancing at her wristwatch, the clerk seated across from her"
+  },
+  {
+   "idx": 23,
+   "en": "I'd like to return this parcel.",
+   "ko": "이 소포를 반품하고 싶어요.",
+   "img_prompt": "the woman placing a partly taped parcel on the counter while the clerk pulls a roll of tape closer"
+  },
+  {
+   "idx": 24,
+   "en": "Could I get a receipt?",
+   "ko": "영수증을 받을 수 있어요?",
+   "img_prompt": "the clerk handing a printed receipt slip to the woman over the counter"
+  },
+  {
+   "idx": 25,
+   "en": "I'm sending clothes, nothing else.",
+   "ko": "옷만 넣었어요, 다른 건 없어요.",
+   "img_prompt": "the woman with an open box of neatly folded sweaters on the counter while the clerk peeks inside"
+  },
+  {
+   "idx": 26,
+   "en": "Can you write the tracking number on this?",
+   "ko": "여기 운송장 번호 좀 적어 주시겠어요?",
+   "img_prompt": "the clerk writing numbers on a blank slip with a pen while the woman watches closely"
+  },
+  {
+   "idx": 27,
+   "en": "I'd like to change the delivery address.",
+   "ko": "배송 주소를 바꾸고 싶어요.",
+   "img_prompt": "the woman pointing at a blank form on the counter while the clerk types at her keyboard"
+  },
+  {
+   "idx": 28,
+   "en": "Do I need to weigh it first?",
+   "ko": "먼저 무게를 재야 하나요?",
+   "img_prompt": "the woman placing a small parcel on the counter scale herself, the clerk standing beside the counter"
+  },
+  {
+   "idx": 29,
+   "en": "I'd like to apply for a post office box.",
+   "ko": "사서함을 신청하고 싶어요.",
+   "img_prompt": "the woman holding a small key at the counter, a wall of small metal mailboxes behind her"
+  },
+  {
+   "idx": 30,
+   "en": "Thanks, that's all.",
+   "ko": "고맙습니다, 그게 다예요.",
+   "img_prompt": "the woman smiling and bowing slightly at the counter while the clerk smiles back"
+  }
+ ]
+}

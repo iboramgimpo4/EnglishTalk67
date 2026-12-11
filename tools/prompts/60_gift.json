@@ -1,0 +1,190 @@
+{
+ "num": 60,
+ "id": "gift",
+ "title_ko": "선물 고르기",
+ "title_en": "Choosing a Gift",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a small pink gift box with a satin ribbon, a scented candle in a glass jar and a closed kraft-paper notebook arranged together, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, soft natural daylight, no text, no letters, no numbers, no logos, no watermark, and nothing readable on any sign, price tag, receipt, card or phone screen. Everyday Korean settings: a small gift shop with wooden shelves, a bright stationery store aisle, a mall corridor, a flower stall on the street and a home dining table used for wrapping. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a light beige coat outdoors and a cream sweater indoors. Other people are her friend, a Korean woman in her mid-twenties with a short bob, a shop clerk in her thirties wearing a canvas apron, and her mother, a Korean woman in her fifties.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "I need a birthday gift for my best friend.",
+   "ko": "가장 친한 친구 생일 선물을 사야 해요.",
+   "img_prompt": "the woman standing in front of a wooden shelf in a small gift shop, looking at small items with her phone in her hand"
+  },
+  {
+   "idx": 2,
+   "en": "Do you have any ideas for a small gift?",
+   "ko": "작은 선물로 뭐가 좋을지 아이디어 있어요?",
+   "img_prompt": "the woman leaning over the shop counter asking the clerk in an apron, the clerk gesturing toward a display"
+  },
+  {
+   "idx": 3,
+   "en": "How much would you like to spend?",
+   "ko": "예산은 얼마 정도 생각하세요?",
+   "img_prompt": "the clerk in an apron talking with the woman beside a shelf of small boxes, the woman thinking with her hand near her chin"
+  },
+  {
+   "idx": 4,
+   "en": "I'm thinking around thirty thousand won.",
+   "ko": "3만 원 정도 생각하고 있어요.",
+   "img_prompt": "the woman in a bright stationery store aisle holding a small notebook and a pen, comparing them"
+  },
+  {
+   "idx": 5,
+   "en": "She likes candles and pretty notebooks.",
+   "ko": "걔는 캔들이랑 예쁜 노트를 좋아해요.",
+   "img_prompt": "the woman carefully touching a scented candle in a glass jar on a wooden shelf"
+  },
+  {
+   "idx": 6,
+   "en": "This scented candle set is popular these days.",
+   "ko": "요즘 이 향초 세트가 인기예요.",
+   "img_prompt": "the clerk lifting a boxed candle set from a shop display shelf, the woman watching beside her"
+  },
+  {
+   "idx": 7,
+   "en": "Can I see that one in the box?",
+   "ko": "저거 상자에 든 걸로 보여 주시겠어요?",
+   "img_prompt": "the woman holding two small boxes in her hands at the counter, looking at them closely"
+  },
+  {
+   "idx": 8,
+   "en": "Do you have this in a different color?",
+   "ko": "이거 다른 색으로도 있나요?",
+   "img_prompt": "the woman holding a pink box in one hand beside a mint box on the counter, the clerk reaching for another"
+  },
+  {
+   "idx": 9,
+   "en": "We have it in pink, mint, and beige.",
+   "ko": "핑크, 민트, 베이지 색으로 있어요.",
+   "img_prompt": "three small colored boxes lined up on the shop counter, the clerk's hand placing the last one"
+  },
+  {
+   "idx": 10,
+   "en": "I'll take the pink one, please.",
+   "ko": "핑크색으로 주세요.",
+   "img_prompt": "the woman handing a pink box across the checkout counter to the clerk"
+  },
+  {
+   "idx": 11,
+   "en": "Can you gift-wrap it for me?",
+   "ko": "선물 포장해 주시겠어요?",
+   "img_prompt": "the clerk wrapping a small box in kraft paper at the counter, a roll of ribbon and scissors beside her"
+  },
+  {
+   "idx": 12,
+   "en": "Would you like a ribbon and a card?",
+   "ko": "리본이랑 카드도 넣어 드릴까요?",
+   "img_prompt": "several ribbon spools in different colors on the counter, the woman choosing one with her fingers"
+  },
+  {
+   "idx": 13,
+   "en": "Yes, and please write \"Happy birthday\" on the card.",
+   "ko": "네, 카드에 \"생일 축하해\"라고 써 주세요.",
+   "img_prompt": "the clerk writing on a small folded card with a pen at the counter, the woman watching"
+  },
+  {
+   "idx": 14,
+   "en": "I'd like to return this, if that's okay.",
+   "ko": "이거 반품하고 싶어요, 괜찮을까요?",
+   "img_prompt": "the woman at a returns counter holding a paper shopping bag and a receipt, talking to the clerk"
+  },
+  {
+   "idx": 15,
+   "en": "Do you have the receipt with you?",
+   "ko": "영수증 가지고 계세요?",
+   "img_prompt": "the clerk looking down at a receipt on the counter, the woman standing across from her"
+  },
+  {
+   "idx": 16,
+   "en": "I bought the wrong size.",
+   "ko": "사이즈를 잘못 샀어요.",
+   "img_prompt": "the woman holding a folded knit sweater up against herself in a clothing shop, checking the size"
+  },
+  {
+   "idx": 17,
+   "en": "Could I exchange it for a larger one?",
+   "ko": "더 큰 걸로 교환할 수 있을까요?",
+   "img_prompt": "the woman at the counter handing a small box to the clerk in exchange for a larger one"
+  },
+  {
+   "idx": 18,
+   "en": "A gift card might be safer.",
+   "ko": "상품권이 더 안전할지도 몰라요.",
+   "img_prompt": "the woman standing in front of a rotating rack of small cards in a shop, choosing one"
+  },
+  {
+   "idx": 19,
+   "en": "Is there a shop where I can buy flowers?",
+   "ko": "꽃 살 수 있는 가게가 있나요?",
+   "img_prompt": "the woman asking a florist at an outdoor flower stall, buckets of flowers around them"
+  },
+  {
+   "idx": 20,
+   "en": "What would be a good gift for my mom?",
+   "ko": "엄마 선물로 뭐가 좋을까요?",
+   "img_prompt": "the woman asking a clerk in her fifties beside a display of folded knit scarves in a shop"
+  },
+  {
+   "idx": 21,
+   "en": "A warm scarf would be nice in winter.",
+   "ko": "겨울엔 따뜻한 목도리가 좋을 것 같아요.",
+   "img_prompt": "close view of a soft knit scarf folded on a display table, the woman's hand touching the wool"
+  },
+  {
+   "idx": 22,
+   "en": "I'm looking for something handmade.",
+   "ko": "수제 물건을 찾고 있어요.",
+   "img_prompt": "the woman picking up a handmade ceramic mug at a craft market stall"
+  },
+  {
+   "idx": 23,
+   "en": "This shop sells gifts made by local artists.",
+   "ko": "이 가게는 지역 작가들이 만든 선물을 팔아요.",
+   "img_prompt": "a craft market stall with handmade goods, the artist in an apron talking with the woman"
+  },
+  {
+   "idx": 24,
+   "en": "How much is this in total?",
+   "ko": "이거 총 얼마예요?",
+   "img_prompt": "the woman at the checkout counter with two small bags in front of her, the clerk at the register"
+  },
+  {
+   "idx": 25,
+   "en": "I'll pay in cash.",
+   "ko": "현금으로 낼게요.",
+   "img_prompt": "the woman taking a few bills from her wallet at the counter, the clerk waiting beside the register"
+  },
+  {
+   "idx": 26,
+   "en": "Where is the cashier?",
+   "ko": "계산대가 어디예요?",
+   "img_prompt": "a wide view down a shop aisle toward the cashier counter near the entrance, the woman walking toward it"
+  },
+  {
+   "idx": 27,
+   "en": "Would you like a bag for that?",
+   "ko": "봉투 필요하세요?",
+   "img_prompt": "the clerk holding up a paper shopping bag at the counter, the wrapped gift already inside"
+  },
+  {
+   "idx": 28,
+   "en": "She'll love this.",
+   "ko": "걔가 이거 정말 좋아할 거야.",
+   "img_prompt": "the woman smiling at her phone in the middle of the shop, pleased with what she chose"
+  },
+  {
+   "idx": 29,
+   "en": "I'm not sure yet. Let me look around a little more.",
+   "ko": "아직 잘 모르겠어요. 좀 더 둘러볼게요.",
+   "img_prompt": "the woman walking along a mall corridor looking at shop windows, hands in her coat pockets"
+  },
+  {
+   "idx": 30,
+   "en": "Do you know when the sale ends?",
+   "ko": "세일이 언제 끝나는지 아세요?",
+   "img_prompt": "the woman asking a clerk beside a small rack of discounted items in a shop corner"
+  }
+ ]
+}

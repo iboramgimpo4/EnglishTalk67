@@ -1,0 +1,190 @@
+{
+ "num": 67,
+ "id": "opinion",
+ "title_ko": "의견 말하기",
+ "title_en": "Sharing Opinions",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of two small ceramic coffee cups on a wooden table with a small blank white speech bubble shape floating above them, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, soft natural light and gentle window light, no text, no letters, no numbers, no logos, no watermark, and nothing readable on any notebook, screen, sign, menu or board. Everyday Korean settings: a quiet cafe with wooden tables, a classroom with desks, a small office meeting room, a warm apartment living room, a casual restaurant, a small clothing shop and a park. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a light beige coat outdoors and a cream sweater indoors. Her close friend is a Korean woman in her mid-twenties with a short bob, wearing a gray knit top. A male coworker in his late twenties with short black hair and a navy shirt appears in the office scenes.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "What do you think about this?",
+   "ko": "이거에 대해 어떻게 생각해?",
+   "img_prompt": "the woman at a cafe table holding an open menu toward her friend with an asking look, both leaning over it"
+  },
+  {
+   "idx": 2,
+   "en": "In my opinion, it's too early to decide.",
+   "ko": "내 생각엔 결정하기엔 너무 일러.",
+   "img_prompt": "the woman in a meeting room holding a pen near her chin with a thoughtful face, a blank whiteboard blurred behind her"
+  },
+  {
+   "idx": 3,
+   "en": "I think you should give it a try.",
+   "ko": "한번 해 보는 게 좋을 것 같아.",
+   "img_prompt": "the woman in a classroom putting a encouraging hand on her friend's shoulder as her friend sits at a desk looking unsure"
+  },
+  {
+   "idx": 4,
+   "en": "I'm not sure that's true.",
+   "ko": "내 생각엔 그건 아닌 것 같아.",
+   "img_prompt": "the woman at a cafe tilting her head with an uncertain small smile, one hand around her cup, her friend explaining with a gesture"
+  },
+  {
+   "idx": 5,
+   "en": "To be honest, I don't like the idea.",
+   "ko": "솔직히 그 생각은 별로야.",
+   "img_prompt": "the woman on the apartment sofa facing her friend with an honest flat expression, a cushion between them, warm lamp light"
+  },
+  {
+   "idx": 6,
+   "en": "Good point, I hadn't thought of that.",
+   "ko": "좋은 지적이야, 그런 건 생각 못 했어.",
+   "img_prompt": "the woman at a cafe nodding with raised eyebrows and a small pointing gesture toward her friend, two cups on the table"
+  },
+  {
+   "idx": 7,
+   "en": "I agree with you on that.",
+   "ko": "그 부분은 네 말에 동의해.",
+   "img_prompt": "the woman in a classroom raising her hand slightly from her desk with a agreeing smile, her friend turned toward her"
+  },
+  {
+   "idx": 8,
+   "en": "I see it differently.",
+   "ko": "나는 다르게 생각해.",
+   "img_prompt": "the woman at a casual restaurant table with a calm challenging look, chopsticks paused in her hand, her friend looking back"
+  },
+  {
+   "idx": 9,
+   "en": "It seems like a waste of time to me.",
+   "ko": "내겐 시간 낭비처럼 보여.",
+   "img_prompt": "the woman at her office desk leaning back from the monitor with a skeptical expression, the screen glow lighting her face, nothing readable on it"
+  },
+  {
+   "idx": 10,
+   "en": "From my point of view, it's worth the money.",
+   "ko": "내가 보기엔 그 값어치가 있어.",
+   "img_prompt": "the woman in a clothing shop holding up a pair of leather shoes and nodding decisively, her friend beside her with folded arms"
+  },
+  {
+   "idx": 11,
+   "en": "Which one do you prefer?",
+   "ko": "어느 쪽이 더 좋아?",
+   "img_prompt": "the woman in a shop holding two different blouses one in each hand toward her friend, a rack of clothes behind"
+  },
+  {
+   "idx": 12,
+   "en": "I'd choose the blue one.",
+   "ko": "나라면 파란 걸 고르겠어.",
+   "img_prompt": "the woman standing at a clothing rack pointing at a blue shirt with one finger, her friend looking at it over her shoulder"
+  },
+  {
+   "idx": 13,
+   "en": "Honestly, I think this movie is overrated.",
+   "ko": "솔직히 이 영화는 평가가 너무 좋은 것 같아.",
+   "img_prompt": "the woman on a living room sofa with a TV remote in her hand shrugging and making a doubtful face at her friend, the TV glow in the dark room"
+  },
+  {
+   "idx": 14,
+   "en": "I can't say I agree with that.",
+   "ko": "동의한다고는 말 못 하겠어.",
+   "img_prompt": "the woman in the office with a slight head shake and a polite tight smile while a male coworker gestures with an open hand"
+  },
+  {
+   "idx": 15,
+   "en": "Why do you think so?",
+   "ko": "왜 그렇게 생각해?",
+   "img_prompt": "the woman on a park bench leaning toward her friend with a curious open expression, hands wrapped around a paper cup"
+  },
+  {
+   "idx": 16,
+   "en": "Your idea sounds better than mine.",
+   "ko": "네 생각이 내 것보다 나아.",
+   "img_prompt": "the woman in a classroom group project pointing at her friend's open notebook with an admiring nod, other students' hands on the table, nothing readable on the page"
+  },
+  {
+   "idx": 17,
+   "en": "I'm on your side.",
+   "ko": "난 네 편이야.",
+   "img_prompt": "the woman standing beside her friend in a school hallway facing a third student, her stance supportive, lockers blurred behind"
+  },
+  {
+   "idx": 18,
+   "en": "Let's hear what everyone thinks.",
+   "ko": "다들 어떻게 생각하는지 들어 보자.",
+   "img_prompt": "the woman at the head of a cafe table of four people opening both hands toward the group, everyone turning to look"
+  },
+  {
+   "idx": 19,
+   "en": "There are pros and cons to both.",
+   "ko": "둘 다 장단점이 있어.",
+   "img_prompt": "the woman holding two different ceramic mugs one in each hand at the same height, weighing them with a considering face, kitchen counter behind"
+  },
+  {
+   "idx": 20,
+   "en": "I'd say it's a bad idea.",
+   "ko": "내 생각엔 좋지 않은 생각이야.",
+   "img_prompt": "the woman standing on a rooftop with her arms crossed and a serious face, a city skyline in soft evening light behind her"
+  },
+  {
+   "idx": 21,
+   "en": "I feel the same way.",
+   "ko": "나도 같은 생각이야.",
+   "img_prompt": "the woman and her friend smiling at each other across a cafe table with matching warm expressions, cups between them"
+  },
+  {
+   "idx": 22,
+   "en": "We'll have to agree to disagree.",
+   "ko": "서로 생각이 다르니 그건 인정하자.",
+   "img_prompt": "the woman and her friend at a cafe both giving a friendly shrug and half smile, one laughing slightly"
+  },
+  {
+   "idx": 23,
+   "en": "It depends on the situation.",
+   "ko": "상황에 따라 다르지.",
+   "img_prompt": "the woman in the office holding both palms up at the same level as if balancing two options, a male coworker listening"
+  },
+  {
+   "idx": 24,
+   "en": "I've changed my mind about it.",
+   "ko": "그거에 대한 생각이 바뀌었어.",
+   "img_prompt": "the woman in a shop holding a different item than her friend expected, both looking at it with a surprised smile"
+  },
+  {
+   "idx": 25,
+   "en": "Don't you think it's too expensive?",
+   "ko": "너도 너무 비싸다고 생각하지 않아?",
+   "img_prompt": "the woman in a clothing shop holding a jacket with a concerned face while her friend checks the blank tag with raised eyebrows"
+  },
+  {
+   "idx": 26,
+   "en": "I strongly believe honesty is the best.",
+   "ko": "난 정직이 최선이라고 굳게 믿어.",
+   "img_prompt": "the woman at a classroom desk speaking earnestly with one hand on her chest, her friend listening with a small nod"
+  },
+  {
+   "idx": 27,
+   "en": "That makes sense to me.",
+   "ko": "그 말 이해돼.",
+   "img_prompt": "the woman at a cafe nodding slowly with a small smile over an open notebook, pen in hand, nothing readable on the page"
+  },
+  {
+   "idx": 28,
+   "en": "In the end, it's your decision.",
+   "ko": "결국엔 네 결정이야.",
+   "img_prompt": "the woman on a park path with a hand gently on her friend's shoulder, both walking slowly in autumn light"
+  },
+  {
+   "idx": 29,
+   "en": "I'm not convinced yet.",
+   "ko": "아직 설득되지 않았어.",
+   "img_prompt": "the woman in a meeting room with arms folded and one doubtful eyebrow raised, a male coworker mid-explanation across the table"
+  },
+  {
+   "idx": 30,
+   "en": "Let's talk it over once more.",
+   "ko": "한 번 더 얘기해 보자.",
+   "img_prompt": "the woman at a cafe leaning forward with both hands flat on the table, her friend mirroring her, empty cups pushed aside"
+  }
+ ]
+}

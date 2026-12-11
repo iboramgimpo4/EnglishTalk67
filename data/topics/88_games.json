@@ -1,0 +1,197 @@
+{
+ "num": 88,
+ "id": "games",
+ "title_ko": "게임과 취미",
+ "title_en": "Games and Hobbies",
+ "emoji": "🎮",
+ "category": "여가",
+ "color": "#FEE2E2",
+ "ink": "#B91C1C",
+ "active": true,
+ "icon": "assets/icons/topic_88.png",
+ "img_dir": "assets/img/games",
+ "audio_dir": "assets/audio/games",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Do you want to play a board game?",
+   "ko": "보드게임 할래?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "How many players can join?",
+   "ko": "몇 명까지 할 수 있어?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Can you explain the rules to me?",
+   "ko": "규칙 좀 설명해 줄래?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Whose turn is it now?",
+   "ko": "이제 누구 차례야?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "I've never played this before.",
+   "ko": "이거 한 번도 안 해 봤어."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Let's play best of three.",
+   "ko": "세 판 중 두 판으로 하자."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "You cheated!",
+   "ko": "너 반칙했지!"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Good game!",
+   "ko": "좋은 경기였어!"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "I lost again.",
+   "ko": "또 졌어."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Do you want to play online together?",
+   "ko": "같이 온라인으로 할래?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "My controller battery is dead.",
+   "ko": "컨트롤러 배터리가 다 됐어."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "The game needs an update.",
+   "ko": "게임 업데이트가 필요해."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Let's play one more round.",
+   "ko": "한 판만 더 하자."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "How long does this game take?",
+   "ko": "이 게임 얼마나 걸려?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "This puzzle has a thousand pieces.",
+   "ko": "이 퍼즐은 천 조각이야."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "I can't find the last piece.",
+   "ko": "마지막 조각을 못 찾겠어."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Do you have any hobbies?",
+   "ko": "취미가 뭐야?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "I started learning guitar last month.",
+   "ko": "지난달에 기타 배우기 시작했어."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "I play games to relax.",
+   "ko": "나는 쉬려고 게임을 해."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Let's go to a board game cafe.",
+   "ko": "보드게임 카페 가자."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "Can we borrow this game?",
+   "ko": "이 게임 빌릴 수 있어요?"
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Let's take a break between games.",
+   "ko": "게임 사이에 좀 쉬자."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Who won the last round?",
+   "ko": "지난 판은 누가 이겼어?"
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "I want to beat you this time.",
+   "ko": "이번엔 꼭 이길 거야."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "It's more fun with more people.",
+   "ko": "사람이 많을수록 더 재밌어."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Let's play until dinner time.",
+   "ko": "저녁 먹을 때까지 하자."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "I'm not very good at this game.",
+   "ko": "나는 이 게임 잘 못해."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Can I pick this character?",
+   "ko": "이 캐릭터 골라도 돼?"
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "That was a close game.",
+   "ko": "정말 아슬아슬한 경기였어."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "We should play together more often.",
+   "ko": "우리 자주 같이 하자."
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "num": 28,
+ "id": "foodtalk",
+ "title_ko": "맛 이야기",
+ "title_en": "Talking About Taste",
+ "emoji": "😋",
+ "category": "식당",
+ "color": "#E8F5E9",
+ "ink": "#2E7D32",
+ "active": true,
+ "icon": "assets/icons/topic_28.png",
+ "img_dir": "assets/img/foodtalk",
+ "audio_dir": "assets/audio/foodtalk",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "This tastes amazing.",
+   "ko": "이거 맛이 정말 좋아요."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "It's a little too salty for me.",
+   "ko": "저한테는 조금 짜요."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "It's not spicy at all.",
+   "ko": "하나도 안 매워요."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "It's sweeter than I expected.",
+   "ko": "생각보다 달아요."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "The sauce is really rich.",
+   "ko": "소스가 정말 진해요."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "I love the crispy texture.",
+   "ko": "바삭한 식감이 정말 좋아요."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "It tastes like chicken.",
+   "ko": "닭고기 맛이 나요."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "This is my favorite food.",
+   "ko": "이게 제가 제일 좋아하는 음식이에요."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "I'm not a big fan of mushrooms.",
+   "ko": "저는 버섯을 별로 안 좋아해요."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "How does it taste?",
+   "ko": "맛이 어때요?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "It smells amazing.",
+   "ko": "냄새가 정말 좋아요."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Could you pass me the salt?",
+   "ko": "소금 좀 건네주시겠어요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "It needs a little more pepper.",
+   "ko": "후추가 조금 더 필요해요."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "This is way better than the last one.",
+   "ko": "이게 지난번 것보다 훨씬 맛있어요."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "I could eat this every day.",
+   "ko": "이거 매일 먹어도 좋겠어요."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "It's too greasy for me.",
+   "ko": "저한테는 너무 기름져요."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "The meat is so tender.",
+   "ko": "고기가 정말 부드러워요."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "It's not as good as it looks.",
+   "ko": "보기만큼 맛있지는 않아요."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "What's in this sauce?",
+   "ko": "이 소스에 뭐가 들어 있어요?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Can you give me the recipe?",
+   "ko": "조리법 좀 알려 주시겠어요?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "How do you make this?",
+   "ko": "이거 어떻게 만들어요?"
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "I'm craving something sweet.",
+   "ko": "단 게 자꾸 먹고 싶어요."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Let's try something new today.",
+   "ko": "오늘은 새로운 걸 먹어 봐요."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "I'll try a bite.",
+   "ko": "한 입만 먹어 볼게요."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "It's an acquired taste.",
+   "ko": "먹다 보면 좋아지는 맛이에요."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "It goes well with rice.",
+   "ko": "밥이랑 잘 어울려요."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "It's a bit bland.",
+   "ko": "좀 심심해요."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "This is exactly what I wanted.",
+   "ko": "딱 원하던 맛이에요."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "I'm stuffed.",
+   "ko": "배불러서 더 못 먹겠어요."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "You should try this sometime.",
+   "ko": "이거 한번 먹어 봐요."
+  }
+ ]
+}

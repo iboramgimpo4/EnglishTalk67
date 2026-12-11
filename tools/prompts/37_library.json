@@ -1,0 +1,190 @@
+{
+ "num": 37,
+ "id": "library",
+ "title_ko": "도서관에서",
+ "title_en": "At the Library",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a small wooden library bookshelf filled with rows of plain colored book spines, a tiny wooden step ladder leaning against it and a small globe on top, glossy gold ring, soft warm studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no logos, no watermark. A quiet modern Korean public library with tall wooden bookshelves of plain colored spines, warm reading lamps, long study tables and large windows. The recurring subject is a Korean middle school girl about fourteen years old with a black ponytail, wearing a white blouse and a navy school cardigan. A friendly Korean librarian woman in her forties in a light green cardigan works behind the front desk.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Excuse me, where is the return desk?",
+   "ko": "실례지만 반납대가 어디예요?",
+   "img_prompt": "the girl approaching the front desk and asking the librarian, pointing toward a metal book return cart"
+  },
+  {
+   "idx": 2,
+   "en": "I'd like to borrow these two books.",
+   "ko": "이 책 두 권 빌리고 싶어요.",
+   "img_prompt": "the girl sliding two hardcover books across the front desk to the librarian, a library card in her other hand"
+  },
+  {
+   "idx": 3,
+   "en": "How long can I keep this book?",
+   "ko": "이 책 얼마나 빌릴 수 있어요?",
+   "img_prompt": "the librarian showing the girl the inside cover of a book and pointing at a small stamp, the girl leaning in"
+  },
+  {
+   "idx": 4,
+   "en": "Can I renew it online?",
+   "ko": "온라인으로 연장할 수 있나요?",
+   "img_prompt": "the girl standing by the window with her phone to her ear, nodding as she talks, an open book on the table behind her"
+  },
+  {
+   "idx": 5,
+   "en": "I'm looking for a book on World War II.",
+   "ko": "제2차 세계대전에 관한 책을 찾고 있어요.",
+   "img_prompt": "the girl scanning the spines on a tall bookshelf with her fingertip, brow slightly furrowed"
+  },
+  {
+   "idx": 6,
+   "en": "Do you have the second book in this series?",
+   "ko": "이 시리즈 두 번째 책 있나요?",
+   "img_prompt": "the girl holding up two hardcover books from the same series and showing them to a classmate, comparing their plain covers"
+  },
+  {
+   "idx": 7,
+   "en": "Is this book available right now?",
+   "ko": "이 책 지금 대출 가능한가요?",
+   "img_prompt": "the girl peeking at a gap on the shelf where a book is missing, then turning back toward the front desk"
+  },
+  {
+   "idx": 8,
+   "en": "I'd like to reserve this book.",
+   "ko": "이 책 예약하고 싶어요.",
+   "img_prompt": "the girl writing a few lines on a small reservation slip at the desk while the librarian checks a computer"
+  },
+  {
+   "idx": 9,
+   "en": "Where is the science section?",
+   "ko": "과학 코너는 어디에 있나요?",
+   "img_prompt": "the girl walking down an aisle between tall shelves, glancing up at small blank shelf markers"
+  },
+  {
+   "idx": 10,
+   "en": "Can you help me find this call number?",
+   "ko": "이 청구기호 책 찾는 것 좀 도와주시겠어요?",
+   "img_prompt": "the girl showing the librarian a small slip of paper while the librarian points down a long aisle"
+  },
+  {
+   "idx": 11,
+   "en": "Is there a study room I can use?",
+   "ko": "이용할 수 있는 열람실이 있나요?",
+   "img_prompt": "the girl opening a glass door into a bright reading room with rows of empty wooden desks"
+  },
+  {
+   "idx": 12,
+   "en": "Do I need a library card to use the computer?",
+   "ko": "컴퓨터 쓰려면 도서관 카드가 필요한가요?",
+   "img_prompt": "the girl sitting at a public computer with the librarian standing beside her and pointing, the screen turned away from the camera"
+  },
+  {
+   "idx": 13,
+   "en": "Could I get a library card?",
+   "ko": "도서관 카드를 만들 수 있나요?",
+   "img_prompt": "the girl filling out a small blank application card at the desk while the librarian holds a new plastic card out to her"
+  },
+  {
+   "idx": 14,
+   "en": "I forgot my card. Can I still borrow?",
+   "ko": "카드를 두고 왔는데 그래도 빌릴 수 있나요?",
+   "img_prompt": "the girl patting her empty coat pockets with a worried face, two books waiting on the counter"
+  },
+  {
+   "idx": 15,
+   "en": "I'd like to return this book.",
+   "ko": "이 책 반납할게요.",
+   "img_prompt": "the girl stacking three books on the return cart while the librarian smiles at her"
+  },
+  {
+   "idx": 16,
+   "en": "It's a little late. Is there a fine?",
+   "ko": "조금 늦었는데 연체료가 있나요?",
+   "img_prompt": "the girl holding a book with an apologetic face while the librarian checks the inside cover with a small scanner"
+  },
+  {
+   "idx": 17,
+   "en": "How much is the fine?",
+   "ko": "연체료가 얼마예요?",
+   "img_prompt": "the librarian turning a small screen toward the girl while the girl takes coins from her wallet"
+  },
+  {
+   "idx": 18,
+   "en": "I think I lost a book.",
+   "ko": "책을 잃어버린 것 같아요.",
+   "img_prompt": "the girl looking down into her open bag with a distressed face while the librarian listens sympathetically"
+  },
+  {
+   "idx": 19,
+   "en": "Please be quiet. I'm trying to study.",
+   "ko": "조용히 해 주세요. 공부하고 있어요.",
+   "img_prompt": "the girl raising a finger to her lips toward two noisy students at the next table, books open in front of her"
+  },
+  {
+   "idx": 20,
+   "en": "Could you turn the volume down?",
+   "ko": "소리 좀 줄여 주시겠어요?",
+   "img_prompt": "the girl whispering to a classmate and pointing at his phone with a mild frown"
+  },
+  {
+   "idx": 21,
+   "en": "Is it okay to eat here?",
+   "ko": "여기서 먹어도 되나요?",
+   "img_prompt": "the girl holding a small rice ball near her mouth and looking at the librarian questioningly"
+  },
+  {
+   "idx": 22,
+   "en": "This seat is taken.",
+   "ko": "이 자리 주인 있어요.",
+   "img_prompt": "the girl with her backpack on the chair beside her, hand resting on the seat as another student approaches"
+  },
+  {
+   "idx": 23,
+   "en": "Can I leave my bag here for a minute?",
+   "ko": "가방을 잠깐 여기 두어도 될까요?",
+   "img_prompt": "the girl hanging her tote bag on the back of a chair and stepping a few paces toward the shelves"
+  },
+  {
+   "idx": 24,
+   "en": "Do you have any English books for beginners?",
+   "ko": "초보자용 영어책 있나요?",
+   "img_prompt": "the girl at the English corner holding a thin beginner reader with simple cover art and showing it to a friend"
+  },
+  {
+   "idx": 25,
+   "en": "What do you recommend?",
+   "ko": "뭐 추천해 주실래요?",
+   "img_prompt": "the girl holding a few books and asking the librarian, who picks one out and taps it with her finger"
+  },
+  {
+   "idx": 26,
+   "en": "The library closes at nine, right?",
+   "ko": "도서관 9시에 닫죠?",
+   "img_prompt": "the girl glancing up at a round wall clock above the window while writing, evening light outside"
+  },
+  {
+   "idx": 27,
+   "en": "I need to finish this before it closes.",
+   "ko": "닫기 전에 이걸 끝내야 해요.",
+   "img_prompt": "the girl writing quickly at the table with a stack of books beside her, the reading lamp glowing"
+  },
+  {
+   "idx": 28,
+   "en": "I'll come back tomorrow.",
+   "ko": "내일 다시 올게요.",
+   "img_prompt": "the girl zipping her backpack with books inside, chairs being placed on tables in the background"
+  },
+  {
+   "idx": 29,
+   "en": "Could I use the printer?",
+   "ko": "프린터를 쓸 수 있나요?",
+   "img_prompt": "the girl standing at a small printer watching a sheet of paper slide out, the librarian nearby"
+  },
+  {
+   "idx": 30,
+   "en": "Thank you for your help.",
+   "ko": "도와주셔서 감사합니다.",
+   "img_prompt": "the girl bowing slightly to the librarian at the front desk with a warm smile, books in her arms"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "num": 40,
+ "id": "graduation",
+ "title_ko": "졸업식",
+ "title_en": "Graduation Day",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a black graduation cap with a gold tassel resting on a rolled diploma tied with a navy ribbon, beside a small bouquet of pink and white flowers, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, no text, no letters, no numbers, no logos, no watermark. Korean middle school graduation day in soft winter daylight: a school auditorium with rows of chairs and a flower-decorated stage, a school yard with bare trees, a classroom, and a family restaurant in the evening. The recurring subjects are Korean middle school students around fifteen: a girl with long dark hair in a low ponytail and a boy with short black hair, both in navy graduation gowns with black caps and gold tassels, and the girl's parents in their forties in neat winter coats. Every banner, certificate, yearbook page, program, envelope and sign is blank or too blurred to read.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Can you believe it's our graduation day?",
+   "ko": "우리 졸업식 날이라니 믿겨?",
+   "img_prompt": "the girl in a navy gown and cap standing in front of the school with her arms spread wide, laughing"
+  },
+  {
+   "idx": 2,
+   "en": "I can't believe we're leaving this school.",
+   "ko": "우리 이 학교 떠난다니 믿기지 않아.",
+   "img_prompt": "the girl walking out of the school gate and looking back at the school building"
+  },
+  {
+   "idx": 3,
+   "en": "Where do we line up?",
+   "ko": "어디에 줄 서?",
+   "img_prompt": "students in navy gowns lining up in a hallway outside the auditorium, the girl and the boy in the middle"
+  },
+  {
+   "idx": 4,
+   "en": "Do I have to wear the gown?",
+   "ko": "학위복 입어야 해?",
+   "img_prompt": "the girl tugging at the front of her gown in front of a mirror in a classroom"
+  },
+  {
+   "idx": 5,
+   "en": "Your cap looks crooked.",
+   "ko": "네 모자 삐뚤어졌어.",
+   "img_prompt": "the boy's cap sitting tilted, the girl reaching up to straighten it and laughing"
+  },
+  {
+   "idx": 6,
+   "en": "Let me fix your gown.",
+   "ko": "학위복 좀 정리해 줄게.",
+   "img_prompt": "the girl smoothing the shoulders of the boy's gown in the hallway"
+  },
+  {
+   "idx": 7,
+   "en": "We should take a picture together.",
+   "ko": "우리 같이 사진 찍자.",
+   "img_prompt": "the girl and the boy posing with their arms around each other in the school yard while a friend holds up a phone"
+  },
+  {
+   "idx": 8,
+   "en": "Can you take a photo of us?",
+   "ko": "우리 사진 좀 찍어 주실래요?",
+   "img_prompt": "the girl handing her blank phone to a woman in her forties while students pose behind her"
+  },
+  {
+   "idx": 9,
+   "en": "Say cheese!",
+   "ko": "치즈!",
+   "img_prompt": "a group of graduating students in navy gowns smiling toward the camera in the school yard, the girl in front"
+  },
+  {
+   "idx": 10,
+   "en": "The ceremony starts at ten.",
+   "ko": "식은 10시에 시작해.",
+   "img_prompt": "the girl and the boy sitting in the auditorium as the ceremony begins, the stage decorated with flowers"
+  },
+  {
+   "idx": 11,
+   "en": "I'm so nervous about going on stage.",
+   "ko": "무대에 오르는 게 너무 떨려.",
+   "img_prompt": "the girl standing at the side of the stage with her hands clasped, nervous"
+  },
+  {
+   "idx": 12,
+   "en": "Did you hear your name?",
+   "ko": "네 이름 들렸어?",
+   "img_prompt": "the girl walking across the stage holding a blank certificate while the principal stands beside her"
+  },
+  {
+   "idx": 13,
+   "en": "I almost tripped on the stairs.",
+   "ko": "계단에서 넘어질 뻔했어.",
+   "img_prompt": "the girl on the stage stairs catching her balance with one hand on the rail"
+  },
+  {
+   "idx": 14,
+   "en": "Congratulations on graduating!",
+   "ko": "졸업 축하해!",
+   "img_prompt": "the girl hugging a classmate in the aisle of the auditorium"
+  },
+  {
+   "idx": 15,
+   "en": "Thank you. You too.",
+   "ko": "고마워, 너도.",
+   "img_prompt": "the girl and the boy giving each other a high five in the auditorium lobby"
+  },
+  {
+   "idx": 16,
+   "en": "These flowers are for you.",
+   "ko": "이 꽃은 너 줄 거야.",
+   "img_prompt": "a bouquet of pink and white flowers being handed to the girl by her mother in the school yard"
+  },
+  {
+   "idx": 17,
+   "en": "My parents are in the third row.",
+   "ko": "우리 부모님은 세 번째 줄에 계셔.",
+   "img_prompt": "the girl looking toward the third row of auditorium seats where her parents are sitting"
+  },
+  {
+   "idx": 18,
+   "en": "Mom, I did it!",
+   "ko": "엄마, 해냈어!",
+   "img_prompt": "the girl hugging her mother tightly in the school yard while her father stands beside them with a camera"
+  },
+  {
+   "idx": 19,
+   "en": "I want to thank my teacher.",
+   "ko": "선생님께 감사드리고 싶어.",
+   "img_prompt": "the girl bowing to her homeroom teacher with both hands in front while the teacher smiles"
+  },
+  {
+   "idx": 20,
+   "en": "Let's sign each other's yearbooks.",
+   "ko": "서로 졸업 앨범에 사인하자.",
+   "img_prompt": "the girl and the boy writing in each other's yearbooks at a desk"
+  },
+  {
+   "idx": 21,
+   "en": "Write something nice, please.",
+   "ko": "좋은 말 좀 써 줘.",
+   "img_prompt": "close view of the boy writing with a silver pen on a blank yearbook page while the girl watches"
+  },
+  {
+   "idx": 22,
+   "en": "I'll never forget this class.",
+   "ko": "이 반은 절대 못 잊을 거야.",
+   "img_prompt": "the girl and her classmates standing in the empty classroom looking at the rows of desks"
+  },
+  {
+   "idx": 23,
+   "en": "Are you coming to the after-party?",
+   "ko": "뒤풀이 올 거야?",
+   "img_prompt": "the girl and the boy walking with friends toward a restaurant in the evening"
+  },
+  {
+   "idx": 24,
+   "en": "Let's meet at the restaurant at six.",
+   "ko": "6시에 식당에서 만나자.",
+   "img_prompt": "the girl and friends around a table in a restaurant, the boy raising a glass of soda"
+  },
+  {
+   "idx": 25,
+   "en": "I'm going to miss you so much.",
+   "ko": "너무 보고 싶을 거야.",
+   "img_prompt": "the girl and the boy hugging goodbye at a bus stop at night"
+  },
+  {
+   "idx": 26,
+   "en": "We'll still text every day, right?",
+   "ko": "우리 그래도 매일 연락하지?",
+   "img_prompt": "the girl sitting on a bus texting on her blank phone screen with a small smile"
+  },
+  {
+   "idx": 27,
+   "en": "Which high school are you going to?",
+   "ko": "어느 고등학교 가?",
+   "img_prompt": "the girl and the boy standing at a school gate talking, each holding a blank admission envelope"
+  },
+  {
+   "idx": 28,
+   "en": "Maybe we'll be in the same class again.",
+   "ko": "어쩌면 또 같은 반이 될지도 몰라.",
+   "img_prompt": "the girl and the boy sitting side by side on a bench in the school yard"
+  },
+  {
+   "idx": 29,
+   "en": "Good luck in high school.",
+   "ko": "고등학교에서 행운을 빌어.",
+   "img_prompt": "the girl and the boy shaking hands with warm smiles in the school yard"
+  },
+  {
+   "idx": 30,
+   "en": "Let's stay friends forever.",
+   "ko": "우리 영원히 친구하자.",
+   "img_prompt": "a group photo of the girl, the boy and friends with arms around shoulders in the school yard at sunset"
+  }
+ ]
+}

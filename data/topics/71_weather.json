@@ -1,0 +1,197 @@
+{
+ "num": 71,
+ "id": "weather",
+ "title_ko": "날씨 이야기",
+ "title_en": "Talking About Weather",
+ "emoji": "🌤️",
+ "category": "날씨",
+ "color": "#CCFBF1",
+ "ink": "#0F766E",
+ "active": true,
+ "icon": "assets/icons/topic_71.png",
+ "img_dir": "assets/img/weather",
+ "audio_dir": "assets/audio/weather",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "It's a beautiful day today.",
+   "ko": "오늘 정말 날씨가 좋다."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "It's really hot outside.",
+   "ko": "밖이 정말 덥다."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "It's freezing this morning.",
+   "ko": "오늘 아침은 정말 춥다."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Looks like it's going to rain.",
+   "ko": "비가 올 것 같아."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Don't forget to take an umbrella.",
+   "ko": "우산 챙기는 거 잊지 마."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "It's pouring outside.",
+   "ko": "밖에 비가 엄청 쏟아져."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "The wind is really strong today.",
+   "ko": "오늘 바람이 정말 세다."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "It's really humid today.",
+   "ko": "오늘 정말 습해."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "The sky is clear. Let's go for a walk.",
+   "ko": "하늘이 맑아. 산책하자."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "It's cloudy and gray today.",
+   "ko": "오늘은 흐리고 우중충해."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Did you hear the thunder last night?",
+   "ko": "어젯밤 천둥 소리 들었어?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "It's snowing! Look outside.",
+   "ko": "눈이 와! 밖에 봐."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "The roads are icy. Drive carefully.",
+   "ko": "길이 얼었어. 운전 조심해."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "The forecast says it will clear up later.",
+   "ko": "일기예보에서 나중에 맑아진대."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "It's warmer than yesterday.",
+   "ko": "어제보다 따뜻하다."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Spring is finally here.",
+   "ko": "드디어 봄이 왔네."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "It's been raining all week.",
+   "ko": "일주일 내내 비가 왔어."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "The sun is really strong. Wear some sunscreen.",
+   "ko": "햇볕이 정말 강해. 자외선 차단제 발라."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "There's a typhoon coming this weekend.",
+   "ko": "이번 주말에 태풍이 온대."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "What's the weather like there?",
+   "ko": "거기 날씨 어때?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "It's a bit chilly. You should wear a jacket.",
+   "ko": "좀 쌀쌀해. 재킷 입어."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "The temperature will drop tonight.",
+   "ko": "오늘 밤 기온이 떨어질 거야."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "It's perfect weather for a picnic.",
+   "ko": "소풍 가기 딱 좋은 날씨야."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "I got caught in the rain.",
+   "ko": "비를 맞았어."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "My umbrella broke in the wind.",
+   "ko": "바람에 우산이 부러졌어."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "It's foggy this morning. Be careful driving.",
+   "ko": "오늘 아침 안개가 꼈어. 운전 조심해."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "The rain stopped. Let's go now.",
+   "ko": "비가 그쳤어. 이제 가자."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "It's too cold to go outside.",
+   "ko": "밖에 나가기엔 너무 추워."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Is it going to be sunny tomorrow?",
+   "ko": "내일은 맑을까?"
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "It's getting warmer day by day.",
+   "ko": "날이 갈수록 따뜻해지네."
+  }
+ ]
+}

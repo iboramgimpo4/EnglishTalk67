@@ -1,0 +1,150 @@
+/* ============================================================
+   학습 기록 저장
+   - 지금은 브라우저(localStorage)에 저장합니다.
+   - config.js 의 supabase.enabled = true 이고 supabase-js 가
+     페이지에 실려 있으면 같은 기록을 conv_ 테이블에도 보냅니다.
+     (setup_conv_tables.sql 참고)
+   ============================================================ */
+(function () {
+  'use strict';
+
+  var LS_KEY = 'conv_app_v1';
+  var DEFAULT = '게스트';
+
+  function read() {
+    try {
+      var raw = localStorage.getItem(LS_KEY);
+      if (!raw) return null;
+      var d = JSON.parse(raw);
+      if (!d || typeof d !== 'object') return null;
+      if (!d.learners) d.learners = {};
+      if (!d.progress) d.progress = {};
+      if (!d.current) d.current = DEFAULT;
+      return d;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  var db = read();
+  if (!db) {
+    db = { current: DEFAULT, learners: {}, progress: {}, sound: true };
+    db.learners[DEFAULT] = { createdAt: Date.now() };
+  }
+
+  function persist() {
+    try {
+      localStorage.setItem(LS_KEY, JSON.stringify(db));
+    } catch (e) {
+      /* 저장 공간이 없어도 학습은 계속되게 한다 */
+    }
+  }
+
+  var client = null;
+  var cfg = (window.CONV_CONFIG || {}).supabase || {};
+  function sb() {
+    if (!cfg.enabled) return null;
+    if (client) return client;
+    if (!window.supabase || !window.supabase.createClient) return null;
+    try {
+      client = window.supabase.createClient(cfg.url, cfg.key);
+    } catch (e) {
+      client = null;
+    }
+    return client;
+  }
+
+  var Store = {
+    current: function () {
+      return db.current || DEFAULT;
+    },
+
+    learners: function () {
+      return Object.keys(db.learners);
+    },
+
+    setLearner: function (name) {
+      name = String(name || '').trim().slice(0, 20);
+      if (!name) return db.current;
+      db.current = name;
+      if (!db.learners[name]) db.learners[name] = { createdAt: Date.now() };
+      persist();
+      return name;
+    },
+
+    removeLearner: function (name) {
+      if (!name || name === DEFAULT) return false;
+      delete db.learners[name];
+      delete db.progress[name];
+      if (db.current === name) db.current = DEFAULT;
+      persist();
+      return true;
+    },
+
+    /* 그 사람의 토픽별 기록 */
+    topic: function (topicId) {
+      var byUser = db.progress[db.current] || {};
+      return byUser[topicId] || null;
+    },
+
+    all: function () {
+      return db.progress[db.current] || {};
+    },
+
+    /* kind: practice | match | find | read | order | quiz */
+    mark: function (topicId, kind, value) {
+      var user = db.current;
+      if (!db.progress[user]) db.progress[user] = {};
+      var t = db.progress[user][topicId];
+      if (!t) t = db.progress[user][topicId] = {};
+      var row = t[kind] || {};
+      if (typeof value === 'number' || typeof value === 'string') {
+        row.best = value;
+      } else if (value && typeof value === 'object') {
+        for (var k in value) if (Object.prototype.hasOwnProperty.call(value, k)) row[k] = value[k];
+      }
+      row.at = Date.now();
+      t[kind] = row;
+      t.last = Date.now();
+      persist();
+      Store.push(topicId, kind, row);
+      return row;
+    },
+
+    /* 서버 저장(설정이 켜져 있을 때만). 실패해도 학습은 막지 않는다. */
+    push: function (topicId, kind, row) {
+      var c = sb();
+      if (!c) return;
+      var name = db.current;
+      var payload = {
+        learner: name,
+        topic_id: topicId,
+        kind: kind,
+        best: row.best == null ? null : row.best,
+        detail: row,
+        updated_at: new Date().toISOString(),
+      };
+      c.from('conv_progress')
+        .upsert(payload, { onConflict: 'learner,topic_id,kind' })
+        .then(function (res) {
+          if (res && res.error) console.info('[conv] 서버 저장 실패:', res.error.message);
+        });
+    },
+
+    soundOn: function () {
+      return db.sound !== false;
+    },
+
+    setSound: function (on) {
+      db.sound = !!on;
+      persist();
+    },
+
+    /* 시험·점검용: 저장된 원본 */
+    raw: function () {
+      return db;
+    },
+  };
+
+  window.ConvStore = Store;
+})();

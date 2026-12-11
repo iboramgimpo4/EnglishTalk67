@@ -1,0 +1,197 @@
+{
+ "num": 81,
+ "id": "gym",
+ "title_ko": "헬스장",
+ "title_en": "At the Gym",
+ "emoji": "💪",
+ "category": "스포츠",
+ "color": "#E0F2FE",
+ "ink": "#0369A1",
+ "active": true,
+ "icon": "assets/icons/topic_81.png",
+ "img_dir": "assets/img/gym",
+ "audio_dir": "assets/audio/gym",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "I just signed up for a gym membership.",
+   "ko": "나 방금 헬스장 등록했어."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "How much is it per month?",
+   "ko": "한 달에 얼마예요?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Is there a free trial day?",
+   "ko": "무료 체험하는 날도 있어요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Can I bring a friend as a guest?",
+   "ko": "친구를 손님으로 데려와도 돼요?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Where can I change my clothes?",
+   "ko": "옷은 어디서 갈아입어요?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Do I need to bring my own towel?",
+   "ko": "수건은 제가 챙겨 와야 해요?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "The lockers are next to the shower room.",
+   "ko": "사물함은 샤워실 옆에 있어요."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Can you show me how to use this machine?",
+   "ko": "이 기구 어떻게 쓰는지 알려 줄래요?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Adjust the seat to your height first.",
+   "ko": "먼저 의자를 키에 맞춰."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "How many sets do you usually do?",
+   "ko": "보통 몇 세트 해?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "I'm doing three sets of ten.",
+   "ko": "나는 열 개씩 세 세트 해."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Let's add a little more weight today.",
+   "ko": "오늘은 무게를 조금 더 늘려 보자."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Can you spot me on the bench press?",
+   "ko": "벤치프레스 할 때 받아 줄래?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Keep your back straight when you lift.",
+   "ko": "들어 올릴 때 등은 곧게 펴."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "My arms are shaking already.",
+   "ko": "벌써 팔이 후들거려."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "I'll warm up on the treadmill first.",
+   "ko": "먼저 러닝머신에서 몸을 풀게."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Is this treadmill free?",
+   "ko": "이 러닝머신 비어 있어요?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "We can share the machine between sets.",
+   "ko": "세트 사이에 기구 같이 써도 돼."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Please wipe the bench when you're done.",
+   "ko": "끝나면 벤치 좀 닦아 줘."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "The gym is really crowded in the evening.",
+   "ko": "저녁에는 헬스장이 진짜 붐벼."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "What time does the gym close?",
+   "ko": "헬스장 몇 시에 닫아요?"
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "I'm too sore to move today.",
+   "ko": "오늘은 너무 뻐근해서 움직이기도 힘들어."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Take a rest day. Your muscles need it.",
+   "ko": "하루는 쉬어. 근육이 회복해야 해."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Do you sell protein shakes at the counter?",
+   "ko": "카운터에서 단백질 쉐이크 팔아요?"
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "I have a training session with the coach at seven.",
+   "ko": "일곱 시에 코치님 수업 있어."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "How do I sign up for the yoga class?",
+   "ko": "요가 수업은 어떻게 신청해요?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "I want to pause my membership for a month.",
+   "ko": "한 달 동안 회원권을 정지하고 싶어요."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Don't forget your earphones.",
+   "ko": "이어폰 챙기는 거 잊지 마."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "My legs feel like jelly after leg day.",
+   "ko": "하체 운동하고 나니까 다리에 힘이 하나도 없어."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "See you at the gym tomorrow.",
+   "ko": "내일 헬스장에서 봐."
+  }
+ ]
+}

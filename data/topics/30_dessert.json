@@ -1,0 +1,197 @@
+{
+ "num": 30,
+ "id": "dessert",
+ "title_ko": "디저트 가게",
+ "title_en": "At a Dessert Shop",
+ "emoji": "🍰",
+ "category": "식당",
+ "color": "#FFF1F2",
+ "ink": "#BE123C",
+ "active": true,
+ "icon": "assets/icons/topic_30.png",
+ "img_dir": "assets/img/dessert",
+ "audio_dir": "assets/audio/dessert",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Hi, could I get a slice of strawberry cake?",
+   "ko": "안녕하세요, 딸기 케이크 한 조각 주세요."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "What cakes do you have today?",
+   "ko": "오늘 무슨 케이크가 있어요?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Which one is the most popular?",
+   "ko": "어떤 게 제일 인기예요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Could I get a box of six macarons?",
+   "ko": "마카롱 여섯 개 들어 있는 상자 하나 주세요."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "What flavors are these macarons?",
+   "ko": "이 마카롱은 무슨 맛이에요?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Could you make it less sweet?",
+   "ko": "덜 달게 해 주실 수 있나요?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Is this cake fresh today?",
+   "ko": "이 케이크 오늘 만든 거예요?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Could I get a fork and a knife?",
+   "ko": "포크랑 나이프 주시겠어요?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Could you cut it into two pieces?",
+   "ko": "두 조각으로 잘라 주시겠어요?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "I'd like a scoop of vanilla ice cream.",
+   "ko": "바닐라 아이스크림 한 스쿱 주세요."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Could I get a cup instead of a cone?",
+   "ko": "콘 말고 컵에 담아 주시겠어요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Do you have any sugar-free desserts?",
+   "ko": "무설탕 디저트 있나요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Is there anything without nuts?",
+   "ko": "견과류 안 들어간 것 있나요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Could I get the chocolate one instead?",
+   "ko": "초콜릿 걸로 주시겠어요?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "How much is this one?",
+   "ko": "이건 얼마예요?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Could I get a bigger box?",
+   "ko": "더 큰 상자로 주시겠어요?"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Could you wrap it as a gift?",
+   "ko": "선물용으로 포장해 주시겠어요?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "Could I get a ribbon on it?",
+   "ko": "리본 달아 주시겠어요?"
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Do you have birthday candles?",
+   "ko": "생일 초 있나요?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Could I get a small ice pack with it?",
+   "ko": "아이스팩 하나 같이 넣어 주시겠어요?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "I'll eat it here.",
+   "ko": "여기서 먹을게요."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Could I get some water?",
+   "ko": "물 좀 주시겠어요?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Could I get another spoon?",
+   "ko": "숟가락 하나 더 주시겠어요?"
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "This cake is a little dry.",
+   "ko": "이 케이크가 조금 퍽퍽해요."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Could I get a different one?",
+   "ko": "다른 걸로 바꿔 주시겠어요?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Do you have a stamp card?",
+   "ko": "스탬프 카드 있나요?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Could I get a receipt?",
+   "ko": "영수증 주시겠어요?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "What time do you close today?",
+   "ko": "오늘 몇 시에 문 닫아요?"
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Could I get a bag, please?",
+   "ko": "봉투 하나 주시겠어요?"
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Could I order a cake for tomorrow?",
+   "ko": "내일 쓸 케이크를 주문할 수 있나요?"
+  }
+ ]
+}

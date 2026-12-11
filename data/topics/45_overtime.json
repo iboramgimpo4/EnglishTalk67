@@ -1,0 +1,197 @@
+{
+ "num": 45,
+ "id": "overtime",
+ "title_ko": "야근과 휴가",
+ "title_en": "Overtime and Vacation",
+ "emoji": "🌙",
+ "category": "직장",
+ "color": "#EDE9FE",
+ "ink": "#6D28D9",
+ "active": true,
+ "icon": "assets/icons/topic_45.png",
+ "img_dir": "assets/img/overtime",
+ "audio_dir": "assets/audio/overtime",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Are you working late again tonight?",
+   "ko": "오늘도 야근이야?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "I have to finish this report by tomorrow.",
+   "ko": "이 보고서를 내일까지 끝내야 해."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Do we really have to stay tonight?",
+   "ko": "오늘 꼭 남아야 해?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "I'll order dinner for the team.",
+   "ko": "팀 저녁은 내가 주문할게."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Can you check this before I send it?",
+   "ko": "보내기 전에 이거 좀 봐 줄래?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "I'm swamped this week.",
+   "ko": "이번 주는 일이 너무 많아."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Let's call it a night.",
+   "ko": "오늘은 이만 끝내자."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "You should go home. I'll finish this.",
+   "ko": "너 먼저 들어가. 내가 마무리할게."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Does this month's pay include overtime?",
+   "ko": "이번 달 월급에 야근 수당 들어갔어?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "How many hours did you work overtime last month?",
+   "ko": "지난달에 야근 몇 시간 했어?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "I'd like to take a day off next Friday.",
+   "ko": "다음 주 금요일에 하루 쉬고 싶어요."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "I still have some vacation days left.",
+   "ko": "아직 남은 연차가 있어."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Can I use my leave next Monday?",
+   "ko": "다음 주 월요일에 연차 써도 될까요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Just send me an email for approval.",
+   "ko": "승인은 메일로 보내 주세요."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "I'll be out of the office for three days.",
+   "ko": "사흘 동안 자리를 비울게요."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Who's covering for you while you're away?",
+   "ko": "자리 비는 동안 누가 대신 맡아?"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Please hand over your files before you go.",
+   "ko": "가기 전에 파일 인수인계해 줘."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "I'll take over while she's on leave.",
+   "ko": "그분이 휴가인 동안 내가 맡을게."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Where are you going on your vacation?",
+   "ko": "휴가 때 어디 가?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "I'm just going to rest at home.",
+   "ko": "그냥 집에서 쉴 거야."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "Try not to check your email on vacation.",
+   "ko": "휴가 때는 메일 안 보는 게 좋아."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "My flight is booked for Saturday morning.",
+   "ko": "토요일 아침 비행기 예약했어."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "I'm back. What did I miss?",
+   "ko": "복귀했어. 그동안 뭐 있었어?"
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "There's a pile of work waiting for me.",
+   "ko": "밀린 일이 산더미야."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Let's go over the backlog together.",
+   "ko": "밀린 일 같이 정리하자."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "I'm taking a half day tomorrow.",
+   "ko": "내일 반차 쓸 거야."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Can we move the meeting to next week?",
+   "ko": "회의를 다음 주로 옮길 수 있을까요?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "I need to leave on time today.",
+   "ko": "오늘은 칼퇴해야 해."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Thanks for covering for me.",
+   "ko": "대신 맡아 줘서 고마워."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Let's grab a coffee before you go on leave.",
+   "ko": "휴가 가기 전에 커피 한잔하자."
+  }
+ ]
+}
