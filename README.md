@@ -4,7 +4,7 @@
 67개 토픽이 모두 열려 있습니다(토픽당 30문장 = 2,010문장). 90토픽을 2026-12-12에 18묶음으로 합쳐 중복 문장을 정리한 구성입니다.
 
 - 순수 HTML/CSS/JS (빌드 도구 없음). GitHub Pages에 그대로 올릴 수 있습니다.
-  배포 주소: https://iboramgimpo4.github.io/EnglishTalk90/
+  배포 주소: https://iboramgimpo4.github.io/EnglishTalk67/
 - 문장 음성 2,010개 + 정답/오답·효과음 4개를 `edge-tts`로 미리 만들어 두었습니다.
 - 사진·음원이 아직 없어도 자리 표시(이모지)로 화면이 깨지지 않습니다.
 - 학습 기록은 로그인한 계정 기준으로 브라우저(localStorage)에 저장되고, Supabase `conv_` 테이블에도 `user_id`와 함께 저장됩니다.
