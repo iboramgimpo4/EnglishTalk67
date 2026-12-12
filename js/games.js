@@ -333,7 +333,9 @@
         title: '앞·뒤 대화 맞히기 결과',
         score: score + ' / ' + qs.length,
         stars: percent >= 90 ? '★★★' : percent >= 70 ? '★★☆' : '★☆☆',
-        body: '이어지는 문장을 ' + score + '번 맞혔어요.<br>대화의 흐름이 점점 보이기 시작해요!',
+        body: score > 0
+          ? '이어지는 문장을 ' + score + '번 맞혔어요.<br>대화의 흐름이 점점 보이기 시작해요!'
+          : '이번엔 조금 어려웠나 봐요.<br>한 번 더 하면 앞뒤 흐름이 훨씬 잘 보일 거예요!',
         list: dots,
         buttons: [
           { label: nextLabel('reply') || '다음 게임', kind: 'primary', onClick: function () { goNext('reply'); } },
