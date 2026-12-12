@@ -81,9 +81,21 @@
     var ok = ws.map(function (w) {
       var n = normText(w);
       if (!n) return true;
+      if (hw.indexOf(n) >= 0) return true;
+      /* 하이픈 단어(Wi-Fi·check-out)는 두 낱말로 갈라져도 연속으로 들리면 맞은 것 */
+      var parts = n.split(' ');
+      if (parts.length > 1) {
+        for (var k = 0; k + parts.length <= hw.length; k++) {
+          var all = true;
+          for (var q = 0; q < parts.length; q++) {
+            if (hw[k + q] !== parts[q]) { all = false; break; }
+          }
+          if (all) return true;
+        }
+        return false;
+      }
       for (var i = 0; i < hw.length; i++) {
         var h = hw[i];
-        if (h === n) return true;
         if (lev(h, n) <= Math.max(1, Math.floor(n.length * 0.2))) return true;
       }
       return false;

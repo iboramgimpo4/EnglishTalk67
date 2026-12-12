@@ -1172,6 +1172,33 @@ def roleplay_game(browser):
           card.inner_text().replace("\n", " "))
     shot(page, "28_home_after_roleplay.png")
 
+    # 말한 문장의 단어 표시가 모든 문장에서 100% (하이픈 단어 포함)
+    bad_words = page.evaluate(
+        "() => { var bad = [];"
+        " window.CONV_DATA.topics.forEach(function (t) {"
+        "  t.sentences.forEach(function (s) {"
+        "   if (window.App.wordMatch(s.en, s.en).score < 1) bad.push(t.id + ' ' + s.idx);"
+        "  });"
+        " }); return bad; }")
+    check("단어 표시: 모든 문장이 스스로와 100% 일치(Wi-Fi·check-out 같은 단어 포함)",
+          bad_words == [], str(bad_words[:5]))
+
+    # 예전 게임 기록(목소리 find · match)도 완료 배지로 계속 호환
+    page.evaluate("window.ConvStore.mark('family','find',{best:1});"
+                  "window.ConvStore.mark('greetings','match',{best:1});"
+                  "window.App.renderHome()")
+    page.wait_for_timeout(200)
+    legacy = page.evaluate(
+        "() => { var out = {};"
+        " ['family','greetings'].forEach(function (id) {"
+        "  var c = document.querySelector('.topic-card[data-topic=\"' + id + '\"]');"
+        "  out[id] = !!c && c.querySelectorAll('.topic-done-badge').length === 1;"
+        " }); return out; }")
+    check("기록 호환: 예전 find·match 기록도 완료 배지 표시", legacy.get("family") and legacy.get("greetings"), legacy)
+    check("기록 호환: 예전 기록만 있어도 '게임 n/5'에 세지 않음",
+          "게임" not in page.locator('.topic-card[data-topic="family"]').inner_text(),
+          page.locator('.topic-card[data-topic="family"]').inner_text().replace("\n", " "))
+
     check("게임5: 콘솔 에러 0건", len(page.errors) == 0, "; ".join(page.errors[:5]))
     ctx.close()
 
