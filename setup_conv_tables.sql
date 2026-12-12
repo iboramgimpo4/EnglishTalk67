@@ -122,6 +122,10 @@ create policy conv_practice_admin_read on public.conv_practice_log
 -- grant select, insert, update on public.conv_progress     to anon;
 -- grant select, insert         on public.conv_quiz_results to anon;
 -- grant select, insert         on public.conv_practice_log to anon;
+-- ※ id 가 bigserial 이라 시퀀스 권한도 필요합니다(없으면 42501 permission denied for sequence).
+-- grant usage, select on sequence public.conv_progress_id_seq     to anon;
+-- grant usage, select on sequence public.conv_quiz_results_id_seq to anon;
+-- grant usage, select on sequence public.conv_practice_log_id_seq to anon;
 
 -- ── 6. 선생님용 요약 뷰 ─────────────────────────────────
 create or replace view public.conv_topic_summary
@@ -147,5 +151,6 @@ commit;
 -- 2) 페이지에 supabase-js 를 싣는다(예:
 --    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>).
 -- 3) 로그인 없이 쓰려면 위 5-3 주석을 풀어 anon 정책과 grant 를 만든다.
---    (이 프로젝트는 anon 테이블 권한이 회수되어 있어 정책만으로는 동작하지 않는다.)
+--    (이 프로젝트는 anon 테이블 권한이 회수되어 있어 정책만으로는 동작하지 않는다.
+--     테이블 grant 에 더해 bigserial 시퀀스 grant 까지 있어야 INSERT 가 된다.)
 -- ============================================================

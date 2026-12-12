@@ -92,8 +92,9 @@ conv_app/
 2. `index.html`에 supabase-js를 추가:
    `<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>`
 3. 단어장 계정으로 로그인해 쓰려면 그대로 두고, 로그인 없이 이름만 쓰려면 SQL의 `5-3` 주석을 풀어
-   anon 정책 **과 grant 3줄**을 함께 만듭니다(교실용, 정식 배포 전 제거 권장).
-   이 프로젝트는 anon 역할의 테이블 권한이 회수되어 있어 정책만 만들어서는 동작하지 않습니다.
+   anon 정책 **과 grant 6줄**(테이블 3줄 + 시퀀스 3줄)을 함께 만듭니다(교실용, 정식 배포 전 제거 권장).
+   이 프로젝트는 anon 역할의 테이블 권한이 회수되어 있어 정책만 만들어서는 동작하지 않고,
+   `id`가 bigserial이라 시퀀스 grant가 없으면 INSERT가 `permission denied for sequence`로 거부됩니다.
 
 ## 자체 점검(Playwright)
 
