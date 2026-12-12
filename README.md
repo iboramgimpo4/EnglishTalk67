@@ -143,6 +143,12 @@ python3 tools/test_app.py
   줄였습니다. 원본은 `assets/_gen/`(저장소 제외)에 백업해 두었습니다.
 - ①의 자동 진행은 화면이 꺼지거나 탭이 백그라운드로 가면 느려집니다(브라우저의 requestAnimationFrame 제한).
 - 학습 기록은 브라우저를 바꾸면 이어지지 않습니다(계정별 localStorage). 계정으로 로그인하면 서버에 쌓인 내 기록을 받아 이어집니다.
+- `conv_progress` 의 서버 고유키는 아직 `(learner, topic_id, kind)` 입니다. 같은 **이름**을 가진 학생이 둘이면
+  그 두 사람의 서버 기록이 한 줄로 합쳐집니다(브라우저 기록은 따로). 이름을 다르게 만들어 주세요.
+  고유키를 `(user_id, topic_id, kind)` 로 바꾸면 이 문제가 없어지지만, `setup_conv_tables.sql` 을 고치고
+  `js/storage.js` 의 `onConflict` 도 함께 바꿔야 합니다.
+- `setup_conv_tables.sql` 의 5-3(anon 정책 + grant)은 예전 프로토타입용입니다. 지금은 로그인이 필요하므로
+  지워 두세요(8번 참고). 남아 있으면 anon 키를 가진 사람이 `conv_` 기록을 읽고 쓸 수 있습니다.
 ## 배포 (GitHub Pages)
 
 `main` 브랜치 루트를 그대로 올리면 됩니다. `assets/_gen/`, `tmp/`, `screenshots/`,
