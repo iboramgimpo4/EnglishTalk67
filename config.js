@@ -14,6 +14,6 @@ window.CONV_CONFIG = {
   },
   // 따라 말하기 대기 시간: 2.3~3.1초 (문장 길이에 비례, 조금 짧게 조정)
   talkSeconds: { min: 2.3, max: 3.1 },
-  // 음성 인식 통과 기준
-  thresholds: { find: 0.72, read: 0.75 },
+  // 음성 인식 통과 기준 (읽기·롤플레이 모두 75%)
+  thresholds: { read: 0.75, roleplay: 0.75 },
 };

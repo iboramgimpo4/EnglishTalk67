@@ -1,7 +1,7 @@
 /* ============================================================
    말하기 영어 · 게임 5종 (이 순서로 20분 코스를 이어서 진행)
-   1 사진 퀴즈 · 2 목소리로 사진 찾기 · 3 스스로 읽기
-   4 앞·뒤 대화 맞히기 · 5 문장 어순 (마지막)
+   1 사진 퀴즈 · 2 스스로 읽기 · 3 앞·뒤 대화 맞히기
+   4 문장 어순 · 5 실전 롤플레이 대화 (마지막)
    끝나면 '다음 게임' 버튼으로 다음 게임을 이어서 연다.
    ============================================================ */
 (function () {
@@ -13,17 +13,17 @@
   var esc = App.esc;
   var shuffle = App.shuffle;
   var CFG = window.CONV_CONFIG || {};
-  var TH = CFG.thresholds || { find: 0.72, read: 0.75 };
+  var TH = CFG.thresholds || { read: 0.75, roleplay: 0.75 };
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
 
+  /* 한 번에 다 돌리지 않고 랜덤으로 가볍게 (5개 게임 ≈ 20분) */
+  function pickSentences(topic, n) {
+    return shuffle(topic.sentences).slice(0, Math.min(n, topic.sentences.length));
+  }
   function chunk(arr, n) {
     var out = [];
     for (var i = 0; i < arr.length; i += n) out.push(arr.slice(i, i + n));
     return out;
-  }
-  /* 한 번에 다 돌리지 않고 랜덤으로 가볍게 (5개 게임 ≈ 20분) */
-  function pickSentences(topic, n) {
-    return shuffle(topic.sentences).slice(0, Math.min(n, topic.sentences.length));
   }
   function wait(ms) {
     return new Promise(function (r) { setTimeout(r, App.FAST ? Math.min(ms, 60) : ms); });
@@ -47,13 +47,13 @@
   var current = null;
 
   /* ============================================================
-     1. 사진 퀴즈  — 8문항
+     1. 사진 퀴즈  — 5문항 (한 번 섞은 30문장 중 20장을 4장씩 5세트, 사진 중복 0)
      문항마다 ① 새로운 사진 4장을 하나씩 보여 주며 문장을 들려주고
               ② 카드를 뒤집어 완전히 무작위로 섞은 뒤
               ③ 앞면을 보여 주고 정답 문장만 1번 들려주고 딱 1번 찍게 한다.
      ============================================================ */
   var Quiz = (function () {
-    var QUIZ_N = 8;
+    var QUIZ_N = 5;          /* 5문항 × 4장 = 20장 (30문장 중 20장만 쓰므로 그림이 겹치지 않는다) */
     var t = null, qs = [], qi = 0, score = 0, answered = false, picking = false;
     var token = 0, timers = [], autoNext = null, results = [];
 
@@ -72,10 +72,12 @@
       t = topic;
       token++;
       clearTimers();
-      /* 문항마다 새 사진 4장(정답 1 + 다른 사진 3)을 새로 뽑는다 */
-      qs = shuffle(t.sentences).slice(0, Math.min(QUIZ_N, t.sentences.length)).map(function (s) {
-        var others = shuffle(t.sentences.filter(function (x) { return x.idx !== s.idx; })).slice(0, 3);
-        return { s: s, options: shuffle([s].concat(others)), order: '' };
+      /* 30문장을 한 번에 섞어 앞 20장을 4장씩 5세트로 나눠 쓴다.
+         세트마다 그중 1장을 정답으로 뽑으므로, 5문항 20장의 사진이
+         서로 한 장도 겹치지 않고 매번 완전히 새 사진으로 나온다. */
+      qs = chunk(shuffle(t.sentences), 4).slice(0, QUIZ_N).map(function (set) {
+        var s = set[Math.floor(Math.random() * set.length)];
+        return { s: s, options: shuffle(set.slice()), order: '' };
       });
       qi = 0; score = 0; results = [];
       $('#quizTopic').textContent = t.title_en;
@@ -266,7 +268,7 @@
   })();
 
   /* ============================================================
-     4. 앞·뒤 대화 맞히기  — 엄선한 qa_pairs(5~8쌍) 만큼 문항
+     3. 앞·뒤 대화 맞히기  — 엄선한 qa_pairs(3~8쌍) 만큼 문항
      기준 문장을 보여 주고 '이 다음에 나올 문장 / 이 앞의 문장'을 고른다.
      ============================================================ */
   var Reply = (function () {
@@ -315,7 +317,7 @@
         App.modal({
           emoji: '💬',
           title: '이 토픽은 앞·뒤 대화가 없어요',
-          body: '나라 소개 문장으로만 이루어진 토픽이라 앞·뒤 대화 맞히기는 건너뛰어요.<br>마지막 게임인 어순 맞추기로 넘어갈게요.',
+          body: '나라 소개 문장으로만 이루어진 토픽이라 앞·뒤 대화 맞히기는 건너뛰어요.<br>다음 게임인 어순 맞추기로 넘어갈게요.',
           buttons: [
             { label: '문장 어순 맞추기 →', kind: 'primary', onClick: function () { App.openMode('order'); } },
             { label: '홈으로', kind: 'ghost', onClick: function () { App.goHome(); } },
@@ -455,138 +457,211 @@
   })();
 
   /* ============================================================
-     2. 내 목소리로 사진 찾기
+     5. 실전 롤플레이 대화 (마지막 게임) — AI 호출 없이 100% 무료
+     qa_pairs 에서 최대 6쌍을 뽑아 메신저 대화창으로 진행한다.
+     상대(왼쪽) 말풍선은 원어민 MP3 가 자동 재생되고, 내 대답을
+     마이크로 말해 App.similarity() 75% 를 넘기면 통과한다.
      ============================================================ */
-  var Find = (function () {
-    var t = null, sets = [], si = 0, order = [], found = {};
-    var token = 0, timers = [], recog = null, listening = false, done = 0;
+  var Roleplay = (function () {
+    var TURNS = 6;
+    var THRESH = TH.roleplay || 0.75;
+    var t = null, turns = [], ti = 0, token = 0, timers = [];
+    var recog = null, listening = false, answered = false, scores = [];
 
     function later(fn, ms) {
-      var id = setTimeout(fn, App.FAST ? Math.min(ms, 90) : ms);
+      var id = setTimeout(fn, App.FAST ? Math.min(ms, 600) : ms);
       timers.push(id);
       return id;
     }
     function clearTimers() { timers.forEach(clearTimeout); timers = []; }
     function alive(my) { return my === token && !!t; }
+    function byIdxOf(i) {
+      if (!t) return null;
+      for (var k = 0; k < t.sentences.length; k++) if (t.sentences[k].idx === i) return t.sentences[k];
+      return null;
+    }
+
+    /* qa_pairs → 대화 차례. 상대가 먼저 말하고 내가 대답한다.
+       ask:'before' 짝은 순서를 뒤집어 (앞 문장 = 내 대답, 기준 문장 = 상대 말) 로 놓는다. */
+    function buildTurns(topic) {
+      var byIdx = {};
+      topic.sentences.forEach(function (s) { byIdx[s.idx] = s; });
+      var pairs = (topic.qa_pairs || []).filter(function (p) {
+        return p && p.anchor !== p.answer && byIdx[p.anchor] && byIdx[p.answer];
+      });
+      return shuffle(pairs).slice(0, Math.min(TURNS, pairs.length)).map(function (p) {
+        var anchor = byIdx[p.anchor], answer = byIdx[p.answer];
+        var before = p.ask === 'before';
+        return { partner: before ? answer : anchor, mine: before ? anchor : answer };
+      });
+    }
+
+    /* 말풍선 옆 작은 사진 썸네일 (사진이 없으면 토픽 이모지) */
+    function thumb(s) {
+      var url = s && s.img ? t.img_dir + '/' + s.img : '';
+      var img = url && App.hasImage && App.hasImage(url)
+        ? '<img src="' + esc(url) + '" alt="">' : '';
+      return '<span class="chat-thumb">' + img + '<i>' + esc(t.emoji || '💬') + '</i></span>';
+    }
+
+    function scrollFeed() {
+      var feed = $('#rpFeed');
+      if (feed) feed.scrollTop = feed.scrollHeight;
+    }
 
     function start(topic) {
       t = topic;
       token++;
       clearTimers();
-      sets = chunk(pickSentences(t, 8), 4);  // 4장 × 2세트
-      si = 0; done = 0;
-      $('#findTopic').textContent = t.title_en;
-      $('#findWarn').hidden = true;
-      $('#findReveal').hidden = !!SR;
-      if (!SR) {
-        showWarn('이 브라우저는 음성 인식을 지원하지 않아요. 마이크로 녹음해 들어 보거나, 패스하기로 넘어가세요.');
-      }
-      openSet();
-    }
-
-    function openSet() {
-      order = sets[si];
-      found = {};
-      $('#findProgress').textContent = '세트 ' + (si + 1) + ' / ' + sets.length;
-      $('#findGrid').innerHTML = order.map(function (s) {
-        return '<button class="find-card" data-idx="' + s.idx + '" aria-label="사진">' +
-          App.photoHtml(t, s) +
-          '<span class="fc-label">' + App.renderEn(s) + '</span>' +
-        '</button>';
-      }).join('');
-      $('#findHint').textContent = SR
-        ? '말하고 싶은 사진의 영어 문장을 마이크에 대고 말해 보세요.'
-        : '사진을 고른 뒤 마이크를 누르면 4초 동안 녹음돼요.';
-      $('#findHeard').hidden = true;
-      $('#findWarn').hidden = !!SR;
-      listening = false;
-      setMic(false);
-    }
-
-    function setMic(on) {
-      $('#findMic').classList.toggle('listening', on);
-      $('#findMic').setAttribute('aria-pressed', on ? 'true' : 'false');
-    }
-
-    function showWarn(msg) {
-      $('#findWarn').hidden = false;
-      $('#findWarn').textContent = msg;
-    }
-
-    function evaluate(text) {
-      if (!t) return;
-      var clean = String(text || '').trim();
-      if (!clean) {
-        $('#findHint').textContent = '잘 안 들렸어요. 한 번 더 또렷하게 말해 볼까요?';
+      stopRecog();
+      turns = buildTurns(topic);
+      ti = 0;
+      answered = false;
+      scores = [];
+      $('#rpTopic').textContent = t.title_en;
+      $('#rpFeed').innerHTML = '';
+      $('#rpProgress').textContent = turns.length ? '1 / ' + turns.length : '';
+      bind();
+      if (!turns.length) {
+        /* 대화 짝이 없는 토픽(나라 소개 등)은 안내하고 홈으로 */
+        $('#rpTurn').hidden = true;
+        App.modal({
+          emoji: '💬',
+          title: '이 토픽은 실전 대화가 없어요',
+          body: '나라 소개 문장으로만 이루어진 토픽이라 실전 롤플레이 대화는 건너뛰어요.<br>대화가 있는 다른 토픽에서 내 목소리로 대답해 볼까요?',
+          buttons: [
+            { label: '홈으로', kind: 'primary', onClick: function () { App.goHome(); } },
+            { label: '사진 퀴즈부터 다시', kind: 'ghost', onClick: function () { App.openMode('quiz'); } },
+          ],
+        });
         return;
       }
-      $('#findHeard').hidden = false;
-      $('#findHeard').textContent = '“' + clean + '”';
-      var best = null, bestScore = 0;
-      order.forEach(function (s) {
-        var sc = App.similarity(clean, s.en);
-        if (sc > bestScore) { bestScore = sc; best = s; }
-      });
-      if (best && bestScore >= TH.find) {
-        markFound(best, bestScore);
-      } else {
-        $('#findHint').textContent = '가장 비슷한 문장이 ' + pct(bestScore) + '%였어요. 조금 더 또렷하게 다시 말해 볼까요?';
-        App.Sound.chime('no');
+      openTurn();
+    }
+
+    function openTurn() {
+      if (!t) return;
+      if (ti >= turns.length) { finish(); return; }
+      var turn = turns[ti];
+      answered = false;
+      $('#rpProgress').textContent = (ti + 1) + ' / ' + turns.length;
+      $('#rpTurn').hidden = false;
+      var mine = $('#rpMine');
+      mine.className = 'rp-mine';
+      mine.innerHTML = String(turn.mine.en).split(/\s+/).map(function (w) {
+        return '<span class="w">' + esc(w) + '</span>';
+      }).join(' ');
+      $('#rpKo').textContent = turn.mine.ko;
+      $('#rpKo').hidden = true;
+      $('#rpKoBtn').setAttribute('data-open', '0');
+      $('#rpKoBtn').textContent = '해석 보기';
+      $('#rpHide').textContent = '🙈 문장 가리기';
+      $('#rpHeard').hidden = true;
+      $('#rpWarn').hidden = true;
+      $('#rpHint').textContent = '마이크를 누르고 대답해 보세요. 75%만 알아들어도 통과예요.';
+      setMic(false, false);
+      if (!SR) {
+        $('#rpWarn').hidden = false;
+        $('#rpWarn').textContent = '이 브라우저는 음성 인식을 지원하지 않아요. 🔊 힌트 듣기로 연습하고 패스하기로 넘어가세요.';
       }
+      sayPartner(turn);
     }
 
-    function markFound(s, score) {
-      var card = $('#findGrid').querySelector('.find-card[data-idx="' + s.idx + '"]');
-      if (card) { card.classList.add('found', 'reveal'); }
-      found[s.idx] = true;
-      done++;
-      App.Sound.sfx('yes');
-      $('#findHint').textContent = 'Yes! “' + s.en + '” — 사진을 찾았어요!';
-      if (Object.keys(found).length >= order.length) {
-        later(function () {
-          if (!t) return;
-          nextSetOrFinish();
-        }, 1300);
-      }
-    }
-
-    function nextSetOrFinish() {
-      if (si >= sets.length - 1) { finish(); return; }
-      si++;
-      openSet();
-    }
-
-    function revealAll() {
-      $$('#findGrid .find-card').forEach(function (c) { c.classList.add('reveal'); });
-      $('#findHint').textContent = '이 사진들의 문장이에요. 잘 기억해 두고 넘어갈게요.';
+    /* 상대 말풍선(왼쪽)이 올라오고 원어민 음성이 자동으로 흐른다 */
+    function sayPartner(turn) {
+      var my = token;
+      var s = turn.partner;
+      var row = document.createElement('div');
+      row.className = 'chat-row them';
+      row.setAttribute('data-s', s.idx);
+      row.innerHTML = thumb(s) +
+        '<div class="chat-stack">' +
+          '<div class="chat-bubble">' +
+            '<p class="chat-en">' + App.renderEn(s) + '</p>' +
+            '<p class="chat-ko" hidden>' + esc(s.ko) + '</p>' +
+          '</div>' +
+          '<div class="chat-tools">' +
+            '<button class="chat-mini" data-chat="play" type="button">🔊 다시 듣기</button>' +
+            '<button class="chat-mini" data-chat="ko" type="button">해석 보기</button>' +
+          '</div>' +
+        '</div>';
+      $('#rpFeed').appendChild(row);
+      scrollFeed();
       later(function () {
-        if (!t) return;
-        nextSetOrFinish();
-      }, 1800);
+        if (!alive(my)) return;
+        App.Sound.play(audio(t, s), { text: s.en });
+      }, 260);
     }
 
-    function pass() {
-      if (!t) return;
-      stopRecog();
-      revealAll();
+    /* 내 말풍선(오른쪽) */
+    function pushMine(s) {
+      var row = document.createElement('div');
+      row.className = 'chat-row me';
+      row.innerHTML = '<div class="chat-stack"><div class="chat-bubble">' +
+        '<p class="chat-en">' + esc(s.en) + '</p></div></div>';
+      $('#rpFeed').appendChild(row);
+      scrollFeed();
     }
 
-    function stopRecog() {
-      listening = false;
-      setMic(false);
-      if (recog) { try { recog.stop(); } catch (e) { /* 무시 */ } recog = null; }
+    function setMic(on, locked) {
+      var b = $('#rpMic');
+      if (!b) return;
+      b.classList.toggle('listening', !!on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.textContent = locked ? '✓ 대답했어요'
+        : on ? '🎙️ 듣고 있어요… 대답해 보세요' : '🎤 말해서 대답하기';
+      b.disabled = !!locked;
     }
 
-    function startRecog() {
-      if (!t) return;
-      if (!SR) { recordOnce(); return; }
-      if (listening) { stopRecog(); return; }
+    function judge(text) {
+      if (!t || answered) return;
+      var turn = turns[ti];
+      if (!turn) return;
+      var clean = String(text || '').trim();
+      if (!clean) {
+        $('#rpHint').textContent = '잘 안 들렸어요. 한 번 더 또렷하게 말해 볼까요?';
+        return;
+      }
+      $('#rpHeard').hidden = false;
+      $('#rpHeard').textContent = '“' + clean + '”';
+      /* 단어별 초록/빨강 */
+      var res = App.wordMatch(turn.mine.en, clean);
+      var ws = $$('#rpMine .w');
+      res.ok.forEach(function (ok, k) {
+        if (!ws[k]) return;
+        ws[k].classList.toggle('ok', ok);
+        ws[k].classList.toggle('miss', !ok);
+      });
+      var score = App.similarity(clean, turn.mine.en);
+      if (score >= THRESH) {
+        answered = true;
+        scores.push(score);
+        App.Sound.sfx('yes');
+        $('#rpHint').textContent = 'Yes! ' + pct(score) + '% 알아들었어요. 대화가 이어져요!';
+        pushMine(turn.mine);
+        setMic(false, true);
+        later(nextTurn, 1200);
+      } else {
+        App.Sound.chime('no');
+        $('#rpHint').textContent = pct(score) + '% — 빨간 단어를 다시 한 번 말해 볼까요? (75%면 통과)';
+      }
+    }
+
+    function listen() {
+      if (!t || answered) return;
+      if (!SR) {
+        $('#rpWarn').hidden = false;
+        $('#rpWarn').textContent = '이 브라우저는 음성 인식을 지원하지 않아요. 🔊 힌트 듣기로 연습하고 패스하기로 넘어가세요.';
+        return;
+      }
+      if (listening) { stopRecog(); setMic(false, false); return; }
       var my = token;
       var finalText = '';
       try {
         recog = new SR();
       } catch (e) {
-        showWarn('음성 인식을 시작할 수 없어요. 패스하기로 넘어가도 괜찮아요.');
+        $('#rpWarn').hidden = false;
+        $('#rpWarn').textContent = '음성 인식을 시작할 수 없어요. 패스하기로 넘어가도 괜찮아요.';
         return;
       }
       recog.lang = 'en-US';
@@ -594,119 +669,153 @@
       recog.maxAlternatives = 3;
       recog.continuous = false;
       listening = true;
-      setMic(true);
-      $('#findHeard').hidden = true;
-      $('#findHint').textContent = '듣고 있어요… 문장을 말해 보세요.';
+      setMic(true, false);
+      $('#rpHeard').hidden = true;
+      $('#rpHint').textContent = '듣고 있어요… 대답을 말해 보세요.';
 
       var finished = false;
       function finishNow(text) {
         if (finished) return;
         finished = true;
         listening = false;
-        setMic(false);
         var r = recog;
         recog = null;
         if (r) { try { r.stop(); } catch (e) { /* 무시 */ } }
-        if (!alive(my)) return;
-        evaluate(text);
+        if (!alive(my) || answered) { setMic(false, answered); return; }
+        setMic(false, false);
+        judge(text);
       }
       recog.onresult = function (e) {
         var interim = '';
-        for (var i = e.resultIndex; i < e.results.length; i++) {
-          var res = e.results[i];
+        for (var k = e.resultIndex; k < e.results.length; k++) {
+          var res = e.results[k];
           if (res.isFinal) finalText += ' ' + res[0].transcript;
           else interim += ' ' + res[0].transcript;
         }
         var now = (finalText + ' ' + interim).trim();
         if (now) {
-          $('#findHeard').hidden = false;
-          $('#findHeard').textContent = '“' + now + '”';
+          $('#rpHeard').hidden = false;
+          $('#rpHeard').textContent = '“' + now + '”';
         }
       };
       recog.onerror = function (e) {
         if (e && (e.error === 'not-allowed' || e.error === 'service-not-allowed')) {
-          showWarn('마이크 권한이 필요해요. 주소창의 마이크 아이콘에서 허용해 주세요.');
+          $('#rpWarn').hidden = false;
+          $('#rpWarn').textContent = '마이크 권한이 필요해요. 주소창의 마이크 아이콘에서 허용해 주세요.';
           finished = true;
           listening = false;
-          setMic(false);
+          setMic(false, false);
         } else if (e && e.error === 'no-speech') {
           finishNow(finalText);
         }
       };
-      recog.onend = function () { finishNow((finalText || '').trim()); };
+      recog.onend = function () { finishNow(finalText.trim()); };
       try { recog.start(); } catch (e) { finishNow(''); }
-      later(function () { finishNow((finalText || '').trim()); }, 9000);
+      later(function () { finishNow(finalText.trim()); }, 9000);
     }
 
-    /* 음성 인식이 없는 브라우저: 4초 녹음 → 되돌려 듣기 */
-    function recordOnce() {
-      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) {
-        showWarn('이 브라우저에서는 마이크 녹음도 쓸 수 없어요. 패스하기로 넘어가 주세요.');
-        return;
-      }
-      if (listening) return;
-      navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
-        var chunks = [];
-        var mr;
-        try { mr = new MediaRecorder(stream); } catch (e) { showWarn('녹음을 시작할 수 없어요.'); return; }
-        listening = true;
-        setMic(true);
-        $('#findHint').textContent = '녹음 중… 4초 동안 문장을 말해 보세요.';
-        mr.ondataavailable = function (e) { if (e.data && e.data.size) chunks.push(e.data); };
-        mr.onstop = function () {
-          listening = false;
-          setMic(false);
-          stream.getTracks().forEach(function (tr) { tr.stop(); });
-          try {
-            var blob = new Blob(chunks, { type: mr.mimeType || 'audio/webm' });
-            var url = URL.createObjectURL(blob);
-            var a = new Audio(url);
-            a.play().catch(function () { /* 무시 */ });
-          } catch (e) { /* 무시 */ }
-          revealAll();
-        };
-        mr.start();
-        later(function () { try { mr.stop(); } catch (e) { /* 무시 */ } }, 4000);
-      }).catch(function () {
-        showWarn('마이크를 사용할 수 없어요. 브라우저 설정에서 마이크를 허용해 주세요.');
-      });
+    function stopRecog() {
+      listening = false;
+      if (recog) { try { recog.stop(); } catch (e) { /* 무시 */ } recog = null; }
+    }
+
+    /* 패스하기 — 내 대답 말풍선을 올리고 다음 차례로 */
+    function pass() {
+      if (!t || answered) return;
+      var turn = turns[ti];
+      if (!turn) return;
+      answered = true;
+      stopRecog();
+      setMic(false, true);
+      $('#rpHint').textContent = '패스! 내 대답을 보여 주고 다음 차례로 넘어갈게요.';
+      pushMine(turn.mine);
+      later(nextTurn, 900);
+    }
+
+    function nextTurn() {
+      if (!t || !answered) return;
+      ti++;
+      if (ti >= turns.length) { finish(); return; }
+      openTurn();
     }
 
     function finish() {
-      var totalSets = sets.length;
-      var ratio = totalSets ? 1 : 0;
-      if (store() && t) store().mark(t.id, 'find', { best: ratio, sets: totalSets });
+      if (!t) return;
+      var n = turns.length;
+      var avg = scores.length
+        ? scores.reduce(function (a, b) { return a + b; }, 0) / scores.length : 0;
+      if (store()) store().mark(t.id, 'roleplay', { best: avg, turns: n, spoke: scores.length });
+      $('#rpTurn').hidden = true;
+      $('#rpProgress').textContent = n + ' / ' + n;
+      App.Sound.sfx('finish');
       App.modal({
-        emoji: '🎤',
-        title: '목소리로 사진 찾기 끝!',
-        score: totalSets + '세트',
-        body: '내 목소리로 ' + totalSets + '세트를 모두 지나왔어요.<br>말이 점점 또렷해지고 있어요!',
+        emoji: '🎉',
+        title: '이번 토픽 5개 게임 모두 완료!',
+        score: n + '턴 대화',
+        body: '실전 롤플레이 대화까지 끝내고 <b>5개 게임을 모두 마쳤어요</b>.' +
+          (scores.length
+            ? '<br>내 목소리로 ' + scores.length + '번 대답했어요.'
+            : '<br>다음엔 마이크로 직접 대답해 볼까요?') +
+          '<br>홈으로 돌아가 다른 상황도 말해 볼까요?',
         buttons: [
-          { label: nextLabel('find') || '다음 게임', kind: 'primary', onClick: function () { goNext('find'); } },
-          { label: '한 번 더 하기', kind: 'ghost', onClick: function () { Find.start(t); } },
-          { label: '홈으로', kind: 'ghost', onClick: function () { App.goHome(); } },
+          { label: '홈으로', kind: 'primary', onClick: function () { App.goHome(); } },
+          { label: '한 번 더 (사진 퀴즈부터)', kind: 'ghost', onClick: function () { App.openMode('quiz'); } },
         ],
       });
+    }
+
+    function bind() {
+      var feed = $('#rpFeed');
+      if (feed.dataset.bound) return;
+      feed.dataset.bound = '1';
+      feed.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-chat]');
+        if (!btn || !t) return;
+        var row = btn.closest('.chat-row');
+        if (!row) return;
+        var ko = row.querySelector('.chat-ko');
+        if (btn.getAttribute('data-chat') === 'ko') {
+          if (!ko) return;
+          ko.hidden = !ko.hidden;
+          btn.textContent = ko.hidden ? '해석 보기' : '해석 닫기';
+          return;
+        }
+        var s = byIdxOf(+row.getAttribute('data-s'));
+        if (s) { App.Sound.stop(); App.Sound.play(audio(t, s), { text: s.en }); }
+      });
+      $('#rpKoBtn').addEventListener('click', function () {
+        var el = $('#rpKoBtn');
+        var open = el.getAttribute('data-open') === '1';
+        el.setAttribute('data-open', open ? '0' : '1');
+        el.textContent = open ? '해석 보기' : '해석 닫기';
+        $('#rpKo').hidden = open;
+      });
+      $('#rpHide').addEventListener('click', function () {
+        var hidden = $('#rpMine').classList.toggle('hidden-text');
+        $('#rpHide').textContent = hidden ? '👀 문장 보기' : '🙈 문장 가리기';
+      });
+      $('#rpListen').addEventListener('click', function () {
+        if (!t || !turns[ti]) return;
+        App.Sound.stop();
+        App.Sound.play(audio(t, turns[ti].mine), { text: turns[ti].mine.en });
+      });
+      $('#rpPass').addEventListener('click', pass);
+      $('#rpMic').addEventListener('click', listen);
     }
 
     function stop() {
       token++;
       clearTimers();
       stopRecog();
+      answered = false;
       t = null;
     }
-
-    document.addEventListener('DOMContentLoaded', function () {
-      $('#findMic').addEventListener('click', startRecog);
-      $('#findPass').addEventListener('click', pass);
-      $('#findReveal').addEventListener('click', revealAll);
-    });
 
     return { start: start, stop: stop };
   })();
 
   /* ============================================================
-     3. 스스로 읽어보기
+     2. 스스로 읽어보기
      ============================================================ */
   var Read = (function () {
     var t = null, queue = [], i = 0, token = 0, timers = [], recog = null, listening = false, scores = [];
@@ -898,7 +1007,7 @@
   })();
 
   /* ============================================================
-     5. 문장 어순 맞추기 (마지막 게임)
+     4. 문장 어순 맞추기
      ============================================================ */
   var Order = (function () {
     var t = null, queue = [], qi = 0, seq = [], placed = [], token = 0, timers = [], locked = false;
@@ -1039,13 +1148,14 @@
     function finish() {
       if (store() && t) store().mark(t.id, 'order', { best: 1 });
       App.modal({
-        emoji: '🎉',
-        title: '이번 토픽 5개 게임 모두 완료!',
+        emoji: '🧩',
+        title: '문장 어순 맞추기 끝!',
         score: queue.length + '문장',
-        body: '어순 맞추기까지 끝내고 <b>5개 게임을 모두 마쳤어요</b>.<br>홈으로 돌아가 다른 상황도 말해 볼까요?',
+        body: '어순까지 잡았어요. 이제 마지막 게임인 <b>실전 롤플레이 대화</b>로 가 볼까요?',
         buttons: [
-          { label: '홈으로', kind: 'primary', onClick: function () { App.goHome(); } },
-          { label: '한 번 더 (사진 퀴즈부터)', kind: 'ghost', onClick: function () { App.openMode('quiz'); } },
+          { label: nextLabel('order') || '다음 게임', kind: 'primary', onClick: function () { goNext('order'); } },
+          { label: '한 번 더 맞추기', kind: 'ghost', onClick: function () { Order.start(t); } },
+          { label: '홈으로', kind: 'ghost', onClick: function () { App.goHome(); } },
         ],
       });
     }
@@ -1074,7 +1184,7 @@
   window.Games = {
     start: function (mode, topic) {
       this.stopAll();
-      var G = { quiz: Quiz, reply: Reply, find: Find, read: Read, order: Order }[mode];
+      var G = { quiz: Quiz, reply: Reply, read: Read, order: Order, roleplay: Roleplay }[mode];
       if (!G) return;
       current = G;
       G.start(topic);

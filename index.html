@@ -194,7 +194,7 @@
       </div>
     </section>
 
-    <!-- ── 2. 앞·뒤 대화 맞히기 ─────────────────────────── -->
+    <!-- ── 3. 앞·뒤 대화 맞히기 ─────────────────────────── -->
     <section class="screen screen-stretch" id="screen-reply" hidden>
       <div class="subbar">
         <button class="btn-back" data-act="home" aria-label="홈으로">←</button>
@@ -224,34 +224,7 @@
       </div>
     </section>
 
-    <!-- ── 3. 내 목소리로 사진 찾기 ─────────────────────── -->
-    <section class="screen screen-stretch" id="screen-find" hidden>
-      <div class="subbar">
-        <button class="btn-back" data-act="home" aria-label="홈으로">←</button>
-        <div class="subbar-title">Speak &amp; Find <span class="subbar-topic" id="findTopic"></span></div>
-        <div class="subbar-progress" id="findProgress"></div>
-      </div>
-      <div class="game-wrap">
-        <div class="game-head">
-          <p class="game-ask">말하고 싶은 사진의 <b>영어 문장</b>을 마이크에 대고 말해 보세요.</p>
-          <div class="game-tools">
-            <button class="btn-ghost" id="findPass">패스하기</button>
-          </div>
-        </div>
-        <div class="find-grid" id="findGrid"></div>
-        <div class="voice-bar">
-          <button class="mic" id="findMic" aria-label="마이크로 말하기"><span class="mic-ico">🎤</span><span class="mic-wave"></span></button>
-          <div class="voice-info">
-            <p class="voice-hint" id="findHint">마이크를 누르고 문장을 말해 보세요.</p>
-            <p class="voice-heard" id="findHeard" hidden></p>
-            <p class="voice-warn" id="findWarn" hidden></p>
-          </div>
-          <button class="btn-ghost" id="findReveal" hidden>정답 보기</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── 4. 스스로 읽어보기 ───────────────────────────── -->
+    <!-- ── 2. 스스로 읽어보기 ───────────────────────────── -->
     <section class="screen screen-stretch" id="screen-read" hidden>
       <div class="subbar">
         <button class="btn-back" data-act="home" aria-label="홈으로">←</button>
@@ -284,7 +257,7 @@
       </div>
     </section>
 
-    <!-- ── 5. 문장 어순 맞추기 ─────────────────────────── -->
+    <!-- ── 4. 문장 어순 맞추기 ─────────────────────────── -->
     <section class="screen screen-stretch" id="screen-order" hidden>
       <div class="subbar">
         <button class="btn-back" data-act="home" aria-label="홈으로">←</button>
@@ -306,6 +279,37 @@
             <button class="btn-primary" id="orderNext" hidden>다음 문장 →</button>
           </div>
           <p class="order-msg" id="orderMsg"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 5. 실전 롤플레이 대화 (마지막 게임) ─────────────── -->
+    <section class="screen screen-stretch" id="screen-roleplay" hidden>
+      <div class="subbar">
+        <button class="btn-back" data-act="home" aria-label="홈으로">←</button>
+        <div class="subbar-title">Role-Play Talk <span class="subbar-topic" id="rpTopic"></span></div>
+        <div class="subbar-progress" id="rpProgress"></div>
+      </div>
+      <div class="rp-wrap">
+        <div class="chat-feed" id="rpFeed" aria-live="polite" aria-label="대화 내용"></div>
+        <div class="rp-turn" id="rpTurn">
+          <div class="rp-turn-head">
+            <span class="rp-turn-label">이번엔 내 차례 — 상대에게 대답해요</span>
+            <button type="button" class="ko-toggle" id="rpKoBtn" data-open="0">해석 보기</button>
+          </div>
+          <p class="rp-mine" id="rpMine"></p>
+          <p class="rp-ko" id="rpKo" hidden></p>
+          <div class="rp-tools">
+            <button class="btn-ghost" id="rpHide" type="button">🙈 문장 가리기</button>
+            <button class="btn-ghost" id="rpListen" type="button">🔊 힌트 듣기</button>
+            <button class="btn-ghost" id="rpPass" type="button">패스하기</button>
+          </div>
+          <button class="rp-mic" id="rpMic" type="button" aria-pressed="false">🎤 말해서 대답하기</button>
+          <div class="rp-voice">
+            <p class="voice-hint" id="rpHint">마이크를 누르고 대답해 보세요. 75%만 알아들어도 통과예요.</p>
+            <p class="voice-heard" id="rpHeard" hidden></p>
+            <p class="voice-warn" id="rpWarn" hidden></p>
+          </div>
         </div>
       </div>
     </section>

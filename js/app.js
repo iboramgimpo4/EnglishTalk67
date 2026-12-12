@@ -319,18 +319,19 @@
   }
 
   /* ── 메인: 토픽 목록 ──────────────────────────────── */
-  /* 연습·게임 5종 중 하나라도 하면 완료 배지 */
+  /* 연습·게임 5종 중 하나라도 하면 완료 배지 (예전 기록 find·match 도 계속 호환) */
   function hasDone(t) {
     var p = window.ConvStore ? window.ConvStore.topic(t.id) : null;
     if (!p) return false;
-    return !!(p.practice || p.quiz || p.reply || p.find || p.read || p.order || p.match);
+    return !!(p.practice || p.quiz || p.reply || p.read || p.order || p.roleplay || p.find || p.match);
   }
 
   function topicCardHtml(t) {
     var done = hasDone(t);
     var gd = gamesDone(t);
+    /* 모든 토픽이 30문장이라 '30문장'은 쓰지 않는다 — 마친 게임 수만 보여 준다 */
     var stateLine = t.active
-      ? '<span class="topic-state ready">' + (gd ? '게임 ' + gd + '/5' : '30문장') + '</span>'
+      ? (gd ? '<span class="topic-state ready">게임 ' + gd + '/5</span>' : '')
       : '<span class="topic-state soon">준비 중</span>';
     var iconAttr = t.active && t.icon ? ' data-icon="' + esc(t.icon) + '"' : '';
     return '' +
@@ -399,14 +400,14 @@
   var GAMES = [
     { key: 'quiz', emoji: '🖼️', num: 1, title: '사진 퀴즈', screen: 'quiz',
       desc: '새 사진 4장을 먼저 보고, 섞인 카드에서 듣고 한 번만 찍어요.' },
-    { key: 'find', emoji: '🎤', num: 2, title: '내 목소리로 사진 찾기', screen: 'find',
-      desc: '말하고 싶은 사진의 문장을 직접 말해요.' },
-    { key: 'read', emoji: '📖', num: 3, title: '스스로 읽어보기', screen: 'read',
+    { key: 'read', emoji: '📖', num: 2, title: '스스로 읽어보기', screen: 'read',
       desc: '문장을 소리 내어 읽고 알아들은 단어를 확인해요.' },
-    { key: 'reply', emoji: '💬', num: 4, title: '앞·뒤 대화 맞히기', screen: 'reply',
+    { key: 'reply', emoji: '💬', num: 3, title: '앞·뒤 대화 맞히기', screen: 'reply',
       desc: '이 다음에 나올 문장(또는 앞의 문장)을 골라요.' },
-    { key: 'order', emoji: '🧩', num: 5, title: '문장 어순 맞추기', screen: 'order',
-      desc: '단어 카드를 탭해 문장 순서를 맞춰요. 마지막 게임이에요.' },
+    { key: 'order', emoji: '🧩', num: 4, title: '문장 어순 맞추기', screen: 'order',
+      desc: '단어 카드를 탭해 문장 순서를 맞춰요.' },
+    { key: 'roleplay', emoji: '🎭', num: 5, title: '실전 롤플레이 대화', screen: 'roleplay',
+      desc: '상대와 주고받는 실전 대화를 내 목소리로 완성해요. 마지막 게임이에요.' },
   ];
 
   function gameInfo(key) {
@@ -806,6 +807,7 @@
     shuffle: shuffle,
     pad2: pad2,
     renderEn: renderEn,
+    hasImage: hasImage,
     photoHtml: photoHtml,
     audioUrl: audioUrl,
     similarity: similarity,

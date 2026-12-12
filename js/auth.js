@@ -236,15 +236,17 @@
         if (!(r.topic_id in qBest) || b > qBest[r.topic_id]) qBest[r.topic_id] = b;
       }
     });
-    var kinds = ['practice', 'quiz', 'reply', 'find', 'read', 'order'];
-    var kindLabel = { practice: '연습', quiz: '사진퀴즈', reply: '앞뒤대화', find: '목소리', read: '읽기', order: '어순' };
+    var kinds = ['practice', 'quiz', 'reply', 'roleplay', 'read', 'order'];
+    var kindLabel = { practice: '연습', quiz: '사진퀴즈', reply: '앞뒤대화', roleplay: '롤플레이', read: '읽기', order: '어순' };
     var topicIds = {};
     s.prog.forEach(function (r) { topicIds[r.topic_id] = true; });
     var list = Object.keys(topicIds).map(function (id) {
       var row = { id: id, kinds: {}, at: 0 };
       s.prog.forEach(function (r) {
         if (r.topic_id !== id) return;
-        var kind = (r.kind === 'match' && r.detail && r.detail.game === 'reply') ? 'reply' : r.kind;
+        var kind = r.kind;
+        if (r.kind === 'match' && r.detail && r.detail.game === 'reply') kind = 'reply';
+        else if (r.kind === 'find' && r.detail && r.detail.game === 'roleplay') kind = 'roleplay';
         row.kinds[kind] = r.best;
         var at = Date.parse(r.updated_at) || 0;
         if (at > row.at) row.at = at;

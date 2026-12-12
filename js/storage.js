@@ -113,7 +113,7 @@
       return db.progress[learnerName()] || {};
     },
 
-    /* kind: practice | quiz | reply | find | read | order */
+    /* kind: practice | quiz | reply | read | order | roleplay */
     mark: function (topicId, kind, value) {
       if (preview || !user) return {};
       var name = learnerName();
@@ -137,13 +137,14 @@
     },
 
     /* 서버에는 기존 스키마(conv_progress.kind) 그대로 저장한다.
-       '앞·뒤 대화(reply)'는 예전 'match' 자리를 빌려 쓰고 detail.game 으로 구분한다
+       '앞·뒤 대화(reply)'는 예전 'match' 자리를, '롤플레이(roleplay)'는
+       예전 'find'(목소리 게임) 자리를 빌려 쓰고 detail.game 으로 구분한다.
        → Supabase 스키마를 바꾸지 않아도 된다. */
     push: function (topicId, kind, row) {
       if (preview || !user) return;
       var c = sb();
       if (!c) return;
-      var serverKind = kind === 'reply' ? 'match' : kind;
+      var serverKind = kind === 'reply' ? 'match' : kind === 'roleplay' ? 'find' : kind;
       var detail = row;
       if (serverKind !== kind) {
         detail = {};
@@ -232,8 +233,10 @@
             if (!db.progress[name]) db.progress[name] = {};
             var t = db.progress[name][r.topic_id] || (db.progress[name][r.topic_id] = {});
             var detail = (r.detail && typeof r.detail === 'object') ? r.detail : {};
-            /* 서버의 match 자리에 담긴 reply 기록은 reply 로 되돌린다 */
-            var kind = (r.kind === 'match' && detail.game === 'reply') ? 'reply' : r.kind;
+            /* 서버의 match 자리에 담긴 reply, find 자리에 담긴 roleplay 기록을 되돌린다 */
+            var kind = r.kind;
+            if (r.kind === 'match' && detail.game === 'reply') kind = 'reply';
+            else if (r.kind === 'find' && detail.game === 'roleplay') kind = 'roleplay';
             var row = t[kind] || {};
             if (row.at && row.at > at) return;   /* 로컬이 더 최근이면 그대로 둔다 */
             delete detail.game;

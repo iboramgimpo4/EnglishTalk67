@@ -46,6 +46,8 @@ MOCK_JS = r"""
         detail: { done: true, reps: 4, sentences: 30 }, updated_at: "2026-12-11T10:00:00+00:00" },
       { user_id: "%(s1_id)s", learner: "김민지", topic_id: "countries", kind: "quiz", best: 8,
         detail: { best: 8, total: 10 }, updated_at: "2026-12-11T10:20:00+00:00" },
+      { user_id: "%(s1_id)s", learner: "김민지", topic_id: "hotel", kind: "find", best: 0.82,
+        detail: { game: "roleplay", best: 0.82, turns: 6, spoke: 5 }, updated_at: "2026-12-11T10:30:00+00:00" },
       { user_id: "%(s2_id)s", learner: "박준호", topic_id: "hotel", kind: "read", best: 0.87,
         detail: { best: 0.87 }, updated_at: "2026-12-11T09:00:00+00:00" }
     ],
@@ -277,6 +279,8 @@ def auth_flow(browser):
     check("관리자: 학생별 회화 현황(토픽·연습·퀴즈)",
           detail.is_visible() and "Countries" in detail.inner_text(),
           detail.inner_text().replace("\n", " ")[:120])
+    check("관리자: 예전 find 자리에 담긴 롤플레이 기록을 '롤플레이'로 표시",
+          "롤플레이 82%" in detail.inner_text(), detail.inner_text().replace("\n", " ")[:220])
     shot(page, "20b_admin_detail.png")
 
     # ⑤ 학생 계정 만들기
@@ -340,7 +344,7 @@ def auth_flow(browser):
     check("학생: ME·표시 이름 연결", me["id"] == S1["id"] and me["name"] == "김민지" and me["admin"] is False, me)
     check("학생: 내 기록만 불러와 완료 배지",
           page.locator(".topic-done-badge").count() >= 1 and
-          page.evaluate("Object.keys(window.ConvStore.all()).length") == 1,
+          sorted(page.evaluate("Object.keys(window.ConvStore.all())")) == ["countries", "hotel"],
           page.locator(".topic-done-badge").count())
     keys = page.evaluate("Object.keys(localStorage)")
     check("저장 키가 계정별로 분리", any(S1["id"] in k for k in keys), keys)
@@ -377,6 +381,31 @@ AUDIO_SPY = r"""
 })();
 """
 
+# 음성 인식 흔들기: window.__SR_SCRIPT 에 넣은 대사가 한 번씩 "들은 것"으로 돌아온다
+FAKE_SR = r"""
+(function () {
+  function SR() {
+    this.lang = ''; this.interimResults = false; this.maxAlternatives = 1; this.continuous = false;
+  }
+  window.__SR_SCRIPT = window.__SR_SCRIPT || [];
+  SR.prototype.start = function () {
+    var self = this;
+    var text = window.__SR_SCRIPT.shift() || '';
+    setTimeout(function () {
+      if (self.onresult) {
+        var r = [{ transcript: text }];
+        r.isFinal = true;
+        self.onresult({ resultIndex: 0, results: [r] });
+      }
+      if (self.onend) self.onend();
+    }, 40);
+  };
+  SR.prototype.stop = function () { if (this.onend) this.onend(); };
+  window.SpeechRecognition = SR;
+  window.webkitSpeechRecognition = SR;
+})();
+"""
+
 
 def desktop(browser):
     # countries 에 아직 연습 기록이 없는 학생(박준호)으로 시작해 '처음 여는 화면'을 본다
@@ -409,6 +438,16 @@ def desktop(browser):
           page.locator(".topic-num-badge").count())
     check("메인: 번호는 아이콘 위 배지로만(제목 위 숫자 없음)", page.locator(".topic-title b").count() == 0,
           page.locator(".topic-title b").count())
+    badge_style = page.eval_on_selector(
+        '.topic-card[data-topic="countries"] .topic-num-badge',
+        "el => { var s = getComputedStyle(el);"
+        " return {r: s.borderTopLeftRadius, bg: s.backgroundColor, fg: s.color, bw: s.borderTopWidth}; }")
+    check("메인: 번호표가 알림 배지가 아닌 둥근 네모(7px)·딥 슬레이트",
+          badge_style["r"] == "7px" and badge_style["bg"] == "rgb(51, 65, 85)"
+          and badge_style["fg"] == "rgb(255, 255, 255)", badge_style)
+    check("메인: 카드에서 '30문장' 배지 제거",
+          not page.eval_on_selector("#topicGrid", "el => el.innerText.indexOf('30문장') >= 0"),
+          "30문장 없음")
     badge_box = page.locator('.topic-card[data-topic="countries"] .topic-num-badge').bounding_box()
     icon_box = page.locator('.topic-card[data-topic="countries"] .topic-icon').bounding_box()
     check("메인: 번호 배지가 아이콘 왼쪽 위에 붙음",
@@ -512,7 +551,7 @@ def desktop(browser):
     page.wait_for_timeout(300)
 
     # 7. 게임 1 · 사진 퀴즈 (8문항: 새 사진 4장 하나씩 들려주기 → 섞기 → 1번 찍기)
-    check("게임1: 문항 8개 표시", page.locator("#quizProgress").inner_text().strip() == "1 / 8",
+    check("게임1: 문항 5개 표시(20장이 서로 겹치지 않게)", page.locator("#quizProgress").inner_text().strip() == "1 / 5",
           page.locator("#quizProgress").inner_text())
     check("게임1: 카드 4장", page.locator("#quizGrid .qcard").count() == 4,
           page.locator("#quizGrid .qcard").count())
@@ -535,7 +574,7 @@ def desktop(browser):
     one_pick_ok = True
     correct_positions = set()
 
-    for qi in range(8):
+    for qi in range(5):
         if qi:
             page.wait_for_selector("#quizPreview:not([hidden])", timeout=25000)
         # ① 새 사진 4장을 하나씩 보여 주며 문장을 들려주는 단계
@@ -602,54 +641,40 @@ def desktop(browser):
         page.wait_for_timeout(80)
         if page.locator("#quizScore").inner_text() != score1:
             one_pick_ok = False
-        if qi < 7:
+        if qi < 4:
             page.wait_for_function(
                 "(n) => document.querySelector('#quizProgress').textContent.trim().indexOf(String(n) + ' /') === 0",
                 arg=qi + 2, timeout=25000)
             page.wait_for_timeout(120)
 
-    check("게임1: 문항마다 새로운 사진 4장 조합", len(set(quiz_sets)) == 8,
-          f"서로 다른 조합 {len(set(quiz_sets))}/8")
+    check("게임1: 문항마다 서로 다른 사진 4장 조합", len(set(quiz_sets)) == 5,
+          f"서로 다른 조합 {len(set(quiz_sets))}/5")
+    all_photos = [idx for st in quiz_sets for idx in st]
+    check("게임1: 5문항 20장 사진이 한 장도 겹치지 않음",
+          len(all_photos) == 20 and len(set(all_photos)) == 20,
+          f"{len(set(all_photos))}장 / {len(all_photos)}장")
     check("게임1: 사진 4장을 하나씩 보여 주며 문장을 들려줌", preview_ok, preview_note or "4장 모두 확인")
     check("게임1: 섞는 동안 카드는 뒤집혀 있고 찍을 수 없음", face_down_ok, "뒤집힘 4/4")
     check("게임1: 섞은 뒤 정답이 미리보기 순서대로 나오지 않음", shuffled_ok, shuffle_note or "순서 뒤바뀜")
     check("게임1: 찍으면 바로 정답/오답 피드백", feedback_ok, "correct/wrong 표시")
     check("게임1: 한 문항에 딱 한 번만 찍힘", one_pick_ok, "두 번째 클릭 무시")
-    check("게임1: 정답 카드 위치가 매번 달라짐", len(correct_positions) >= 3, sorted(correct_positions))
+    check("게임1: 정답 카드 위치가 매번 달라짐", len(correct_positions) >= 2, sorted(correct_positions))
     page.wait_for_selector("#modalRoot .modal", timeout=20000)
     result = page.locator("#modalRoot .modal h3").inner_text()
     check("게임1: 결과 요약", "사진 퀴즈 결과" in result, result)
     shot(page, "13_quiz_result.png")
     nxt = page.locator("#modalRoot .m-btns .btn-primary").inner_text()
-    check("게임1: 다음 게임은 '내 목소리로 사진 찾기'", "내 목소리로 사진 찾기" in nxt, nxt)
-    page.click("#modalRoot .m-btns .btn-primary")
-    page.wait_for_selector("#screen-find:not([hidden])")
-    page.wait_for_timeout(300)
-
-    # 8. 게임 2 · 내 목소리로 사진 찾기
-    check("게임2: 사진 4장 · 패스하기", page.locator("#findGrid .find-card").count() == 4
-          and page.locator("#findPass").is_visible(), page.locator("#findProgress").inner_text())
-    shot(page, "09_find_desktop.png")
-    page.click("#findPass")
-    page.wait_for_timeout(400)
-    check("게임2: 패스 후 다음 세트/완료", "세트 2" in page.locator("#findProgress").inner_text() or
-          page.locator("#modalRoot .modal").count() > 0, page.locator("#findProgress").inner_text())
-    if page.locator("#modalRoot .modal").count() == 0:
-        page.click("#findPass")
-        page.wait_for_timeout(600)
-    page.wait_for_selector("#modalRoot .modal")
-    nxt = page.locator("#modalRoot .m-btns .btn-primary").inner_text()
-    check("게임2: 다음 게임은 '스스로 읽어보기'", "스스로 읽어보기" in nxt, nxt)
+    check("게임1: 다음 게임은 '스스로 읽어보기'", "스스로 읽어보기" in nxt, nxt)
     page.click("#modalRoot .m-btns .btn-primary")
     page.wait_for_selector("#screen-read:not([hidden])")
     page.wait_for_timeout(300)
 
-    # 9. 게임 3 · 스스로 읽어보기
-    check("게임3: 랜덤 8문장 · 패스하기", page.locator("#readProgress").inner_text().strip() == "1 / 8"
+    # 8. 게임 2 · 스스로 읽어보기
+    check("게임2: 랜덤 8문장 · 패스하기", page.locator("#readProgress").inner_text().strip() == "1 / 8"
           and page.locator("#readPass").is_visible(), page.locator("#readProgress").inner_text())
     page.click("#readHide")
     page.wait_for_timeout(150)
-    check("게임3: 문장 가리기 동작", page.locator("#readEn.hidden-text").count() == 1, "가림")
+    check("게임2: 문장 가리기 동작", page.locator("#readEn.hidden-text").count() == 1, "가림")
     page.click("#readHide")
     shot(page, "10_read_desktop.png")
     for _ in range(8):
@@ -657,28 +682,28 @@ def desktop(browser):
         page.wait_for_timeout(140)
     page.wait_for_selector("#modalRoot .modal")
     nxt = page.locator("#modalRoot .m-btns .btn-primary").inner_text()
-    check("게임3: 다음 게임은 '앞·뒤 대화 맞히기'", "앞·뒤 대화 맞히기" in nxt, nxt)
+    check("게임2: 다음 게임은 '앞·뒤 대화 맞히기'", "앞·뒤 대화 맞히기" in nxt, nxt)
     page.click("#modalRoot .m-btns .btn-primary")
     page.wait_for_selector("#screen-reply:not([hidden])")
     page.wait_for_timeout(300)
 
-    # 10. 게임 4 · 앞·뒤 대화 맞히기 (countries 는 나라 소개 문장이라 짝이 없다)
+    # 9. 게임 3 · 앞·뒤 대화 맞히기 (countries 는 나라 소개 문장이라 짝이 없다)
     page.wait_for_selector("#modalRoot .modal")
     skip_title = page.locator("#modalRoot .modal h3").inner_text()
-    check("게임4: 대화 짝이 없는 토픽은 안내 뒤 마지막 게임으로",
+    check("게임3: 대화 짝이 없는 토픽은 안내 뒤 다음 게임으로",
           "앞·뒤 대화가 없어요" in skip_title, skip_title)
     nxt = page.locator("#modalRoot .m-btns .btn-primary").inner_text()
-    check("게임4: 건너뛸 때 '문장 어순 맞추기' 안내", "문장 어순 맞추기" in nxt, nxt)
+    check("게임3: 건너뛸 때 '문장 어순 맞추기' 안내", "문장 어순 맞추기" in nxt, nxt)
     page.click("#modalRoot .m-btns .btn-primary")
     page.wait_for_selector("#screen-order:not([hidden])")
     page.wait_for_timeout(300)
 
-    # 11. 게임 5 · 문장 어순 맞추기 → 5개 게임 모두 완료
+    # 10. 게임 4 · 문장 어순 맞추기
     chips = page.locator("#orderChips .ochip").count()
-    check("게임5: 단어 카드", chips >= 4, f"{chips}개")
+    check("게임4: 단어 카드", chips >= 4, f"{chips}개")
     page.locator("#orderChips .ochip").nth(0).click()
     page.wait_for_timeout(150)
-    check("게임5: 카드 탭 → 답 칸 이동", page.locator("#orderAnswer .ochip").count() == 1,
+    check("게임4: 카드 탭 → 답 칸 이동", page.locator("#orderAnswer .ochip").count() == 1,
           page.locator("#orderAnswer .ochip").count())
     shot(page, "11_order_desktop.png")
     page.click("#orderReset")
@@ -686,12 +711,21 @@ def desktop(browser):
         page.click("#orderSkip")
         page.wait_for_timeout(140)
     page.wait_for_selector("#modalRoot .modal")
-    check("게임5: '이번 토픽 5개 게임 모두 완료' 안내",
-          "이번 토픽 5개 게임 모두 완료" in page.locator("#modalRoot .modal h3").inner_text(),
+    check("게임4: 완료 안내는 '문장 어순 맞추기 끝!'",
+          "문장 어순 맞추기 끝" in page.locator("#modalRoot .modal h3").inner_text(),
           page.locator("#modalRoot .modal h3").inner_text())
-    shot(page, "15_course_done.png")
-    check("게임5: 완료 모달 첫 버튼이 '홈으로'",
-          "홈으로" in page.locator("#modalRoot .m-btns .btn-primary").inner_text(),
+    nxt = page.locator("#modalRoot .m-btns .btn-primary").inner_text()
+    check("게임4: 다음 게임은 마지막 '실전 롤플레이 대화'", "실전 롤플레이 대화" in nxt, nxt)
+    page.click("#modalRoot .m-btns .btn-primary")
+    page.wait_for_selector("#screen-roleplay:not([hidden])")
+    page.wait_for_timeout(400)
+
+    # 11. 게임 5 · 실전 롤플레이 대화 (countries 는 대화 짝이 없어 안내 후 홈)
+    page.wait_for_selector("#modalRoot .modal")
+    rp_title = page.locator("#modalRoot .modal h3").inner_text()
+    check("게임5: 대화 짝이 없는 토픽은 롤플레이를 건너뛴다고 안내",
+          "실전 대화가 없어요" in rp_title, rp_title)
+    check("게임5: 건너뛸 때도 '홈으로' 버튼", "홈으로" in page.locator("#modalRoot .m-btns .btn-primary").inner_text(),
           page.locator("#modalRoot .m-btns .btn-primary").inner_text())
     page.click("#modalRoot .m-btns .btn-primary")   # 홈으로
     page.wait_for_selector("#screen-home:not([hidden])")
@@ -699,19 +733,22 @@ def desktop(browser):
 
     # 12. 기록이 남았는지 · 서버 저장 형식
     kinds = page.evaluate("Object.keys(window.ConvStore.all()['countries'] || {})")
-    for k in ("practice", "quiz", "find", "read", "order"):
+    for k in ("practice", "quiz", "read", "order"):
         check(f"기록: {k} 저장", k in kinds, str(kinds))
     check("기록: 대화 짝이 없어 reply 는 저장하지 않음", "reply" not in kinds, str(kinds))
+    check("기록: 대화 짝이 없어 roleplay 도 저장하지 않음", "roleplay" not in kinds, str(kinds))
     writes = page.evaluate("window.__CALLS.writes")
     prog = [w["row"] for w in writes if w["table"] == "conv_progress" and w["row"].get("topic_id") == "countries"]
     check("서버 저장: user_id 가 내 계정", bool(prog) and all(r.get("user_id") == S2["id"] for r in prog),
           f"{len(prog)}건")
     check("서버 저장: quiz 는 기존 퀴즈 경로", any(w["table"] == "conv_quiz_results" for w in writes), "conv_quiz_results")
+    check("서버 저장: 예전 'find' 자리에는 아무것도 쓰지 않음",
+          not any(r.get("kind") == "find" for r in prog), "find 없음")
 
     # 13. 홈의 완료 배지 · 게임 n/5 표시
     card = page.locator('.topic-card[data-topic="countries"]')
     check("홈: 학습 완료 배지", card.locator(".topic-done-badge").count() == 1, "✓")
-    check("홈: 게임 4/5 표시(대화 게임 제외)", "4/5" in card.inner_text(), card.inner_text().replace("\n", " "))
+    check("홈: 게임 3/5 표시(대화·롤플레이 제외)", "3/5" in card.inner_text(), card.inner_text().replace("\n", " "))
     shot(page, "16_home_done.png")
 
     check("콘솔 에러 0건", len(page.errors) == 0, "; ".join(page.errors[:5]))
@@ -812,6 +849,22 @@ def mobile(browser):
     check("모바일: 게임4 보기 4개", page.locator("#replyOptions .rcard").count() == 4,
           page.locator("#replyOptions .rcard").count())
     shot(page, "19_reply_mobile.png")
+
+    # 게임5(실전 롤플레이 대화) 화면 모양
+    page.evaluate("window.App.openMode('roleplay')")
+    page.wait_for_selector("#screen-roleplay:not([hidden])")
+    page.wait_for_timeout(400)
+    feed = page.locator("#rpFeed").bounding_box()
+    mic = page.locator("#rpMic").bounding_box()
+    check("모바일: 게임5 대화창과 내 차례 영역이 보임",
+          page.locator("#rpFeed").is_visible() and page.locator("#rpTurn").is_visible()
+          and page.locator("#rpFeed .chat-row.them").count() == 1,
+          page.locator("#rpProgress").inner_text())
+    check("모바일: 게임5 대화창·마이크 버튼이 화면 폭 안에",
+          bool(feed and mic) and feed["width"] <= 390 and mic["width"] >= 240
+          and feed["x"] >= 0 and feed["x"] + feed["width"] <= 391,
+          f"feed {feed['width']:.0f}px · mic {mic['width']:.0f}px")
+    shot(page, "29_roleplay_mobile.png")
 
     overflow = page.evaluate("() => document.documentElement.scrollWidth - document.documentElement.clientWidth")
     check("모바일: 가로 스크롤 없음", overflow <= 1, f"{overflow}px")
@@ -957,6 +1010,172 @@ def reply_game(browser):
     ctx.close()
 
 
+# ══════════════════════════════════════════════════════════════
+# 5. 실전 롤플레이 대화 — 대화창·음성·패스·완료·저장 경로
+# ══════════════════════════════════════════════════════════════
+def roleplay_game(browser):
+    ctx, page = new_page(browser, S2, viewport={"width": 1280, "height": 900})
+    page.add_init_script(AUDIO_SPY)
+    page.add_init_script(FAKE_SR)
+    page.goto(BASE + "/index.html?fast=1", wait_until="load")
+    page.wait_for_selector(".topic-card")
+
+    page.evaluate("window.App.openTopic('hotel')")
+    page.wait_for_selector("#screen-practice:not([hidden])")
+    pairs = page.evaluate("(window.CONV_DATA.topics.filter(t => t.id === 'hotel')[0].qa_pairs || []).length")
+    n = min(6, pairs)
+    page.evaluate("window.App.openMode('roleplay')")
+    page.wait_for_selector("#screen-roleplay:not([hidden])")
+    page.wait_for_timeout(600)
+
+    check("게임5: 차례 수 = min(6, 짝 수)", page.locator("#rpProgress").inner_text().strip() == f"1 / {n}",
+          f"{page.locator('#rpProgress').inner_text()} (짝 {pairs})")
+    check("게임5: 상대 말풍선이 먼저 올라옴(내 말풍선은 아직)",
+          page.locator("#rpFeed .chat-row.them").count() == 1
+          and page.locator("#rpFeed .chat-row.me").count() == 0,
+          f"상대 {page.locator('#rpFeed .chat-row.them').count()} · 나 {page.locator('#rpFeed .chat-row.me').count()}")
+    check("게임5: 상대 말풍선에 작은 사진 썸네일",
+          page.locator("#rpFeed .chat-row.them .chat-thumb img, #rpFeed .chat-row.them .chat-thumb i").count() >= 1,
+          page.locator("#rpFeed .chat-row.them .chat-thumb").count())
+    check("게임5: 상대 말풍선에 다시 듣기·해석 보기 버튼",
+          page.locator("#rpFeed .chat-row.them [data-chat='play']").count() == 1
+          and page.locator("#rpFeed .chat-row.them [data-chat='ko']").count() == 1, "2개")
+    partner_idx = page.eval_on_selector("#rpFeed .chat-row.them", "el => Number(el.getAttribute('data-s'))")
+    played = page.evaluate("window.__AUDIO")
+    partner_url = f"assets/audio/hotel/{partner_idx:02d}.mp3"
+    check("게임5: 상대 문장 원어민 음성 자동 재생", any(partner_url in str(x) for x in played),
+          f"{partner_url} / {str(played[-2:])[:120]}")
+    shot(page, "26_roleplay_desktop.png")
+
+    # 상대 말풍선: 해석 토글 · 다시 듣기
+    page.click("#rpFeed .chat-row.them [data-chat='ko']")
+    page.wait_for_timeout(120)
+    ko_open = page.locator("#rpFeed .chat-row.them .chat-ko").is_visible()         and len(page.locator("#rpFeed .chat-row.them .chat-ko").inner_text()) > 1
+    page.click("#rpFeed .chat-row.them [data-chat='ko']")
+    page.wait_for_timeout(120)
+    check("게임5: 상대 말풍선 해석 보기 토글", ko_open and page.locator("#rpFeed .chat-row.them .chat-ko").is_hidden(),
+          f"열림 {ko_open}")
+    page.evaluate("window.__AUDIO = []")
+    page.click("#rpFeed .chat-row.them [data-chat='play']")
+    page.wait_for_timeout(250)
+    played = page.evaluate("window.__AUDIO")
+    check("게임5: 다시 듣기로 같은 문장 재생", any(partner_url in str(x) for x in played), str(played)[:120])
+
+    # 내 차례 영역
+    mine = page.locator("#rpMine").inner_text().strip()
+    in_topic = page.evaluate(
+        "(en) => window.CONV_DATA.topics.filter(t => t.id === 'hotel')[0].sentences.some(s => s.en === en)", mine)
+    check("게임5: 내 차례에 대답 문장 표시", len(mine) > 3 and in_topic, mine[:60])
+    check("게임5: 내 문장은 기본으로 보임", page.locator("#rpMine.hidden-text").count() == 0, "보임")
+    page.click("#rpKoBtn")
+    page.wait_for_timeout(120)
+    mine_ko = page.locator("#rpKo").is_visible() and len(page.locator("#rpKo").inner_text()) > 1
+    page.click("#rpKoBtn")
+    page.wait_for_timeout(120)
+    check("게임5: 내 문장 해석 보기 토글", mine_ko and page.locator("#rpKo").is_hidden(), f"열림 {mine_ko}")
+    page.click("#rpHide")
+    page.wait_for_timeout(120)
+    hidden_ok = page.locator("#rpMine.hidden-text").count() == 1 and "문장 보기" in page.locator("#rpHide").inner_text()
+    page.click("#rpHide")
+    page.wait_for_timeout(120)
+    check("게임5: 문장 가리기/보이기", hidden_ok and page.locator("#rpMine.hidden-text").count() == 0, "가림→보임")
+
+    mine_url = page.evaluate(
+        "(en) => { var t = window.CONV_DATA.topics.filter(x => x.id === 'hotel')[0];"
+        " var s = t.sentences.filter(x => x.en === en)[0];"
+        " return 'assets/audio/hotel/' + String(s.idx).padStart(2, '0') + '.mp3'; }", mine)
+    page.evaluate("window.__AUDIO = []")
+    page.click("#rpListen")
+    page.wait_for_timeout(250)
+    played = page.evaluate("window.__AUDIO")
+    check("게임5: 힌트 듣기(내 대답 음성)", any(mine_url in str(x) for x in played), str(played)[:120])
+
+    # 말해서 대답하기 — 75% 넘게 알아들으면 내 말풍선이 올라간다
+    page.evaluate("(txt) => { window.__SR_SCRIPT = [txt]; }", mine)
+    page.click("#rpMic")
+    page.wait_for_function("() => document.querySelectorAll('#rpFeed .chat-row.me').length === 1", timeout=8000)
+    page.wait_for_timeout(150)
+    hint = page.locator("#rpHint").inner_text()
+    ok_words = page.locator("#rpMine .w.ok").count()
+    total_words = page.locator("#rpMine .w").count()
+    check("게임5: 말해서 대답 통과 → 'Yes!' 안내", "Yes!" in hint, hint)
+    check("게임5: 내 말풍선(오른쪽)이 대화창에 올라감",
+          page.locator("#rpFeed .chat-row.me .chat-en").first.inner_text().strip() == mine, mine[:50])
+    check("게임5: 알아들은 단어가 초록색", ok_words == total_words and total_words >= 3, f"{ok_words}/{total_words}")
+    check("게임5: 들은 대사를 보여 줌", mine.lower() in page.locator("#rpHeard").inner_text().lower(),
+          page.locator("#rpHeard").inner_text()[:60])
+    page.wait_for_function(
+        "() => document.querySelector('#rpProgress').textContent.trim().indexOf('2 /') === 0", timeout=8000)
+    check("게임5: 통과하면 다음 차례로", page.locator("#rpProgress").inner_text().strip() == f"2 / {n}",
+          page.locator("#rpProgress").inner_text())
+    check("게임5: 다음 차례 상대 말풍선 추가", page.locator("#rpFeed .chat-row.them").count() == 2,
+          page.locator("#rpFeed .chat-row.them").count())
+
+    # 못 알아들으면 통과하지 않고 단어별 빨강
+    before_me = page.locator("#rpFeed .chat-row.me").count()
+    page.evaluate("() => { window.__SR_SCRIPT = ['banana banana']; }")
+    page.click("#rpMic")
+    page.wait_for_timeout(500)
+    check("게임5: 75% 미만이면 통과하지 않고 안내",
+          "%" in page.locator("#rpHint").inner_text()
+          and page.locator("#rpFeed .chat-row.me").count() == before_me,
+          page.locator("#rpHint").inner_text())
+    check("게임5: 못 알아들은 단어는 빨강", page.locator("#rpMine .w.miss").count() >= 1,
+          page.locator("#rpMine .w.miss").count())
+
+    # 패스하기 — 내 말풍선이 올라가고 다음 차례로
+    page.click("#rpPass")
+    page.wait_for_function(
+        "() => document.querySelector('#rpProgress').textContent.trim().indexOf('3 /') === 0", timeout=8000)
+    check("게임5: 패스해도 내 말풍선이 올라가고 다음 차례로",
+          page.locator("#rpFeed .chat-row.me").count() == before_me + 1
+          and page.locator("#rpProgress").inner_text().strip() == f"3 / {n}",
+          f"나 {page.locator('#rpFeed .chat-row.me').count()} · {page.locator('#rpProgress').inner_text()}")
+
+    # 남은 차례(3번째부터)는 패스로 끝까지
+    for k in range(3, n + 1):
+        page.wait_for_function(
+            "(k) => document.querySelector('#rpProgress').textContent.trim().indexOf(String(k) + ' /') === 0",
+            arg=k, timeout=8000)
+        page.click("#rpPass")
+        page.wait_for_timeout(120)
+    page.wait_for_selector("#modalRoot .modal", timeout=15000)
+    check("게임5: 모든 차례를 마치면 '이번 토픽 5개 게임 모두 완료!'",
+          "이번 토픽 5개 게임 모두 완료" in page.locator("#modalRoot .modal h3").inner_text(),
+          page.locator("#modalRoot .modal h3").inner_text())
+    check("게임5: 완료 모달 첫 버튼이 '홈으로'",
+          "홈으로" in page.locator("#modalRoot .m-btns .btn-primary").inner_text(),
+          page.locator("#modalRoot .m-btns .btn-primary").inner_text())
+    check("게임5: 끝나면 대화창이 완성된 채로 남음",
+          page.locator("#rpFeed .chat-row").count() == n * 2 and page.locator("#rpTurn").is_hidden(),
+          f"{page.locator('#rpFeed .chat-row').count()}줄 / {n * 2}")
+    shot(page, "27_roleplay_done.png")
+
+    rp = page.evaluate("(window.ConvStore.all()['hotel'] || {}).roleplay || null")
+    check("게임5: 기록 저장(roleplay·턴 수·말한 횟수)",
+          bool(rp) and rp.get("turns") == n and rp.get("spoke") == 1, rp)
+    writes = page.evaluate("window.__CALLS.writes")
+    rows = [w["row"] for w in writes if w["table"] == "conv_progress"
+            and w["row"].get("topic_id") == "hotel" and w["row"].get("kind") == "find"]
+    check("게임5: 서버 저장은 예전 find 자리 + detail.game='roleplay'(스키마 변경 없음)",
+          bool(rows) and rows[-1]["detail"].get("game") == "roleplay"
+          and rows[-1]["detail"].get("turns") == n,
+          rows[-1] if rows else "없음")
+
+    page.click("#modalRoot .m-btns .btn-primary")   # 홈으로
+    page.wait_for_selector("#screen-home:not([hidden])")
+    page.wait_for_timeout(200)
+    card = page.locator('.topic-card[data-topic="hotel"]')
+    # 이 계정은 서버에서 호텔 '읽기' 기록도 받아 와서 롤플레이까지 2/5
+    check("게임5: 홈으로 돌아오고 롤플레이 기록이 카드 진행에 반영",
+          "게임 2/5" in card.inner_text() and card.locator(".topic-done-badge").count() == 1,
+          card.inner_text().replace("\n", " "))
+    shot(page, "28_home_after_roleplay.png")
+
+    check("게임5: 콘솔 에러 0건", len(page.errors) == 0, "; ".join(page.errors[:5]))
+    ctx.close()
+
+
 def main():
     subprocess.run([sys.executable, os.path.join(ROOT, "tools", "build_manifest.py")], check=False)
     server = start_server()
@@ -967,6 +1186,7 @@ def main():
                 auth_flow(browser)
                 desktop(browser)
                 reply_game(browser)
+                roleplay_game(browser)
                 mobile(browser)
                 mobile_login(browser)
             finally:
