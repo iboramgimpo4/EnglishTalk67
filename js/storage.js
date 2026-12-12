@@ -113,8 +113,10 @@
       return db.progress[learnerName()] || {};
     },
 
-    /* kind: practice | quiz | reply | read | order | roleplay */
-    mark: function (topicId, kind, value) {
+    /* kind: practice | quiz | reply | read | order | roleplay
+       opts.log === false 면 conv_practice_log 한 줄은 남기지 않는다
+       (1바퀴 마침 기록은 conv_progress 에만 남기고, 완주할 때 로그를 한 번 적는다) */
+    mark: function (topicId, kind, value, opts) {
       if (preview || !user) return {};
       var name = learnerName();
       if (!db.progress[name]) db.progress[name] = {};
@@ -132,7 +134,7 @@
       persist();
       Store.push(topicId, kind, row);
       if (kind === 'quiz') Store.pushQuiz(topicId, row);
-      if (kind === 'practice') Store.pushPractice(topicId, row);
+      if (kind === 'practice' && !(opts && opts.log === false)) Store.pushPractice(topicId, row);
       return row;
     },
 

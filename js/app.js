@@ -331,19 +331,39 @@
   }
 
   /* ── 메인: 토픽 목록 ──────────────────────────────── */
-  /* 연습·게임 5종 중 하나라도 하면 완료 배지 (예전 기록 find·match 도 계속 호환) */
+  /* 이 토픽에서 실제로 할 수 있는 게임 키.
+     앞·뒤 대화(reply)·실전 롤플레이(roleplay)는 qa_pairs 로 진행하므로
+     대화 짝이 없는 토픽(주요 30개국)은 quiz·read·order 3개만 센다. */
+  function topicGameKeys(t) {
+    t = t || {};
+    var have = {}, pairs = 0;
+    (t.sentences || []).forEach(function (s) { have[s.idx] = 1; });
+    (t.qa_pairs || []).forEach(function (p) {
+      if (p && p.anchor !== p.answer && have[p.anchor] && have[p.answer]) pairs++;
+    });
+    var keys = ['quiz', 'read'];
+    if (pairs) keys.push('reply');
+    keys.push('order');
+    if (pairs) keys.push('roleplay');
+    return keys;
+  }
+
+  /* 완료 배지: 구문 연습(1바퀴면 인정) + 할 수 있는 게임을 하나도 빠짐없이 마쳐야 ✓ */
   function hasDone(t) {
     var p = window.ConvStore ? window.ConvStore.topic(t.id) : null;
-    if (!p) return false;
-    return !!(p.practice || p.quiz || p.reply || p.read || p.order || p.roleplay || p.find || p.match);
+    if (!p || !p.practice || !p.practice.done) return false;
+    var keys = topicGameKeys(t);
+    for (var i = 0; i < keys.length; i++) if (!p[keys[i]]) return false;
+    return true;
   }
 
   function topicCardHtml(t) {
     var done = hasDone(t);
     var gd = gamesDone(t);
-    /* 모든 토픽이 30문장이라 '30문장'은 쓰지 않는다 — 마친 게임 수만 보여 준다 */
+    /* 모든 토픽이 30문장이라 '30문장'은 쓰지 않는다 — 마친 게임 수만 보여 준다
+       (대화가 없는 토픽은 할 수 있는 게임이 3개라 분모도 3) */
     var stateLine = t.active
-      ? (gd ? '<span class="topic-state ready">게임 ' + gd + '/5</span>' : '')
+      ? (gd ? '<span class="topic-state ready">게임 ' + gd + '/' + gamesTotal(t) + '</span>' : '')
       : '<span class="topic-state soon">준비 중</span>';
     var iconAttr = t.active && t.icon ? ' data-icon="' + esc(t.icon) + '"' : '';
     return '' +
@@ -432,14 +452,15 @@
     var n = GAMES[g.num];   // num 은 1부터
     return n ? n.key : null;
   }
-  /* 그 토픽에서 마친 게임 수 */
+  /* 그 토픽에서 마친 게임 수 · 할 수 있는 게임 수 */
   function gamesDone(t) {
     var p = window.ConvStore ? window.ConvStore.topic(t.id) : null;
     if (!p) return 0;
     var n = 0;
-    GAMES.forEach(function (g) { if (p[g.key]) n++; });
+    topicGameKeys(t).forEach(function (k) { if (p[k]) n++; });
     return n;
   }
+  function gamesTotal(t) { return topicGameKeys(t).length; }
 
   /* 토픽을 누르면 제목 음원을 들려주며 바로 구문 연습 */
   function openTopic(topicId) {
@@ -483,11 +504,26 @@
     return !!(p && p.practice && p.practice.done);
   }
 
+  /* 1바퀴(30문장 × 2회)를 마치면 연습 완료로 바로 인정한다.
+     2바퀴는 그대로 이어서 재생하고, 여기서 멈추거나 게임으로 넘어가도 완료는 남는다.
+     연습 로그(conv_practice_log)는 2바퀴 완주 때 한 번만 남겨 '연습 횟수'가 두 번 세지지 않게 한다. */
+  function markPracticeOneLap(t) {
+    if (!t || P.pracSaved) return;
+    P.pracSaved = true;
+    P.completed = true;
+    if (window.ConvStore) {
+      window.ConvStore.mark(t.id, 'practice',
+        { done: true, reps: 2, sentences: t.sentences.length }, { log: false });
+    }
+    updateStartButtons();
+  }
+
   function openPractice() {
     var t = topic(state.topicId);
     P.topic = t;
     P.idx = 0;
     P.completed = practiceRecorded(t);
+    P.pracSaved = P.completed;
     Auto.cur = null;
     Auto.from = null;
     $('#practiceTopic').textContent = t.title_en;
@@ -561,7 +597,7 @@
     game.classList.toggle('main', !!P.completed);
     game.textContent = P.completed ? '🎮 게임 시작하기!' : '🎮 게임 시작';
     $('#gameCtaNote').textContent = P.completed
-      ? '4회 따라 말하기를 마쳤어요 · 게임 ' + doneN + '/5 완료'
+      ? '따라 말하기를 마쳤어요 · 게임 ' + doneN + '/' + gamesTotal(P.topic) + ' 완료'
       : '게임은 언제든 시작할 수 있어요 (4회를 마치면 메인 버튼으로 바뀝니다)';
   }
 
@@ -687,6 +723,8 @@
         }
         markListItem(i, 'done', true);
       }
+      /* 1바퀴를 마친 순간 → 연습 완료 저장 (2바퀴는 계속 이어서) */
+      if (pass === 1 && autoAlive(token)) markPracticeOneLap(t);
     }
     if (!autoAlive(token)) return;
     finishAuto();
@@ -722,6 +760,7 @@
     $('#autoBar').hidden = true;
     P.completed = true;
     if (window.ConvStore && t) {
+      P.pracSaved = true;
       window.ConvStore.mark(t.id, 'practice', { done: true, reps: 4, sentences: t.sentences.length });
     }
     Sound.sfx('finish');

@@ -342,8 +342,8 @@ def auth_flow(browser):
     check("학생: 관리자 버튼 감춤", page.locator("#adminBtn").is_hidden(), "숨김")
     me = page.evaluate("({id: window.ConvStore.user().id, name: window.ConvStore.current(), admin: window.Auth.me().is_admin})")
     check("학생: ME·표시 이름 연결", me["id"] == S1["id"] and me["name"] == "김민지" and me["admin"] is False, me)
-    check("학생: 내 기록만 불러와 완료 배지",
-          page.locator(".topic-done-badge").count() >= 1 and
+    check("학생: 내 기록만 불러옴(연습·퀴즈만 있어 ✓는 아직)",
+          page.locator(".topic-done-badge").count() == 0 and
           sorted(page.evaluate("Object.keys(window.ConvStore.all())")) == ["countries", "hotel"],
           page.locator(".topic-done-badge").count())
     keys = page.evaluate("Object.keys(localStorage)")
@@ -745,10 +745,10 @@ def desktop(browser):
     check("서버 저장: 예전 'find' 자리에는 아무것도 쓰지 않음",
           not any(r.get("kind") == "find" for r in prog), "find 없음")
 
-    # 13. 홈의 완료 배지 · 게임 n/5 표시
+    # 13. 홈의 완료 배지 · 게임 n/3 표시
     card = page.locator('.topic-card[data-topic="countries"]')
     check("홈: 학습 완료 배지", card.locator(".topic-done-badge").count() == 1, "✓")
-    check("홈: 게임 3/5 표시(대화·롤플레이 제외)", "3/5" in card.inner_text(), card.inner_text().replace("\n", " "))
+    check("홈: 게임 3/3 표시(대화·롤플레이 제외)", "3/3" in card.inner_text(), card.inner_text().replace("\n", " "))
     shot(page, "16_home_done.png")
 
     check("콘솔 에러 0건", len(page.errors) == 0, "; ".join(page.errors[:5]))
@@ -758,6 +758,190 @@ def desktop(browser):
 # ══════════════════════════════════════════════════════════════
 # 3. 모바일
 # ══════════════════════════════════════════════════════════════
+def app_icon(browser):
+    """앱 아이콘·manifest·파비콘 연결 (홈 화면에 추가했을 때 검은 모서리 없이 보라색으로 꾹 차는지)."""
+    from PIL import Image
+    ctx, page = new_page(browser, S2, viewport={"width": 1280, "height": 800})
+    page.goto(BASE + "/index.html", wait_until="load")
+    page.wait_for_selector(".topic-card")
+
+    head = page.evaluate("""() => {
+      function attr(sel, name) {
+        var el = document.querySelector(sel);
+        return el ? el.getAttribute(name) : null;
+      }
+      return {
+        icon: attr('link[rel="icon"]', 'href'),
+        apple: attr('link[rel="apple-touch-icon"]', 'href'),
+        manifest: attr('link[rel="manifest"]', 'href'),
+        theme: attr('meta[name="theme-color"]', 'content')
+      };
+    }""")
+    check("앱 아이콘: 파비콘 링크", head["icon"] == "assets/favicon.png", head["icon"])
+    check("앱 아이콘: 홈 화면(apple-touch) 아이콘 링크", head["apple"] == "assets/apple-touch-icon.png", head["apple"])
+    check("앱 아이콘: manifest 링크·테마 색", head["manifest"] == "manifest.webmanifest" and head["theme"] == "#7C3AED",
+          f"{head['manifest']} / {head['theme']}")
+
+    files = ["assets/app-icon-512.png", "assets/app-icon-192.png",
+             "assets/apple-touch-icon.png", "assets/favicon.png", "manifest.webmanifest"]
+    status = {f: page.request.get(BASE + "/" + f).status for f in files}
+    check("앱 아이콘: 파일 5개 모두 200", all(v == 200 for v in status.values()), status)
+
+    man = json.loads(page.request.get(BASE + "/manifest.webmanifest").text())
+    sizes = sorted(i["sizes"] for i in man.get("icons", []))
+    check("manifest: 이름·짧은 이름·standalone",
+          man.get("name") == "말하기 영어 67" and man.get("short_name") == "67 Talk"
+          and man.get("start_url") == "./" and man.get("display") == "standalone",
+          f"{man.get('name')} / {man.get('short_name')} / {man.get('start_url')} / {man.get('display')}")
+    check("manifest: 테마·배경 색", man.get("theme_color") == "#7C3AED" and man.get("background_color") == "#F8FAFC",
+          f"{man.get('theme_color')} / {man.get('background_color')}")
+    check("manifest: 192·512 아이콘 등록", sizes == ["192x192", "512x512"], sizes)
+
+    # 아이콘 그림 자체: 정사각형 꽉 참 · 모서리 검정 없음 · 말풍선(가운데) 살아 있음
+    for name, px in [("app-icon-512.png", 512), ("app-icon-192.png", 192),
+                     ("apple-touch-icon.png", 180), ("favicon.png", 64)]:
+        im = Image.open(os.path.join(ROOT, "assets", name)).convert("RGB")
+        w, h = im.size
+        corners = [im.getpixel(p) for p in [(0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1)]]
+        darkest = min(sum(c) for c in corners)
+        center = im.getpixel((w // 2, h // 2))
+        ok = w == h == px and darkest > 200 and sum(center) > 600
+        check(f"앱 아이콘 {px}px: 정사각형 · 모서리 검정 없음 · 말풍선 보임",
+              ok, f"{w}x{h} · 모서리 최소합 {darkest} · 가운데 {center}")
+
+    shot(page, "41_app_icon_home.png")
+    check("앱 아이콘: 콘솔 에러 0건", len(page.errors) == 0, "; ".join(page.errors[:5]))
+    ctx.close()
+
+
+def badge_rule(browser):
+    """1바퀴 연습 인정 · 연습+할 수 있는 게임 전부 완료 시에만 토픽 ✓ 배지."""
+    ctx, page = new_page(browser, S2, viewport={"width": 1280, "height": 800})
+    page.add_init_script(AUDIO_SPY)
+    page.goto(BASE + "/index.html?fast=1", wait_until="load")
+    page.wait_for_selector(".topic-card")
+
+    def card(topic_id):
+        return page.locator(f'.topic-card[data-topic="{topic_id}"]')
+
+    def badge_n(topic_id):
+        return card(topic_id).locator(".topic-done-badge").count()
+
+    def card_text(topic_id):
+        return card(topic_id).inner_text().replace("\n", " ")
+
+    def mark(js):
+        page.evaluate(js + "window.App.renderHome()")
+        page.wait_for_timeout(200)
+
+    # ① 1바퀴(30문장 × 2회)를 마치면 연습 완료로 바로 저장 · 2바퀴는 계속 재생
+    page.evaluate("window.App.openTopic('family')")
+    page.wait_for_selector("#screen-practice:not([hidden])")
+    page.wait_for_timeout(250)
+    page.evaluate("window.__CALLS.writes = []")
+    check("1바퀴: 연습 전에는 기록 없음",
+          page.evaluate("!(window.ConvStore.all()['family'] || {}).practice"), "기록 없음")
+    # 마지막 두 문장만 남겨 1바퀴 끝을 짧게 본다(시작 위치는 Auto.from)
+    page.click("#pList .sitem[data-i='28']")
+    page.wait_for_timeout(150)
+    check("1바퀴: 고른 문장부터 이어서 시작 준비", page.locator("#resumeBtn").is_visible(),
+          page.locator("#resumeNote").inner_text())
+    page.click("#resumeBtn")
+    page.wait_for_function("() => window.App.auto.running === true", timeout=8000)
+    page.wait_for_function("() => window.App.auto.pass === 2", timeout=40000)
+    rec = page.evaluate("((window.ConvStore.all()['family'] || {}).practice) || null")
+    check("1바퀴: 1바퀴가 끝나는 순간 연습 완료로 저장", bool(rec) and rec.get("done") is True, rec)
+    check("1바퀴: 저장 차수는 2회(2바퀴 완주 전)", bool(rec) and rec.get("reps") == 2, rec)
+    check("1바퀴: 완료를 인정해도 2바퀴는 그대로 이어서 재생",
+          page.evaluate("window.App.auto.running === true && window.App.auto.pass === 2"),
+          page.evaluate("window.App.auto.pass"))
+    writes = page.evaluate("window.__CALLS.writes")
+    prog = [w["row"] for w in writes
+            if w["table"] == "conv_progress" and w["row"].get("topic_id") == "family"
+            and w["row"].get("kind") == "practice"]
+    check("1바퀴: 서버 progress 에도 연습 완료 저장",
+          bool(prog) and (prog[-1].get("detail") or {}).get("reps") == 2,
+          prog[-1] if prog else "없음")
+    log1 = [w for w in writes
+            if w["table"] == "conv_practice_log" and w["row"].get("topic_id") == "family"]
+    check("1바퀴: 연습 로그는 아직 안 남김(연습 횟수 부풀리지 않게)", not log1, f"{len(log1)}건")
+
+    # 2바퀴 중간(게임으로 넘어가기 전)에 멈춰도 연습 완료는 그대로
+    page.click("#autoStop")
+    page.wait_for_timeout(250)
+    check("1바퀴: 2바퀴 중간에 멈춰도 연습 완료는 남음",
+          page.evaluate("window.App.auto.running === false && !!((window.ConvStore.all()['family'] || {}).practice || {}).done"),
+          page.evaluate("((window.ConvStore.all()['family'] || {}).practice || {}).done"))
+    check("1바퀴: 완료를 인정하면 게임 버튼이 메인 모양",
+          page.evaluate("document.querySelector('#gameStart').classList.contains('main')"),
+          page.locator("#gameStart").inner_text())
+
+    page.evaluate("window.App.goHome()")
+    page.wait_for_timeout(250)
+    check("✓ 배지: 연습만 하고 게임 전이면 없음", badge_n("family") == 0, card_text("family"))
+    check("✓ 배지: 게임 0개라 진행 배지도 없음", "게임" not in card_text("family"), card_text("family"))
+
+    # ② 게임 일부만 마쳤을 때 → ✓ 없음 · 게임 n/5 만
+    mark("window.ConvStore.mark('family','quiz',{best:4,total:5});"
+         "window.ConvStore.mark('family','read',{best:0.9});"
+         "window.ConvStore.mark('family','reply',{best:3,total:8});")
+    check("✓ 배지: 게임 5개 중 3개만 끝나면 없음", badge_n("family") == 0, card_text("family"))
+    check("진행 배지: 일부만 끝난 토픽은 '게임 3/5'", "게임 3/5" in card_text("family"), card_text("family"))
+
+    # ③ 연습 없이 게임만 전부 → ✓ 없음
+    mark("window.ConvStore.mark('exam','quiz',{best:5,total:5});"
+         "window.ConvStore.mark('exam','read',{best:1});"
+         "window.ConvStore.mark('exam','reply',{best:1});"
+         "window.ConvStore.mark('exam','order',{best:1});"
+         "window.ConvStore.mark('exam','roleplay',{spoke:3});")
+    check("✓ 배지: 게임을 다 해도 연습 기록이 없으면 없음",
+          badge_n("exam") == 0 and "게임 5/5" in card_text("exam"), card_text("exam"))
+
+    # ④ 연습 + 게임 5개 전부 → ✓ · 게임 5/5
+    mark("window.ConvStore.mark('family','order',{best:1});"
+         "window.ConvStore.mark('family','roleplay',{spoke:4});")
+    check("✓ 배지: 연습+게임 5개를 모두 마치면 표시", badge_n("family") == 1, card_text("family"))
+    check("진행 배지: 전부 끝낸 토픽은 '게임 5/5'", "게임 5/5" in card_text("family"), card_text("family"))
+    badge_color = page.eval_on_selector('.topic-card[data-topic="family"] .topic-done-badge',
+                                       "el => getComputedStyle(el).backgroundColor")
+    check("✓ 배지: 초록색 원", badge_color == "rgb(22, 163, 74)", badge_color)
+
+    # ⑤ 대화 짝이 없는 countries: 연습+quiz+read+order(3개)로 ✓ · 게임 3/3
+    mark("window.ConvStore.mark('countries','practice',{done:true,reps:2});"
+         "window.ConvStore.mark('countries','quiz',{best:4,total:5});"
+         "window.ConvStore.mark('countries','read',{best:0.9});")
+    check("✓ 배지: countries 는 3개 중 2개라 아직 없음", badge_n("countries") == 0, card_text("countries"))
+    mark("window.ConvStore.mark('countries','order',{best:1});")
+    check("✓ 배지: countries 연습+3개 게임(전부)이면 표시", badge_n("countries") == 1, card_text("countries"))
+    check("진행 배지: 할 수 있는 게임이 3개인 토픽은 '게임 3/3'",
+          "게임 3/3" in card_text("countries"), card_text("countries"))
+    check("게임 수: reply·roleplay 기록이 없어도 countries 는 전체 완료",
+          page.evaluate("!(window.ConvStore.all()['countries'].reply) && !(window.ConvStore.all()['countries'].roleplay)"),
+          "없음")
+
+    # ⑥ 2바퀴까지 마치면 차수 4회로 갱신되고 연습 로그는 한 번만
+    page.evaluate("window.App.openTopic('greetings')")
+    page.wait_for_selector("#screen-practice:not([hidden])")
+    page.wait_for_timeout(200)
+    page.evaluate("window.__CALLS.writes = []")
+    page.click("#pList .sitem[data-i='28']")
+    page.wait_for_timeout(150)
+    page.click("#resumeBtn")
+    page.wait_for_function("() => window.App.auto.pass === 2", timeout=60000)
+    page.evaluate("window.App.finishAuto()")
+    page.wait_for_timeout(300)
+    rec2 = page.evaluate("((window.ConvStore.all()['greetings'] || {}).practice) || null")
+    check("2바퀴: 완주하면 차수가 4회로 갱신", bool(rec2) and rec2.get("reps") == 4, rec2)
+    log2 = page.evaluate("window.__CALLS.writes.filter(w => w.table === 'conv_practice_log' && w.row.topic_id === 'greetings')")
+    check("2바퀴: 연습 로그는 한 줄만(1바퀴·완주 중복 없음)", len(log2) == 1, f"{len(log2)}건")
+    if page.locator("#modalRoot .modal").count():
+        page.click("#modalRoot .m-btns .btn-ghost:last-child") if page.locator("#modalRoot .m-btns .btn-ghost").count() >= 2 else None
+        page.evaluate("window.App.closeModal()")
+
+    check("✓ 배지: 콘솔 에러 0건", len(page.errors) == 0, "; ".join(page.errors[:5]))
+    ctx.close()
+
+
 def mobile(browser):
     ctx, page = new_page(browser, S1, viewport={"width": 390, "height": 844}, is_mobile=True,
                          has_touch=True, device_scale_factor=2)
@@ -1168,8 +1352,9 @@ def roleplay_game(browser):
     card = page.locator('.topic-card[data-topic="hotel"]')
     # 이 계정은 서버에서 호텔 '읽기' 기록도 받아 와서 롤플레이까지 2/5
     check("게임5: 홈으로 돌아오고 롤플레이 기록이 카드 진행에 반영",
-          "게임 2/5" in card.inner_text() and card.locator(".topic-done-badge").count() == 1,
-          card.inner_text().replace("\n", " "))
+          "게임 2/5" in card.inner_text(), card.inner_text().replace("\n", " "))
+    check("게임5: 연습·다른 게임이 남아 있어 ✓ 배지는 아직 없음",
+          card.locator(".topic-done-badge").count() == 0, card.locator(".topic-done-badge").count())
     shot(page, "28_home_after_roleplay.png")
 
     # 말한 문장의 단어 표시가 모든 문장에서 100% (하이픈 단어 포함)
@@ -1183,7 +1368,7 @@ def roleplay_game(browser):
     check("단어 표시: 모든 문장이 스스로와 100% 일치(Wi-Fi·check-out 같은 단어 포함)",
           bad_words == [], str(bad_words[:5]))
 
-    # 예전 게임 기록(목소리 find · match)도 완료 배지로 계속 호환
+    # 예전 게임 기록(목소리 find · match)은 진행 기록으로만 읽고, ✓ 배지 조건에는 넣지 않는다
     page.evaluate("window.ConvStore.mark('family','find',{best:1});"
                   "window.ConvStore.mark('greetings','match',{best:1});"
                   "window.App.renderHome()")
@@ -1194,7 +1379,8 @@ def roleplay_game(browser):
         "  var c = document.querySelector('.topic-card[data-topic=\"' + id + '\"]');"
         "  out[id] = !!c && c.querySelectorAll('.topic-done-badge').length === 1;"
         " }); return out; }")
-    check("기록 호환: 예전 find·match 기록도 완료 배지 표시", legacy.get("family") and legacy.get("greetings"), legacy)
+    check("기록 호환: 예전 find·match 기록만으로는 ✓ 배지 없음(연습+게임 전체 필요)",
+          not legacy.get("family") and not legacy.get("greetings"), legacy)
     check("기록 호환: 예전 기록만 있어도 '게임 n/5'에 세지 않음",
           "게임" not in page.locator('.topic-card[data-topic="family"]').inner_text(),
           page.locator('.topic-card[data-topic="family"]').inner_text().replace("\n", " "))
@@ -1232,6 +1418,8 @@ def main():
                 desktop(browser)
                 reply_game(browser)
                 roleplay_game(browser)
+                app_icon(browser)
+                badge_rule(browser)
                 mobile(browser)
                 mobile_login(browser)
             finally:
