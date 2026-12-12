@@ -744,7 +744,10 @@
       var n = turns.length;
       var avg = scores.length
         ? scores.reduce(function (a, b) { return a + b; }, 0) / scores.length : 0;
-      if (store()) store().mark(t.id, 'roleplay', { best: avg, turns: n, spoke: scores.length });
+      /* 말해서 통과한 차례가 있을 때만 점수를 남긴다(모두 패스면 점수 없음) */
+      var rec = { turns: n, spoke: scores.length };
+      if (scores.length) rec.best = avg;
+      if (store()) store().mark(t.id, 'roleplay', rec);
       $('#rpTurn').hidden = true;
       $('#rpProgress').textContent = n + ' / ' + n;
       App.Sound.sfx('finish');

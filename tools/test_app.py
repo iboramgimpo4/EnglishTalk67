@@ -1199,6 +1199,24 @@ def roleplay_game(browser):
           "게임" not in page.locator('.topic-card[data-topic="family"]').inner_text(),
           page.locator('.topic-card[data-topic="family"]').inner_text().replace("\n", " "))
 
+    # 모두 패스한 경우: 점수 없이 완료만 남긴다(관리자에 0%로 보이지 않게)
+    page.evaluate("window.App.openTopic('family')")
+    page.wait_for_selector("#screen-practice:not([hidden])")
+    page.evaluate("window.App.openMode('roleplay')")
+    page.wait_for_selector("#screen-roleplay:not([hidden])")
+    page.wait_for_timeout(250)
+    n2 = int(page.locator("#rpProgress").inner_text().split("/")[1].strip())
+    for k in range(1, n2 + 1):
+        page.wait_for_function(
+            "(k) => document.querySelector('#rpProgress').textContent.trim().indexOf(String(k) + ' /') === 0",
+            arg=k, timeout=8000)
+        page.click("#rpPass")
+        page.wait_for_timeout(120)
+    page.wait_for_selector("#modalRoot .modal", timeout=15000)
+    fam_rec = page.evaluate("(window.ConvStore.all()['family'] || {}).roleplay || null")
+    check("게임5: 모두 패스하면 점수 없이 완료만 기록",
+          bool(fam_rec) and "best" not in fam_rec and fam_rec.get("spoke") == 0, fam_rec)
+
     check("게임5: 콘솔 에러 0건", len(page.errors) == 0, "; ".join(page.errors[:5]))
     ctx.close()
 
