@@ -220,11 +220,6 @@
     },
     {
      "ask": "after",
-     "anchor": 4,
-     "answer": 5
-    },
-    {
-     "ask": "after",
      "anchor": 8,
      "answer": 9
     },
@@ -242,6 +237,11 @@
      "ask": "after",
      "anchor": 15,
      "answer": 21
+    },
+    {
+     "ask": "after",
+     "anchor": 23,
+     "answer": 26
     },
     {
      "ask": "after",
@@ -459,23 +459,8 @@
     },
     {
      "ask": "after",
-     "anchor": 3,
-     "answer": 4
-    },
-    {
-     "ask": "after",
-     "anchor": 6,
-     "answer": 7
-    },
-    {
-     "ask": "after",
-     "anchor": 8,
-     "answer": 9
-    },
-    {
-     "ask": "after",
-     "anchor": 12,
-     "answer": 13
+     "anchor": 2,
+     "answer": 8
     },
     {
      "ask": "after",
@@ -484,13 +469,13 @@
     },
     {
      "ask": "after",
-     "anchor": 28,
-     "answer": 29
+     "anchor": 18,
+     "answer": 19
     },
     {
      "ask": "after",
-     "anchor": 29,
-     "answer": 30
+     "anchor": 28,
+     "answer": 29
     }
    ]
   },
@@ -703,13 +688,8 @@
     },
     {
      "ask": "after",
-     "anchor": 5,
-     "answer": 6
-    },
-    {
-     "ask": "after",
-     "anchor": 10,
-     "answer": 11
+     "anchor": 4,
+     "answer": 15
     },
     {
      "ask": "after",
@@ -718,17 +698,12 @@
     },
     {
      "ask": "after",
-     "anchor": 14,
-     "answer": 15
+     "anchor": 24,
+     "answer": 25
     },
     {
      "ask": "after",
-     "anchor": 20,
-     "answer": 21
-    },
-    {
-     "ask": "after",
-     "anchor": 29,
+     "anchor": 26,
      "answer": 30
     }
    ]
@@ -937,8 +912,8 @@
     },
     {
      "ask": "after",
-     "anchor": 7,
-     "answer": 8
+     "anchor": 10,
+     "answer": 20
     },
     {
      "ask": "after",
@@ -947,28 +922,13 @@
     },
     {
      "ask": "after",
-     "anchor": 15,
-     "answer": 16
-    },
-    {
-     "ask": "after",
-     "anchor": 17,
-     "answer": 19
-    },
-    {
-     "ask": "after",
-     "anchor": 18,
-     "answer": 20
-    },
-    {
-     "ask": "after",
      "anchor": 23,
-     "answer": 24
+     "answer": 27
     },
     {
      "ask": "after",
-     "anchor": 29,
-     "answer": 18
+     "anchor": 27,
+     "answer": 28
     }
    ]
   },
@@ -1171,33 +1131,18 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 1,
-     "answer": 2
+     "anchor": 5,
+     "answer": 26
     },
     {
-     "ask": "after",
-     "anchor": 2,
-     "answer": 3
-    },
-    {
-     "ask": "after",
+     "ask": "before",
      "anchor": 6,
      "answer": 7
     },
     {
      "ask": "after",
-     "anchor": 8,
-     "answer": 9
-    },
-    {
-     "ask": "after",
-     "anchor": 9,
-     "answer": 10
-    },
-    {
-     "ask": "after",
-     "anchor": 13,
-     "answer": 26
+     "anchor": 18,
+     "answer": 29
     },
     {
      "ask": "after",
@@ -1415,18 +1360,8 @@
     },
     {
      "ask": "after",
-     "anchor": 3,
-     "answer": 4
-    },
-    {
-     "ask": "after",
      "anchor": 5,
      "answer": 6
-    },
-    {
-     "ask": "after",
-     "anchor": 9,
-     "answer": 10
     },
     {
      "ask": "after",
@@ -1437,6 +1372,11 @@
      "ask": "after",
      "anchor": 14,
      "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 18,
+     "answer": 19
     },
     {
      "ask": "after",
@@ -1659,18 +1599,18 @@
     },
     {
      "ask": "after",
+     "anchor": 12,
+     "answer": 13
+    },
+    {
+     "ask": "after",
      "anchor": 15,
      "answer": 16
     },
     {
-     "ask": "after",
+     "ask": "before",
      "anchor": 16,
      "answer": 17
-    },
-    {
-     "ask": "after",
-     "anchor": 19,
-     "answer": 20
     },
     {
      "ask": "after",
@@ -1681,11 +1621,6 @@
      "ask": "after",
      "anchor": 26,
      "answer": 27
-    },
-    {
-     "ask": "after",
-     "anchor": 28,
-     "answer": 30
     }
    ]
   },
@@ -1888,28 +1823,33 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 1,
-     "answer": 2
+     "anchor": 2,
+     "answer": 8
+    },
+    {
+     "ask": "before",
+     "anchor": 6,
+     "answer": 7
     },
     {
      "ask": "after",
-     "anchor": 3,
-     "answer": 4
-    },
-    {
-     "ask": "after",
-     "anchor": 9,
-     "answer": 10
-    },
-    {
-     "ask": "after",
-     "anchor": 13,
-     "answer": 14
+     "anchor": 18,
+     "answer": 19
     },
     {
      "ask": "after",
      "anchor": 19,
      "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 20,
+     "answer": 21
+    },
+    {
+     "ask": "after",
+     "anchor": 22,
+     "answer": 23
     },
     {
      "ask": "after",
@@ -1920,11 +1860,6 @@
      "ask": "after",
      "anchor": 25,
      "answer": 26
-    },
-    {
-     "ask": "after",
-     "anchor": 28,
-     "answer": 29
     }
    ]
   },
@@ -2127,11 +2062,6 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 3,
-     "answer": 4
-    },
-    {
-     "ask": "after",
      "anchor": 4,
      "answer": 5
     },
@@ -2142,8 +2072,18 @@
     },
     {
      "ask": "after",
-     "anchor": 10,
-     "answer": 11
+     "anchor": 8,
+     "answer": 9
+    },
+    {
+     "ask": "after",
+     "anchor": 12,
+     "answer": 13
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 15
     },
     {
      "ask": "after",
@@ -2151,19 +2091,14 @@
      "answer": 16
     },
     {
-     "ask": "before",
-     "anchor": 18,
-     "answer": 17
-    },
-    {
-     "ask": "after",
-     "anchor": 21,
-     "answer": 22
-    },
-    {
      "ask": "after",
      "anchor": 24,
      "answer": 25
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
     }
    ]
   },
@@ -2376,11 +2311,6 @@
     },
     {
      "ask": "after",
-     "anchor": 10,
-     "answer": 11
-    },
-    {
-     "ask": "after",
      "anchor": 14,
      "answer": 15
     },
@@ -2388,6 +2318,11 @@
      "ask": "after",
      "anchor": 20,
      "answer": 21
+    },
+    {
+     "ask": "after",
+     "anchor": 21,
+     "answer": 22
     },
     {
      "ask": "after",
@@ -2605,23 +2540,23 @@
    "qa_pairs": [
     {
      "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
      "anchor": 9,
      "answer": 10
     },
     {
      "ask": "after",
-     "anchor": 13,
-     "answer": 14
-    },
-    {
-     "ask": "after",
-     "anchor": 17,
-     "answer": 18
-    },
-    {
-     "ask": "after",
-     "anchor": 11,
-     "answer": 12
+     "anchor": 18,
+     "answer": 19
     },
     {
      "ask": "after",
@@ -2859,8 +2794,13 @@
     },
     {
      "ask": "after",
-     "anchor": 14,
-     "answer": 15
+     "anchor": 10,
+     "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 28
     },
     {
      "ask": "after",
@@ -2876,11 +2816,6 @@
      "ask": "after",
      "anchor": 22,
      "answer": 23
-    },
-    {
-     "ask": "after",
-     "anchor": 28,
-     "answer": 29
     }
    ]
   },
@@ -3083,11 +3018,6 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 1,
-     "answer": 2
-    },
-    {
-     "ask": "after",
      "anchor": 2,
      "answer": 3
     },
@@ -3098,8 +3028,8 @@
     },
     {
      "ask": "after",
-     "anchor": 11,
-     "answer": 12
+     "anchor": 12,
+     "answer": 13
     },
     {
      "ask": "after",
@@ -3108,8 +3038,8 @@
     },
     {
      "ask": "after",
-     "anchor": 21,
-     "answer": 30
+     "anchor": 16,
+     "answer": 28
     },
     {
      "ask": "after",
@@ -3332,12 +3262,7 @@
     },
     {
      "ask": "after",
-     "anchor": 4,
-     "answer": 5
-    },
-    {
-     "ask": "after",
-     "anchor": 11,
+     "anchor": 9,
      "answer": 30
     },
     {
@@ -3347,18 +3272,23 @@
     },
     {
      "ask": "after",
+     "anchor": 14,
+     "answer": 15
+    },
+    {
+     "ask": "after",
      "anchor": 15,
      "answer": 16
     },
     {
      "ask": "after",
-     "anchor": 22,
-     "answer": 20
+     "anchor": 24,
+     "answer": 23
     },
     {
      "ask": "after",
-     "anchor": 24,
-     "answer": 23
+     "anchor": 25,
+     "answer": 27
     }
    ]
   },
@@ -3566,11 +3496,16 @@
     },
     {
      "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
      "anchor": 4,
      "answer": 5
     },
     {
-     "ask": "after",
+     "ask": "before",
      "anchor": 8,
      "answer": 9
     },
@@ -3593,11 +3528,6 @@
      "ask": "after",
      "anchor": 25,
      "answer": 26
-    },
-    {
-     "ask": "after",
-     "anchor": 29,
-     "answer": 30
     }
    ]
   },
@@ -3805,11 +3735,6 @@
     },
     {
      "ask": "after",
-     "anchor": 2,
-     "answer": 3
-    },
-    {
-     "ask": "after",
      "anchor": 5,
      "answer": 6
     },
@@ -3820,8 +3745,18 @@
     },
     {
      "ask": "after",
+     "anchor": 8,
+     "answer": 9
+    },
+    {
+     "ask": "after",
      "anchor": 10,
      "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 12,
+     "answer": 13
     },
     {
      "ask": "after",
@@ -3830,13 +3765,8 @@
     },
     {
      "ask": "after",
-     "anchor": 21,
-     "answer": 22
-    },
-    {
-     "ask": "after",
-     "anchor": 27,
-     "answer": 28
+     "anchor": 19,
+     "answer": 20
     }
    ]
   },
@@ -4040,7 +3970,7 @@
     {
      "ask": "after",
      "anchor": 3,
-     "answer": 4
+     "answer": 14
     },
     {
      "ask": "after",
@@ -4059,6 +3989,11 @@
     },
     {
      "ask": "after",
+     "anchor": 11,
+     "answer": 19
+    },
+    {
+     "ask": "after",
      "anchor": 16,
      "answer": 17
     },
@@ -4066,11 +4001,6 @@
      "ask": "after",
      "anchor": 20,
      "answer": 21
-    },
-    {
-     "ask": "after",
-     "anchor": 12,
-     "answer": 29
     },
     {
      "ask": "after",
@@ -4278,13 +4208,8 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 2,
-     "answer": 3
-    },
-    {
-     "ask": "after",
-     "anchor": 4,
-     "answer": 5
+     "anchor": 1,
+     "answer": 2
     },
     {
      "ask": "after",
@@ -4303,18 +4228,23 @@
     },
     {
      "ask": "after",
-     "anchor": 19,
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 17,
+     "answer": 18
+    },
+    {
+     "ask": "after",
+     "anchor": 20,
+     "answer": 21
+    },
+    {
+     "ask": "after",
+     "anchor": 21,
      "answer": 22
-    },
-    {
-     "ask": "after",
-     "anchor": 25,
-     "answer": 26
-    },
-    {
-     "ask": "after",
-     "anchor": 28,
-     "answer": 29
     }
    ]
   },
@@ -4527,6 +4457,11 @@
     },
     {
      "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
      "anchor": 5,
      "answer": 6
     },
@@ -4537,18 +4472,13 @@
     },
     {
      "ask": "after",
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
      "anchor": 18,
      "answer": 19
-    },
-    {
-     "ask": "after",
-     "anchor": 21,
-     "answer": 22
-    },
-    {
-     "ask": "after",
-     "anchor": 27,
-     "answer": 28
     },
     {
      "ask": "after",
@@ -4761,18 +4691,8 @@
     },
     {
      "ask": "after",
-     "anchor": 5,
-     "answer": 6
-    },
-    {
-     "ask": "after",
-     "anchor": 11,
-     "answer": 12
-    },
-    {
-     "ask": "after",
-     "anchor": 12,
-     "answer": 13
+     "anchor": 9,
+     "answer": 10
     },
     {
      "ask": "after",
@@ -4786,13 +4706,23 @@
     },
     {
      "ask": "after",
-     "anchor": 27,
-     "answer": 28
+     "anchor": 23,
+     "answer": 24
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 26
     },
     {
      "ask": "after",
      "anchor": 26,
      "answer": 30
+    },
+    {
+     "ask": "after",
+     "anchor": 27,
+     "answer": 28
     }
    ]
   },
@@ -4995,8 +4925,13 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 1,
-     "answer": 2
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 8,
+     "answer": 7
     },
     {
      "ask": "after",
@@ -5015,23 +4950,18 @@
     },
     {
      "ask": "after",
-     "anchor": 22,
-     "answer": 23
+     "anchor": 14,
+     "answer": 15
     },
     {
      "ask": "after",
-     "anchor": 25,
-     "answer": 26
+     "anchor": 17,
+     "answer": 18
     },
     {
      "ask": "after",
-     "anchor": 26,
-     "answer": 27
-    },
-    {
-     "ask": "after",
-     "anchor": 29,
-     "answer": 30
+     "anchor": 21,
+     "answer": 22
     }
    ]
   },
@@ -5244,13 +5174,13 @@
     },
     {
      "ask": "after",
-     "anchor": 9,
-     "answer": 10
+     "anchor": 7,
+     "answer": 8
     },
     {
      "ask": "after",
-     "anchor": 16,
-     "answer": 17
+     "anchor": 9,
+     "answer": 10
     },
     {
      "ask": "after",
@@ -5259,18 +5189,18 @@
     },
     {
      "ask": "after",
+     "anchor": 19,
+     "answer": 20
+    },
+    {
+     "ask": "after",
      "anchor": 23,
      "answer": 24
     },
     {
-     "ask": "after",
+     "ask": "before",
      "anchor": 24,
      "answer": 25
-    },
-    {
-     "ask": "after",
-     "anchor": 28,
-     "answer": 29
     }
    ]
   },
@@ -5473,13 +5403,18 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 1,
-     "answer": 2
+     "anchor": 2,
+     "answer": 3
     },
     {
      "ask": "after",
-     "anchor": 2,
-     "answer": 3
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 21
     },
     {
      "ask": "after",
@@ -5488,13 +5423,8 @@
     },
     {
      "ask": "after",
-     "anchor": 10,
-     "answer": 11
-    },
-    {
-     "ask": "after",
-     "anchor": 14,
-     "answer": 15
+     "anchor": 12,
+     "answer": 13
     },
     {
      "ask": "after",
@@ -5742,13 +5672,13 @@
     },
     {
      "ask": "after",
-     "anchor": 24,
-     "answer": 25
+     "anchor": 19,
+     "answer": 20
     },
     {
      "ask": "after",
-     "anchor": 28,
-     "answer": 29
+     "anchor": 22,
+     "answer": 23
     }
    ]
   },
@@ -5956,13 +5886,13 @@
     },
     {
      "ask": "after",
-     "anchor": 3,
-     "answer": 4
+     "anchor": 5,
+     "answer": 6
     },
     {
      "ask": "after",
-     "anchor": 5,
-     "answer": 6
+     "anchor": 8,
+     "answer": 7
     },
     {
      "ask": "after",
@@ -5971,23 +5901,23 @@
     },
     {
      "ask": "after",
+     "anchor": 14,
+     "answer": 25
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 15
+    },
+    {
+     "ask": "after",
      "anchor": 17,
      "answer": 18
     },
     {
      "ask": "after",
-     "anchor": 21,
-     "answer": 22
-    },
-    {
-     "ask": "after",
      "anchor": 23,
      "answer": 24
-    },
-    {
-     "ask": "after",
-     "anchor": 29,
-     "answer": 30
     }
    ]
   },
@@ -6190,13 +6120,8 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 1,
-     "answer": 2
-    },
-    {
-     "ask": "after",
-     "anchor": 4,
-     "answer": 5
+     "anchor": 5,
+     "answer": 6
     },
     {
      "ask": "after",
@@ -6205,8 +6130,18 @@
     },
     {
      "ask": "after",
+     "anchor": 8,
+     "answer": 9
+    },
+    {
+     "ask": "after",
      "anchor": 9,
      "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 10,
+     "answer": 11
     },
     {
      "ask": "after",
@@ -6215,18 +6150,13 @@
     },
     {
      "ask": "after",
-     "anchor": 17,
-     "answer": 18
-    },
-    {
-     "ask": "after",
      "anchor": 24,
      "answer": 25
     },
     {
      "ask": "after",
-     "anchor": 8,
-     "answer": 9
+     "anchor": 29,
+     "answer": 30
     }
    ]
   },
@@ -6429,6 +6359,11 @@
    "qa_pairs": [
     {
      "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
      "anchor": 2,
      "answer": 3
     },
@@ -6436,6 +6371,11 @@
      "ask": "after",
      "anchor": 3,
      "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 5,
+     "answer": 6
     },
     {
      "ask": "after",
@@ -6449,23 +6389,13 @@
     },
     {
      "ask": "after",
-     "anchor": 22,
-     "answer": 23
-    },
-    {
-     "ask": "after",
      "anchor": 24,
      "answer": 25
     },
     {
      "ask": "after",
-     "anchor": 26,
-     "answer": 27
-    },
-    {
-     "ask": "after",
-     "anchor": 11,
-     "answer": 12
+     "anchor": 25,
+     "answer": 29
     }
    ]
   },
@@ -6695,48 +6625,7 @@
      "ko": "푸른 양 목장이 뉴질랜드에 펼쳐져 있어요."
     }
    ],
-   "qa_pairs": [
-    {
-     "ask": "after",
-     "anchor": 1,
-     "answer": 2
-    },
-    {
-     "ask": "after",
-     "anchor": 3,
-     "answer": 4
-    },
-    {
-     "ask": "after",
-     "anchor": 6,
-     "answer": 7
-    },
-    {
-     "ask": "after",
-     "anchor": 8,
-     "answer": 9
-    },
-    {
-     "ask": "after",
-     "anchor": 18,
-     "answer": 19
-    },
-    {
-     "ask": "after",
-     "anchor": 20,
-     "answer": 21
-    },
-    {
-     "ask": "after",
-     "anchor": 24,
-     "answer": 25
-    },
-    {
-     "ask": "after",
-     "anchor": 29,
-     "answer": 30
-    }
-   ]
+   "qa_pairs": []
   },
   {
    "num": 29,
@@ -6937,11 +6826,6 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 1,
-     "answer": 2
-    },
-    {
-     "ask": "after",
      "anchor": 2,
      "answer": 3
     },
@@ -6957,8 +6841,18 @@
     },
     {
      "ask": "after",
-     "anchor": 17,
-     "answer": 18
+     "anchor": 10,
+     "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
     },
     {
      "ask": "after",
@@ -6969,11 +6863,6 @@
      "ask": "after",
      "anchor": 21,
      "answer": 22
-    },
-    {
-     "ask": "after",
-     "anchor": 24,
-     "answer": 25
     }
    ]
   },
@@ -7181,18 +7070,23 @@
     },
     {
      "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
      "anchor": 4,
      "answer": 5
     },
     {
      "ask": "after",
-     "anchor": 6,
-     "answer": 7
+     "anchor": 7,
+     "answer": 8
     },
     {
      "ask": "after",
-     "anchor": 18,
-     "answer": 9
+     "anchor": 11,
+     "answer": 12
     },
     {
      "ask": "after",
@@ -7208,11 +7102,6 @@
      "ask": "after",
      "anchor": 25,
      "answer": 26
-    },
-    {
-     "ask": "after",
-     "anchor": 26,
-     "answer": 27
     }
    ]
   },
@@ -7420,18 +7309,23 @@
     },
     {
      "ask": "after",
-     "anchor": 3,
-     "answer": 4
-    },
-    {
-     "ask": "after",
      "anchor": 4,
      "answer": 5
     },
     {
      "ask": "after",
+     "anchor": 5,
+     "answer": 6
+    },
+    {
+     "ask": "after",
      "anchor": 10,
      "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
     },
     {
      "ask": "after",
@@ -7441,17 +7335,12 @@
     {
      "ask": "after",
      "anchor": 19,
-     "answer": 20
+     "answer": 21
     },
     {
      "ask": "after",
-     "anchor": 21,
-     "answer": 22
-    },
-    {
-     "ask": "after",
-     "anchor": 27,
-     "answer": 28
+     "anchor": 28,
+     "answer": 29
     }
    ]
   },
@@ -7664,18 +7553,18 @@
     },
     {
      "ask": "after",
-     "anchor": 12,
-     "answer": 13
+     "anchor": 6,
+     "answer": 7
     },
     {
      "ask": "after",
-     "anchor": 14,
-     "answer": 15
+     "anchor": 7,
+     "answer": 8
     },
     {
      "ask": "after",
-     "anchor": 19,
-     "answer": 20
+     "anchor": 20,
+     "answer": 21
     },
     {
      "ask": "after",
@@ -7689,7 +7578,7 @@
     },
     {
      "ask": "after",
-     "anchor": 26,
+     "anchor": 29,
      "answer": 30
     }
    ]
@@ -7893,8 +7782,8 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 1,
-     "answer": 2
+     "anchor": 3,
+     "answer": 4
     },
     {
      "ask": "after",
@@ -7903,18 +7792,23 @@
     },
     {
      "ask": "after",
-     "anchor": 13,
-     "answer": 14
+     "anchor": 6,
+     "answer": 7
     },
     {
      "ask": "after",
-     "anchor": 16,
-     "answer": 17
+     "anchor": 13,
+     "answer": 16
     },
     {
      "ask": "after",
      "anchor": 17,
      "answer": 18
+    },
+    {
+     "ask": "after",
+     "anchor": 18,
+     "answer": 19
     },
     {
      "ask": "after",
@@ -7925,11 +7819,6 @@
      "ask": "after",
      "anchor": 25,
      "answer": 26
-    },
-    {
-     "ask": "after",
-     "anchor": 28,
-     "answer": 29
     }
    ]
   },
@@ -8132,23 +8021,28 @@
    "qa_pairs": [
     {
      "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
      "anchor": 5,
      "answer": 6
     },
     {
      "ask": "after",
-     "anchor": 7,
-     "answer": 23
-    },
-    {
-     "ask": "after",
-     "anchor": 9,
-     "answer": 10
+     "anchor": 8,
+     "answer": 27
     },
     {
      "ask": "after",
      "anchor": 11,
      "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 21
     },
     {
      "ask": "after",
@@ -8159,16 +8053,6 @@
      "ask": "after",
      "anchor": 21,
      "answer": 22
-    },
-    {
-     "ask": "after",
-     "anchor": 26,
-     "answer": 27
-    },
-    {
-     "ask": "after",
-     "anchor": 3,
-     "answer": 30
     }
    ]
   },
@@ -8381,28 +8265,28 @@
     },
     {
      "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
      "anchor": 8,
      "answer": 9
     },
     {
      "ask": "after",
-     "anchor": 11,
-     "answer": 12
+     "anchor": 9,
+     "answer": 10
     },
     {
      "ask": "after",
-     "anchor": 16,
-     "answer": 17
-    },
-    {
-     "ask": "after",
-     "anchor": 18,
-     "answer": 19
-    },
-    {
-     "ask": "after",
-     "anchor": 13,
-     "answer": 14
+     "anchor": 10,
+     "answer": 11
     },
     {
      "ask": "after",
@@ -8610,13 +8494,8 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 1,
-     "answer": 2
-    },
-    {
-     "ask": "after",
-     "anchor": 4,
-     "answer": 5
+     "anchor": 3,
+     "answer": 4
     },
     {
      "ask": "after",
@@ -8625,13 +8504,13 @@
     },
     {
      "ask": "after",
-     "anchor": 9,
-     "answer": 10
+     "anchor": 11,
+     "answer": 12
     },
     {
      "ask": "after",
-     "anchor": 11,
-     "answer": 12
+     "anchor": 15,
+     "answer": 26
     },
     {
      "ask": "after",
@@ -8640,13 +8519,18 @@
     },
     {
      "ask": "after",
-     "anchor": 25,
-     "answer": 26
+     "anchor": 17,
+     "answer": 25
     },
     {
      "ask": "after",
-     "anchor": 27,
-     "answer": 28
+     "anchor": 20,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 28,
+     "answer": 29
     }
    ]
   },
@@ -8854,23 +8738,18 @@
     },
     {
      "ask": "after",
-     "anchor": 3,
-     "answer": 4
-    },
-    {
-     "ask": "after",
      "anchor": 4,
      "answer": 5
     },
     {
      "ask": "after",
-     "anchor": 6,
-     "answer": 7
+     "anchor": 7,
+     "answer": 8
     },
     {
      "ask": "after",
-     "anchor": 8,
-     "answer": 10
+     "anchor": 10,
+     "answer": 11
     },
     {
      "ask": "after",
@@ -8879,13 +8758,18 @@
     },
     {
      "ask": "after",
-     "anchor": 18,
+     "anchor": 16,
      "answer": 17
     },
     {
      "ask": "after",
-     "anchor": 19,
-     "answer": 20
+     "anchor": 20,
+     "answer": 21
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
     }
    ]
   },
@@ -9093,8 +8977,13 @@
     },
     {
      "ask": "after",
-     "anchor": 3,
-     "answer": 4
+     "anchor": 6,
+     "answer": 16
+    },
+    {
+     "ask": "after",
+     "anchor": 8,
+     "answer": 11
     },
     {
      "ask": "after",
@@ -9120,11 +9009,6 @@
      "ask": "after",
      "anchor": 21,
      "answer": 22
-    },
-    {
-     "ask": "after",
-     "anchor": 29,
-     "answer": 30
     }
    ]
   },
@@ -9327,18 +9211,28 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 1,
-     "answer": 2
+     "anchor": 2,
+     "answer": 3
     },
     {
      "ask": "after",
-     "anchor": 12,
-     "answer": 15
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 18
     },
     {
      "ask": "after",
      "anchor": 15,
      "answer": 16
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
     },
     {
      "ask": "after",
@@ -9349,16 +9243,6 @@
      "ask": "after",
      "anchor": 19,
      "answer": 20
-    },
-    {
-     "ask": "after",
-     "anchor": 25,
-     "answer": 26
-    },
-    {
-     "ask": "after",
-     "anchor": 28,
-     "answer": 29
     },
     {
      "ask": "after",
@@ -9567,12 +9451,17 @@
     {
      "ask": "after",
      "anchor": 1,
-     "answer": 5
+     "answer": 2
     },
     {
      "ask": "after",
-     "anchor": 3,
-     "answer": 4
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
     },
     {
      "ask": "after",
@@ -9586,18 +9475,8 @@
     },
     {
      "ask": "after",
-     "anchor": 13,
-     "answer": 23
-    },
-    {
-     "ask": "after",
      "anchor": 22,
      "answer": 23
-    },
-    {
-     "ask": "after",
-     "anchor": 26,
-     "answer": 27
     },
     {
      "ask": "after",
@@ -9810,8 +9689,8 @@
     },
     {
      "ask": "after",
-     "anchor": 4,
-     "answer": 5
+     "anchor": 5,
+     "answer": 6
     },
     {
      "ask": "after",
@@ -9825,23 +9704,23 @@
     },
     {
      "ask": "after",
+     "anchor": 15,
+     "answer": 16
+    },
+    {
+     "ask": "after",
      "anchor": 19,
      "answer": 20
     },
     {
      "ask": "after",
-     "anchor": 24,
-     "answer": 25
+     "anchor": 26,
+     "answer": 27
     },
     {
      "ask": "after",
      "anchor": 27,
      "answer": 28
-    },
-    {
-     "ask": "after",
-     "anchor": 29,
-     "answer": 30
     }
    ]
   },
@@ -10049,8 +9928,13 @@
     },
     {
      "ask": "after",
-     "anchor": 9,
-     "answer": 10
+     "anchor": 3,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 11
     },
     {
      "ask": "after",
@@ -10059,23 +9943,18 @@
     },
     {
      "ask": "after",
+     "anchor": 9,
+     "answer": 10
+    },
+    {
+     "ask": "after",
      "anchor": 13,
      "answer": 14
     },
     {
      "ask": "after",
-     "anchor": 17,
-     "answer": 22
-    },
-    {
-     "ask": "after",
-     "anchor": 19,
-     "answer": 20
-    },
-    {
-     "ask": "after",
-     "anchor": 25,
-     "answer": 21
+     "anchor": 22,
+     "answer": 23
     },
     {
      "ask": "after",
@@ -10288,13 +10167,13 @@
     },
     {
      "ask": "after",
-     "anchor": 7,
-     "answer": 8
+     "anchor": 3,
+     "answer": 4
     },
     {
      "ask": "after",
-     "anchor": 9,
-     "answer": 10
+     "anchor": 6,
+     "answer": 7
     },
     {
      "ask": "after",
@@ -10308,18 +10187,18 @@
     },
     {
      "ask": "after",
+     "anchor": 16,
+     "answer": 18
+    },
+    {
+     "ask": "after",
      "anchor": 19,
      "answer": 20
     },
     {
      "ask": "after",
-     "anchor": 23,
-     "answer": 24
-    },
-    {
-     "ask": "after",
-     "anchor": 29,
-     "answer": 30
+     "anchor": 24,
+     "answer": 25
     }
    ]
   },
@@ -10542,18 +10421,18 @@
     },
     {
      "ask": "after",
-     "anchor": 12,
-     "answer": 13
+     "anchor": 14,
+     "answer": 15
     },
     {
      "ask": "after",
-     "anchor": 16,
-     "answer": 17
+     "anchor": 19,
+     "answer": 20
     },
     {
      "ask": "after",
-     "anchor": 23,
-     "answer": 24
+     "anchor": 21,
+     "answer": 22
     },
     {
      "ask": "after",
@@ -10795,7 +10674,7 @@
      "answer": 21
     },
     {
-     "ask": "after",
+     "ask": "before",
      "anchor": 25,
      "answer": 26
     }
@@ -11005,11 +10884,6 @@
     },
     {
      "ask": "after",
-     "anchor": 3,
-     "answer": 7
-    },
-    {
-     "ask": "after",
      "anchor": 5,
      "answer": 11
     },
@@ -11017,26 +10891,6 @@
      "ask": "after",
      "anchor": 6,
      "answer": 9
-    },
-    {
-     "ask": "after",
-     "anchor": 10,
-     "answer": 15
-    },
-    {
-     "ask": "after",
-     "anchor": 16,
-     "answer": 29
-    },
-    {
-     "ask": "after",
-     "anchor": 20,
-     "answer": 28
-    },
-    {
-     "ask": "after",
-     "anchor": 17,
-     "answer": 18
     }
    ]
   },
@@ -11244,11 +11098,6 @@
     },
     {
      "ask": "after",
-     "anchor": 3,
-     "answer": 4
-    },
-    {
-     "ask": "after",
      "anchor": 6,
      "answer": 7
     },
@@ -11269,13 +11118,18 @@
     },
     {
      "ask": "after",
-     "anchor": 26,
-     "answer": 27
+     "anchor": 23,
+     "answer": 24
     },
     {
      "ask": "after",
-     "anchor": 22,
-     "answer": 30
+     "anchor": 25,
+     "answer": 26
+    },
+    {
+     "ask": "after",
+     "anchor": 26,
+     "answer": 27
     }
    ]
   },
@@ -11478,43 +11332,23 @@
    "qa_pairs": [
     {
      "ask": "after",
+     "anchor": 1,
+     "answer": 29
+    },
+    {
+     "ask": "after",
      "anchor": 2,
      "answer": 3
     },
     {
      "ask": "after",
-     "anchor": 10,
-     "answer": 5
+     "anchor": 21,
+     "answer": 28
     },
     {
      "ask": "after",
-     "anchor": 7,
-     "answer": 8
-    },
-    {
-     "ask": "after",
-     "anchor": 9,
-     "answer": 15
-    },
-    {
-     "ask": "after",
-     "anchor": 17,
-     "answer": 18
-    },
-    {
-     "ask": "after",
-     "anchor": 23,
-     "answer": 10
-    },
-    {
-     "ask": "after",
-     "anchor": 24,
-     "answer": 25
-    },
-    {
-     "ask": "after",
-     "anchor": 1,
-     "answer": 29
+     "anchor": 15,
+     "answer": 30
     }
    ]
   },
@@ -11727,28 +11561,8 @@
     },
     {
      "ask": "after",
-     "anchor": 4,
-     "answer": 18
-    },
-    {
-     "ask": "after",
-     "anchor": 9,
-     "answer": 22
-    },
-    {
-     "ask": "after",
      "anchor": 11,
      "answer": 15
-    },
-    {
-     "ask": "after",
-     "anchor": 17,
-     "answer": 25
-    },
-    {
-     "ask": "after",
-     "anchor": 19,
-     "answer": 16
     },
     {
      "ask": "after",
@@ -12201,22 +12015,12 @@
     {
      "ask": "after",
      "anchor": 3,
-     "answer": 5
+     "answer": 10
     },
     {
      "ask": "after",
-     "anchor": 4,
-     "answer": 6
-    },
-    {
-     "ask": "after",
-     "anchor": 8,
-     "answer": 9
-    },
-    {
-     "ask": "after",
-     "anchor": 10,
-     "answer": 11
+     "anchor": 6,
+     "answer": 7
     },
     {
      "ask": "after",
@@ -12225,13 +12029,23 @@
     },
     {
      "ask": "after",
-     "anchor": 25,
-     "answer": 26
+     "anchor": 21,
+     "answer": 22
+    },
+    {
+     "ask": "after",
+     "anchor": 28,
+     "answer": 29
     },
     {
      "ask": "after",
      "anchor": 29,
      "answer": 30
+    },
+    {
+     "ask": "after",
+     "anchor": 17,
+     "answer": 25
     }
    ]
   },
@@ -12439,8 +12253,8 @@
     },
     {
      "ask": "after",
-     "anchor": 4,
-     "answer": 8
+     "anchor": 6,
+     "answer": 7
     },
     {
      "ask": "after",
@@ -12449,13 +12263,13 @@
     },
     {
      "ask": "after",
-     "anchor": 15,
-     "answer": 16
+     "anchor": 14,
+     "answer": 22
     },
     {
      "ask": "after",
-     "anchor": 16,
-     "answer": 17
+     "anchor": 15,
+     "answer": 9
     },
     {
      "ask": "after",
@@ -12469,7 +12283,7 @@
     },
     {
      "ask": "after",
-     "anchor": 28,
+     "anchor": 29,
      "answer": 30
     }
    ]
@@ -12678,6 +12492,11 @@
     },
     {
      "ask": "after",
+     "anchor": 3,
+     "answer": 23
+    },
+    {
+     "ask": "after",
      "anchor": 4,
      "answer": 5
     },
@@ -12693,13 +12512,8 @@
     },
     {
      "ask": "after",
-     "anchor": 11,
+     "anchor": 12,
      "answer": 13
-    },
-    {
-     "ask": "after",
-     "anchor": 21,
-     "answer": 22
     },
     {
      "ask": "after",
@@ -12708,8 +12522,8 @@
     },
     {
      "ask": "after",
-     "anchor": 28,
-     "answer": 29
+     "anchor": 27,
+     "answer": 28
     }
    ]
   },
@@ -12917,8 +12731,13 @@
     },
     {
      "ask": "after",
-     "anchor": 9,
-     "answer": 10
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 15
     },
     {
      "ask": "after",
@@ -12927,28 +12746,23 @@
     },
     {
      "ask": "after",
-     "anchor": 15,
-     "answer": 16
-    },
-    {
-     "ask": "after",
      "anchor": 16,
      "answer": 18
     },
     {
      "ask": "after",
-     "anchor": 21,
-     "answer": 22
-    },
-    {
-     "ask": "after",
-     "anchor": 26,
-     "answer": 28
+     "anchor": 19,
+     "answer": 20
     },
     {
      "ask": "after",
      "anchor": 29,
      "answer": 30
+    },
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 28
     }
    ]
   },
@@ -13166,6 +12980,11 @@
     },
     {
      "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
      "anchor": 9,
      "answer": 10
     },
@@ -13183,11 +13002,6 @@
      "ask": "after",
      "anchor": 17,
      "answer": 18
-    },
-    {
-     "ask": "after",
-     "anchor": 24,
-     "answer": 25
     }
    ]
   },
@@ -13395,18 +13209,18 @@
     },
     {
      "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
      "anchor": 11,
      "answer": 12
-    },
-    {
-     "ask": "after",
-     "anchor": 13,
-     "answer": 14
-    },
-    {
-     "ask": "after",
-     "anchor": 14,
-     "answer": 15
     },
     {
      "ask": "after",
@@ -13425,8 +13239,8 @@
     },
     {
      "ask": "after",
-     "anchor": 25,
-     "answer": 26
+     "anchor": 26,
+     "answer": 27
     }
    ]
   },
@@ -13629,23 +13443,18 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 1,
-     "answer": 2
-    },
-    {
-     "ask": "after",
-     "anchor": 2,
-     "answer": 3
-    },
-    {
-     "ask": "after",
      "anchor": 4,
      "answer": 5
     },
     {
      "ask": "after",
-     "anchor": 6,
-     "answer": 7
+     "anchor": 5,
+     "answer": 6
+    },
+    {
+     "ask": "after",
+     "anchor": 7,
+     "answer": 8
     },
     {
      "ask": "after",
@@ -13656,6 +13465,11 @@
      "ask": "after",
      "anchor": 16,
      "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 20,
+     "answer": 21
     },
     {
      "ask": "after",
@@ -13883,16 +13697,16 @@
     },
     {
      "ask": "after",
-     "anchor": 11,
-     "answer": 14
-    },
-    {
-     "ask": "after",
      "anchor": 14,
      "answer": 15
     },
     {
      "ask": "after",
+     "anchor": 15,
+     "answer": 16
+    },
+    {
+     "ask": "before",
      "anchor": 17,
      "answer": 18
     },
@@ -13903,8 +13717,8 @@
     },
     {
      "ask": "after",
-     "anchor": 29,
-     "answer": 30
+     "anchor": 26,
+     "answer": 27
     }
    ]
   },
@@ -14107,13 +13921,18 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 1,
-     "answer": 2
+     "anchor": 2,
+     "answer": 3
     },
     {
      "ask": "after",
-     "anchor": 5,
-     "answer": 6
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
     },
     {
      "ask": "after",
@@ -14127,23 +13946,18 @@
     },
     {
      "ask": "after",
-     "anchor": 13,
-     "answer": 14
+     "anchor": 12,
+     "answer": 13
     },
     {
      "ask": "after",
-     "anchor": 16,
-     "answer": 17
+     "anchor": 17,
+     "answer": 18
     },
     {
      "ask": "after",
      "anchor": 22,
      "answer": 23
-    },
-    {
-     "ask": "after",
-     "anchor": 29,
-     "answer": 30
     }
    ]
   },
@@ -14351,13 +14165,13 @@
     },
     {
      "ask": "after",
-     "anchor": 2,
-     "answer": 3
+     "anchor": 7,
+     "answer": 8
     },
     {
      "ask": "after",
-     "anchor": 4,
-     "answer": 5
+     "anchor": 11,
+     "answer": 12
     },
     {
      "ask": "after",
@@ -14376,13 +14190,13 @@
     },
     {
      "ask": "after",
-     "anchor": 27,
-     "answer": 28
+     "anchor": 25,
+     "answer": 26
     },
     {
      "ask": "after",
-     "anchor": 29,
-     "answer": 30
+     "anchor": 27,
+     "answer": 28
     }
    ]
   },
@@ -14585,18 +14399,23 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 1,
-     "answer": 2
-    },
-    {
-     "ask": "after",
      "anchor": 3,
      "answer": 4
     },
     {
      "ask": "after",
-     "anchor": 8,
-     "answer": 9
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 5,
+     "answer": 6
+    },
+    {
+     "ask": "after",
+     "anchor": 10,
+     "answer": 11
     },
     {
      "ask": "after",
@@ -14605,23 +14424,18 @@
     },
     {
      "ask": "after",
-     "anchor": 19,
-     "answer": 20
+     "anchor": 17,
+     "answer": 18
+    },
+    {
+     "ask": "after",
+     "anchor": 18,
+     "answer": 19
     },
     {
      "ask": "after",
      "anchor": 23,
      "answer": 24
-    },
-    {
-     "ask": "after",
-     "anchor": 25,
-     "answer": 26
-    },
-    {
-     "ask": "after",
-     "anchor": 29,
-     "answer": 30
     }
    ]
   },
@@ -14824,23 +14638,23 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 1,
-     "answer": 2
+     "anchor": 4,
+     "answer": 5
     },
     {
      "ask": "after",
-     "anchor": 3,
-     "answer": 4
+     "anchor": 6,
+     "answer": 7
     },
     {
      "ask": "after",
-     "anchor": 10,
-     "answer": 11
+     "anchor": 9,
+     "answer": 10
     },
     {
      "ask": "after",
-     "anchor": 13,
-     "answer": 14
+     "anchor": 12,
+     "answer": 13
     },
     {
      "ask": "after",
@@ -14849,18 +14663,18 @@
     },
     {
      "ask": "after",
+     "anchor": 17,
+     "answer": 18
+    },
+    {
+     "ask": "after",
      "anchor": 20,
      "answer": 21
     },
     {
      "ask": "after",
-     "anchor": 26,
-     "answer": 27
-    },
-    {
-     "ask": "after",
-     "anchor": 29,
-     "answer": 30
+     "anchor": 25,
+     "answer": 26
     }
    ]
   },
@@ -15063,28 +14877,23 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 1,
-     "answer": 2
-    },
-    {
-     "ask": "after",
      "anchor": 2,
      "answer": 3
     },
     {
      "ask": "after",
-     "anchor": 6,
-     "answer": 7
+     "anchor": 4,
+     "answer": 5
     },
     {
      "ask": "after",
-     "anchor": 7,
-     "answer": 8
+     "anchor": 8,
+     "answer": 9
     },
     {
      "ask": "after",
-     "anchor": 9,
-     "answer": 10
+     "anchor": 14,
+     "answer": 15
     },
     {
      "ask": "after",
@@ -15093,8 +14902,13 @@
     },
     {
      "ask": "after",
-     "anchor": 19,
-     "answer": 20
+     "anchor": 22,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 27,
+     "answer": 28
     },
     {
      "ask": "after",
@@ -15307,8 +15121,13 @@
     },
     {
      "ask": "after",
-     "anchor": 3,
-     "answer": 4
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
     },
     {
      "ask": "after",
@@ -15317,8 +15136,8 @@
     },
     {
      "ask": "after",
-     "anchor": 14,
-     "answer": 15
+     "anchor": 16,
+     "answer": 17
     },
     {
      "ask": "after",
@@ -15331,14 +15150,9 @@
      "answer": 23
     },
     {
-     "ask": "after",
+     "ask": "before",
      "anchor": 24,
      "answer": 25
-    },
-    {
-     "ask": "after",
-     "anchor": 29,
-     "answer": 30
     }
    ]
   },
@@ -15551,13 +15365,13 @@
     },
     {
      "ask": "after",
-     "anchor": 4,
-     "answer": 23
+     "anchor": 8,
+     "answer": 9
     },
     {
      "ask": "after",
-     "anchor": 13,
-     "answer": 14
+     "anchor": 10,
+     "answer": 11
     },
     {
      "ask": "after",
@@ -15780,11 +15594,6 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 1,
-     "answer": 2
-    },
-    {
-     "ask": "after",
      "anchor": 3,
      "answer": 4
     },
@@ -15805,6 +15614,16 @@
     },
     {
      "ask": "after",
+     "anchor": 14,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 15,
+     "answer": 16
+    },
+    {
+     "ask": "after",
      "anchor": 18,
      "answer": 19
     },
@@ -15812,11 +15631,6 @@
      "ask": "after",
      "anchor": 20,
      "answer": 21
-    },
-    {
-     "ask": "after",
-     "anchor": 27,
-     "answer": 28
     }
    ]
   },
@@ -16019,13 +15833,8 @@
    "qa_pairs": [
     {
      "ask": "after",
-     "anchor": 1,
-     "answer": 2
-    },
-    {
-     "ask": "after",
-     "anchor": 3,
-     "answer": 4
+     "anchor": 2,
+     "answer": 3
     },
     {
      "ask": "after",
@@ -16034,8 +15843,23 @@
     },
     {
      "ask": "after",
+     "anchor": 5,
+     "answer": 6
+    },
+    {
+     "ask": "after",
+     "anchor": 7,
+     "answer": 8
+    },
+    {
+     "ask": "after",
      "anchor": 11,
      "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
     },
     {
      "ask": "after",
@@ -16046,16 +15870,6 @@
      "ask": "after",
      "anchor": 22,
      "answer": 23
-    },
-    {
-     "ask": "after",
-     "anchor": 27,
-     "answer": 28
-    },
-    {
-     "ask": "after",
-     "anchor": 29,
-     "answer": 30
     }
    ]
   }

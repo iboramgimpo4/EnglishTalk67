@@ -212,16 +212,16 @@
   },
   {
    "ask": "after",
-   "anchor": 11,
-   "answer": 14
-  },
-  {
-   "ask": "after",
    "anchor": 14,
    "answer": 15
   },
   {
    "ask": "after",
+   "anchor": 15,
+   "answer": 16
+  },
+  {
+   "ask": "before",
    "anchor": 17,
    "answer": 18
   },
@@ -232,8 +232,8 @@
   },
   {
    "ask": "after",
-   "anchor": 29,
-   "answer": 30
+   "anchor": 26,
+   "answer": 27
   }
  ]
 }

@@ -207,28 +207,28 @@
   },
   {
    "ask": "after",
+   "anchor": 4,
+   "answer": 5
+  },
+  {
+   "ask": "after",
+   "anchor": 6,
+   "answer": 7
+  },
+  {
+   "ask": "after",
    "anchor": 8,
    "answer": 9
   },
   {
    "ask": "after",
-   "anchor": 11,
-   "answer": 12
+   "anchor": 9,
+   "answer": 10
   },
   {
    "ask": "after",
-   "anchor": 16,
-   "answer": 17
-  },
-  {
-   "ask": "after",
-   "anchor": 18,
-   "answer": 19
-  },
-  {
-   "ask": "after",
-   "anchor": 13,
-   "answer": 14
+   "anchor": 10,
+   "answer": 11
   },
   {
    "ask": "after",

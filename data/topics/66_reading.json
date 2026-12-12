@@ -197,11 +197,6 @@
  "qa_pairs": [
   {
    "ask": "after",
-   "anchor": 1,
-   "answer": 2
-  },
-  {
-   "ask": "after",
    "anchor": 3,
    "answer": 4
   },
@@ -222,6 +217,16 @@
   },
   {
    "ask": "after",
+   "anchor": 14,
+   "answer": 15
+  },
+  {
+   "ask": "after",
+   "anchor": 15,
+   "answer": 16
+  },
+  {
+   "ask": "after",
    "anchor": 18,
    "answer": 19
   },
@@ -229,11 +234,6 @@
    "ask": "after",
    "anchor": 20,
    "answer": 21
-  },
-  {
-   "ask": "after",
-   "anchor": 27,
-   "answer": 28
   }
  ]
 }

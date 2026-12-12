@@ -78,10 +78,14 @@ def main():
             if not (s.get("en") or "").strip() or not (s.get("ko") or "").strip():
                 bad(f"{tid}: {k}번째 문장 빈 값")
 
-        # 앞·뒤 대화 맞히기(qa_pairs): 토픽마다 8쌍 이상, 문장 번호·중복 확인
+        # 앞·뒤 대화 맞히기(qa_pairs): 엄선한 3~8쌍, 문장 번호·중복 확인
+        # (countries 처럼 나라 소개 문장만 있는 토픽은 대화가 없어 0쌍)
         pairs = t.get("qa_pairs") or []
-        if len(pairs) < 8:
-            bad(f"{tid}: qa_pairs {len(pairs)}쌍 (8쌍 이상이어야 함)")
+        if tid == "countries":
+            if pairs:
+                bad(f"{tid}: 대화가 없는 토픽인데 qa_pairs {len(pairs)}쌍")
+        elif not (3 <= len(pairs) <= 8):
+            bad(f"{tid}: qa_pairs {len(pairs)}쌍 (3~8쐍이어야 함)")
         seen_pairs = set()
         for pr in pairs:
             a, b, ask = pr.get("anchor"), pr.get("answer"), pr.get("ask")

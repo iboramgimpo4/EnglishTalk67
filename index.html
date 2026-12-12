@@ -325,8 +325,20 @@
         </div>
         <div class="quiz-grid" id="quizGrid"></div>
         <div class="quiz-foot">
-          <p class="quiz-msg" id="quizMsg">문장을 듣고 맞는 사진을 골라 보세요 — 한 번만 찍을 수 있어요.</p>
+          <p class="quiz-msg" id="quizMsg">먼저 사진 4장을 하나씩 보며 문장을 들어 보세요.</p>
           <button class="btn-primary" id="quizNext" hidden>다음 문제 →</button>
+        </div>
+        <!-- ① 미리보기: 새 사진 4장을 순서대로 보여 주며 문장을 들려준다 -->
+        <div class="quiz-preview" id="quizPreview" hidden>
+          <div class="qp-card">
+            <div class="qp-photo" id="qpPhoto"></div>
+            <p class="qp-en" id="qpEn"></p>
+            <p class="qp-ko" id="qpKo"></p>
+            <div class="qp-foot">
+              <span class="qp-step" id="qpStep">1 / 4</span>
+              <span class="qp-hint">사진과 문장을 잘 기억해 두세요</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>

@@ -197,13 +197,8 @@
  "qa_pairs": [
   {
    "ask": "after",
-   "anchor": 1,
-   "answer": 2
-  },
-  {
-   "ask": "after",
-   "anchor": 4,
-   "answer": 5
+   "anchor": 3,
+   "answer": 4
   },
   {
    "ask": "after",
@@ -212,13 +207,13 @@
   },
   {
    "ask": "after",
-   "anchor": 9,
-   "answer": 10
+   "anchor": 11,
+   "answer": 12
   },
   {
    "ask": "after",
-   "anchor": 11,
-   "answer": 12
+   "anchor": 15,
+   "answer": 26
   },
   {
    "ask": "after",
@@ -227,13 +222,18 @@
   },
   {
    "ask": "after",
-   "anchor": 25,
-   "answer": 26
+   "anchor": 17,
+   "answer": 25
   },
   {
    "ask": "after",
-   "anchor": 27,
-   "answer": 28
+   "anchor": 20,
+   "answer": 14
+  },
+  {
+   "ask": "after",
+   "anchor": 28,
+   "answer": 29
   }
  ]
 }

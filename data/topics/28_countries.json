@@ -224,46 +224,5 @@
    "ko": "푸른 양 목장이 뉴질랜드에 펼쳐져 있어요."
   }
  ],
- "qa_pairs": [
-  {
-   "ask": "after",
-   "anchor": 1,
-   "answer": 2
-  },
-  {
-   "ask": "after",
-   "anchor": 3,
-   "answer": 4
-  },
-  {
-   "ask": "after",
-   "anchor": 6,
-   "answer": 7
-  },
-  {
-   "ask": "after",
-   "anchor": 8,
-   "answer": 9
-  },
-  {
-   "ask": "after",
-   "anchor": 18,
-   "answer": 19
-  },
-  {
-   "ask": "after",
-   "anchor": 20,
-   "answer": 21
-  },
-  {
-   "ask": "after",
-   "anchor": 24,
-   "answer": 25
-  },
-  {
-   "ask": "after",
-   "anchor": 29,
-   "answer": 30
-  }
- ]
+ "qa_pairs": []
 }

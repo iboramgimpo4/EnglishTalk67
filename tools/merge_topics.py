@@ -20,6 +20,21 @@ for p in sorted(glob.glob(os.path.join(BASE, "data", "topics", "*.json"))):
 
 data["topics"] = [by_num[k] for k in sorted(by_num.keys())]
 
+# qa_pairs(앞·뒤 대화) 는 엄선한 3~8쌍. 나라 소개만 있는 countries 는 0쌍.
+problems = []
+for t in data["topics"]:
+    n = len(t.get("qa_pairs") or [])
+    if t["id"] == "countries":
+        if n:
+            problems.append(f"{t['id']}: 대화가 없는 토픽인데 qa_pairs {n}쌍")
+    elif not (3 <= n <= 8):
+        problems.append(f"{t['id']}: qa_pairs {n}쌍 (3~8쌍이어야 함)")
+if problems:
+    print(f"qa_pairs 문제 {len(problems)}건")
+    for m in problems[:20]:
+        print(" -", m)
+    raise SystemExit(1)
+
 with open(topics_path, "w", encoding="utf-8") as f:
     json.dump(data, f, ensure_ascii=False, indent=1)
 
@@ -48,4 +63,5 @@ with open(img_js_path, "w", encoding="utf-8") as f:
     f.write(";\n")
 
 active_cnt = sum(1 for t in data["topics"] if t.get("active"))
-print(f"Merged: {active_cnt}/{len(data['topics'])} active topics, {len(imgs)} images")
+pair_cnt = sum(len(t.get("qa_pairs") or []) for t in data["topics"])
+print(f"Merged: {active_cnt}/{len(data['topics'])} active topics, {len(imgs)} images, qa_pairs {pair_cnt}")

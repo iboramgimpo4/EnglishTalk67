@@ -1,8 +1,8 @@
 /* ============================================================
-   말하기 영어 · 게임 5종
-   1 사진 퀴즈 · 2 앞·뒤 대화 맞히기 · 3 목소리로 사진 찾기
-   4 스스로 읽기 · 5 문장 어순
-   끝나면 '다음 게임' 버튼으로 20분 코스를 이어서 진행한다.
+   말하기 영어 · 게임 5종 (이 순서로 20분 코스를 이어서 진행)
+   1 사진 퀴즈 · 2 목소리로 사진 찾기 · 3 스스로 읽기
+   4 앞·뒤 대화 맞히기 · 5 문장 어순 (마지막)
+   끝나면 '다음 게임' 버튼으로 다음 게임을 이어서 연다.
    ============================================================ */
 (function () {
   'use strict';
@@ -47,57 +47,143 @@
   var current = null;
 
   /* ============================================================
-     1. 사진 퀴즈  — 10문항, 문항마다 새로운 사진 4장, 한 번만 찍기
+     1. 사진 퀴즈  — 8문항
+     문항마다 ① 새로운 사진 4장을 하나씩 보여 주며 문장을 들려주고
+              ② 카드를 뒤집어 완전히 무작위로 섞은 뒤
+              ③ 앞면을 보여 주고 정답 문장만 1번 들려주고 딱 1번 찍게 한다.
      ============================================================ */
   var Quiz = (function () {
-    var t = null, qs = [], qi = 0, score = 0, wrong = 0, answered = false;
+    var QUIZ_N = 8;
+    var t = null, qs = [], qi = 0, score = 0, answered = false, picking = false;
     var token = 0, timers = [], autoNext = null, results = [];
 
     function later(fn, ms) {
-      var id = setTimeout(fn, App.FAST ? Math.min(ms, 600) : ms);
+      var id = setTimeout(fn, App.FAST ? Math.min(ms, 260) : ms);
       timers.push(id);
       return id;
     }
     function clearTimers() { timers.forEach(clearTimeout); timers = []; autoNext = null; }
+    function alive(my) { return my === token && !!t; }
+    function cardOrder() {
+      return $$('#quizGrid .qcard').map(function (c) { return +c.getAttribute('data-idx'); }).join(',');
+    }
 
     function start(topic) {
       t = topic;
       token++;
       clearTimers();
       /* 문항마다 새 사진 4장(정답 1 + 다른 사진 3)을 새로 뽑는다 */
-      qs = shuffle(t.sentences).slice(0, 10).map(function (s) {
+      qs = shuffle(t.sentences).slice(0, Math.min(QUIZ_N, t.sentences.length)).map(function (s) {
         var others = shuffle(t.sentences.filter(function (x) { return x.idx !== s.idx; })).slice(0, 3);
-        return { s: s, options: shuffle([s].concat(others)) };
+        return { s: s, options: shuffle([s].concat(others)), order: '' };
       });
-      qi = 0; score = 0; wrong = 0; results = [];
+      qi = 0; score = 0; results = [];
       $('#quizTopic').textContent = t.title_en;
       render();
     }
 
+    function cardHtml(o) {
+      return '<button class="qcard face-down" data-idx="' + o.idx + '" aria-label="사진 카드" disabled>' +
+        '<span class="qcard-inner">' +
+          '<span class="qcard-front">' + App.photoHtml(t, o) + '<span class="qmark"></span></span>' +
+          '<span class="qcard-back" aria-hidden="true">?</span>' +
+        '</span>' +
+      '</button>';
+    }
+
     function render() {
-      var q = qs[qi], s = q.s;
+      var q = qs[qi];
       answered = false;
+      picking = false;
       $('#quizProgress').textContent = (qi + 1) + ' / ' + qs.length;
       $('#quizQ').textContent = 'Q' + (qi + 1);
       $('#quizScore').textContent = '맞은 개수 ' + score;
       $('#quizMsg').className = 'quiz-msg';
-      $('#quizMsg').textContent = '문장을 듣고 맞는 사진을 골라 보세요 — 한 번만 찍을 수 있어요.';
+      $('#quizMsg').textContent = '먼저 사진 4장을 하나씩 보며 문장을 들어 보세요.';
       $('#quizNext').hidden = true;
       $('#quizNext').textContent = qi >= qs.length - 1 ? '결과 보기 →' : '다음 문제 →';
-      $('#quizGrid').innerHTML = q.options.map(function (o) {
-        return '<button class="qcard" data-idx="' + o.idx + '" aria-label="사진 선택">' +
-          App.photoHtml(t, o) + '<span class="qmark"></span></button>';
-      }).join('');
+      $('#quizPlay').disabled = true;
+      $('#quizPreview').hidden = false;
+      var grid = $('#quizGrid');
+      grid.className = 'quiz-grid dealing';
+      grid.innerHTML = q.options.map(cardHtml).join('');
+      preview(q, token);
+    }
+
+    /* ① 사진 4장을 순서대로 1회씩: 사진과 문장을 보여 주고 들려준다 */
+    function preview(q, my) {
+      var i = 0;
+      (function step() {
+        if (!alive(my)) return;
+        if (i >= q.options.length) {
+          $('#quizPreview').hidden = true;
+          $('#qpPhoto').innerHTML = '';   /* 미리보기 그림을 지워 다음 화면에 겹쳐 그려지지 않게 */
+          shuffleStage(q, my);
+          return;
+        }
+        var s = q.options[i];
+        $('#qpPhoto').innerHTML = App.photoHtml(t, s);
+        $('#qpEn').innerHTML = App.renderEn(s);
+        $('#qpKo').textContent = s.ko;
+        $('#qpStep').textContent = (i + 1) + ' / ' + q.options.length;
+        i++;
+        App.Sound.play(audio(t, s), { text: s.en }).then(function () {
+          if (!alive(my)) return;
+          later(step, 480);
+        });
+      })();
+    }
+
+    /* ② 카드를 뒤집은 채로 완전히 무작위로 섞는다 */
+    function shuffleStage(q, my) {
+      if (!alive(my)) return;
+      q.order = cardOrder();
+      $('#quizMsg').textContent = '카드를 섞고 있어요…';
+      var grid = $('#quizGrid');
+      var rounds = 0;
+      (function mix() {
+        if (!alive(my)) return;
+        if (rounds >= 3) {
+          later(function () { revealStage(q, my); }, 380);
+          return;
+        }
+        rounds++;
+        shuffle($$('#quizGrid .qcard')).forEach(function (c) { grid.appendChild(c); });
+        grid.classList.remove('mix');
+        void grid.offsetWidth;
+        grid.classList.add('mix');
+        later(mix, 380);
+      })();
+    }
+
+    /* ③ 앞면을 보여 주고 정답 문장 1번 → 1번 찍기 */
+    function revealStage(q, my) {
+      if (!alive(my)) return;
+      /* 미리보기 순서 그대로 나오지 않게 한 번 더 비튼다 */
+      if (cardOrder() === q.order) {
+        var first = $('#quizGrid .qcard');
+        if (first) $('#quizGrid').appendChild(first);
+      }
+      var grid = $('#quizGrid');
+      grid.classList.remove('dealing', 'mix');
+      $$('#quizGrid .qcard').forEach(function (c) { c.classList.remove('face-down'); });
+      $('#quizMsg').className = 'quiz-msg';
+      $('#quizMsg').textContent = '문장을 듣고 맞는 사진을 골라 보세요 — 한 번만 찍을 수 있어요.';
       later(function () {
-        if (!t) return;
-        App.Sound.play(audio(t, s), { text: s.en });
-      }, 320);
+        if (!alive(my)) return;
+        /* 뒤집는 동작이 끝나고 소리가 시작될 때부터 누를 수 있다 */
+        picking = true;
+        $('#quizPlay').disabled = false;
+        $$('#quizGrid .qcard').forEach(function (c) { c.disabled = false; });
+        App.Sound.play(audio(t, q.s), { text: q.s.en });
+      }, 520);
     }
 
     function pick(e) {
       var card = e.target.closest('.qcard');
-      if (!card || answered || !t) return;
+      if (!card || answered || !picking || !t) return;
       answered = true;
+      picking = false;
       var s = qs[qi].s;
       var ok = +card.getAttribute('data-idx') === s.idx;
       var correct = $('#quizGrid').querySelector('.qcard[data-idx="' + s.idx + '"]');
@@ -109,7 +195,6 @@
         $('#quizMsg').className = 'quiz-msg ok';
         $('#quizMsg').textContent = 'Yes! “' + s.en + '”';
       } else {
-        wrong++;
         card.classList.add('wrong');
         if (card.querySelector('.qmark')) card.querySelector('.qmark').textContent = '✕';
         if (correct) {
@@ -164,13 +249,15 @@
     function stop() {
       token++;
       clearTimers();
+      picking = false;
+      $('#quizPreview').hidden = true;
       t = null;
     }
 
     document.addEventListener('DOMContentLoaded', function () {
       $('#quizGrid').addEventListener('click', pick);
       $('#quizPlay').addEventListener('click', function () {
-        if (t) App.Sound.play(audio(t, qs[qi].s), { text: qs[qi].s.en });
+        if (t && picking) App.Sound.play(audio(t, qs[qi].s), { text: qs[qi].s.en });
       });
       $('#quizNext').addEventListener('click', function () { next(false); });
     });
@@ -179,7 +266,7 @@
   })();
 
   /* ============================================================
-     2. 앞·뒤 대화 맞히기  — 8문항
+     4. 앞·뒤 대화 맞히기  — 엄선한 qa_pairs(5~8쌍) 만큼 문항
      기준 문장을 보여 주고 '이 다음에 나올 문장 / 이 앞의 문장'을 고른다.
      ============================================================ */
   var Reply = (function () {
@@ -194,30 +281,20 @@
     function clearTimers() { timers.forEach(clearTimeout); timers = []; autoNext = null; }
     function alive(my) { return my === token && !!t; }
 
-    /* qa_pairs → 8문항 (짝이 모자라면 이어지는 문장으로 채운다) */
+    /* qa_pairs → 문항 (토픽에 엄선해 둔 5~8쌍을 그대로 쓴다)
+       물음의 방향도 짝 데이터(ask)를 따른다: 대부분 'after'(이 다음 문장은?),
+       앞 문장이 100% 추론되는 질문-대답 쌍만 'before'(이 앞의 문장은?)로 둔다. */
     function buildQuestions(topic) {
       var byIdx = {};
       topic.sentences.forEach(function (s) { byIdx[s.idx] = s; });
       var pairs = (topic.qa_pairs || []).filter(function (p) {
         return byIdx[p.anchor] && byIdx[p.answer] && p.anchor !== p.answer;
       });
-      if (pairs.length < 8) {
-        var have = {};
-        pairs.forEach(function (p) { have[p.anchor + '>' + p.answer] = 1; });
-        for (var i = 1; i < topic.sentences.length && pairs.length < 8; i++) {
-          var a = topic.sentences[i - 1].idx, b = topic.sentences[i].idx;
-          if (!have[a + '>' + b]) { pairs.push({ ask: 'after', anchor: a, answer: b }); have[a + '>' + b] = 1; }
-        }
-      }
-      var picked = shuffle(pairs).slice(0, 8);
-      /* 한 판에 '앞' 4문항 · '뒤' 4문항이 고르게 섞이게 한다 */
-      var dirs = shuffle(picked.map(function (_, i) { return i % 2 ? 'before' : 'after'; }));
-      return picked.map(function (p, qi) {
-        /* 짝은 (앞 문장 → 뒤 문장) 순서다. 물음은 앞/뒤를 무작위로 골라
-           '이 다음에 나올 문장은?'과 '이 앞의 문장은?'이 번갈아 나온다. */
-        var first = byIdx[p.ask === 'before' ? p.answer : p.anchor];
-        var second = byIdx[p.ask === 'before' ? p.anchor : p.answer];
-        var dir = dirs[qi];
+      var picked = shuffle(pairs).slice(0, Math.min(8, pairs.length));
+      return picked.map(function (p) {
+        var first = byIdx[p.anchor];
+        var second = byIdx[p.answer];
+        var dir = p.ask === 'before' ? 'before' : 'after';
         var shown = dir === 'before' ? second : first;
         var correctS = dir === 'before' ? first : second;
         var others = shuffle(topic.sentences.filter(function (x) {
@@ -233,6 +310,19 @@
       clearTimers();
       qs = buildQuestions(topic);
       qi = 0; score = 0; results = [];
+      if (!qs.length) {
+        /* 대화가 없는 토픽(나라 소개 등)은 건너뛰고 마지막 게임으로 안내 */
+        App.modal({
+          emoji: '💬',
+          title: '이 토픽은 앞·뒤 대화가 없어요',
+          body: '나라 소개 문장으로만 이루어진 토픽이라 앞·뒤 대화 맞히기는 건너뛰어요.<br>마지막 게임인 어순 맞추기로 넘어갈게요.',
+          buttons: [
+            { label: '문장 어순 맞추기 →', kind: 'primary', onClick: function () { App.openMode('order'); } },
+            { label: '홈으로', kind: 'ghost', onClick: function () { App.goHome(); } },
+          ],
+        });
+        return;
+      }
       $('#replyTopic').textContent = t.title_en;
       /* 해석 토글은 한 번만 묶는다 */
       if (!$('#replyKoBtn').dataset.bound) {
@@ -365,7 +455,7 @@
   })();
 
   /* ============================================================
-     3. 내 목소리로 사진 찾기
+     2. 내 목소리로 사진 찾기
      ============================================================ */
   var Find = (function () {
     var t = null, sets = [], si = 0, order = [], found = {};
@@ -616,7 +706,7 @@
   })();
 
   /* ============================================================
-     4. 스스로 읽어보기
+     3. 스스로 읽어보기
      ============================================================ */
   var Read = (function () {
     var t = null, queue = [], i = 0, token = 0, timers = [], recog = null, listening = false, scores = [];
@@ -808,7 +898,7 @@
   })();
 
   /* ============================================================
-     5. 문장 어순 맞추기
+     5. 문장 어순 맞추기 (마지막 게임)
      ============================================================ */
   var Order = (function () {
     var t = null, queue = [], qi = 0, seq = [], placed = [], token = 0, timers = [], locked = false;
@@ -949,13 +1039,13 @@
     function finish() {
       if (store() && t) store().mark(t.id, 'order', { best: 1 });
       App.modal({
-        emoji: '🏁',
-        title: '20분 코스 완주!',
+        emoji: '🎉',
+        title: '이번 토픽 5개 게임 모두 완료!',
         score: queue.length + '문장',
-        body: '어순 맞추기까지 끝냈어요.<br>구문 연습부터 게임 5개까지 모두 지나왔어요. 정말 잘했어요!',
+        body: '어순 맞추기까지 끝내고 <b>5개 게임을 모두 마쳤어요</b>.<br>홈으로 돌아가 다른 상황도 말해 볼까요?',
         buttons: [
-          { label: '한 번 더 (사진 퀴즈부터)', kind: 'primary', onClick: function () { App.openMode('quiz'); } },
-          { label: '홈으로', kind: 'ghost', onClick: function () { App.goHome(); } },
+          { label: '홈으로', kind: 'primary', onClick: function () { App.goHome(); } },
+          { label: '한 번 더 (사진 퀴즈부터)', kind: 'ghost', onClick: function () { App.openMode('quiz'); } },
         ],
       });
     }

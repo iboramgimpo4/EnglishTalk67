@@ -142,8 +142,9 @@ img{display:block;max-width:100%}
 }
 .topic-card:hover{background:rgba(255,255,255,.75)}
 .topic-card:active{transform:scale(.97)}
+.topic-icon-wrap{position:relative;display:inline-grid;place-items:center}
 .topic-icon{
-  position:relative;width:68px;height:68px;border-radius:50%;
+  position:relative;width:80px;height:80px;border-radius:50%;
   display:grid;place-items:center;overflow:hidden;
   background:var(--bg,#eef2ff);
   box-shadow:inset 0 0 0 1px rgba(17,24,39,.05), 0 5px 14px rgba(17,24,39,.07);
@@ -153,11 +154,21 @@ img{display:block;max-width:100%}
 .topic-icon img{position:absolute;inset:0;z-index:2;width:100%;height:100%;object-fit:cover;border-radius:50%}
 .th-icon{position:relative;overflow:hidden}
 .th-icon img{position:absolute;inset:0;z-index:2;width:100%;height:100%;object-fit:cover}
-.topic-emoji{font-size:29px;line-height:1;filter:saturate(1.05)}
+.topic-emoji{font-size:34px;line-height:1;filter:saturate(1.05)}
 .topic-icon.has-img .topic-emoji{display:none}
+/* 토픽 번호 — 원형 아이콘의 왼쪽 위 모서리에 그림과 붙어 있다 */
+.topic-num-badge{
+  position:absolute;left:-4px;top:-4px;z-index:5;
+  min-width:26px;height:26px;padding:0 5px;border-radius:999px;
+  display:grid;place-items:center;
+  background:linear-gradient(180deg,#3b82f6,#2563eb);color:#fff;
+  font-size:12px;font-weight:900;line-height:1;letter-spacing:-.02em;
+  box-shadow:0 0 0 2px #fff, 0 2px 6px rgba(37,99,235,.35);
+}
+.topic-card.locked .topic-num-badge{background:#9ca3af;box-shadow:0 0 0 2px #fff, 0 1px 4px rgba(0,0,0,.14)}
 .topic-done-badge{
-  position:absolute;right:4px;bottom:4px;z-index:4;
-  width:22px;height:22px;border-radius:50%;
+  position:absolute;right:-3px;bottom:-3px;z-index:4;
+  width:24px;height:24px;border-radius:50%;
   display:grid;place-items:center;
   background:#16a34a;color:#fff;font-size:12px;font-weight:900;line-height:1;
   box-shadow:0 0 0 2px #fff, 0 2px 6px rgba(0,0,0,.22);
@@ -166,8 +177,6 @@ img{display:block;max-width:100%}
   font-size:12.5px;font-weight:700;color:var(--ink);text-align:center;
   line-height:1.25;letter-spacing:-.01em;word-break:keep-all;max-width:100%;
 }
-.topic-title b{display:block;font-size:10px;font-weight:800;color:#9ca3af;letter-spacing:.02em;margin-bottom:1px}
-.topic-title .tdone{font-style:normal;color:var(--ok);font-weight:900}
 .topic-card.locked .topic-icon{filter:grayscale(.35);opacity:.72}
 .topic-card.locked .topic-title{color:#6b7280;font-weight:600}
 .topic-card:not(.locked) .topic-icon{box-shadow:inset 0 0 0 1px rgba(17,24,39,.04), 0 6px 16px rgba(37,99,235,.16), 0 0 0 3px rgba(219,234,254,.8)}
@@ -500,31 +509,76 @@ img{display:block;max-width:100%}
 .order-msg.ok{color:var(--ok)}
 .order-msg.bad{color:var(--bad)}
 
-/* ── 6. 퀴즈 ─────────────────────────────────────────── */
+/* ── 1. 사진 퀴즈 ─────────────────────────────────────── */
+.quiz-wrap{position:relative}
 .quiz-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .quiz-q{font-size:13px;font-weight:900;color:var(--blue);background:var(--blue-50);padding:7px 12px;border-radius:999px}
 .quiz-score{margin-left:auto;font-size:12.5px;font-weight:800;color:var(--muted)}
 .quiz-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .qcard{
-  position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:#e8eef7;
-  border:1px solid var(--line-2);box-shadow:var(--shadow-sm);padding:0;transition:.16s;
+  position:relative;aspect-ratio:4/3;padding:0;border:0;background:none;
+  transition:transform .16s;border-radius:18px;
 }
-.qcard img{width:100%;height:100%;object-fit:cover}
-.qcard .qc-ph{position:absolute;inset:0;display:grid;place-items:center;font-size:42px;background:linear-gradient(160deg,var(--ph-a,#e0f2fe),#f8fafc)}
-.qcard:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
-.qcard.correct{outline:3px solid var(--ok);outline-offset:-3px}
-.qcard.wrong{outline:3px solid var(--bad);outline-offset:-3px;opacity:.9}
-.qcard.dim{opacity:.45}
+.qcard-inner{position:absolute;inset:0;display:block}
+/* 카드 뒤집기: 3D 회전 대신 앞·뒷면을 교차 전환한다(브라우저마다 3D 보임새가 달라서) */
+.qcard-front,.qcard-back{
+  position:absolute;inset:0;border-radius:18px;overflow:hidden;
+  border:1px solid var(--line-2);box-shadow:var(--shadow-sm);background:#e8eef7;
+  transition:opacity .26s ease, transform .5s cubic-bezier(.2,.7,.2,1);
+}
+.qcard-front{display:block;opacity:1}
+.qcard.face-down .qcard-front{opacity:0;transform:scale(.86)}
+.qcard-front .photo-ph{position:absolute;inset:0;display:flex}
+.qcard-back{
+  display:grid;place-items:center;opacity:0;transform:scale(.86);
+  background:linear-gradient(150deg,#dbeafe,#eff6ff);color:#3b82f6;
+  font-size:32px;font-weight:900;border-color:#dbeafe;
+}
+.qcard.face-down .qcard-back{opacity:1;transform:none}
+.qcard-back::after{content:'';position:absolute;inset:7px;border-radius:12px;border:2px dashed rgba(59,130,246,.32)}
+.qcard:disabled{cursor:default}
+.qcard:not(:disabled):hover{transform:translateY(-2px)}
+.qcard:not(:disabled):hover .qcard-front{box-shadow:var(--shadow)}
+.qcard.dim .qcard-front{opacity:.45}
 .qcard .qmark{
   position:absolute;z-index:4;top:8px;right:8px;width:26px;height:26px;border-radius:50%;display:none;
   place-items:center;color:#fff;font-weight:900;font-size:14px;
 }
 .qcard.correct .qmark{display:grid;background:var(--ok)}
 .qcard.wrong .qmark{display:grid;background:var(--bad)}
+.qcard.correct .qcard-front{outline:3px solid var(--ok);outline-offset:-3px;border-radius:18px}
+.qcard.wrong .qcard-front{outline:3px solid var(--bad);outline-offset:-3px;border-radius:18px}
+/* 섞는 동안 카드가 살짝 튀어 오르며 자리를 바꾼다 */
+.quiz-grid.mix .qcard{animation:cardmix .36s ease}
+@keyframes cardmix{
+  0%{transform:scale(1) rotate(0)}
+  40%{transform:scale(.84) rotate(-3deg)}
+  72%{transform:scale(1.05) rotate(2deg)}
+  100%{transform:scale(1) rotate(0)}
+}
+.quiz-grid.dealing .qcard{cursor:default}
 .quiz-foot{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
 .quiz-msg{margin:0;font-size:13px;font-weight:700;color:var(--muted)}
 .quiz-msg.ok{color:var(--ok)}
 .quiz-msg.bad{color:var(--bad)}
+/* ① 미리보기 — 사진 4장을 하나씩 크게 보여 주며 문장을 들려준다 */
+.quiz-preview{
+  position:absolute;inset:0;z-index:6;display:grid;place-items:center;padding:2px;
+  background:rgba(244,247,251,.94);
+  border-radius:18px;overflow:auto;
+}
+.qp-card{
+  width:100%;max-width:480px;background:#fff;border:1px solid var(--line);border-radius:20px;
+  box-shadow:var(--shadow);padding:10px;display:flex;flex-direction:column;gap:9px;
+}
+.qp-photo{position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#e8eef7}
+.qp-photo .photo-ph{position:absolute;inset:0;display:flex}
+.qp-photo .pp-emoji{font-size:54px}
+.qp-en{margin:0;font-size:17px;font-weight:800;line-height:1.35;text-align:center;letter-spacing:-.01em;color:var(--ink);word-break:keep-all}
+.qp-en .hl{color:var(--blue)}
+.qp-ko{margin:-4px 0 0;font-size:12.5px;line-height:1.45;text-align:center;color:var(--muted);word-break:keep-all}
+.qp-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11.5px;font-weight:700;color:var(--muted)}
+.qp-step{background:var(--blue-50);color:var(--blue-dark);padding:3px 10px;border-radius:999px;font-weight:800}
 
 /* ── 토스트 · 모달 ───────────────────────────────────── */
 .toast{
@@ -648,8 +702,8 @@ img{display:block;max-width:100%}
 /* ── 반응형 ──────────────────────────────────────────── */
 @media (min-width:520px){
   .topic-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .topic-icon{width:74px;height:74px}
-  .topic-emoji{font-size:32px}
+  .topic-icon{width:88px;height:88px}
+  .topic-emoji{font-size:37px}
   .menu-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media (min-width:720px){
@@ -663,8 +717,9 @@ img{display:block;max-width:100%}
 }
 @media (min-width:980px){
   .topic-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
-  .topic-icon{width:82px;height:82px}
-  .topic-emoji{font-size:35px}
+  .topic-icon{width:98px;height:98px}
+  .topic-emoji{font-size:40px}
+  .topic-num-badge{min-width:28px;height:28px;font-size:13px;left:-5px;top:-5px}
   .topic-title{font-size:13px}
 }
 @media (min-width:1200px){
@@ -691,6 +746,14 @@ img{display:block;max-width:100%}
   .match-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
   .find-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .quiz-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  /* 좁은 화면에서는 미리보기를 화면 전체로 띄운다 */
+  .quiz-preview{
+    position:fixed;inset:0;z-index:55;border-radius:0;
+    padding:calc(12px + env(safe-area-inset-top)) 14px calc(14px + var(--safe-b));
+    background:rgba(244,247,251,.97);
+  }
+  .qp-card{max-width:520px;padding:9px;gap:8px}
+  .qp-en{font-size:15.5px}
   .autobar{bottom:calc(8px + var(--safe-b));gap:10px;padding:10px 12px;flex-wrap:wrap}
   .practice-top{grid-template-columns:minmax(0,1fr)}
   .btn-start,.btn-resume{padding:13px 16px;border-radius:18px;gap:11px}
@@ -836,9 +899,20 @@ img{display:block;max-width:100%}
   .brand-mark{width:34px;height:34px;font-size:19px;flex:0 0 auto;border-radius:11px}
   .brand-text strong{font-size:14px;white-space:nowrap}
   .brand-text small{font-size:9.5px;letter-spacing:.02em}
-  .topbar-right{gap:5px;min-width:0}
-  .user-chip{max-width:32vw;gap:6px}
+  .topbar-right{gap:5px;min-width:0;flex:1 1 auto;justify-content:flex-end}
+  .top-admin,.top-logout{flex:0 0 auto}
+  .user-chip{max-width:32vw;gap:6px;flex:0 1 auto;min-width:0}
   .user-name{max-width:76px}
+  .preview-badge{flex:0 0 auto}
+}
+@media (max-width:480px){
+  /* 좁은 화면: 브랜드 글자를 감춰 관리자·미리보기·로그아웃이 잘리지 않게 */
+  .brand-text{display:none}
+  .brand{padding:4px 0}
+  .topbar-right{gap:4px}
+  .user-chip{max-width:30vw;padding:6px 7px}
+  .user-name{max-width:58px}
+  .top-admin,.top-logout{padding:6px 8px;font-size:11px}
 }
 @media (max-width:400px){
   .brand-text small{display:none}

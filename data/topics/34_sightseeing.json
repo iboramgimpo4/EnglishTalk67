@@ -197,23 +197,28 @@
  "qa_pairs": [
   {
    "ask": "after",
+   "anchor": 1,
+   "answer": 2
+  },
+  {
+   "ask": "after",
    "anchor": 5,
    "answer": 6
   },
   {
    "ask": "after",
-   "anchor": 7,
-   "answer": 23
-  },
-  {
-   "ask": "after",
-   "anchor": 9,
-   "answer": 10
+   "anchor": 8,
+   "answer": 27
   },
   {
    "ask": "after",
    "anchor": 11,
    "answer": 12
+  },
+  {
+   "ask": "after",
+   "anchor": 14,
+   "answer": 21
   },
   {
    "ask": "after",
@@ -224,16 +229,6 @@
    "ask": "after",
    "anchor": 21,
    "answer": 22
-  },
-  {
-   "ask": "after",
-   "anchor": 26,
-   "answer": 27
-  },
-  {
-   "ask": "after",
-   "anchor": 3,
-   "answer": 30
   }
  ]
 }

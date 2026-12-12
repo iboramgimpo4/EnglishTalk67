@@ -202,18 +202,8 @@
   },
   {
    "ask": "after",
-   "anchor": 5,
-   "answer": 6
-  },
-  {
-   "ask": "after",
-   "anchor": 11,
-   "answer": 12
-  },
-  {
-   "ask": "after",
-   "anchor": 12,
-   "answer": 13
+   "anchor": 9,
+   "answer": 10
   },
   {
    "ask": "after",
@@ -227,13 +217,23 @@
   },
   {
    "ask": "after",
-   "anchor": 27,
-   "answer": 28
+   "anchor": 23,
+   "answer": 24
+  },
+  {
+   "ask": "after",
+   "anchor": 25,
+   "answer": 26
   },
   {
    "ask": "after",
    "anchor": 26,
    "answer": 30
+  },
+  {
+   "ask": "after",
+   "anchor": 27,
+   "answer": 28
   }
  ]
 }

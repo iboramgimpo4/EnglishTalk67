@@ -336,12 +336,15 @@
     return '' +
       '<button class="topic-card' + (t.active ? '' : ' locked') + '" data-topic="' + esc(t.id) + '"' +
         ' aria-label="' + t.num + '번 ' + esc(t.title_ko) + (t.active ? '' : ' 준비 중') + '">' +
-        '<span class="topic-icon' + (hasImage(t.icon) ? ' has-img' : '') + '" style="--bg:' + esc(t.color || '#eef2ff') + '"' + iconAttr + '>' +
-          (hasImage(t.icon) ? '<img src="' + esc(t.icon) + '" alt="" onerror="this.remove();this.parentNode.classList.remove(\'has-img\')">' : '') +
-          '<span class="topic-emoji" aria-hidden="true">' + t.emoji + '</span>' +
+        '<span class="topic-icon-wrap">' +
+          '<span class="topic-icon' + (hasImage(t.icon) ? ' has-img' : '') + '" style="--bg:' + esc(t.color || '#eef2ff') + '"' + iconAttr + '>' +
+            (hasImage(t.icon) ? '<img src="' + esc(t.icon) + '" alt="" onerror="this.remove();this.parentNode.classList.remove(\'has-img\')">' : '') +
+            '<span class="topic-emoji" aria-hidden="true">' + t.emoji + '</span>' +
+          '</span>' +
+          '<span class="topic-num-badge" aria-hidden="true">' + t.num + '</span>' +
           (done ? '<span class="topic-done-badge" aria-label="학습 완료">✓</span>' : '') +
         '</span>' +
-        '<span class="topic-title"><b>' + t.num + '</b>' + esc(t.title_en) + '</span>' +
+        '<span class="topic-title">' + esc(t.title_en) + '</span>' +
         stateLine +
       '</button>';
   }
@@ -395,15 +398,15 @@
   /* ── 게임 5종 (이 순서로 이어서 진행) ─────────────── */
   var GAMES = [
     { key: 'quiz', emoji: '🖼️', num: 1, title: '사진 퀴즈', screen: 'quiz',
-      desc: '매번 새로운 사진 4장 중에서 듣고 한 번만 찍어요.' },
-    { key: 'reply', emoji: '💬', num: 2, title: '앞·뒤 대화 맞히기', screen: 'reply',
-      desc: '이 다음에 나올 문장(또는 앞의 문장)을 골라요.' },
-    { key: 'find', emoji: '🎤', num: 3, title: '내 목소리로 사진 찾기', screen: 'find',
+      desc: '새 사진 4장을 먼저 보고, 섞인 카드에서 듣고 한 번만 찍어요.' },
+    { key: 'find', emoji: '🎤', num: 2, title: '내 목소리로 사진 찾기', screen: 'find',
       desc: '말하고 싶은 사진의 문장을 직접 말해요.' },
-    { key: 'read', emoji: '📖', num: 4, title: '스스로 읽어보기', screen: 'read',
+    { key: 'read', emoji: '📖', num: 3, title: '스스로 읽어보기', screen: 'read',
       desc: '문장을 소리 내어 읽고 알아들은 단어를 확인해요.' },
+    { key: 'reply', emoji: '💬', num: 4, title: '앞·뒤 대화 맞히기', screen: 'reply',
+      desc: '이 다음에 나올 문장(또는 앞의 문장)을 골라요.' },
     { key: 'order', emoji: '🧩', num: 5, title: '문장 어순 맞추기', screen: 'order',
-      desc: '단어 카드를 탭해 문장 순서를 맞춰요.' },
+      desc: '단어 카드를 탭해 문장 순서를 맞춰요. 마지막 게임이에요.' },
   ];
 
   function gameInfo(key) {
@@ -453,11 +456,12 @@
   var P = { topic: null, idx: 0, completed: false };
   var Auto = { token: 0, running: false, paused: false, pass: 1, cur: null, from: null };
 
+  /* 따라 말하기 대기 시간 — 문장 재생 뒤 기다리는 텀을 조금 줄였다(약 1/4) */
   function talkTime(en) {
     if (FAST) return 0.4;
     var words = String(en).trim().split(/\s+/).length;
-    var s = 1.1 + words * 0.26;
-    var lim = CFG.talkSeconds || { min: 3, max: 4 };
+    var s = 0.85 + words * 0.2;
+    var lim = CFG.talkSeconds || { min: 2.3, max: 3.1 };
     return clamp(s, lim.min, lim.max);
   }
 
@@ -666,7 +670,7 @@
           setAutoPhase('SPEAK', '따라 말해 보세요 · ' + (pass === 1 ? '1회차' : '2회차') + ' · ' + rep + '/2');
           await countdown(talkTime(t.sentences[i].en), token);
           setAutoCount('✓', 1);
-          await new Promise(function (r) { setTimeout(r, FAST ? 30 : 380); });
+          await new Promise(function (r) { setTimeout(r, FAST ? 30 : 300); });
         }
         markListItem(i, 'done', true);
       }
