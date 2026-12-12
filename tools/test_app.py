@@ -535,6 +535,13 @@ def desktop(browser):
     check("게임2: '이 다음에 나올 문장은? / 이 앞의 문장은?' 안내", tag in ("이 다음에 나올 문장은?", "이 앞의 문장은?"), tag)
     check("게임2: 8문항", page.locator("#replyProgress").inner_text().strip() == "1 / 8",
           page.locator("#replyProgress").inner_text())
+    page.click("#replyKoBtn")
+    page.wait_for_timeout(150)
+    ko_open = page.locator("#replyKo").is_visible() and len(page.locator("#replyKo").inner_text()) > 1
+    page.click("#replyKoBtn")
+    page.wait_for_timeout(150)
+    ko_closed = page.locator("#replyKo").is_hidden()
+    check("게임2: 해석 보기 토글", ko_open and ko_closed, f"열림 {ko_open} / 닫힘 {ko_closed}")
     shot(page, "14_reply_desktop.png")
     page.locator("#replyOptions .rcard").first.click()
     page.wait_for_timeout(120)

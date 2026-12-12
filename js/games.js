@@ -358,13 +358,7 @@
         var q = qs[qi];
         if (t && q) App.Sound.play(audio(t, q.anchor), { text: q.anchor.en });
       });
-      $('#replyKoBtn').addEventListener('click', function () {
-        var el = $('#replyKoBtn');
-        var open = el.getAttribute('data-open') === '1';
-        el.setAttribute('data-open', open ? '0' : '1');
-        el.textContent = open ? '해석 보기' : '해석 닫기';
-        $('#replyKo').hidden = open;
-      });
+      /* 해석 토글은 start() 에서 한 번만 묶는다(여기서 또 묶으면 두 번 뒤집혀 안 열린다) */
     });
 
     return { start: start, stop: stop };
