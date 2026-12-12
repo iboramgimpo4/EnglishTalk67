@@ -1,197 +1,197 @@
 {
- "num": 1,
- "id": "greetings",
- "title_ko": "첫만남 & 자기소개",
- "title_en": "Meeting Someone New",
- "emoji": "👋",
- "category": "일상",
- "color": "#2563eb",
- "ink": "#1e3a8a",
- "active": true,
- "icon": "assets/icons/topic_greetings.png",
- "img_dir": "assets/img/greetings",
- "audio_dir": "assets/audio/greetings",
- "sentence_count": 30,
- "sentences": [
-  {
-   "idx": 1,
-   "img": "01.jpg",
-   "en": "Hi, I don't think we've met yet.",
-   "ko": "안녕하세요, 우리 아직 인사 안 했죠?"
-  },
-  {
-   "idx": 2,
-   "img": "02.jpg",
-   "en": "I'm Jisoo. Good to finally meet you.",
-   "ko": "저는 지수예요. 드디어 만나 뵙네요."
-  },
-  {
-   "idx": 3,
-   "img": "03.jpg",
-   "en": "Sorry, I didn't catch your name.",
-   "ko": "죄송해요, 이름을 못 들었어요."
-  },
-  {
-   "idx": 4,
-   "img": "04.jpg",
-   "en": "How do you know the host?",
-   "ko": "주최자분이랑 어떻게 아세요?"
-  },
-  {
-   "idx": 5,
-   "img": "05.jpg",
-   "en": "This is my first time at a meetup like this.",
-   "ko": "이런 모임은 처음이에요."
-  },
-  {
-   "idx": 6,
-   "img": "06.jpg",
-   "en": "May I ask your name?",
-   "ko": "이름 여쭤봐도 될까요?"
-  },
-  {
-   "idx": 7,
-   "img": "07.jpg",
-   "en": "Just call me Min.",
-   "ko": "그냥 민이라고 불러 주세요."
-  },
-  {
-   "idx": 8,
-   "img": "08.jpg",
-   "en": "Are you from around here?",
-   "ko": "이 근처에서 사세요?"
-  },
-  {
-   "idx": 9,
-   "img": "09.jpg",
-   "en": "I'm from Busan, but I live in Seoul now.",
-   "ko": "부산에서 왔는데 지금은 서울에 살아요."
-  },
-  {
-   "idx": 10,
-   "img": "10.jpg",
-   "en": "What do you do for work?",
-   "ko": "무슨 일 하세요?"
-  },
-  {
-   "idx": 11,
-   "img": "11.jpg",
-   "en": "I'm a college student in Seoul.",
-   "ko": "저는 서울에 있는 대학생이에요."
-  },
-  {
-   "idx": 12,
-   "img": "12.jpg",
-   "en": "I majored in design.",
-   "ko": "디자인을 전공했어요."
-  },
-  {
-   "idx": 13,
-   "img": "13.jpg",
-   "en": "Have you been in Seoul long?",
-   "ko": "서울에 오신 지 오래됐어요?"
-  },
-  {
-   "idx": 14,
-   "img": "14.jpg",
-   "en": "What do you like to do in your free time?",
-   "ko": "여가 시간엔 뭐 하는 걸 좋아하세요?"
-  },
-  {
-   "idx": 15,
-   "img": "15.jpg",
-   "en": "I'm into photography these days.",
-   "ko": "요즘 사진에 빠져 있어요."
-  },
-  {
-   "idx": 16,
-   "img": "16.jpg",
-   "en": "How do you usually spend your weekends?",
-   "ko": "주말엔 보통 뭐 하면서 지내요?"
-  },
-  {
-   "idx": 17,
-   "img": "17.jpg",
-   "en": "What kind of music do you listen to?",
-   "ko": "어떤 음악 들어요?"
-  },
-  {
-   "idx": 18,
-   "img": "18.jpg",
-   "en": "I've heard a lot about you.",
-   "ko": "이야기 많이 들었어요."
-  },
-  {
-   "idx": 19,
-   "img": "19.jpg",
-   "en": "What a coincidence!",
-   "ko": "우연이네요!"
-  },
-  {
-   "idx": 20,
-   "img": "20.jpg",
-   "en": "That makes sense.",
-   "ko": "그렇군요, 이해돼요."
-  },
-  {
-   "idx": 21,
-   "img": "21.jpg",
-   "en": "That sounds really interesting.",
-   "ko": "정말 흥미롭네요."
-  },
-  {
-   "idx": 22,
-   "img": "22.jpg",
-   "en": "I'm sorry, I'm terrible with names.",
-   "ko": "죄송해요, 저는 이름을 잘 못 외워요."
-  },
-  {
-   "idx": 23,
-   "img": "23.jpg",
-   "en": "Could we exchange numbers?",
-   "ko": "번호 서로 바꿀 수 있을까요?"
-  },
-  {
-   "idx": 24,
-   "img": "24.jpg",
-   "en": "I'm really glad I met you.",
-   "ko": "만나서 정말 반가웠어요."
-  },
-  {
-   "idx": 25,
-   "img": "25.jpg",
-   "en": "I hope we meet again soon.",
-   "ko": "조만간 또 뵈면 좋겠어요."
-  },
-  {
-   "idx": 26,
-   "img": "26.jpg",
-   "en": "I'll add you to the group chat.",
-   "ko": "단체 채팅방에 초대할게요."
-  },
-  {
-   "idx": 27,
-   "img": "27.jpg",
-   "en": "Thanks for saying hi first.",
-   "ko": "먼저 인사해 줘서 고마워요."
-  },
-  {
-   "idx": 28,
-   "img": "28.jpg",
-   "en": "Welcome to the group. I'm glad you joined us.",
-   "ko": "우리 모임에 온 걸 환영해요. 함께하게 되어 기뻐요."
-  },
-  {
-   "idx": 29,
-   "img": "29.jpg",
-   "en": "Let's talk more next time.",
-   "ko": "다음에 더 이야기해요."
-  },
-  {
-   "idx": 30,
-   "img": "30.jpg",
-   "en": "Have a great day. See you around.",
-   "ko": "좋은 하루 보내세요. 또 봐요."
-  }
- ]
+  "num": 1,
+  "id": "greetings",
+  "title_ko": "첫만남 & 자기소개",
+  "title_en": "Meeting Someone New",
+  "emoji": "👋",
+  "category": "일상",
+  "color": "#2563eb",
+  "ink": "#1e3a8a",
+  "active": true,
+  "icon": "assets/icons/topic_greetings.png",
+  "img_dir": "assets/img/greetings",
+  "audio_dir": "assets/audio/greetings",
+  "sentence_count": 30,
+  "sentences": [
+    {
+      "idx": 1,
+      "img": "01.jpg",
+      "en": "Hi, I don't think we've met yet.",
+      "ko": "안녕하세요, 우리 아직 인사 안 했죠?"
+    },
+    {
+      "idx": 2,
+      "img": "02.jpg",
+      "en": "Good to finally meet you.",
+      "ko": "드디어 만나 뵙네요."
+    },
+    {
+      "idx": 3,
+      "img": "03.jpg",
+      "en": "Sorry, I didn't catch your name.",
+      "ko": "죄송해요, 이름을 못 들었어요."
+    },
+    {
+      "idx": 4,
+      "img": "04.jpg",
+      "en": "How do you know the host?",
+      "ko": "주최자분이랑 어떻게 아세요?"
+    },
+    {
+      "idx": 5,
+      "img": "05.jpg",
+      "en": "This is my first time at a meetup like this.",
+      "ko": "이런 모임은 처음이에요."
+    },
+    {
+      "idx": 6,
+      "img": "06.jpg",
+      "en": "May I ask your name?",
+      "ko": "이름 여쭤봐도 될까요?"
+    },
+    {
+      "idx": 7,
+      "img": "07.jpg",
+      "en": "Just call me Min.",
+      "ko": "그냥 민이라고 불러 주세요."
+    },
+    {
+      "idx": 8,
+      "img": "08.jpg",
+      "en": "Are you from around here?",
+      "ko": "이 근처에서 사세요?"
+    },
+    {
+      "idx": 9,
+      "img": "09.jpg",
+      "en": "I'm from Busan, but I live in Seoul now.",
+      "ko": "부산에서 왔는데 지금은 서울에 살아요."
+    },
+    {
+      "idx": 10,
+      "img": "10.jpg",
+      "en": "What do you do for work?",
+      "ko": "무슨 일 하세요?"
+    },
+    {
+      "idx": 11,
+      "img": "11.jpg",
+      "en": "I'm a college student in Seoul.",
+      "ko": "저는 서울에 있는 대학생이에요."
+    },
+    {
+      "idx": 12,
+      "img": "12.jpg",
+      "en": "I majored in design.",
+      "ko": "디자인을 전공했어요."
+    },
+    {
+      "idx": 13,
+      "img": "13.jpg",
+      "en": "Have you been in Seoul long?",
+      "ko": "서울에 오신 지 오래됐어요?"
+    },
+    {
+      "idx": 14,
+      "img": "14.jpg",
+      "en": "What do you like to do in your free time?",
+      "ko": "여가 시간엔 뭐 하는 걸 좋아하세요?"
+    },
+    {
+      "idx": 15,
+      "img": "15.jpg",
+      "en": "I'm into photography these days.",
+      "ko": "요즘 사진에 빠져 있어요."
+    },
+    {
+      "idx": 16,
+      "img": "16.jpg",
+      "en": "How do you usually spend your weekends?",
+      "ko": "주말엔 보통 뭐 하면서 지내요?"
+    },
+    {
+      "idx": 17,
+      "img": "17.jpg",
+      "en": "What kind of music do you listen to?",
+      "ko": "어떤 음악 들어요?"
+    },
+    {
+      "idx": 18,
+      "img": "18.jpg",
+      "en": "I've heard a lot about you.",
+      "ko": "이야기 많이 들었어요."
+    },
+    {
+      "idx": 19,
+      "img": "19.jpg",
+      "en": "What a coincidence!",
+      "ko": "우연이네요!"
+    },
+    {
+      "idx": 20,
+      "img": "20.jpg",
+      "en": "That makes sense.",
+      "ko": "그렇군요, 이해돼요."
+    },
+    {
+      "idx": 21,
+      "img": "21.jpg",
+      "en": "That sounds really interesting.",
+      "ko": "정말 흥미롭네요."
+    },
+    {
+      "idx": 22,
+      "img": "22.jpg",
+      "en": "I'm sorry, I'm terrible with names.",
+      "ko": "죄송해요, 저는 이름을 잘 못 외워요."
+    },
+    {
+      "idx": 23,
+      "img": "23.jpg",
+      "en": "Could we exchange numbers?",
+      "ko": "번호 서로 바꿀 수 있을까요?"
+    },
+    {
+      "idx": 24,
+      "img": "24.jpg",
+      "en": "I'm really glad I met you.",
+      "ko": "만나서 정말 반가웠어요."
+    },
+    {
+      "idx": 25,
+      "img": "25.jpg",
+      "en": "I hope we meet again soon.",
+      "ko": "조만간 또 뵈면 좋겠어요."
+    },
+    {
+      "idx": 26,
+      "img": "26.jpg",
+      "en": "I'll add you to the group chat.",
+      "ko": "단체 채팅방에 초대할게요."
+    },
+    {
+      "idx": 27,
+      "img": "27.jpg",
+      "en": "Thanks for saying hi first.",
+      "ko": "먼저 인사해 줘서 고마워요."
+    },
+    {
+      "idx": 28,
+      "img": "28.jpg",
+      "en": "Welcome to the group. I'm glad you joined us.",
+      "ko": "우리 모임에 온 걸 환영해요. 함께하게 되어 기뻐요."
+    },
+    {
+      "idx": 29,
+      "img": "29.jpg",
+      "en": "Let's talk more next time.",
+      "ko": "다음에 더 이야기해요."
+    },
+    {
+      "idx": 30,
+      "img": "30.jpg",
+      "en": "Have a great day. See you around.",
+      "ko": "좋은 하루 보내세요. 또 봐요."
+    }
+  ]
 }
