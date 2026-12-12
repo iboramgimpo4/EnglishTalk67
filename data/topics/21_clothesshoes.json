@@ -1,0 +1,197 @@
+{
+  "num": 21,
+  "id": "clothesshoes",
+  "title_ko": "옷·신발 쇼핑하기",
+  "title_en": "Clothes & Shoes",
+  "emoji": "🛍️",
+  "category": "쇼핑",
+  "color": "#FCE7F3",
+  "ink": "#BE185D",
+  "active": true,
+  "icon": "assets/icons/topic_21.png",
+  "img_dir": "assets/img/clothesshoes",
+  "audio_dir": "assets/audio/clothesshoes",
+  "sentence_count": 30,
+  "sentences": [
+    {
+      "idx": 1,
+      "img": "01.jpg",
+      "en": "I'm just looking, thank you.",
+      "ko": "그냥 구경하는 중이에요, 괜찮아요."
+    },
+    {
+      "idx": 2,
+      "img": "02.jpg",
+      "en": "How much is this one?",
+      "ko": "이거 얼마예요?"
+    },
+    {
+      "idx": 3,
+      "img": "03.jpg",
+      "en": "Do you have this in another color?",
+      "ko": "이거 다른 색상으로도 있나요?"
+    },
+    {
+      "idx": 4,
+      "img": "04.jpg",
+      "en": "Can you give me a discount?",
+      "ko": "조금 깎아 주실 수 있나요?"
+    },
+    {
+      "idx": 5,
+      "img": "05.jpg",
+      "en": "Where is the checkout counter?",
+      "ko": "계산대가 어디에 있나요?"
+    },
+    {
+      "idx": 6,
+      "img": "06.jpg",
+      "en": "Can I pay with my phone?",
+      "ko": "휴대폰으로 결제할 수 있나요?"
+    },
+    {
+      "idx": 7,
+      "img": "07.jpg",
+      "en": "I'd like to return this.",
+      "ko": "이거 반품하고 싶어요."
+    },
+    {
+      "idx": 8,
+      "img": "08.jpg",
+      "en": "What is your return policy?",
+      "ko": "반품 규정이 어떻게 되나요?"
+    },
+    {
+      "idx": 9,
+      "img": "09.jpg",
+      "en": "When will it be back in stock?",
+      "ko": "언제 다시 들어오나요?"
+    },
+    {
+      "idx": 10,
+      "img": "10.jpg",
+      "en": "Is delivery free?",
+      "ko": "배송비는 무료인가요?"
+    },
+    {
+      "idx": 11,
+      "img": "11.jpg",
+      "en": "I'm looking for a winter jacket.",
+      "ko": "겨울용 재킷을 찾고 있어요."
+    },
+    {
+      "idx": 12,
+      "img": "12.jpg",
+      "en": "Can I try this on?",
+      "ko": "이거 입어 봐도 될까요?"
+    },
+    {
+      "idx": 13,
+      "img": "13.jpg",
+      "en": "Where is the fitting room?",
+      "ko": "탈의실이 어디에 있나요?"
+    },
+    {
+      "idx": 14,
+      "img": "14.jpg",
+      "en": "Do you have this in a medium?",
+      "ko": "이거 미디엄 사이즈 있나요?"
+    },
+    {
+      "idx": 15,
+      "img": "15.jpg",
+      "en": "This is too tight around the shoulders.",
+      "ko": "어깨 부분이 너무 끼네요."
+    },
+    {
+      "idx": 16,
+      "img": "16.jpg",
+      "en": "This one fits perfectly.",
+      "ko": "이건 딱 맞아요."
+    },
+    {
+      "idx": 17,
+      "img": "17.jpg",
+      "en": "How much are these jeans?",
+      "ko": "이 청바지 얼마예요?"
+    },
+    {
+      "idx": 18,
+      "img": "18.jpg",
+      "en": "What is this made of?",
+      "ko": "이거 어떤 소재로 만들어졌나요?"
+    },
+    {
+      "idx": 19,
+      "img": "19.jpg",
+      "en": "Could you shorten the sleeves?",
+      "ko": "소매를 조금 줄여 주시겠어요?"
+    },
+    {
+      "idx": 20,
+      "img": "20.jpg",
+      "en": "I like this style, but I want it in a lighter color.",
+      "ko": "디자인은 마음에 드는데 더 밝은 색이면 좋겠어요."
+    },
+    {
+      "idx": 21,
+      "img": "21.jpg",
+      "en": "I'm looking for running shoes.",
+      "ko": "러닝화를 찾고 있어요."
+    },
+    {
+      "idx": 22,
+      "img": "22.jpg",
+      "en": "Do you have these in size 270?",
+      "ko": "이거 270 사이즈 있나요?"
+    },
+    {
+      "idx": 23,
+      "img": "23.jpg",
+      "en": "They're a little too tight.",
+      "ko": "조금 꽉 끼네요."
+    },
+    {
+      "idx": 24,
+      "img": "24.jpg",
+      "en": "They fit perfectly.",
+      "ko": "딱 맞아요."
+    },
+    {
+      "idx": 25,
+      "img": "25.jpg",
+      "en": "How much are these boots?",
+      "ko": "이 부츠 얼마예요?"
+    },
+    {
+      "idx": 26,
+      "img": "26.jpg",
+      "en": "Are these good for walking all day?",
+      "ko": "하루 종일 걸어도 괜찮은 신발인가요?"
+    },
+    {
+      "idx": 27,
+      "img": "27.jpg",
+      "en": "Are these waterproof?",
+      "ko": "이거 방수되나요?"
+    },
+    {
+      "idx": 28,
+      "img": "28.jpg",
+      "en": "Can I put my own insoles in them?",
+      "ko": "제 안창을 넣어도 되나요?"
+    },
+    {
+      "idx": 29,
+      "img": "29.jpg",
+      "en": "What size do you recommend?",
+      "ko": "무슨 사이즈를 추천하시나요?"
+    },
+    {
+      "idx": 30,
+      "img": "30.jpg",
+      "en": "How long does it take to break them in?",
+      "ko": "신발이 발에 길들려면 얼마나 걸리나요?"
+    }
+  ]
+}

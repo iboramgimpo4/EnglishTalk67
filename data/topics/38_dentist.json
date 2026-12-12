@@ -1,0 +1,197 @@
+{
+  "num": 38,
+  "id": "dentist",
+  "title_ko": "치과에서",
+  "title_en": "At the Dentist",
+  "emoji": "🦷",
+  "category": "건강",
+  "color": "#FCE7F3",
+  "ink": "#BE185D",
+  "active": true,
+  "sentence_count": 30,
+  "icon": "assets/icons/topic_38.png",
+  "img_dir": "assets/img/dentist",
+  "audio_dir": "assets/audio/dentist",
+  "sentences": [
+    {
+      "idx": 1,
+      "img": "01.jpg",
+      "en": "I have a toothache.",
+      "ko": "이가 아파요."
+    },
+    {
+      "idx": 2,
+      "img": "02.jpg",
+      "en": "I'd like to make an appointment.",
+      "ko": "예약하고 싶어요."
+    },
+    {
+      "idx": 3,
+      "img": "03.jpg",
+      "en": "My tooth hurts when I eat.",
+      "ko": "밥을 먹을 때 이가 아파요."
+    },
+    {
+      "idx": 4,
+      "img": "04.jpg",
+      "en": "This tooth hurts.",
+      "ko": "이 이가 아파요."
+    },
+    {
+      "idx": 5,
+      "img": "05.jpg",
+      "en": "My gums bleed when I brush.",
+      "ko": "양치하면 잇몸에서 피가 나요."
+    },
+    {
+      "idx": 6,
+      "img": "06.jpg",
+      "en": "One of my fillings came out.",
+      "ko": "충전한 게 빠졌어요."
+    },
+    {
+      "idx": 7,
+      "img": "07.jpg",
+      "en": "My tooth is sensitive to cold water.",
+      "ko": "찬물에 이가 시려요."
+    },
+    {
+      "idx": 8,
+      "img": "08.jpg",
+      "en": "I think I chipped my tooth.",
+      "ko": "이가 깨진 것 같아요."
+    },
+    {
+      "idx": 9,
+      "img": "09.jpg",
+      "en": "My gums are swollen.",
+      "ko": "잇몸이 부었어요."
+    },
+    {
+      "idx": 10,
+      "img": "10.jpg",
+      "en": "I want to have my teeth cleaned.",
+      "ko": "스케일링을 받고 싶어요."
+    },
+    {
+      "idx": 11,
+      "img": "11.jpg",
+      "en": "Could you check my teeth?",
+      "ko": "제 이를 좀 봐 주시겠어요?"
+    },
+    {
+      "idx": 12,
+      "img": "12.jpg",
+      "en": "Please be gentle.",
+      "ko": "살살 해 주세요."
+    },
+    {
+      "idx": 13,
+      "img": "13.jpg",
+      "en": "Will it hurt?",
+      "ko": "아플까요?"
+    },
+    {
+      "idx": 14,
+      "img": "14.jpg",
+      "en": "Can you numb it first?",
+      "ko": "먼저 마취해 주시겠어요?"
+    },
+    {
+      "idx": 15,
+      "img": "15.jpg",
+      "en": "I'd like to have this tooth pulled.",
+      "ko": "이 이를 뽑고 싶어요."
+    },
+    {
+      "idx": 16,
+      "img": "16.jpg",
+      "en": "Do I need a crown?",
+      "ko": "크라운이 필요한가요?"
+    },
+    {
+      "idx": 17,
+      "img": "17.jpg",
+      "en": "How long will the treatment take?",
+      "ko": "치료는 얼마나 걸리나요?"
+    },
+    {
+      "idx": 18,
+      "img": "18.jpg",
+      "en": "How much will it cost?",
+      "ko": "비용은 얼마인가요?"
+    },
+    {
+      "idx": 19,
+      "img": "19.jpg",
+      "en": "Is it covered by insurance?",
+      "ko": "보험으로 되나요?"
+    },
+    {
+      "idx": 20,
+      "img": "20.jpg",
+      "en": "When should I come back?",
+      "ko": "언제 다시 와야 하나요?"
+    },
+    {
+      "idx": 21,
+      "img": "21.jpg",
+      "en": "Can I eat after the treatment?",
+      "ko": "치료 후에 먹어도 되나요?"
+    },
+    {
+      "idx": 22,
+      "img": "22.jpg",
+      "en": "Should I avoid hot drinks?",
+      "ko": "뜨거운 음료는 피해야 하나요?"
+    },
+    {
+      "idx": 23,
+      "img": "23.jpg",
+      "en": "I'm nervous about the drill.",
+      "ko": "드릴 소리가 무서워요."
+    },
+    {
+      "idx": 24,
+      "img": "24.jpg",
+      "en": "Could I have some water?",
+      "ko": "물 좀 주시겠어요?"
+    },
+    {
+      "idx": 25,
+      "img": "25.jpg",
+      "en": "My mouth is still numb.",
+      "ko": "입이 아직 저려요."
+    },
+    {
+      "idx": 26,
+      "img": "26.jpg",
+      "en": "I brush my teeth twice a day.",
+      "ko": "하루에 두 번 양치해요."
+    },
+    {
+      "idx": 27,
+      "img": "27.jpg",
+      "en": "Do I need braces?",
+      "ko": "교정이 필요한가요?"
+    },
+    {
+      "idx": 28,
+      "img": "28.jpg",
+      "en": "Which toothpaste do you recommend?",
+      "ko": "어떤 치약을 추천하시나요?"
+    },
+    {
+      "idx": 29,
+      "img": "29.jpg",
+      "en": "Thank you, it feels much better.",
+      "ko": "감사합니다, 훨씬 나아졌어요."
+    },
+    {
+      "idx": 30,
+      "img": "30.jpg",
+      "en": "See you next week.",
+      "ko": "다음 주에 봬요."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 /* ============================================================
-   말하기 영어 90 · 핵심 화면
-   메인(90토픽) → 토픽 메뉴(6가지) → 학습 화면
+   말하기 영어 · 핵심 화면
+   메인(토픽 목록) → 토픽 메뉴(6가지) → 학습 화면
    ============================================================ */
 (function () {
   'use strict';
@@ -318,7 +318,7 @@
     if (!silent) { /* noop */ }
   }
 
-  /* ── 메인: 90개 토픽 ──────────────────────────────── */
+  /* ── 메인: 토픽 목록 ──────────────────────────────── */
   function hasDone(t) {
     var p = window.ConvStore ? window.ConvStore.topic(t.id) : null;
     if (!p) return false;
@@ -365,8 +365,16 @@
     $('#topicGrid').innerHTML = html.join('');
     $('#topicEmpty').hidden = html.length > 0;
     var openN = DATA.topics.filter(function (x) { return x.active; }).length;
+    var totalN = DATA.topics.length;
     $('#openCount').textContent = openN;
-    $('#soonCount').textContent = DATA.topics.length - openN;
+    $('#soonCount').textContent = totalN - openN;
+    $('#soonWrap').hidden = (totalN - openN) === 0;
+    /* 화면에 보이는 토픽 개수는 데이터에서 세어 채운다(90 고정 아님) */
+    Array.prototype.forEach.call(document.querySelectorAll('[data-count="topics"]'), function (el) {
+      el.textContent = totalN;
+    });
+    $('#topicGrid').setAttribute('aria-label', totalN + '개 토픽');
+    document.title = '말하기 영어 ' + totalN + ' · 영어회화 웹앱';
     var name = window.ConvStore ? window.ConvStore.current() : '';
     var hero = (window.ConvStore && window.ConvStore.isPreview && window.ConvStore.isPreview()) ? '학생' : name;
     $('#heroName').textContent = hero;

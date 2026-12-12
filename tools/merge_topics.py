@@ -48,4 +48,4 @@ with open(img_js_path, "w", encoding="utf-8") as f:
     f.write(";\n")
 
 active_cnt = sum(1 for t in data["topics"] if t.get("active"))
-print(f"Merged: {active_cnt}/90 active topics, {len(imgs)} images")
+print(f"Merged: {active_cnt}/{len(data['topics'])} active topics, {len(imgs)} images")

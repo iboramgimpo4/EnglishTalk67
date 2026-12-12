@@ -1,0 +1,197 @@
+{
+  "num": 53,
+  "id": "weathertalk",
+  "title_ko": "날씨 이야기",
+  "title_en": "Talking About Weather",
+  "emoji": "🌤️",
+  "category": "날씨",
+  "color": "#CCFBF1",
+  "ink": "#0F766E",
+  "active": true,
+  "icon": "assets/icons/topic_53.png",
+  "img_dir": "assets/img/weathertalk",
+  "audio_dir": "assets/audio/weathertalk",
+  "sentence_count": 30,
+  "sentences": [
+    {
+      "idx": 1,
+      "img": "01.jpg",
+      "en": "It's a beautiful day today.",
+      "ko": "오늘 정말 날씨가 좋다."
+    },
+    {
+      "idx": 2,
+      "img": "02.jpg",
+      "en": "It's really hot outside.",
+      "ko": "밖이 정말 덥다."
+    },
+    {
+      "idx": 3,
+      "img": "03.jpg",
+      "en": "It's freezing this morning.",
+      "ko": "오늘 아침은 정말 춥다."
+    },
+    {
+      "idx": 4,
+      "img": "04.jpg",
+      "en": "Looks like it's going to rain.",
+      "ko": "비가 올 것 같아."
+    },
+    {
+      "idx": 5,
+      "img": "05.jpg",
+      "en": "Don't forget to take an umbrella.",
+      "ko": "우산 챙기는 거 잊지 마."
+    },
+    {
+      "idx": 6,
+      "img": "06.jpg",
+      "en": "It's really humid today.",
+      "ko": "오늘 정말 습해."
+    },
+    {
+      "idx": 7,
+      "img": "07.jpg",
+      "en": "It's cloudy and gray today.",
+      "ko": "오늘은 흐리고 우중충해."
+    },
+    {
+      "idx": 8,
+      "img": "08.jpg",
+      "en": "The forecast says it will clear up later.",
+      "ko": "일기예보에서 나중에 맑아진대."
+    },
+    {
+      "idx": 9,
+      "img": "09.jpg",
+      "en": "There's a typhoon coming this weekend.",
+      "ko": "이번 주말에 태풍이 온대."
+    },
+    {
+      "idx": 10,
+      "img": "10.jpg",
+      "en": "It's perfect weather for a picnic.",
+      "ko": "소풍 가기 딱 좋은 날씨야."
+    },
+    {
+      "idx": 11,
+      "img": "11.jpg",
+      "en": "Did you bring your umbrella?",
+      "ko": "우산 가져왔어?"
+    },
+    {
+      "idx": 12,
+      "img": "12.jpg",
+      "en": "Let's share my umbrella.",
+      "ko": "내 우산 같이 쓰자."
+    },
+    {
+      "idx": 13,
+      "img": "13.jpg",
+      "en": "I'm soaked through.",
+      "ko": "나 완전히 젖었어."
+    },
+    {
+      "idx": 14,
+      "img": "14.jpg",
+      "en": "Watch out for that puddle.",
+      "ko": "저 웅덩이 조심해."
+    },
+    {
+      "idx": 15,
+      "img": "15.jpg",
+      "en": "The forecast says it will rain all weekend.",
+      "ko": "주말 내내 비가 온대."
+    },
+    {
+      "idx": 16,
+      "img": "16.jpg",
+      "en": "My umbrella keeps turning inside out.",
+      "ko": "우산이 자꾸 뒤집혀."
+    },
+    {
+      "idx": 17,
+      "img": "17.jpg",
+      "en": "The streets are slippery after the rain.",
+      "ko": "비 온 뒤라 길이 미끄러워."
+    },
+    {
+      "idx": 18,
+      "img": "18.jpg",
+      "en": "I love the smell after it rains.",
+      "ko": "비 온 뒤 냄새가 좋아."
+    },
+    {
+      "idx": 19,
+      "img": "19.jpg",
+      "en": "I like listening to the rain at night.",
+      "ko": "밤에 빗소리 듣는 게 좋아."
+    },
+    {
+      "idx": 20,
+      "img": "20.jpg",
+      "en": "Look, there's a rainbow!",
+      "ko": "봐, 무지개다!"
+    },
+    {
+      "idx": 21,
+      "img": "21.jpg",
+      "en": "Let's build a snowman.",
+      "ko": "눈사람 만들자."
+    },
+    {
+      "idx": 22,
+      "img": "22.jpg",
+      "en": "The snow is really thick on the ground.",
+      "ko": "눈이 정말 많이 쌓였어."
+    },
+    {
+      "idx": 23,
+      "img": "23.jpg",
+      "en": "Wear your gloves and hat.",
+      "ko": "장갑이랑 모자 써."
+    },
+    {
+      "idx": 24,
+      "img": "24.jpg",
+      "en": "The sidewalk is icy. Walk slowly.",
+      "ko": "길이 얼었어. 천천히 걸어."
+    },
+    {
+      "idx": 25,
+      "img": "25.jpg",
+      "en": "Look at the snowflakes on my sleeve.",
+      "ko": "내 옷에 붙은 눈꽃 좀 봐."
+    },
+    {
+      "idx": 26,
+      "img": "26.jpg",
+      "en": "School is closed because of the snow.",
+      "ko": "눈 때문에 학교가 휴교했어."
+    },
+    {
+      "idx": 27,
+      "img": "27.jpg",
+      "en": "Snowball fight!",
+      "ko": "눈싸움 하자!"
+    },
+    {
+      "idx": 28,
+      "img": "28.jpg",
+      "en": "Let's drink some hot chocolate.",
+      "ko": "따뜻한 핫초코 마시자."
+    },
+    {
+      "idx": 29,
+      "img": "29.jpg",
+      "en": "Let's take a photo before the snow melts.",
+      "ko": "눈 녹기 전에 사진 찍자."
+    },
+    {
+      "idx": 30,
+      "img": "30.jpg",
+      "en": "I hope it snows on Christmas.",
+      "ko": "크리스마스에 눈이 오면 좋겠다."
+    }
+  ]
+}

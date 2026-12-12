@@ -1,0 +1,197 @@
+{
+  "num": 33,
+  "id": "publictransit",
+  "title_ko": "대중교통 타기",
+  "title_en": "Public Transit",
+  "emoji": "🚇",
+  "category": "여행",
+  "color": "#CCFBF1",
+  "ink": "#0F766E",
+  "active": true,
+  "icon": "assets/icons/topic_33.png",
+  "img_dir": "assets/img/publictransit",
+  "audio_dir": "assets/audio/publictransit",
+  "sentence_count": 30,
+  "sentences": [
+    {
+      "idx": 1,
+      "img": "01.jpg",
+      "en": "Where is the nearest subway station?",
+      "ko": "가장 가까운 지하철역이 어디예요?"
+    },
+    {
+      "idx": 2,
+      "img": "02.jpg",
+      "en": "Which line goes downtown?",
+      "ko": "시내로 가는 노선은 몇 호선이에요?"
+    },
+    {
+      "idx": 3,
+      "img": "03.jpg",
+      "en": "Can I buy a one-day pass?",
+      "ko": "1일권을 살 수 있나요?"
+    },
+    {
+      "idx": 4,
+      "img": "04.jpg",
+      "en": "How much is a single ticket?",
+      "ko": "편도 표가 얼마예요?"
+    },
+    {
+      "idx": 5,
+      "img": "05.jpg",
+      "en": "Which platform do I need?",
+      "ko": "몇 번 승강장으로 가야 해요?"
+    },
+    {
+      "idx": 6,
+      "img": "06.jpg",
+      "en": "Is this the right platform for City Hall?",
+      "ko": "시청역 가는 승강장이 맞나요?"
+    },
+    {
+      "idx": 7,
+      "img": "07.jpg",
+      "en": "Where do I transfer?",
+      "ko": "어디서 갈아타요?"
+    },
+    {
+      "idx": 8,
+      "img": "08.jpg",
+      "en": "Which exit should I take?",
+      "ko": "몇 번 출구로 나가야 해요?"
+    },
+    {
+      "idx": 9,
+      "img": "09.jpg",
+      "en": "I missed my stop.",
+      "ko": "내릴 역을 지나쳤어요."
+    },
+    {
+      "idx": 10,
+      "img": "10.jpg",
+      "en": "What time is the last train?",
+      "ko": "막차가 몇 시예요?"
+    },
+    {
+      "idx": 11,
+      "img": "11.jpg",
+      "en": "Which bus goes to the beach?",
+      "ko": "해변으로 가는 버스는 몇 번이에요?"
+    },
+    {
+      "idx": 12,
+      "img": "12.jpg",
+      "en": "Which bus should I take to the city center?",
+      "ko": "시내에 가려면 어느 버스를 타야 해요?"
+    },
+    {
+      "idx": 13,
+      "img": "13.jpg",
+      "en": "Does this bus stop at the museum?",
+      "ko": "이 버스 박물관에 서나요?"
+    },
+    {
+      "idx": 14,
+      "img": "14.jpg",
+      "en": "How much is the bus fare?",
+      "ko": "버스 요금이 얼마예요?"
+    },
+    {
+      "idx": 15,
+      "img": "15.jpg",
+      "en": "Can I pay with cash?",
+      "ko": "현금으로 낼 수 있나요?"
+    },
+    {
+      "idx": 16,
+      "img": "16.jpg",
+      "en": "How long does it take by bus?",
+      "ko": "버스로 얼마나 걸려요?"
+    },
+    {
+      "idx": 17,
+      "img": "17.jpg",
+      "en": "How many stops until the market?",
+      "ko": "시장까지 몇 정거장 남았어요?"
+    },
+    {
+      "idx": 18,
+      "img": "18.jpg",
+      "en": "Please tell me when to get off.",
+      "ko": "내릴 때 알려 주시겠어요?"
+    },
+    {
+      "idx": 19,
+      "img": "19.jpg",
+      "en": "Could you ring the bell for me?",
+      "ko": "제 대신 벨을 눌러 주시겠어요?"
+    },
+    {
+      "idx": 20,
+      "img": "20.jpg",
+      "en": "When is the next bus?",
+      "ko": "다음 버스는 언제예요?"
+    },
+    {
+      "idx": 21,
+      "img": "21.jpg",
+      "en": "One ticket to Boston, please.",
+      "ko": "보스턴행 표 한 장 주세요."
+    },
+    {
+      "idx": 22,
+      "img": "22.jpg",
+      "en": "Is there a direct train to Paris?",
+      "ko": "파리까지 가는 직행 기차가 있나요?"
+    },
+    {
+      "idx": 23,
+      "img": "23.jpg",
+      "en": "Do I need to change trains?",
+      "ko": "기차를 갈아타야 하나요?"
+    },
+    {
+      "idx": 24,
+      "img": "24.jpg",
+      "en": "I'd like a window seat, please.",
+      "ko": "창가 자리로 주세요."
+    },
+    {
+      "idx": 25,
+      "img": "25.jpg",
+      "en": "I'd like a round-trip ticket, please.",
+      "ko": "왕복 표로 주세요."
+    },
+    {
+      "idx": 26,
+      "img": "26.jpg",
+      "en": "Is there a discount for students?",
+      "ko": "학생 할인이 있나요?"
+    },
+    {
+      "idx": 27,
+      "img": "27.jpg",
+      "en": "I missed my train. Can I change my ticket?",
+      "ko": "기차를 놓쳤어요. 표를 바꿀 수 있을까요?"
+    },
+    {
+      "idx": 28,
+      "img": "28.jpg",
+      "en": "How long does the trip take?",
+      "ko": "가는 데 얼마나 걸려요?"
+    },
+    {
+      "idx": 29,
+      "img": "29.jpg",
+      "en": "Which car is my seat in?",
+      "ko": "제 자리는 몇 호 칸에 있어요?"
+    },
+    {
+      "idx": 30,
+      "img": "30.jpg",
+      "en": "Is the train delayed?",
+      "ko": "기차가 연착됐나요?"
+    }
+  ]
+}

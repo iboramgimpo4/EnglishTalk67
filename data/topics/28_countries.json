@@ -1,0 +1,227 @@
+{
+  "num": 28,
+  "id": "countries",
+  "title_ko": "주요 30개국",
+  "title_en": "30 Countries",
+  "emoji": "🌍",
+  "category": "여행",
+  "color": "#E0F2FE",
+  "ink": "#0369A1",
+  "active": true,
+  "icon": "assets/icons/topic_28.png",
+  "img_dir": "assets/img/countries",
+  "audio_dir": "assets/audio/countries",
+  "sentence_count": 30,
+  "sentences": [
+    {
+      "idx": 1,
+      "img": "01.jpg",
+      "highlight": "the United States",
+      "en": "The Statue of Liberty stands in New York in the United States.",
+      "ko": "자유의 여신상은 미국의 뉴욕에 서 있어요."
+    },
+    {
+      "idx": 2,
+      "img": "02.jpg",
+      "highlight": "Canada",
+      "en": "Maple syrup from Canada is famous.",
+      "ko": "캐나다산 메이플 시럽이 유명해요."
+    },
+    {
+      "idx": 3,
+      "img": "03.jpg",
+      "highlight": "Mexico",
+      "en": "We ate fresh tacos in Mexico.",
+      "ko": "우리는 멕시코에서 신선한 타코를 먹었어요."
+    },
+    {
+      "idx": 4,
+      "img": "04.jpg",
+      "highlight": "Brazil",
+      "en": "People love soccer in Brazil.",
+      "ko": "브라질 사람들은 축구를 정말 좋아해요."
+    },
+    {
+      "idx": 5,
+      "img": "05.jpg",
+      "highlight": "Argentina",
+      "en": "Tango music started in Argentina.",
+      "ko": "탱고 음악은 아르헨티나에서 시작됐어요."
+    },
+    {
+      "idx": 6,
+      "img": "06.jpg",
+      "highlight": "the United Kingdom",
+      "en": "Red double-decker buses travel through London in the United Kingdom.",
+      "ko": "영국 런던에서는 빨간 이층 버스가 달려요."
+    },
+    {
+      "idx": 7,
+      "img": "07.jpg",
+      "highlight": "France",
+      "en": "She wants to visit the Eiffel Tower in France.",
+      "ko": "그녀는 프랑스에 있는 에펠탑에 가보고 싶어 해요."
+    },
+    {
+      "idx": 8,
+      "img": "08.jpg",
+      "highlight": "Germany",
+      "en": "Many famous cars are made in Germany.",
+      "ko": "유명한 자동차들이 독일에서 많이 만들어져요."
+    },
+    {
+      "idx": 9,
+      "img": "09.jpg",
+      "highlight": "Italy",
+      "en": "Pizza and pasta come from Italy.",
+      "ko": "피자와 파스타는 이탈리아에서 왔어요."
+    },
+    {
+      "idx": 10,
+      "img": "10.jpg",
+      "highlight": "Spain",
+      "en": "Flamenco dancing and paella are famous in Spain.",
+      "ko": "스페인에서는 플라멩코 춤과 파에야가 유명해요."
+    },
+    {
+      "idx": 11,
+      "img": "11.jpg",
+      "highlight": "Switzerland",
+      "en": "You can see snowy mountains in Switzerland.",
+      "ko": "스위스에서는 눈 덮인 산을 볼 수 있어요."
+    },
+    {
+      "idx": 12,
+      "img": "12.jpg",
+      "highlight": "the Netherlands",
+      "en": "There are colorful tulips in the Netherlands.",
+      "ko": "네덜란드에는 알록달록한 튤립이 많아요."
+    },
+    {
+      "idx": 13,
+      "img": "13.jpg",
+      "highlight": "Sweden",
+      "en": "Colorful northern lights shine in the winter sky of Sweden.",
+      "ko": "스웨덴의 겨울 하늘에는 알록달록한 오로라가 빛나요."
+    },
+    {
+      "idx": 14,
+      "img": "14.jpg",
+      "highlight": "Greece",
+      "en": "Ancient temples stand on hills in Greece.",
+      "ko": "그리스의 언덕 위에는 고대 신전들이 서 있어요."
+    },
+    {
+      "idx": 15,
+      "img": "15.jpg",
+      "highlight": "Portugal",
+      "en": "Egg tarts are a popular snack in Portugal.",
+      "ko": "에그타르트는 포르투갈에서 인기 있는 간식이에요."
+    },
+    {
+      "idx": 16,
+      "img": "16.jpg",
+      "highlight": "Japan",
+      "en": "Cherry blossoms bloom in spring in Japan.",
+      "ko": "일본에서는 봄에 벚꽃이 피어요."
+    },
+    {
+      "idx": 17,
+      "img": "17.jpg",
+      "highlight": "China",
+      "en": "Giant pandas live in China.",
+      "ko": "자이언트 판다는 중국에 살아요."
+    },
+    {
+      "idx": 18,
+      "img": "18.jpg",
+      "highlight": "Thailand",
+      "en": "Night markets are lively in Thailand.",
+      "ko": "태국의 야시장은 활기가 넘쳐요."
+    },
+    {
+      "idx": 19,
+      "img": "19.jpg",
+      "highlight": "Vietnam",
+      "en": "Rice noodles are delicious in Vietnam.",
+      "ko": "베트남에서는 쌀국수가 맛있어요."
+    },
+    {
+      "idx": 20,
+      "img": "20.jpg",
+      "highlight": "India",
+      "en": "Spices are used in many dishes in India.",
+      "ko": "인도에서는 많은 요리에 향신료를 써요."
+    },
+    {
+      "idx": 21,
+      "img": "21.jpg",
+      "highlight": "Indonesia",
+      "en": "Indonesia has thousands of beautiful islands.",
+      "ko": "인도네시아에는 아름다운 섬이 수천 개 있어요."
+    },
+    {
+      "idx": 22,
+      "img": "22.jpg",
+      "highlight": "Singapore",
+      "en": "The Merlion statue spouts water by the bay in Singapore.",
+      "ko": "싱가포르의 만에서는 머라이언 동상이 물을 뿜어요."
+    },
+    {
+      "idx": 23,
+      "img": "23.jpg",
+      "highlight": "Turkey",
+      "en": "Hot air balloons fly over Cappadocia in Turkey.",
+      "ko": "튀르키예 카파도키아 하늘에는 열기구가 날아요."
+    },
+    {
+      "idx": 24,
+      "img": "24.jpg",
+      "highlight": "Egypt",
+      "en": "The pyramids are in the desert of Egypt.",
+      "ko": "피라미드는 이집트의 사막에 있어요."
+    },
+    {
+      "idx": 25,
+      "img": "25.jpg",
+      "highlight": "South Africa",
+      "en": "Table Mountain rises behind Cape Town in South Africa.",
+      "ko": "남아프리카공화국 케이프타운 뒤에는 테이블 마운틴이 솟아 있어요."
+    },
+    {
+      "idx": 26,
+      "img": "26.jpg",
+      "highlight": "Morocco",
+      "en": "You can ride a camel in Morocco.",
+      "ko": "모로코에서는 낙타를 탈 수 있어요."
+    },
+    {
+      "idx": 27,
+      "img": "27.jpg",
+      "highlight": "Kenya",
+      "en": "Wild giraffes and lions live in Kenya.",
+      "ko": "야생 기린과 사자가 케냐에 살아요."
+    },
+    {
+      "idx": 28,
+      "img": "28.jpg",
+      "highlight": "Nigeria",
+      "en": "Colorful traditional outfits and Afrobeats music shine in Nigeria.",
+      "ko": "나이지리아에서는 화려한 전통 의상과 아프로비츠 음악이 빛나요."
+    },
+    {
+      "idx": 29,
+      "img": "29.jpg",
+      "highlight": "Australia",
+      "en": "Kangaroos and koalas live in Australia.",
+      "ko": "캥거루와 코알라는 호주에 살아요."
+    },
+    {
+      "idx": 30,
+      "img": "30.jpg",
+      "highlight": "New Zealand",
+      "en": "Green sheep farms cover New Zealand.",
+      "ko": "푸른 양 목장이 뉴질랜드에 펼쳐져 있어요."
+    }
+  ]
+}

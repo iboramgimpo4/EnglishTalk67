@@ -22,6 +22,8 @@ from playwright.sync_api import sync_playwright  # noqa: E402
 PORT = 8791
 BASE = f"http://127.0.0.1:{PORT}"
 SHOTS = os.path.join(ROOT, "screenshots")
+with open(os.path.join(ROOT, "data", "topics.json"), encoding="utf-8") as _f:
+    TOPIC_N = len(json.load(_f)["topics"])
 RESULTS = []
 PENDING_IMAGES = []
 
@@ -287,7 +289,7 @@ def auth_flow(browser):
     page.click("#adminPreview")
     page.wait_for_selector("#screen-home:not([hidden])")
     page.wait_for_selector(".topic-card")
-    check("미리보기: 90토픽 학습 화면", page.locator(".topic-card").count() == 90,
+    check(f"미리보기: {TOPIC_N}토픽 학습 화면", page.locator(".topic-card").count() == TOPIC_N,
           page.locator(".topic-card").count())
     check("미리보기: 헤더에 미리보기 표시", page.locator("#previewBadge").is_visible(), "미리보기")
     before = page.evaluate("window.__CALLS.writes.length")
@@ -352,12 +354,12 @@ def desktop(browser):
     page.goto(BASE + "/index.html?fast=1", wait_until="load")
     page.wait_for_selector(".topic-card")
 
-    # 1. 메인: 90개 토픽
+    # 1. 메인: 토픽 목록
     cards = page.locator(".topic-card").count()
     active = page.locator(".topic-card:not(.locked)").count()
     locked = page.locator(".topic-card.locked").count()
-    check("메인: 토픽 90개 그리드", cards == 90, f"{cards}개")
-    check("메인: 90개 토픽 모두 열림", active == 90 and locked == 0, f"활성 {active}, 준비 중 {locked}")
+    check(f"메인: 토픽 {TOPIC_N}개 그리드", cards == TOPIC_N, f"{cards}개 / {TOPIC_N}개")
+    check(f"메인: {TOPIC_N}개 토픽 모두 열림", active == TOPIC_N and locked == 0, f"활성 {active}, 준비 중 {locked}")
     cats = page.evaluate("(window.CONV_DATA.categories || []).length")
     chips = page.locator(".chip")
     chip_text = [chips.nth(i).inner_text() for i in range(chips.count())]
@@ -555,7 +557,7 @@ def mobile(browser):
 
     page.goto(BASE + "/index.html?fast=1", wait_until="load")
     page.wait_for_selector(".topic-card")
-    check("모바일: 토픽 90개", page.locator(".topic-card").count() == 90, page.locator(".topic-card").count())
+    check(f"모바일: 토픽 {TOPIC_N}개", page.locator(".topic-card").count() == TOPIC_N, page.locator(".topic-card").count())
     cols = page.eval_on_selector("#topicGrid", "el => getComputedStyle(el).gridTemplateColumns.split(' ').length")
     check("모바일: 3열 그리드", cols == 3, f"{cols}열")
     shot(page, "14_home_mobile.png")

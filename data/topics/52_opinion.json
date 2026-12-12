@@ -1,0 +1,197 @@
+{
+  "num": 52,
+  "id": "opinion",
+  "title_ko": "의견 말하기",
+  "title_en": "Sharing Opinions",
+  "emoji": "💭",
+  "category": "감정",
+  "color": "#DCFCE7",
+  "ink": "#15803D",
+  "active": true,
+  "sentence_count": 30,
+  "icon": "assets/icons/topic_52.png",
+  "img_dir": "assets/img/opinion",
+  "audio_dir": "assets/audio/opinion",
+  "sentences": [
+    {
+      "idx": 1,
+      "img": "01.jpg",
+      "en": "What do you think about this?",
+      "ko": "이거에 대해 어떻게 생각해?"
+    },
+    {
+      "idx": 2,
+      "img": "02.jpg",
+      "en": "In my opinion, it's too early to decide.",
+      "ko": "내 생각엔 결정하기엔 너무 일러."
+    },
+    {
+      "idx": 3,
+      "img": "03.jpg",
+      "en": "I think you should give it a try.",
+      "ko": "한번 해 보는 게 좋을 것 같아."
+    },
+    {
+      "idx": 4,
+      "img": "04.jpg",
+      "en": "I'm not sure that's true.",
+      "ko": "내 생각엔 그건 아닌 것 같아."
+    },
+    {
+      "idx": 5,
+      "img": "05.jpg",
+      "en": "To be honest, I don't like the idea.",
+      "ko": "솔직히 그 생각은 별로야."
+    },
+    {
+      "idx": 6,
+      "img": "06.jpg",
+      "en": "Good point, I hadn't thought of that.",
+      "ko": "좋은 지적이야, 그런 건 생각 못 했어."
+    },
+    {
+      "idx": 7,
+      "img": "07.jpg",
+      "en": "I agree with you on that.",
+      "ko": "그 부분은 네 말에 동의해."
+    },
+    {
+      "idx": 8,
+      "img": "08.jpg",
+      "en": "I see it differently.",
+      "ko": "나는 다르게 생각해."
+    },
+    {
+      "idx": 9,
+      "img": "09.jpg",
+      "en": "It seems like a waste of time to me.",
+      "ko": "내겐 시간 낭비처럼 보여."
+    },
+    {
+      "idx": 10,
+      "img": "10.jpg",
+      "en": "From my point of view, it's worth the money.",
+      "ko": "내가 보기엔 그 값어치가 있어."
+    },
+    {
+      "idx": 11,
+      "img": "11.jpg",
+      "en": "Which one do you prefer?",
+      "ko": "어느 쪽이 더 좋아?"
+    },
+    {
+      "idx": 12,
+      "img": "12.jpg",
+      "en": "I'd choose the blue one.",
+      "ko": "나라면 파란 걸 고르겠어."
+    },
+    {
+      "idx": 13,
+      "img": "13.jpg",
+      "en": "Honestly, I think this movie is overrated.",
+      "ko": "솔직히 이 영화는 평가가 너무 좋은 것 같아."
+    },
+    {
+      "idx": 14,
+      "img": "14.jpg",
+      "en": "I can't say I agree with that.",
+      "ko": "동의한다고는 말 못 하겠어."
+    },
+    {
+      "idx": 15,
+      "img": "15.jpg",
+      "en": "Why do you think so?",
+      "ko": "왜 그렇게 생각해?"
+    },
+    {
+      "idx": 16,
+      "img": "16.jpg",
+      "en": "Your idea sounds better than mine.",
+      "ko": "네 생각이 내 것보다 나아."
+    },
+    {
+      "idx": 17,
+      "img": "17.jpg",
+      "en": "I'm on your side.",
+      "ko": "난 네 편이야."
+    },
+    {
+      "idx": 18,
+      "img": "18.jpg",
+      "en": "Let's hear what everyone thinks.",
+      "ko": "다들 어떻게 생각하는지 들어 보자."
+    },
+    {
+      "idx": 19,
+      "img": "19.jpg",
+      "en": "There are pros and cons to both.",
+      "ko": "둘 다 장단점이 있어."
+    },
+    {
+      "idx": 20,
+      "img": "20.jpg",
+      "en": "I'd say it's a bad idea.",
+      "ko": "내 생각엔 좋지 않은 생각이야."
+    },
+    {
+      "idx": 21,
+      "img": "21.jpg",
+      "en": "I feel the same way.",
+      "ko": "나도 같은 생각이야."
+    },
+    {
+      "idx": 22,
+      "img": "22.jpg",
+      "en": "We'll have to agree to disagree.",
+      "ko": "서로 생각이 다르니 그건 인정하자."
+    },
+    {
+      "idx": 23,
+      "img": "23.jpg",
+      "en": "It depends on the situation.",
+      "ko": "상황에 따라 다르지."
+    },
+    {
+      "idx": 24,
+      "img": "24.jpg",
+      "en": "I've changed my mind about it.",
+      "ko": "그거에 대한 생각이 바뀌었어."
+    },
+    {
+      "idx": 25,
+      "img": "25.jpg",
+      "en": "Don't you think it's too expensive?",
+      "ko": "너도 너무 비싸다고 생각하지 않아?"
+    },
+    {
+      "idx": 26,
+      "img": "26.jpg",
+      "en": "I strongly believe honesty is the best.",
+      "ko": "난 정직이 최선이라고 굳게 믿어."
+    },
+    {
+      "idx": 27,
+      "img": "27.jpg",
+      "en": "That makes sense to me.",
+      "ko": "그 말 이해돼."
+    },
+    {
+      "idx": 28,
+      "img": "28.jpg",
+      "en": "In the end, it's your decision.",
+      "ko": "결국엔 네 결정이야."
+    },
+    {
+      "idx": 29,
+      "img": "29.jpg",
+      "en": "I'm not convinced yet.",
+      "ko": "아직 설득되지 않았어."
+    },
+    {
+      "idx": 30,
+      "img": "30.jpg",
+      "en": "Let's talk it over once more.",
+      "ko": "한 번 더 얘기해 보자."
+    }
+  ]
+}

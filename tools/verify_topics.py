@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""90토픽 전수 검사.
+"""영어회화 토픽 전수 검사(토픽 수는 data/topics.json 을 따른다).
 
 `data/topics.json`(병합본)을 기준으로 토픽마다
   ① 번호·순서·문장 30개  ② 사진 30장  ③ 문장 음원 30개  ④ 아이콘 1장
@@ -44,11 +44,12 @@ def main():
         data = json.load(f)
     topics = data["topics"]
 
-    if len(topics) != 90:
-        bad(f"토픽 수 {len(topics)} (90이어야 함)")
+    if len(topics) < 1:
+        bad("토픽이 없음")
+    n = len(topics)
     nums = [t["num"] for t in topics]
-    if nums != list(range(1, 91)):
-        bad(f"num 이 1..90 순서가 아님: {nums[:5]}...")
+    if nums != list(range(1, n + 1)):
+        bad(f"num 이 1..{n} 순서가 아님: {nums[:5]}...")
     ids = [t["id"] for t in topics]
     if len(set(ids)) != len(ids):
         bad("중복 id 있음")
@@ -134,8 +135,9 @@ def main():
     if pilot != data:
         bad("pilot_data.js 가 topics.json 과 다름")
     imgs = load_js(os.path.join(DATA, "images.js"), "window.CONV_IMAGES")["files"]
-    if len(imgs) != 2790:
-        bad(f"images.js {len(imgs)}장 (2790이어야 함)")
+    expect_imgs = n * 30 + n  # 토픽당 사전 30장 + 아이콘 1장
+    if len(imgs) != expect_imgs:
+        bad(f"images.js {len(imgs)}장 ({expect_imgs}이어야 함)")
     for t in topics:
         for k in range(1, 31):
             p = f"{t['img_dir']}/{k:02d}.jpg"
@@ -143,8 +145,6 @@ def main():
                 bad(f"images.js 에 {p} 없음")
         if t["icon"] not in imgs:
             bad(f"images.js 에 아이콘 {t['icon']} 없음")
-    if any("/cleaning/" in p for p in imgs):
-        bad("images.js 에 뺀 토픽(cleaning) 파일이 남음")
 
     print(f"토픽 {len(topics)}개 / 사진 {photo_n}장 / 문장 음원 {audio_n}개 / "
           f"아이콘 {len(topics)}장 / 제목 음원 {len(topics)}개 / images.js {len(imgs)}장")

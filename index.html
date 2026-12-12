@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#2563eb">
-<title>말하기 영어 90 · 영어회화 웹앱</title>
-<meta name="description" content="90가지 생활 상황을 듣고 따라 말하며 배우는 영어회화 학습 웹앱">
+<title>말하기 영어 · 영어회화 웹앱</title>
+<meta name="description" content="생활 속 상황을 듣고 따라 말하며 배우는 영어회화 학습 웹앱">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -14,7 +14,7 @@
 <div class="login-screen" id="loginScreen">
   <form class="login-card" id="loginForm" autocomplete="on">
     <div class="login-mark">🗣️</div>
-    <h1 class="login-title">말하기 영어 <b>90</b></h1>
+    <h1 class="login-title">말하기 영어 <b><span data-count="topics">67</span></b></h1>
     <p class="login-sub">아이디와 비밀번호로 들어와요.<br>선생님이 만들어 준 계정을 그대로 써요.</p>
     <label class="login-field">
       <span>아이디</span>
@@ -38,7 +38,7 @@
       <span class="brand-mark">🗣️</span>
       <span class="brand-text">
         <strong>말하기 영어</strong>
-        <small>90 Topics</small>
+        <small><span data-count="topics">67</span> Topics</small>
       </span>
     </button>
     <div class="topbar-right">
@@ -54,11 +54,11 @@
 
   <main class="main">
 
-    <!-- ── 메인: 90개 토픽 ─────────────────────────────── -->
+    <!-- ── 메인: 토픽 목록 ─────────────────────────────── -->
     <section class="screen" id="screen-home">
       <div class="hero">
         <h1 class="hero-title"><span id="heroName"></span>님, 어떤 상황을 말해 볼까요?</h1>
-        <p class="hero-sub">생활 속 90가지 상황 · 상황마다 30문장 · 듣고, 따라 말하고, 게임으로 익혀요.</p>
+        <p class="hero-sub">생활 속 <span data-count="topics">67</span>가지 상황 · 상황마다 30문장 · 듣고, 따라 말하고, 게임으로 익혀요.</p>
         <div class="hero-tools">
           <label class="search">
             <span>🔍</span>
@@ -68,11 +68,11 @@
         </div>
       </div>
       <div class="grid-wrap">
-        <div class="topic-grid" id="topicGrid" aria-label="90개 토픽"></div>
+        <div class="topic-grid" id="topicGrid" aria-label="토픽 목록"></div>
         <p class="empty" id="topicEmpty" hidden>찾는 토픽이 없어요. 다른 낱말로 검색해 보세요.</p>
       </div>
       <div class="home-foot">
-        <span class="dot-live"></span> 지금 <b id="openCount">2</b>개 토픽이 열려 있어요 · 나머지 <b id="soonCount">88</b>개는 준비 중
+        <span class="dot-live"></span> 지금 <b id="openCount">67</b>개 토픽이 열려 있어요<span id="soonWrap"> · 나머지 <b id="soonCount">0</b>개는 준비 중</span>
       </div>
     </section>
 
