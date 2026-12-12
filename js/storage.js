@@ -113,7 +113,7 @@
       return db.progress[learnerName()] || {};
     },
 
-    /* kind: practice | match | find | read | order | quiz */
+    /* kind: practice | quiz | reply | find | read | order */
     mark: function (topicId, kind, value) {
       if (preview || !user) return {};
       var name = learnerName();
@@ -136,18 +136,27 @@
       return row;
     },
 
-    /* 서버 저장(설정이 켜져 있을 때만). 실패해도 학습은 막지 않는다. */
+    /* 서버에는 기존 스키마(conv_progress.kind) 그대로 저장한다.
+       '앞·뒤 대화(reply)'는 예전 'match' 자리를 빌려 쓰고 detail.game 으로 구분한다
+       → Supabase 스키마를 바꾸지 않아도 된다. */
     push: function (topicId, kind, row) {
       if (preview || !user) return;
       var c = sb();
       if (!c) return;
+      var serverKind = kind === 'reply' ? 'match' : kind;
+      var detail = row;
+      if (serverKind !== kind) {
+        detail = {};
+        for (var dk in row) if (Object.prototype.hasOwnProperty.call(row, dk)) detail[dk] = row[dk];
+        detail.game = kind;
+      }
       var payload = {
         user_id: user.id,
         learner: learnerName(),
         topic_id: topicId,
-        kind: kind,
+        kind: serverKind,
         best: row.best == null ? null : row.best,
-        detail: row,
+        detail: detail,
         updated_at: new Date().toISOString(),
       };
       c.from('conv_progress')
@@ -222,13 +231,16 @@
             var at = Date.parse(r.updated_at) || Date.now();
             if (!db.progress[name]) db.progress[name] = {};
             var t = db.progress[name][r.topic_id] || (db.progress[name][r.topic_id] = {});
-            var row = t[r.kind] || {};
-            if (row.at && row.at > at) return;   /* 로컬이 더 최근이면 그대로 둔다 */
             var detail = (r.detail && typeof r.detail === 'object') ? r.detail : {};
+            /* 서버의 match 자리에 담긴 reply 기록은 reply 로 되돌린다 */
+            var kind = (r.kind === 'match' && detail.game === 'reply') ? 'reply' : r.kind;
+            var row = t[kind] || {};
+            if (row.at && row.at > at) return;   /* 로컬이 더 최근이면 그대로 둔다 */
+            delete detail.game;
             for (var k in detail) if (Object.prototype.hasOwnProperty.call(detail, k)) row[k] = detail[k];
             if (r.best != null) row.best = Number(r.best);
             row.at = at;
-            t[r.kind] = row;
+            t[kind] = row;
             t.last = Math.max(t.last || 0, at);
             changed++;
           });

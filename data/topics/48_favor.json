@@ -1,197 +1,239 @@
 {
-  "num": 48,
-  "id": "favor",
-  "title_ko": "부탁하기",
-  "title_en": "Asking a Favor",
-  "emoji": "🙋",
-  "category": "감정",
-  "color": "#E0F2FE",
-  "ink": "#0369A1",
-  "active": true,
-  "sentence_count": 30,
-  "icon": "assets/icons/topic_48.png",
-  "img_dir": "assets/img/favor",
-  "audio_dir": "assets/audio/favor",
-  "sentences": [
-    {
-      "idx": 1,
-      "img": "01.jpg",
-      "en": "Could you do me a favor?",
-      "ko": "부탁 하나 들어줄 수 있어?"
-    },
-    {
-      "idx": 2,
-      "img": "02.jpg",
-      "en": "Can I ask you for a small favor?",
-      "ko": "작은 부탁 하나 해도 될까?"
-    },
-    {
-      "idx": 3,
-      "img": "03.jpg",
-      "en": "Would you mind opening the window?",
-      "ko": "창문 좀 열어 줄래요?"
-    },
-    {
-      "idx": 4,
-      "img": "04.jpg",
-      "en": "Could you turn down the TV a little?",
-      "ko": "TV 소리 좀 줄여 줄래?"
-    },
-    {
-      "idx": 5,
-      "img": "05.jpg",
-      "en": "Could you watch my bag for a minute?",
-      "ko": "내 가방 잠깐만 봐 줄래?"
-    },
-    {
-      "idx": 6,
-      "img": "06.jpg",
-      "en": "Could you hand me a napkin?",
-      "ko": "냅킨 좀 건네줄래?"
-    },
-    {
-      "idx": 7,
-      "img": "07.jpg",
-      "en": "Can I borrow your umbrella?",
-      "ko": "우산 좀 빌릴 수 있어?"
-    },
-    {
-      "idx": 8,
-      "img": "08.jpg",
-      "en": "Could I borrow your charger for ten minutes?",
-      "ko": "충전기 10분만 빌려도 될까?"
-    },
-    {
-      "idx": 9,
-      "img": "09.jpg",
-      "en": "Could you help me carry these boxes upstairs?",
-      "ko": "이 상자들 위층으로 옮기는 것 좀 도와줄래?"
-    },
-    {
-      "idx": 10,
-      "img": "10.jpg",
-      "en": "Would you mind saving my seat?",
-      "ko": "내 자리 좀 맡아 줄래요?"
-    },
-    {
-      "idx": 11,
-      "img": "11.jpg",
-      "en": "Could you let me know when you're free?",
-      "ko": "시간 될 때 알려 줄래?"
-    },
-    {
-      "idx": 12,
-      "img": "12.jpg",
-      "en": "Can you keep a secret?",
-      "ko": "비밀 지켜 줄 수 있어?"
-    },
-    {
-      "idx": 13,
-      "img": "13.jpg",
-      "en": "Could you remind me to call my mom tonight?",
-      "ko": "오늘 밤에 엄마한테 전화하라고 알려 줄래?"
-    },
-    {
-      "idx": 14,
-      "img": "14.jpg",
-      "en": "Would you mind walking me home?",
-      "ko": "집까지 같이 걸어 줄래요?"
-    },
-    {
-      "idx": 15,
-      "img": "15.jpg",
-      "en": "Could you help me with my move on Saturday?",
-      "ko": "이번 토요일 이사 좀 도와줄래?"
-    },
-    {
-      "idx": 16,
-      "img": "16.jpg",
-      "en": "Can you pick up some milk on your way home?",
-      "ko": "집에 오는 길에 우유 좀 사다 줄래?"
-    },
-    {
-      "idx": 17,
-      "img": "17.jpg",
-      "en": "Could you water my plants while I'm away?",
-      "ko": "내가 없는 동안 화분에 물 좀 줘 줄래?"
-    },
-    {
-      "idx": 18,
-      "img": "18.jpg",
-      "en": "Would you mind feeding my cat this weekend?",
-      "ko": "이번 주말에 고양이 밥 좀 줘 줄래요?"
-    },
-    {
-      "idx": 19,
-      "img": "19.jpg",
-      "en": "Could you give me a ride to the station?",
-      "ko": "역까지 태워 줄래?"
-    },
-    {
-      "idx": 20,
-      "img": "20.jpg",
-      "en": "Can you wait a little longer?",
-      "ko": "조금만 더 기다려 줄래?"
-    },
-    {
-      "idx": 21,
-      "img": "21.jpg",
-      "en": "It's too noisy. I can't hear you.",
-      "ko": "너무 시끄러워서 잘 안 들려."
-    },
-    {
-      "idx": 22,
-      "img": "22.jpg",
-      "en": "Is it okay if I use your bathroom?",
-      "ko": "화장실 좀 써도 될까요?"
-    },
-    {
-      "idx": 23,
-      "img": "23.jpg",
-      "en": "Mind if I sit here with you?",
-      "ko": "여기 같이 앉아도 될까요?"
-    },
-    {
-      "idx": 24,
-      "img": "24.jpg",
-      "en": "Could you check my essay?",
-      "ko": "내 에세이 좀 봐 줄래?"
-    },
-    {
-      "idx": 25,
-      "img": "25.jpg",
-      "en": "Would you mind explaining that one more time?",
-      "ko": "그거 한 번만 더 설명해 줄래요?"
-    },
-    {
-      "idx": 26,
-      "img": "26.jpg",
-      "en": "Could you hold the elevator, please?",
-      "ko": "엘리베이터 좀 잡아 줘요!"
-    },
-    {
-      "idx": 27,
-      "img": "27.jpg",
-      "en": "Can you cover my shift tomorrow?",
-      "ko": "내일 내 근무 대신 맡아 줄래?"
-    },
-    {
-      "idx": 28,
-      "img": "28.jpg",
-      "en": "Could you keep it down a bit?",
-      "ko": "조금만 조용히 해 줄래?"
-    },
-    {
-      "idx": 29,
-      "img": "29.jpg",
-      "en": "Could you give me some advice?",
-      "ko": "조언 좀 해 줄래?"
-    },
-    {
-      "idx": 30,
-      "img": "30.jpg",
-      "en": "Thanks in advance for your help.",
-      "ko": "미리 고마워."
-    }
-  ]
+ "num": 48,
+ "id": "favor",
+ "title_ko": "부탁하기",
+ "title_en": "Asking a Favor",
+ "emoji": "🙋",
+ "category": "감정",
+ "color": "#E0F2FE",
+ "ink": "#0369A1",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_48.png",
+ "img_dir": "assets/img/favor",
+ "audio_dir": "assets/audio/favor",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Could you do me a favor?",
+   "ko": "부탁 하나 들어줄 수 있어?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Can I ask you for a small favor?",
+   "ko": "작은 부탁 하나 해도 될까?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Would you mind opening the window?",
+   "ko": "창문 좀 열어 줄래요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Could you turn down the TV a little?",
+   "ko": "TV 소리 좀 줄여 줄래?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Could you watch my bag for a minute?",
+   "ko": "내 가방 잠깐만 봐 줄래?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Could you hand me a napkin?",
+   "ko": "냅킨 좀 건네줄래?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Can I borrow your umbrella?",
+   "ko": "우산 좀 빌릴 수 있어?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Could I borrow your charger for ten minutes?",
+   "ko": "충전기 10분만 빌려도 될까?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Could you help me carry these boxes upstairs?",
+   "ko": "이 상자들 위층으로 옮기는 것 좀 도와줄래?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Would you mind saving my seat?",
+   "ko": "내 자리 좀 맡아 줄래요?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Could you let me know when you're free?",
+   "ko": "시간 될 때 알려 줄래?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Can you keep a secret?",
+   "ko": "비밀 지켜 줄 수 있어?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Could you remind me to call my mom tonight?",
+   "ko": "오늘 밤에 엄마한테 전화하라고 알려 줄래?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Would you mind walking me home?",
+   "ko": "집까지 같이 걸어 줄래요?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Could you help me with my move on Saturday?",
+   "ko": "이번 토요일 이사 좀 도와줄래?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Can you pick up some milk on your way home?",
+   "ko": "집에 오는 길에 우유 좀 사다 줄래?"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Could you water my plants while I'm away?",
+   "ko": "내가 없는 동안 화분에 물 좀 줘 줄래?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "Would you mind feeding my cat this weekend?",
+   "ko": "이번 주말에 고양이 밥 좀 줘 줄래요?"
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Could you give me a ride to the station?",
+   "ko": "역까지 태워 줄래?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Can you wait a little longer?",
+   "ko": "조금만 더 기다려 줄래?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "It's too noisy. I can't hear you.",
+   "ko": "너무 시끄러워서 잘 안 들려."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Is it okay if I use your bathroom?",
+   "ko": "화장실 좀 써도 될까요?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Mind if I sit here with you?",
+   "ko": "여기 같이 앉아도 될까요?"
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Could you check my essay?",
+   "ko": "내 에세이 좀 봐 줄래?"
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Would you mind explaining that one more time?",
+   "ko": "그거 한 번만 더 설명해 줄래요?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Could you hold the elevator, please?",
+   "ko": "엘리베이터 좀 잡아 줘요!"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Can you cover my shift tomorrow?",
+   "ko": "내일 내 근무 대신 맡아 줄래?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Could you keep it down a bit?",
+   "ko": "조금만 조용히 해 줄래?"
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Could you give me some advice?",
+   "ko": "조언 좀 해 줄래?"
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Thanks in advance for your help.",
+   "ko": "미리 고마워."
+  }
+ ],
+ "qa_pairs": [
+  {
+   "ask": "after",
+   "anchor": 2,
+   "answer": 3
+  },
+  {
+   "ask": "after",
+   "anchor": 10,
+   "answer": 5
+  },
+  {
+   "ask": "after",
+   "anchor": 7,
+   "answer": 8
+  },
+  {
+   "ask": "after",
+   "anchor": 9,
+   "answer": 15
+  },
+  {
+   "ask": "after",
+   "anchor": 17,
+   "answer": 18
+  },
+  {
+   "ask": "after",
+   "anchor": 23,
+   "answer": 10
+  },
+  {
+   "ask": "after",
+   "anchor": 24,
+   "answer": 25
+  },
+  {
+   "ask": "after",
+   "anchor": 1,
+   "answer": 29
+  }
+ ]
 }

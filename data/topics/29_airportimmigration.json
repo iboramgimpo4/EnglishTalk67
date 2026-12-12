@@ -1,197 +1,239 @@
 {
-  "num": 29,
-  "id": "airportimmigration",
-  "title_ko": "공항과 입국 심사",
-  "title_en": "Airport & Immigration",
-  "emoji": "✈️",
-  "category": "여행",
-  "color": "#DCFCE7",
-  "ink": "#15803D",
-  "active": true,
-  "icon": "assets/icons/topic_29.png",
-  "img_dir": "assets/img/airportimmigration",
-  "audio_dir": "assets/audio/airportimmigration",
-  "sentence_count": 30,
-  "sentences": [
-    {
-      "idx": 1,
-      "img": "01.jpg",
-      "en": "Where is the check-in counter for this flight?",
-      "ko": "이 항공편 체크인 카운터는 어디에 있나요?"
-    },
-    {
-      "idx": 2,
-      "img": "02.jpg",
-      "en": "I would like to check in for my flight.",
-      "ko": "제 항공편 체크인하고 싶어요."
-    },
-    {
-      "idx": 3,
-      "img": "03.jpg",
-      "en": "I have two bags to check.",
-      "ko": "부칠 가방이 두 개 있어요."
-    },
-    {
-      "idx": 4,
-      "img": "04.jpg",
-      "en": "Is my bag too heavy?",
-      "ko": "제 가방이 무게가 넘나요?"
-    },
-    {
-      "idx": 5,
-      "img": "05.jpg",
-      "en": "Can I have a window seat, please?",
-      "ko": "창가 자리로 주시겠어요?"
-    },
-    {
-      "idx": 6,
-      "img": "06.jpg",
-      "en": "Which gate does this flight leave from?",
-      "ko": "이 비행기는 몇 번 게이트에서 출발하나요?"
-    },
-    {
-      "idx": 7,
-      "img": "07.jpg",
-      "en": "What time does boarding start?",
-      "ko": "탑승은 몇 시에 시작하나요?"
-    },
-    {
-      "idx": 8,
-      "img": "08.jpg",
-      "en": "Where is the security check?",
-      "ko": "보안 검색대가 어디에 있나요?"
-    },
-    {
-      "idx": 9,
-      "img": "09.jpg",
-      "en": "Do I have to take off my shoes?",
-      "ko": "신발을 벗어야 하나요?"
-    },
-    {
-      "idx": 10,
-      "img": "10.jpg",
-      "en": "Is the flight on time?",
-      "ko": "비행기 정시에 출발하나요?"
-    },
-    {
-      "idx": 11,
-      "img": "11.jpg",
-      "en": "My flight is delayed by an hour.",
-      "ko": "제 비행기가 한 시간 지연됐어요."
-    },
-    {
-      "idx": 12,
-      "img": "12.jpg",
-      "en": "I think this is my seat.",
-      "ko": "제 자리인 것 같아요."
-    },
-    {
-      "idx": 13,
-      "img": "13.jpg",
-      "en": "Where is the baggage claim?",
-      "ko": "수하물 찾는 곳이 어디에 있나요?"
-    },
-    {
-      "idx": 14,
-      "img": "14.jpg",
-      "en": "Where can I find a luggage cart?",
-      "ko": "짐 카트는 어디에 있나요?"
-    },
-    {
-      "idx": 15,
-      "img": "15.jpg",
-      "en": "My suitcase did not come out.",
-      "ko": "제 캐리어가 안 나왔어요."
-    },
-    {
-      "idx": 16,
-      "img": "16.jpg",
-      "en": "Where do I go for immigration?",
-      "ko": "입국 심사는 어디로 가야 하나요?"
-    },
-    {
-      "idx": 17,
-      "img": "17.jpg",
-      "en": "Is this the line for foreign visitors?",
-      "ko": "이 줄이 외국인 방문객 줄인가요?"
-    },
-    {
-      "idx": 18,
-      "img": "18.jpg",
-      "en": "Here is my passport.",
-      "ko": "여기 제 여권입니다."
-    },
-    {
-      "idx": 19,
-      "img": "19.jpg",
-      "en": "I am here for sightseeing.",
-      "ko": "관광하러 왔습니다."
-    },
-    {
-      "idx": 20,
-      "img": "20.jpg",
-      "en": "I will stay for ten days.",
-      "ko": "열흘 동안 머물 예정입니다."
-    },
-    {
-      "idx": 21,
-      "img": "21.jpg",
-      "en": "I am staying at a hotel in the city.",
-      "ko": "시내 호텔에 머물 예정입니다."
-    },
-    {
-      "idx": 22,
-      "img": "22.jpg",
-      "en": "Here is my hotel booking.",
-      "ko": "여기 호텔 예약 확인서입니다."
-    },
-    {
-      "idx": 23,
-      "img": "23.jpg",
-      "en": "I have a return ticket.",
-      "ko": "돌아가는 항공권이 있습니다."
-    },
-    {
-      "idx": 24,
-      "img": "24.jpg",
-      "en": "I am traveling with my family.",
-      "ko": "가족과 함께 여행하고 있습니다."
-    },
-    {
-      "idx": 25,
-      "img": "25.jpg",
-      "en": "I have nothing to declare.",
-      "ko": "세관에 신고할 물건이 없습니다."
-    },
-    {
-      "idx": 26,
-      "img": "26.jpg",
-      "en": "Where can I get a landing card?",
-      "ko": "입국 카드는 어디서 받을 수 있나요?"
-    },
-    {
-      "idx": 27,
-      "img": "27.jpg",
-      "en": "Where should I put my fingers?",
-      "ko": "지문은 어디에 찍어야 하나요?"
-    },
-    {
-      "idx": 28,
-      "img": "28.jpg",
-      "en": "Where do I pick up my bags?",
-      "ko": "짐은 어디서 찾나요?"
-    },
-    {
-      "idx": 29,
-      "img": "29.jpg",
-      "en": "Do I need to open my bag?",
-      "ko": "가방을 열어야 하나요?"
-    },
-    {
-      "idx": 30,
-      "img": "30.jpg",
-      "en": "I am here on business.",
-      "ko": "일 때문에 왔습니다."
-    }
-  ]
+ "num": 29,
+ "id": "airportimmigration",
+ "title_ko": "공항과 입국 심사",
+ "title_en": "Airport & Immigration",
+ "emoji": "✈️",
+ "category": "여행",
+ "color": "#DCFCE7",
+ "ink": "#15803D",
+ "active": true,
+ "icon": "assets/icons/topic_29.png",
+ "img_dir": "assets/img/airportimmigration",
+ "audio_dir": "assets/audio/airportimmigration",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Where is the check-in counter for this flight?",
+   "ko": "이 항공편 체크인 카운터는 어디에 있나요?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "I would like to check in for my flight.",
+   "ko": "제 항공편 체크인하고 싶어요."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "I have two bags to check.",
+   "ko": "부칠 가방이 두 개 있어요."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Is my bag too heavy?",
+   "ko": "제 가방이 무게가 넘나요?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Can I have a window seat, please?",
+   "ko": "창가 자리로 주시겠어요?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Which gate does this flight leave from?",
+   "ko": "이 비행기는 몇 번 게이트에서 출발하나요?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "What time does boarding start?",
+   "ko": "탑승은 몇 시에 시작하나요?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Where is the security check?",
+   "ko": "보안 검색대가 어디에 있나요?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Do I have to take off my shoes?",
+   "ko": "신발을 벗어야 하나요?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Is the flight on time?",
+   "ko": "비행기 정시에 출발하나요?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "My flight is delayed by an hour.",
+   "ko": "제 비행기가 한 시간 지연됐어요."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "I think this is my seat.",
+   "ko": "제 자리인 것 같아요."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Where is the baggage claim?",
+   "ko": "수하물 찾는 곳이 어디에 있나요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Where can I find a luggage cart?",
+   "ko": "짐 카트는 어디에 있나요?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "My suitcase did not come out.",
+   "ko": "제 캐리어가 안 나왔어요."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Where do I go for immigration?",
+   "ko": "입국 심사는 어디로 가야 하나요?"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Is this the line for foreign visitors?",
+   "ko": "이 줄이 외국인 방문객 줄인가요?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "Here is my passport.",
+   "ko": "여기 제 여권입니다."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "I am here for sightseeing.",
+   "ko": "관광하러 왔습니다."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "I will stay for ten days.",
+   "ko": "열흘 동안 머물 예정입니다."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "I am staying at a hotel in the city.",
+   "ko": "시내 호텔에 머물 예정입니다."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Here is my hotel booking.",
+   "ko": "여기 호텔 예약 확인서입니다."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "I have a return ticket.",
+   "ko": "돌아가는 항공권이 있습니다."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "I am traveling with my family.",
+   "ko": "가족과 함께 여행하고 있습니다."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "I have nothing to declare.",
+   "ko": "세관에 신고할 물건이 없습니다."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Where can I get a landing card?",
+   "ko": "입국 카드는 어디서 받을 수 있나요?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Where should I put my fingers?",
+   "ko": "지문은 어디에 찍어야 하나요?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Where do I pick up my bags?",
+   "ko": "짐은 어디서 찾나요?"
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Do I need to open my bag?",
+   "ko": "가방을 열어야 하나요?"
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "I am here on business.",
+   "ko": "일 때문에 왔습니다."
+  }
+ ],
+ "qa_pairs": [
+  {
+   "ask": "after",
+   "anchor": 1,
+   "answer": 2
+  },
+  {
+   "ask": "after",
+   "anchor": 2,
+   "answer": 3
+  },
+  {
+   "ask": "after",
+   "anchor": 3,
+   "answer": 4
+  },
+  {
+   "ask": "after",
+   "anchor": 8,
+   "answer": 9
+  },
+  {
+   "ask": "after",
+   "anchor": 17,
+   "answer": 18
+  },
+  {
+   "ask": "after",
+   "anchor": 19,
+   "answer": 20
+  },
+  {
+   "ask": "after",
+   "anchor": 21,
+   "answer": 22
+  },
+  {
+   "ask": "after",
+   "anchor": 24,
+   "answer": 25
+  }
+ ]
 }

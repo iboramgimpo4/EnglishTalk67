@@ -78,6 +78,25 @@ def main():
             if not (s.get("en") or "").strip() or not (s.get("ko") or "").strip():
                 bad(f"{tid}: {k}번째 문장 빈 값")
 
+        # 앞·뒤 대화 맞히기(qa_pairs): 토픽마다 8쌍 이상, 문장 번호·중복 확인
+        pairs = t.get("qa_pairs") or []
+        if len(pairs) < 8:
+            bad(f"{tid}: qa_pairs {len(pairs)}쌍 (8쌍 이상이어야 함)")
+        seen_pairs = set()
+        for pr in pairs:
+            a, b, ask = pr.get("anchor"), pr.get("answer"), pr.get("ask")
+            if ask not in ("after", "before"):
+                bad(f"{tid}: qa_pairs ask 값 이상 {ask}")
+            if not (isinstance(a, int) and isinstance(b, int) and 1 <= a <= 30 and 1 <= b <= 30):
+                bad(f"{tid}: qa_pairs 문장 번호 이상 {a}→{b}")
+            elif a == b:
+                bad(f"{tid}: qa_pairs 같은 문장끼리 {a}")
+            else:
+                key = tuple(sorted((a, b)))
+                if key in seen_pairs:
+                    bad(f"{tid}: qa_pairs 중복 짝 {a}↔{b}")
+                seen_pairs.add(key)
+
         img_dir = os.path.join(ROOT, t["img_dir"])
         aud_dir = os.path.join(ROOT, t["audio_dir"])
         seen_dirs.add(os.path.basename(img_dir))
@@ -146,8 +165,10 @@ def main():
         if t["icon"] not in imgs:
             bad(f"images.js 에 아이콘 {t['icon']} 없음")
 
+    pair_n = sum(len(t.get("qa_pairs") or []) for t in topics)
     print(f"토픽 {len(topics)}개 / 사진 {photo_n}장 / 문장 음원 {audio_n}개 / "
-          f"아이콘 {len(topics)}장 / 제목 음원 {len(topics)}개 / images.js {len(imgs)}장")
+          f"아이콘 {len(topics)}장 / 제목 음원 {len(topics)}개 / images.js {len(imgs)}장 / "
+          f"qa_pairs {pair_n}쌍")
     if problems:
         print(f"\n문제 {len(problems)}건")
         for m in problems[:40]:

@@ -572,6 +572,79 @@ img{display:block;max-width:100%}
 .name-row input:focus{outline:2px solid var(--blue-100);border-color:var(--blue)}
 .tiny-note{font-size:10.5px;color:#9ca3af;margin-top:12px;line-height:1.45}
 
+/* ── 구문 연습: 시작하기 · 이어서 · 게임 시작 ─────────── */
+.practice-top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:12px}
+.btn-start,.btn-resume{
+  display:flex;align-items:center;gap:14px;text-align:left;
+  padding:16px 20px;border-radius:22px;color:#fff;
+  background:linear-gradient(180deg,#3b82f6,#1d4ed8);
+  box-shadow:0 12px 26px rgba(37,99,235,.28);
+  transition:transform .15s ease, box-shadow .15s ease;
+}
+.btn-start:hover,.btn-resume:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(37,99,235,.34)}
+.btn-start .bs-ico,.btn-resume .bs-ico{
+  width:46px;height:46px;flex:0 0 auto;display:grid;place-items:center;border-radius:50%;
+  background:rgba(255,255,255,.18);font-size:18px;
+}
+.btn-start .bs-text,.btn-resume .bs-text{display:flex;flex-direction:column;gap:2px;min-width:0}
+.btn-start b,.btn-resume b{font-size:19px;font-weight:900;letter-spacing:-.02em}
+.btn-start i,.btn-resume i{font-style:normal;font-size:12px;font-weight:700;color:rgba(255,255,255,.85);line-height:1.35}
+.btn-start.on{background:linear-gradient(180deg,#334155,#0f172a);box-shadow:0 12px 26px rgba(15,23,42,.28)}
+.btn-resume{background:linear-gradient(180deg,#0ea5e9,#0369a1);box-shadow:0 12px 26px rgba(3,105,161,.28)}
+.game-cta{
+  display:flex;flex-direction:column;justify-content:center;gap:6px;padding:14px;
+  border-radius:22px;background:#fff;border:1px solid var(--line-2);box-shadow:var(--shadow-sm);
+}
+.btn-game{
+  padding:14px 18px;border-radius:16px;font-size:15px;font-weight:900;letter-spacing:-.02em;
+  background:#eef2ff;color:var(--blue-dark);border:1px solid var(--blue-100);
+  transition:.16s ease;
+}
+.btn-game:hover{background:var(--blue-100)}
+.btn-game.main{
+  background:linear-gradient(180deg,#f59e0b,#d97706);color:#fff;border-color:transparent;
+  font-size:19px;padding:18px;box-shadow:0 12px 26px rgba(217,119,6,.32);
+  animation:breathe 2.2s ease-in-out infinite;
+}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.02)}}
+.game-cta-note{font-size:11px;font-weight:700;color:var(--muted);line-height:1.4;text-align:center;word-break:keep-all}
+.practice-top + .practice{margin-top:14px}
+
+/* ── 게임 2. 앞·뒤 대화 맞히기 ───────────────────────── */
+.reply-wrap{display:flex;flex-direction:column;gap:14px;flex:1}
+.reply-head{
+  display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:16px;align-items:stretch;
+  background:#fff;border:1px solid var(--line-2);border-radius:var(--r-lg);padding:14px;box-shadow:var(--shadow-sm);
+}
+.reply-photo{position:relative;margin:0;border-radius:16px;overflow:hidden;background:#e8eef7;aspect-ratio:4/3;min-height:130px}
+.reply-anchor{display:flex;flex-direction:column;gap:8px;min-width:0;justify-content:center}
+.reply-tag{align-self:flex-start;font-size:12px;font-weight:900;color:#fff;background:var(--blue);padding:5px 11px;border-radius:999px}
+.reply-en{margin:0;font-size:clamp(17px,2vw,22px);font-weight:800;line-height:1.35;color:var(--ink);letter-spacing:-.01em;word-break:keep-all}
+.reply-en .hl{color:var(--blue);font-weight:900}
+.reply-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.reply-tools .btn-play{flex:0 0 auto;width:auto;padding:10px 16px}
+.reply-tools .ko-toggle{margin:0}
+.reply-ko{margin:0;font-size:13px;color:var(--muted);line-height:1.5;word-break:keep-all}
+.reply-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;flex:1}
+.rcard{
+  position:relative;display:flex;align-items:center;gap:12px;text-align:left;
+  padding:10px 12px;border-radius:18px;background:#fff;border:1px solid var(--line-2);
+  box-shadow:var(--shadow-sm);transition:.15s ease;min-height:96px;
+}
+.rcard:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.rcard-photo{position:relative;width:104px;height:78px;flex:0 0 auto;border-radius:12px;overflow:hidden;background:#e8eef7}
+.rcard-photo .photo-ph{position:absolute;inset:0;display:flex}
+.rcard-photo .pp-emoji{font-size:30px}
+.rcard-photo .pp-label{display:none}
+.rcard-en{flex:1;font-size:14px;font-weight:700;line-height:1.35;color:var(--ink);letter-spacing:-.01em;word-break:keep-all}
+.rcard-en .hl{color:var(--blue);font-weight:900}
+.rcard .qmark{position:absolute;right:8px;top:8px;width:24px;height:24px;border-radius:50%;display:none;place-items:center;color:#fff;font-size:13px;font-weight:900}
+.rcard.correct{outline:3px solid var(--ok);outline-offset:-3px}
+.rcard.wrong{outline:3px solid var(--bad);outline-offset:-3px;opacity:.9}
+.rcard.correct .qmark{display:grid;background:var(--ok)}
+.rcard.wrong .qmark{display:grid;background:var(--bad)}
+.rcard.dim{opacity:.45}
+
 /* ── 반응형 ──────────────────────────────────────────── */
 @media (min-width:520px){
   .topic-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -619,6 +692,16 @@ img{display:block;max-width:100%}
   .find-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .quiz-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
   .autobar{bottom:calc(8px + var(--safe-b));gap:10px;padding:10px 12px;flex-wrap:wrap}
+  .practice-top{grid-template-columns:minmax(0,1fr)}
+  .btn-start,.btn-resume{padding:13px 16px;border-radius:18px;gap:11px}
+  .btn-start b,.btn-resume b{font-size:17px}
+  .btn-start .bs-ico,.btn-resume .bs-ico{width:40px;height:40px;font-size:16px}
+  .btn-game.main{font-size:17px;padding:15px}
+  .reply-head{grid-template-columns:minmax(0,1fr);padding:10px;gap:12px}
+  .reply-photo{aspect-ratio:16/9;min-height:104px}
+  .reply-options{grid-template-columns:minmax(0,1fr);gap:10px}
+  .rcard{min-height:0;padding:9px 10px;gap:10px}
+  .rcard-photo{width:84px;height:62px}
   .auto-count{width:44px;height:44px;font-size:17px}
   .auto-btns{width:100%;justify-content:flex-end}
   .auto-btns .btn-ghost{padding:7px 10px;font-size:11.5px}

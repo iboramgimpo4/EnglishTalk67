@@ -1,197 +1,239 @@
 {
-  "num": 64,
-  "id": "karaoke",
-  "title_ko": "노래방",
-  "title_en": "Karaoke",
-  "emoji": "🎶",
-  "category": "여가",
-  "color": "#CCFBF1",
-  "ink": "#0F766E",
-  "active": true,
-  "sentence_count": 30,
-  "icon": "assets/icons/topic_64.png",
-  "img_dir": "assets/img/karaoke",
-  "audio_dir": "assets/audio/karaoke",
-  "sentences": [
-    {
-      "idx": 1,
-      "img": "01.jpg",
-      "en": "Let's go to a karaoke room after dinner.",
-      "ko": "저녁 먹고 노래방 가자."
-    },
-    {
-      "idx": 2,
-      "img": "02.jpg",
-      "en": "Do you know a good karaoke place near here?",
-      "ko": "이 근처에 괜찮은 노래방 알아?"
-    },
-    {
-      "idx": 3,
-      "img": "03.jpg",
-      "en": "How much is it per hour?",
-      "ko": "한 시간에 얼마예요?"
-    },
-    {
-      "idx": 4,
-      "img": "04.jpg",
-      "en": "Do you have a room for four people?",
-      "ko": "네 명 들어갈 방 있어요?"
-    },
-    {
-      "idx": 5,
-      "img": "05.jpg",
-      "en": "We'd like a room for two hours, please.",
-      "ko": "두 시간짜리 방으로 주세요."
-    },
-    {
-      "idx": 6,
-      "img": "06.jpg",
-      "en": "The remote is on the table.",
-      "ko": "리모컨은 테이블 위에 있어."
-    },
-    {
-      "idx": 7,
-      "img": "07.jpg",
-      "en": "How do I search for a song?",
-      "ko": "노래는 어떻게 검색해?"
-    },
-    {
-      "idx": 8,
-      "img": "08.jpg",
-      "en": "Can you put in a song for me?",
-      "ko": "내 노래 하나 넣어 줄래?"
-    },
-    {
-      "idx": 9,
-      "img": "09.jpg",
-      "en": "I'll sing this one first.",
-      "ko": "이거 먼저 부를게."
-    },
-    {
-      "idx": 10,
-      "img": "10.jpg",
-      "en": "This song is too high for me.",
-      "ko": "이 노래는 나한테 너무 높아."
-    },
-    {
-      "idx": 11,
-      "img": "11.jpg",
-      "en": "Can you lower the key for me?",
-      "ko": "키 좀 낮춰 줄래?"
-    },
-    {
-      "idx": 12,
-      "img": "12.jpg",
-      "en": "Turn up the microphone, please.",
-      "ko": "마이크 소리 좀 키워 주세요."
-    },
-    {
-      "idx": 13,
-      "img": "13.jpg",
-      "en": "Is there a tambourine?",
-      "ko": "탬버린 있어?"
-    },
-    {
-      "idx": 14,
-      "img": "14.jpg",
-      "en": "Let's sing a duet together.",
-      "ko": "같이 듀엣곡 부르자."
-    },
-    {
-      "idx": 15,
-      "img": "15.jpg",
-      "en": "You have such a nice voice.",
-      "ko": "너 목소리 정말 좋다."
-    },
-    {
-      "idx": 16,
-      "img": "16.jpg",
-      "en": "I only know the chorus.",
-      "ko": "나 후렴만 알아."
-    },
-    {
-      "idx": 17,
-      "img": "17.jpg",
-      "en": "The lyrics are on the screen.",
-      "ko": "가사가 화면에 나와 있어."
-    },
-    {
-      "idx": 18,
-      "img": "18.jpg",
-      "en": "My score was ninety-five points.",
-      "ko": "내 점수 95점 나왔어."
-    },
-    {
-      "idx": 19,
-      "img": "19.jpg",
-      "en": "I can't hit the high note.",
-      "ko": "나는 고음이 안 올라가."
-    },
-    {
-      "idx": 20,
-      "img": "20.jpg",
-      "en": "Let's take a short break and grab a snack.",
-      "ko": "잠깐 쉬면서 간식 좀 먹자."
-    },
-    {
-      "idx": 21,
-      "img": "21.jpg",
-      "en": "Can we order snacks here?",
-      "ko": "여기서 안주 주문할 수 있어?"
-    },
-    {
-      "idx": 22,
-      "img": "22.jpg",
-      "en": "One more song and then we go.",
-      "ko": "한 곡만 더 부르고 가자."
-    },
-    {
-      "idx": 23,
-      "img": "23.jpg",
-      "en": "Can we extend our time by thirty minutes?",
-      "ko": "30분만 연장할 수 있어요?"
-    },
-    {
-      "idx": 24,
-      "img": "24.jpg",
-      "en": "It's your turn now.",
-      "ko": "이제 네 차례야."
-    },
-    {
-      "idx": 25,
-      "img": "25.jpg",
-      "en": "Don't look at me, just sing!",
-      "ko": "쳐다보지 말고 그냥 불러!"
-    },
-    {
-      "idx": 26,
-      "img": "26.jpg",
-      "en": "That was the best song of the night.",
-      "ko": "오늘 최고의 곡이었어."
-    },
-    {
-      "idx": 27,
-      "img": "27.jpg",
-      "en": "My throat hurts from singing.",
-      "ko": "노래 불렀더니 목이 아파."
-    },
-    {
-      "idx": 28,
-      "img": "28.jpg",
-      "en": "Let's take a photo in the room.",
-      "ko": "방에서 사진 찍자."
-    },
-    {
-      "idx": 29,
-      "img": "29.jpg",
-      "en": "What time does this place close?",
-      "ko": "여기 몇 시에 문 닫아요?"
-    },
-    {
-      "idx": 30,
-      "img": "30.jpg",
-      "en": "I want to come back here next week.",
-      "ko": "다음 주에 또 오고 싶다."
-    }
-  ]
+ "num": 64,
+ "id": "karaoke",
+ "title_ko": "노래방",
+ "title_en": "Karaoke",
+ "emoji": "🎶",
+ "category": "여가",
+ "color": "#CCFBF1",
+ "ink": "#0F766E",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_64.png",
+ "img_dir": "assets/img/karaoke",
+ "audio_dir": "assets/audio/karaoke",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Let's go to a karaoke room after dinner.",
+   "ko": "저녁 먹고 노래방 가자."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Do you know a good karaoke place near here?",
+   "ko": "이 근처에 괜찮은 노래방 알아?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "How much is it per hour?",
+   "ko": "한 시간에 얼마예요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Do you have a room for four people?",
+   "ko": "네 명 들어갈 방 있어요?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "We'd like a room for two hours, please.",
+   "ko": "두 시간짜리 방으로 주세요."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "The remote is on the table.",
+   "ko": "리모컨은 테이블 위에 있어."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "How do I search for a song?",
+   "ko": "노래는 어떻게 검색해?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Can you put in a song for me?",
+   "ko": "내 노래 하나 넣어 줄래?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "I'll sing this one first.",
+   "ko": "이거 먼저 부를게."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "This song is too high for me.",
+   "ko": "이 노래는 나한테 너무 높아."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Can you lower the key for me?",
+   "ko": "키 좀 낮춰 줄래?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Turn up the microphone, please.",
+   "ko": "마이크 소리 좀 키워 주세요."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Is there a tambourine?",
+   "ko": "탬버린 있어?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Let's sing a duet together.",
+   "ko": "같이 듀엣곡 부르자."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "You have such a nice voice.",
+   "ko": "너 목소리 정말 좋다."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "I only know the chorus.",
+   "ko": "나 후렴만 알아."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "The lyrics are on the screen.",
+   "ko": "가사가 화면에 나와 있어."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "My score was ninety-five points.",
+   "ko": "내 점수 95점 나왔어."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "I can't hit the high note.",
+   "ko": "나는 고음이 안 올라가."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Let's take a short break and grab a snack.",
+   "ko": "잠깐 쉬면서 간식 좀 먹자."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "Can we order snacks here?",
+   "ko": "여기서 안주 주문할 수 있어?"
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "One more song and then we go.",
+   "ko": "한 곡만 더 부르고 가자."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Can we extend our time by thirty minutes?",
+   "ko": "30분만 연장할 수 있어요?"
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "It's your turn now.",
+   "ko": "이제 네 차례야."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Don't look at me, just sing!",
+   "ko": "쳐다보지 말고 그냥 불러!"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "That was the best song of the night.",
+   "ko": "오늘 최고의 곡이었어."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "My throat hurts from singing.",
+   "ko": "노래 불렀더니 목이 아파."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Let's take a photo in the room.",
+   "ko": "방에서 사진 찍자."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "What time does this place close?",
+   "ko": "여기 몇 시에 문 닫아요?"
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "I want to come back here next week.",
+   "ko": "다음 주에 또 오고 싶다."
+  }
+ ],
+ "qa_pairs": [
+  {
+   "ask": "after",
+   "anchor": 1,
+   "answer": 2
+  },
+  {
+   "ask": "after",
+   "anchor": 3,
+   "answer": 4
+  },
+  {
+   "ask": "after",
+   "anchor": 10,
+   "answer": 11
+  },
+  {
+   "ask": "after",
+   "anchor": 14,
+   "answer": 15
+  },
+  {
+   "ask": "after",
+   "anchor": 20,
+   "answer": 21
+  },
+  {
+   "ask": "after",
+   "anchor": 22,
+   "answer": 23
+  },
+  {
+   "ask": "after",
+   "anchor": 24,
+   "answer": 25
+  },
+  {
+   "ask": "after",
+   "anchor": 29,
+   "answer": 30
+  }
+ ]
 }

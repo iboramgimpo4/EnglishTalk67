@@ -346,10 +346,25 @@ def auth_flow(browser):
 
 
 # ══════════════════════════════════════════════════════════════
-# 2. 학생 학습 화면 (데스크톱)
+# 2. 학생 학습 흐름 (데스크톱): 토픽 → 구문 연습 → 게임 1~5
 # ══════════════════════════════════════════════════════════════
+AUDIO_SPY = r"""
+(function () {
+  var A = window.Audio;
+  window.__AUDIO = [];
+  window.Audio = function (src) {
+    window.__AUDIO.push(String(src));
+    return new A(src);
+  };
+  window.Audio.prototype = A.prototype;
+})();
+"""
+
+
 def desktop(browser):
-    ctx, page = new_page(browser, S1, viewport={"width": 1280, "height": 800})
+    # countries 에 아직 연습 기록이 없는 학생(박준호)으로 시작해 '처음 여는 화면'을 본다
+    ctx, page = new_page(browser, S2, viewport={"width": 1280, "height": 800})
+    page.add_init_script(AUDIO_SPY)
 
     page.goto(BASE + "/index.html?fast=1", wait_until="load")
     page.wait_for_selector(".topic-card")
@@ -373,17 +388,29 @@ def desktop(browser):
     page.wait_for_timeout(120)
     shot(page, "01_home_desktop.png")
 
-    # 2. 토픽 메뉴
+    # 2. 토픽 클릭 → 제목 음원과 함께 바로 구문 연습
+    page.evaluate("window.__AUDIO = []")
     page.click('.topic-card[data-topic="countries"]')
-    page.wait_for_selector("#screen-menu:not([hidden])")
-    check("메뉴: 6가지 학습 카드", page.locator(".menu-card").count() == 6, page.locator(".menu-card").count())
-    check("메뉴: 토픽 제목", "주요 30개국" in page.locator("#topicHead").inner_text(), page.locator("#topicHead h2").inner_text())
-    shot(page, "02_menu_desktop.png")
-
-    # 3. 구문 연습
-    page.click('.menu-card[data-mode="practice"]')
     page.wait_for_selector("#screen-practice:not([hidden])")
     page.wait_for_timeout(300)
+    check("토픽 클릭: 6개 메뉴 화면 없이 구문 연습으로 직행",
+          page.locator("#screen-menu").count() == 0 and page.locator("#screen-practice").is_visible(),
+          "screen-menu 없음")
+    title_num = page.evaluate("window.CONV_DATA.topics.filter(t => t.id === 'countries')[0].num")
+    played = page.evaluate("window.__AUDIO")
+    check("토픽 클릭: 토픽 제목 음원 재생",
+          any(f"assets/audio/topics/{title_num:02d}.mp3" in x for x in played),
+          str(played)[:160])
+    check("구문 연습: 화면을 열면 '시작하기' 버튼이 바로 보임",
+          page.locator("#startBtn").is_visible() and "시작하기" in page.locator("#startBtn").inner_text(),
+          page.locator("#startBtn").inner_text().replace("\n", " "))
+    check("구문 연습: '게임 시작' 버튼도 처음부터 활성",
+          page.locator("#gameStart").is_visible() and page.locator("#gameStart").is_enabled()
+          and "게임 시작" in page.locator("#gameStart").inner_text(),
+          page.locator("#gameStart").inner_text())
+    check("구문 연습: 아직 4회 전이라 게임 버튼은 보조 모양",
+          page.evaluate("!document.querySelector('#gameStart').classList.contains('main')"), "보조")
+
     items = page.locator("#pList .sitem").count()
     check("구문연습: 문장 30개 목록", items == 30, f"{items}개")
     en_color = colors(page, "#pEn")
@@ -394,155 +421,220 @@ def desktop(browser):
     check("구문연습: 강조 단어", hl_text.lower() == "the united states", hl_text)
     check("구문연습: 사진·문장 카운터", page.locator("#pPhotoBox").is_visible() and page.locator("#pIdx").inner_text() == "1",
           page.locator("#pIdx").inner_text())
-    page.click("#pList .sitem[data-i='2']")
-    page.wait_for_timeout(250)
-    check("구문연습: 3번 문장 선택", page.locator("#pIdx").inner_text() == "3", page.locator("#pIdx").inner_text())
-    page.click("#pList .sitem[data-i='0']")
-    page.wait_for_timeout(200)
     shot(page, "03_practice_desktop.png")
 
-    # 자동 진행
-    page.click("#autoStart")
-    page.wait_for_timeout(2600)
-    bar_visible = page.locator("#autoBar").is_visible()
-    phase = page.locator("#autoPhase").inner_text()
-    detail = page.locator("#autoDetail").inner_text()
-    check("구문연습: 자동 진행 바", bar_visible and phase in ("LISTEN", "SPEAK"), f"{phase} / {detail}")
+    # 3. 시작하기 → 자동재생(2회 × 2바퀴)
+    page.evaluate("window.__AUDIO = []")
+    page.click("#startBtn")
+    page.wait_for_timeout(700)
+    check("자동재생: 시작하면 진행 바가 뜨고 자동으로 넘어감",
+          page.locator("#autoBar").is_visible()
+          and page.locator("#autoPhase").inner_text() in ("LISTEN", "SPEAK")
+          and page.evaluate("window.App.auto.running === true"),
+          f"{page.locator('#autoPhase').inner_text()} / {page.locator('#autoDetail').inner_text()}")
+    check("자동재생: 시작하기 버튼이 '멈추기'로 바뀜",
+          "멈추기" in page.locator("#startBtn").inner_text(), page.locator("#startBtn").inner_text().replace("\n", " "))
+    moved = page.evaluate("window.App.practice.idx")
     shot(page, "04_auto_desktop.png")
-    page.click("#autoPause")
-    page.wait_for_timeout(200)
-    paused = page.locator("#autoPhase").inner_text() == "PAUSE"
-    check("구문연습: 일시정지", paused, page.locator("#autoPhase").inner_text())
-    page.click("#autoPause")
-    page.wait_for_timeout(200)
 
-    page.click("#autoSkip")
+    # 4. 자동재생 중 문장을 누르면 즉시 멈추고 그 문장을 들려줌
+    target_i = 8
+    page.click(f"#pList .sitem[data-i='{target_i}']")
+    page.wait_for_timeout(220)
+    check("자동재생: 문장을 누르면 즉시 멈춤",
+          page.evaluate("window.App.auto.running === false") and page.locator("#autoBar").is_hidden(),
+          "running=false")
+    check("자동재생: 누른 문장이 선택됨", page.locator("#pIdx").inner_text() == str(target_i + 1),
+          page.locator("#pIdx").inner_text())
+    played = page.evaluate("window.__AUDIO")
+    check("자동재생: 누른 문장 소리 재생",
+          any(f"assets/audio/countries/{target_i + 1:02d}.mp3" in x for x in played), str(played[-2:])[:160])
+    check("자동재생: 멈춘 뒤 '이어서 자동재생' 버튼", page.locator("#resumeBtn").is_visible(),
+          page.locator("#resumeNote").inner_text())
+
+    # 5. 이어서 자동재생
+    page.click("#resumeBtn")
+    page.wait_for_timeout(500)
+    check("이어서 자동재생: 누른 문장부터 다시 진행",
+          page.evaluate("window.App.auto.running === true") and page.locator("#autoBar").is_visible()
+          and page.locator("#resumeBtn").is_hidden(),
+          f"idx={page.evaluate('window.App.auto.cur && window.App.auto.cur.i')}")
+    check("이어서 자동재생: 멈췄던 문장 근처에서 이어짐",
+          page.evaluate("window.App.auto.cur.i") >= target_i, page.evaluate("window.App.auto.cur.i"))
+    page.click("#autoStop")
+    page.wait_for_timeout(200)
+    check("자동재생: 그만하기", page.evaluate("window.App.auto.running === false"), "멈춤")
+
+    # 6. 4회 완주 → 게임 시작 버튼이 메인 버튼으로
+    page.evaluate("window.App.finishAuto()")
     page.wait_for_selector("#modalRoot .modal")
     title = page.locator("#modalRoot .modal h3").inner_text()
-    check("구문연습: 완료 팝업", "문장 따라 말하기 끝" in title and "게임" in title, title)
+    check("구문연습: 4회 완주 안내", "4회 따라 말하기 끝" in title, title)
     shot(page, "05_practice_done_modal.png")
+    check("4회 완주: 게임 버튼이 '게임 시작하기!'로 강조",
+          page.evaluate("document.querySelector('#gameStart').classList.contains('main')")
+          and "게임 시작하기" in page.locator("#gameStart").inner_text(),
+          page.locator("#gameStart").inner_text())
+    check("4회 완주: 진행 기록 저장(practice)",
+          page.evaluate("!!window.ConvStore.all()['countries'].practice.done"), "done")
     page.click("#modalRoot .m-btns .btn-primary")
-    page.wait_for_selector("#screen-match:not([hidden])")
-    page.wait_for_timeout(500)
-    shot(page, "06_match_preview.png")
+    page.wait_for_selector("#screen-quiz:not([hidden])")
+    page.wait_for_timeout(300)
 
-    # 4. 사진 섞기 매칭 게임
-    check("매칭: 4장 카드", page.locator("#matchGrid .mcard").count() == 4, page.locator("#matchGrid .mcard").count())
-    check("매칭: 4장 × 3세트", page.locator("#matchDots i").count() == 3 and "세트 1 / 3" in page.locator("#matchProgress").inner_text(),
-          f"{page.locator('#matchDots i').count()}세트 · {page.locator('#matchProgress').inner_text()}")
-    page.wait_for_selector("#matchGrid.phase-ask", timeout=20000)
-    flipped_now = page.locator("#matchGrid .mcard.flipped").count()
-    check("매칭: 섞은 뒤 앞면 공개", flipped_now == 0, f"뒤집힌 카드 {flipped_now}")
-    shot(page, "07_match_desktop.png")
-    saw_oops = False
-    first = page.locator('#matchGrid .mcard[data-pos="3"]')
-    if first.count():
-        first.click()
-        page.wait_for_timeout(180)
-        if "Oops" in page.locator("#matchMsg").inner_text():
-            saw_oops = True
-    for _ in range(30):
-        solved = page.locator("#matchGrid .mcard.solved").count()
-        if solved >= 4:
-            break
-        cards_el = page.locator("#matchGrid .mcard:not(.solved)")
-        if cards_el.count() == 0:
-            break
-        cards_el.nth(0).click()
-        page.wait_for_timeout(180)
-        if "Oops" in page.locator("#matchMsg").inner_text():
-            saw_oops = True
-    solved = page.locator("#matchGrid .mcard.solved").count()
-    check("매칭: 한 세트 4장 모두 맞히기", solved == 4, f"{solved}/4")
-    check("매칭: 오답 시 Oops 피드백", saw_oops, "오답 메시지 확인" if saw_oops else "오답 없이 통과")
-    if page.locator("#matchNext").is_visible():
-        check("매칭: 다음 세트 버튼", True, "표시됨")
-        shot(page, "08_match_solved.png")
-    else:
-        check("매칭: 다음 세트 버튼", False, "보이지 않음")
+    # 7. 게임 1 · 사진 퀴즈 (10문항, 문항마다 새 사진 4장, 한 번만 찍기)
+    check("게임1: 보기 4장", page.locator("#quizGrid .qcard").count() == 4, page.locator("#quizGrid .qcard").count())
+    check("게임1: 10문항 표시", page.locator("#quizProgress").inner_text().strip() == "1 / 10",
+          page.locator("#quizProgress").inner_text())
+    shot(page, "12_quiz_desktop.png")
+    sets_seen = []
+    saw_feedback = False
+    one_pick_ok = True
+    for qi in range(10):
+        page.wait_for_selector("#quizGrid .qcard")
+        ids = tuple(sorted(page.eval_on_selector_all("#quizGrid .qcard", "els => els.map(e => Number(e.dataset.idx))")))
+        sets_seen.append(ids)
+        page.locator("#quizGrid .qcard").first.click()
+        page.wait_for_timeout(100)
+        marked = page.locator("#quizGrid .qcard.correct, #quizGrid .qcard.wrong").count()
+        score1 = page.locator("#quizScore").inner_text()
+        if marked >= 1 and page.locator("#quizNext").is_visible():
+            saw_feedback = True
+        # 한 번 찍은 뒤 다른 사진을 눌러도 점수가 바뀌지 않아야 한다
+        page.locator("#quizGrid .qcard").nth(1).click()
+        page.wait_for_timeout(60)
+        if page.locator("#quizScore").inner_text() != score1:
+            one_pick_ok = False
+        page.wait_for_timeout(700)   # 피드백 뒤 자동으로 다음 문항
+    check("게임1: 문항마다 새로운 사진 4장", len(set(sets_seen)) == 10,
+          f"서로 다른 조합 {len(set(sets_seen))}/10")
+    check("게임1: 찍으면 바로 정답/오답 피드백", saw_feedback, "#quizNext 표시")
+    check("게임1: 한 문항에 딱 한 번만 찍힘", one_pick_ok, "두 번째 클릭 무시")
+    check("게임1: 정답이 늘 첫 번째 자리는 아님",
+          page.evaluate("window.App && true") and "맞은 개수 10" not in page.locator("#quizScore").inner_text(),
+          page.locator("#quizScore").inner_text())
+    page.wait_for_selector("#modalRoot .modal")
+    result = page.locator("#modalRoot .modal h3").inner_text()
+    check("게임1: 결과 요약", "사진 퀴즈 결과" in result, result)
+    shot(page, "13_quiz_result.png")
+    nxt = page.locator("#modalRoot .m-btns .btn-primary").inner_text()
+    check("게임1: 완료 모달에 '다음 게임' 버튼", "앞·뒤 대화 맞히기" in nxt, nxt)
+    page.click("#modalRoot .m-btns .btn-primary")
+    page.wait_for_selector("#screen-reply:not([hidden])")
+    page.wait_for_timeout(300)
 
-    # 5. 내 목소리로 사진 찾기 (패스하기)
-    page.click("#screen-match [data-act='menu']")
-    page.wait_for_selector("#screen-menu:not([hidden])")
-    page.click('.menu-card[data-mode="find"]')
+    # 8. 게임 2 · 앞·뒤 대화 맞히기
+    pairs_n = page.evaluate("(window.CONV_DATA.topics.filter(t => t.id === 'countries')[0].qa_pairs || []).length")
+    check("게임2: 토픽 데이터에 qa_pairs 8쌍 이상", pairs_n >= 8, pairs_n)
+    check("게임2: 기준 사진·문장", page.locator("#replyPhotoBox").is_visible()
+          and len(page.locator("#replyEn").inner_text()) > 3, page.locator("#replyEn").inner_text()[:60])
+    check("게임2: 4개 보기(사진+문장)", page.locator("#replyOptions .rcard").count() == 4
+          and page.locator("#replyOptions .rcard .rcard-photo").count() == 4
+          and len(page.locator("#replyOptions .rcard").first.inner_text()) > 3,
+          page.locator("#replyOptions .rcard").first.inner_text().replace("\n", " ")[:60])
+    tag = page.locator("#replyTag").inner_text()
+    check("게임2: '이 다음에 나올 문장은? / 이 앞의 문장은?' 안내", tag in ("이 다음에 나올 문장은?", "이 앞의 문장은?"), tag)
+    check("게임2: 8문항", page.locator("#replyProgress").inner_text().strip() == "1 / 8",
+          page.locator("#replyProgress").inner_text())
+    shot(page, "14_reply_desktop.png")
+    page.locator("#replyOptions .rcard").first.click()
+    page.wait_for_timeout(120)
+    marked = page.locator("#replyOptions .rcard.correct, #replyOptions .rcard.wrong").count()
+    score1 = page.locator("#replyMsg").inner_text()
+    check("게임2: 고르면 정답/오답 피드백", marked >= 1 and len(score1) > 2, score1[:60])
+    tags = {tag}
+    for qi in range(8):
+        if qi:
+            page.wait_for_selector("#replyOptions .rcard")
+            tags.add(page.locator("#replyTag").inner_text())
+            page.locator("#replyOptions .rcard").first.click()
+            page.wait_for_timeout(120)
+        page.wait_for_timeout(1500)
+    check("게임2: 한 판에 '앞'과 '뒤' 두 종류 질문", tags == {"이 다음에 나올 문장은?", "이 앞의 문장은?"}, str(tags))
+    page.wait_for_selector("#modalRoot .modal")
+    check("게임2: 결과 요약", "앞·뒤 대화 맞히기 결과" in page.locator("#modalRoot .modal h3").inner_text(),
+          page.locator("#modalRoot .modal h3").inner_text())
+    check("게임2: 완료 상태 저장(reply)",
+          page.evaluate("!!(window.ConvStore.all()['countries'].reply)"), "reply 저장")
+    nxt = page.locator("#modalRoot .m-btns .btn-primary").inner_text()
+    check("게임2: 다음 게임은 '내 목소리로 사진 찾기'", "내 목소리로 사진 찾기" in nxt, nxt)
+    page.click("#modalRoot .m-btns .btn-primary")
     page.wait_for_selector("#screen-find:not([hidden])")
     page.wait_for_timeout(300)
-    check("목소리찾기: 사진 4장", page.locator("#findGrid .find-card").count() == 4, page.locator("#findGrid .find-card").count())
-    check("목소리찾기: 4장 × 2세트", "세트 1 / 2" in page.locator("#findProgress").inner_text(), page.locator("#findProgress").inner_text())
-    check("목소리찾기: 패스하기 버튼", page.locator("#findPass").is_visible(), page.locator("#findPass").inner_text())
-    check("목소리찾기: 마이크 버튼", page.locator("#findMic").is_visible(), "있음")
+
+    # 9. 게임 3 · 내 목소리로 사진 찾기
+    check("게임3: 사진 4장 · 패스하기", page.locator("#findGrid .find-card").count() == 4
+          and page.locator("#findPass").is_visible(), page.locator("#findProgress").inner_text())
     shot(page, "09_find_desktop.png")
     page.click("#findPass")
-    page.wait_for_timeout(2400)
-    check("목소리찾기: 패스 후 다음 세트", "세트 2" in page.locator("#findProgress").inner_text() or
+    page.wait_for_timeout(400)
+    check("게임3: 패스 후 다음 세트/완료", "세트 2" in page.locator("#findProgress").inner_text() or
           page.locator("#modalRoot .modal").count() > 0, page.locator("#findProgress").inner_text())
-
-    # 6. 스스로 읽어보기 (패스하기)
-    if page.locator("#modalRoot .modal").count():
-        page.click("#modalRoot .m-btns .btn-ghost")
-    page.click("#screen-find [data-act='menu']")
-    page.wait_for_selector("#screen-menu:not([hidden])")
-    page.click('.menu-card[data-mode="read"]')
+    if page.locator("#modalRoot .modal").count() == 0:
+        page.click("#findPass")
+        page.wait_for_timeout(600)
+    page.wait_for_selector("#modalRoot .modal")
+    nxt = page.locator("#modalRoot .m-btns .btn-primary").inner_text()
+    check("게임3: 다음 게임은 '스스로 읽어보기'", "스스로 읽어보기" in nxt, nxt)
+    page.click("#modalRoot .m-btns .btn-primary")
     page.wait_for_selector("#screen-read:not([hidden])")
     page.wait_for_timeout(300)
-    check("읽기: 패스하기 버튼", page.locator("#readPass").is_visible(), page.locator("#readPass").inner_text())
-    check("읽기: 랜덤 8문장", page.locator("#readProgress").inner_text().strip() == "1 / 8", page.locator("#readProgress").inner_text())
-    check("읽기: 문장 가리기 토글", page.locator("#readHide").is_visible(), page.locator("#readHide").inner_text())
+
+    # 10. 게임 4 · 스스로 읽어보기
+    check("게임4: 랜덤 8문장 · 패스하기", page.locator("#readProgress").inner_text().strip() == "1 / 8"
+          and page.locator("#readPass").is_visible(), page.locator("#readProgress").inner_text())
     page.click("#readHide")
-    page.wait_for_timeout(200)
-    blurred = page.locator("#readEn.hidden-text").count() == 1
-    check("읽기: 문장 가리기 동작", blurred, "흐리게 처리됨" if blurred else "동작 안 함")
+    page.wait_for_timeout(150)
+    check("게임4: 문장 가리기 동작", page.locator("#readEn.hidden-text").count() == 1, "가림")
     page.click("#readHide")
     shot(page, "10_read_desktop.png")
-    page.click("#readPass")
-    page.wait_for_timeout(400)
-    check("읽기: 패스 후 다음 문장", page.locator("#readProgress").inner_text().startswith("2"), page.locator("#readProgress").inner_text())
-
-    # 7. 문장 어순 맞추기
-    page.click("#screen-read [data-act='menu']")
-    page.wait_for_selector("#screen-menu:not([hidden])")
-    page.click('.menu-card[data-mode="order"]')
+    for _ in range(8):
+        page.click("#readPass")
+        page.wait_for_timeout(140)
+    page.wait_for_selector("#modalRoot .modal")
+    nxt = page.locator("#modalRoot .m-btns .btn-primary").inner_text()
+    check("게임4: 다음 게임은 '문장 어순 맞추기'", "문장 어순 맞추기" in nxt, nxt)
+    page.click("#modalRoot .m-btns .btn-primary")
     page.wait_for_selector("#screen-order:not([hidden])")
     page.wait_for_timeout(300)
+
+    # 11. 게임 5 · 문장 어순 맞추기 → 20분 코스 완주
     chips = page.locator("#orderChips .ochip").count()
-    check("어순: 단어 카드", chips >= 4, f"{chips}개")
-    check("어순: 랜덤 8문장", page.locator("#orderProgress").inner_text().strip() == "1 / 8", page.locator("#orderProgress").inner_text())
+    check("게임5: 단어 카드", chips >= 4, f"{chips}개")
     page.locator("#orderChips .ochip").nth(0).click()
-    page.wait_for_timeout(200)
-    placed = page.locator("#orderAnswer .ochip").count()
-    check("어순: 카드 탭 → 답 칸 이동", placed == 1, f"{placed}개")
+    page.wait_for_timeout(150)
+    check("게임5: 카드 탭 → 답 칸 이동", page.locator("#orderAnswer .ochip").count() == 1,
+          page.locator("#orderAnswer .ochip").count())
     shot(page, "11_order_desktop.png")
     page.click("#orderReset")
-    page.wait_for_timeout(150)
+    for _ in range(8):
+        page.click("#orderSkip")
+        page.wait_for_timeout(140)
+    page.wait_for_selector("#modalRoot .modal")
+    check("게임5: 코스 완주 안내", "20분 코스 완주" in page.locator("#modalRoot .modal h3").inner_text(),
+          page.locator("#modalRoot .modal h3").inner_text())
+    shot(page, "15_course_done.png")
+    page.click("#modalRoot .m-btns .btn-ghost")   # 홈으로
+    page.wait_for_selector("#screen-home:not([hidden])")
+    page.wait_for_timeout(200)
 
-    # 8. 실전 랜덤 퀴즈
-    page.click("#screen-order [data-act='menu']")
-    page.wait_for_selector("#screen-menu:not([hidden])")
-    page.click('.menu-card[data-mode="quiz"]')
-    page.wait_for_selector("#screen-quiz:not([hidden])")
-    page.wait_for_timeout(400)
-    check("퀴즈: 보기 4장", page.locator("#quizGrid .qcard").count() == 4, page.locator("#quizGrid .qcard").count())
-    check("퀴즈: 10문제 표시", page.locator("#quizProgress").inner_text().strip() == "1 / 10", page.locator("#quizProgress").inner_text())
-    shot(page, "12_quiz_desktop.png")
-    for i in range(10):
-        page.locator("#quizGrid .qcard").nth(0).click()
-        page.wait_for_timeout(200)
-        if i == 0:
-            check("퀴즈: 정답/오답 표시", page.locator("#quizGrid .qcard.correct").count() >= 1,
-                  page.locator("#quizMsg").inner_text())
-        page.click("#quizNext")
-        page.wait_for_timeout(320)
-    page.wait_for_selector("#modalRoot .modal h3")
-    result = page.locator("#modalRoot .modal h3").inner_text()
-    score = page.locator("#modalRoot .m-score").inner_text()
-    check("퀴즈: 결과 요약", "결과" in result and "/" in score, f"{result} · {score}")
-    shot(page, "13_quiz_result.png")
-    page.click("#modalRoot .m-btns .btn-ghost")
+    # 12. 게임 5종 기록이 모두 남았는지 · 서버 저장 형식
+    kinds = page.evaluate("Object.keys(window.ConvStore.all()['countries'] || {})")
+    for k in ("practice", "quiz", "reply", "find", "read", "order"):
+        check(f"기록: {k} 저장", k in kinds, str(kinds))
+    writes = page.evaluate("window.__CALLS.writes")
+    prog = [w["row"] for w in writes if w["table"] == "conv_progress" and w["row"].get("topic_id") == "countries"]
+    check("서버 저장: user_id 가 내 계정", bool(prog) and all(r.get("user_id") == S2["id"] for r in prog),
+          f"{len(prog)}건")
+    reply_rows = [r for r in prog if r.get("kind") == "match" and r.get("detail", {}).get("game") == "reply"]
+    check("서버 저장: reply 는 기존 match 자리 + detail.game(스키마 변경 없음)", bool(reply_rows),
+          reply_rows[0] if reply_rows else "없음")
+    check("서버 저장: quiz 는 기존 퀴즈 경로", any(w["table"] == "conv_quiz_results" for w in writes), "conv_quiz_results")
 
-    # 저장이 실제 내 계정으로 갔는지
-    check("퀴즈 저장: 내 user_id 로 전송",
-          any(x["table"] == "conv_quiz_results" and x["row"].get("user_id") == S1["id"]
-              for x in page.evaluate("window.__CALLS.writes")), "user_id 확인")
+    # 13. 홈의 완료 배지 · 게임 n/5 표시
+    card = page.locator('.topic-card[data-topic="countries"]')
+    check("홈: 학습 완료 배지", card.locator(".topic-done-badge").count() == 1, "✓")
+    check("홈: 게임 5/5 표시", "5/5" in card.inner_text(), card.inner_text().replace("\n", " "))
+    shot(page, "16_home_done.png")
 
     check("콘솔 에러 0건", len(page.errors) == 0, "; ".join(page.errors[:5]))
     ctx.close()
@@ -563,11 +655,12 @@ def mobile(browser):
     shot(page, "14_home_mobile.png")
 
     page.click('.topic-card[data-topic="hotel"]')
-    page.wait_for_selector("#screen-menu:not([hidden])")
-    shot(page, "15_menu_mobile.png")
-    page.click('.menu-card[data-mode="practice"]')
     page.wait_for_selector("#screen-practice:not([hidden])")
     page.wait_for_timeout(300)
+    check("모바일: 토픽 → 바로 구문 연습", page.locator("#screen-menu").count() == 0, "메뉴 없음")
+    check("모바일: 시작하기·게임 시작 버튼이 보임",
+          page.locator("#startBtn").is_visible() and page.locator("#gameStart").is_visible(),
+          page.locator("#startBtn").inner_text().replace("\n", " "))
     photo = page.locator("#pPhotoBox").bounding_box()
     panel = page.locator(".panel").bounding_box()
     stacked = photo and panel and panel["y"] >= photo["y"] + photo["height"] - 10
@@ -575,27 +668,38 @@ def mobile(browser):
     check("모바일: 호텔 문장 30개", page.locator("#pList .sitem").count() == 30, page.locator("#pList .sitem").count())
     shot(page, "16_practice_mobile.png")
 
-    page.click("#autoStart")
-    page.wait_for_timeout(1800)
-    check("모바일: 자동 진행 바 보임", page.locator("#autoBar").is_visible(), page.locator("#autoPhase").inner_text())
+    page.click("#startBtn")
+    page.wait_for_timeout(600)
+    check("모바일: 자동재생 진행 바", page.locator("#autoBar").is_visible(), page.locator("#autoPhase").inner_text())
     shot(page, "17_auto_mobile.png")
-    page.click("#autoStop")
-
-    page.click("#screen-practice [data-act='menu']")
-    page.wait_for_selector("#screen-menu:not([hidden])")
-    page.click('.menu-card[data-mode="match"]')
-    page.wait_for_selector("#screen-match:not([hidden])")
+    page.click("#pList .sitem[data-i='3']")
+    page.wait_for_timeout(200)
+    check("모바일: 문장 터치로 정지 + 이어서 버튼",
+          page.evaluate("window.App.auto.running === false") and page.locator("#resumeBtn").is_visible(), "정지")
+    page.click("#gameStart")
+    page.evaluate("window.App.finishAuto()")
+    page.wait_for_timeout(150)
+    if page.locator("#modalRoot .modal").count():
+        page.click("#modalRoot .m-btns .btn-primary")
+    page.wait_for_selector("#screen-quiz:not([hidden])")
     page.wait_for_timeout(400)
-    check("모바일: 매칭 4장", page.locator("#matchGrid .mcard").count() == 4, page.locator("#matchGrid .mcard").count())
-    shot(page, "18_match_mobile.png")
+    check("모바일: 게임1 4장", page.locator("#quizGrid .qcard").count() == 4, page.locator("#quizGrid .qcard").count())
+    shot(page, "18_quiz_mobile.png")
 
-    page.click("#screen-match [data-act='menu']")
-    page.wait_for_selector("#screen-menu:not([hidden])")
-    page.click('.menu-card[data-mode="find"]')
-    page.wait_for_selector("#screen-find:not([hidden])")
+    page.locator("#quizGrid .qcard").first.click()
+    page.wait_for_timeout(180)
+    check("모바일: 게임1 피드백", page.locator("#quizGrid .qcard.correct, #quizGrid .qcard.wrong").count() >= 1,
+          page.locator("#quizMsg").inner_text()[:60])
+
+    # 게임2 화면 모양
+    page.evaluate("window.App.openMode('reply')")
+    page.wait_for_selector("#screen-reply:not([hidden])")
     page.wait_for_timeout(300)
-    check("모바일: 패스하기 버튼 보임", page.locator("#findPass").is_visible(), page.locator("#findPass").inner_text())
-    shot(page, "19_find_mobile.png")
+    cols = page.eval_on_selector("#replyOptions", "el => getComputedStyle(el).gridTemplateColumns.split(' ').length")
+    check("모바일: 게임2 보기 1열 배치", cols == 1, f"{cols}열")
+    check("모바일: 게임2 보기 4개", page.locator("#replyOptions .rcard").count() == 4,
+          page.locator("#replyOptions .rcard").count())
+    shot(page, "19_reply_mobile.png")
 
     overflow = page.evaluate("() => document.documentElement.scrollWidth - document.documentElement.clientWidth")
     check("모바일: 가로 스크롤 없음", overflow <= 1, f"{overflow}px")

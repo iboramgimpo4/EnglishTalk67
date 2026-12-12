@@ -1,197 +1,239 @@
 {
-  "num": 4,
-  "id": "classhomework",
-  "title_ko": "수업과 숙제",
-  "title_en": "Class & Homework",
-  "emoji": "📚",
-  "category": "학교",
-  "color": "#EDE9FE",
-  "ink": "#6D28D9",
-  "active": true,
-  "icon": "assets/icons/topic_04.png",
-  "img_dir": "assets/img/classhomework",
-  "audio_dir": "assets/audio/classhomework",
-  "sentence_count": 30,
-  "sentences": [
-    {
-      "idx": 1,
-      "img": "01.jpg",
-      "en": "May I come in?",
-      "ko": "들어가도 될까요?"
-    },
-    {
-      "idx": 2,
-      "img": "02.jpg",
-      "en": "Sorry I'm late.",
-      "ko": "늦어서 죄송합니다."
-    },
-    {
-      "idx": 3,
-      "img": "03.jpg",
-      "en": "What page are we on?",
-      "ko": "몇 쪽이에요?"
-    },
-    {
-      "idx": 4,
-      "img": "04.jpg",
-      "en": "Could you explain it again?",
-      "ko": "다시 설명해 주시겠어요?"
-    },
-    {
-      "idx": 5,
-      "img": "05.jpg",
-      "en": "I don't understand this part.",
-      "ko": "이 부분이 이해가 안 돼요."
-    },
-    {
-      "idx": 6,
-      "img": "06.jpg",
-      "en": "Can I ask a question?",
-      "ko": "질문 하나 해도 될까요?"
-    },
-    {
-      "idx": 7,
-      "img": "07.jpg",
-      "en": "How do you spell that?",
-      "ko": "철자가 어떻게 되나요?"
-    },
-    {
-      "idx": 8,
-      "img": "08.jpg",
-      "en": "What does this word mean?",
-      "ko": "이 단어가 무슨 뜻이에요?"
-    },
-    {
-      "idx": 9,
-      "img": "09.jpg",
-      "en": "May I go to the restroom?",
-      "ko": "화장실 좀 다녀와도 될까요?"
-    },
-    {
-      "idx": 10,
-      "img": "10.jpg",
-      "en": "I forgot my textbook.",
-      "ko": "교과서를 안 가져왔어요."
-    },
-    {
-      "idx": 11,
-      "img": "11.jpg",
-      "en": "Is this going to be on the test?",
-      "ko": "이거 시험에 나와요?"
-    },
-    {
-      "idx": 12,
-      "img": "12.jpg",
-      "en": "When is the assignment due?",
-      "ko": "과제 언제까지예요?"
-    },
-    {
-      "idx": 13,
-      "img": "13.jpg",
-      "en": "Can I have more time?",
-      "ko": "시간 좀 더 주실 수 있어요?"
-    },
-    {
-      "idx": 14,
-      "img": "14.jpg",
-      "en": "Could you speak a little slower?",
-      "ko": "조금 천천히 말씀해 주시겠어요?"
-    },
-    {
-      "idx": 15,
-      "img": "15.jpg",
-      "en": "What's our homework today?",
-      "ko": "오늘 숙제가 뭐예요?"
-    },
-    {
-      "idx": 16,
-      "img": "16.jpg",
-      "en": "Did you write down the homework?",
-      "ko": "숙제 뭐였는지 적어 뒀어?"
-    },
-    {
-      "idx": 17,
-      "img": "17.jpg",
-      "en": "How much homework do we have?",
-      "ko": "숙제가 얼마나 있어?"
-    },
-    {
-      "idx": 18,
-      "img": "18.jpg",
-      "en": "I already finished my homework.",
-      "ko": "나는 숙제 다 했어."
-    },
-    {
-      "idx": 19,
-      "img": "19.jpg",
-      "en": "I'm still working on my math homework.",
-      "ko": "나는 아직 수학 숙제 하고 있어."
-    },
-    {
-      "idx": 20,
-      "img": "20.jpg",
-      "en": "Can I copy your notes?",
-      "ko": "네 필기 좀 베껴도 돼?"
-    },
-    {
-      "idx": 21,
-      "img": "21.jpg",
-      "en": "Could you help me with this problem?",
-      "ko": "이 문제 좀 도와줄 수 있어?"
-    },
-    {
-      "idx": 22,
-      "img": "22.jpg",
-      "en": "What do we have to do for the science project?",
-      "ko": "과학 과제는 뭘 해야 해?"
-    },
-    {
-      "idx": 23,
-      "img": "23.jpg",
-      "en": "I stayed up late doing my homework.",
-      "ko": "숙제하느라 어젯밤 늦게까지 깨어 있었어."
-    },
-    {
-      "idx": 24,
-      "img": "24.jpg",
-      "en": "Let's do our homework together.",
-      "ko": "같이 숙제하자."
-    },
-    {
-      "idx": 25,
-      "img": "25.jpg",
-      "en": "Can we study at the library after school?",
-      "ko": "방과 후에 도서관에서 공부해도 돼?"
-    },
-    {
-      "idx": 26,
-      "img": "26.jpg",
-      "en": "Do we need to print this out?",
-      "ko": "이거 프린트해야 해?"
-    },
-    {
-      "idx": 27,
-      "img": "27.jpg",
-      "en": "I have to write a book report by Friday.",
-      "ko": "금요일까지 독후감을 써야 해."
-    },
-    {
-      "idx": 28,
-      "img": "28.jpg",
-      "en": "My printer isn't working.",
-      "ko": "우리 집 프린터가 안 돼."
-    },
-    {
-      "idx": 29,
-      "img": "29.jpg",
-      "en": "Should we check the answers together?",
-      "ko": "답 같이 확인해 볼까?"
-    },
-    {
-      "idx": 30,
-      "img": "30.jpg",
-      "en": "The teacher gave us too much homework.",
-      "ko": "선생님이 숙제를 너무 많이 내주셨어."
-    }
-  ]
+ "num": 4,
+ "id": "classhomework",
+ "title_ko": "수업과 숙제",
+ "title_en": "Class & Homework",
+ "emoji": "📚",
+ "category": "학교",
+ "color": "#EDE9FE",
+ "ink": "#6D28D9",
+ "active": true,
+ "icon": "assets/icons/topic_04.png",
+ "img_dir": "assets/img/classhomework",
+ "audio_dir": "assets/audio/classhomework",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "May I come in?",
+   "ko": "들어가도 될까요?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Sorry I'm late.",
+   "ko": "늦어서 죄송합니다."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "What page are we on?",
+   "ko": "몇 쪽이에요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Could you explain it again?",
+   "ko": "다시 설명해 주시겠어요?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "I don't understand this part.",
+   "ko": "이 부분이 이해가 안 돼요."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Can I ask a question?",
+   "ko": "질문 하나 해도 될까요?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "How do you spell that?",
+   "ko": "철자가 어떻게 되나요?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "What does this word mean?",
+   "ko": "이 단어가 무슨 뜻이에요?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "May I go to the restroom?",
+   "ko": "화장실 좀 다녀와도 될까요?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "I forgot my textbook.",
+   "ko": "교과서를 안 가져왔어요."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Is this going to be on the test?",
+   "ko": "이거 시험에 나와요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "When is the assignment due?",
+   "ko": "과제 언제까지예요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Can I have more time?",
+   "ko": "시간 좀 더 주실 수 있어요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Could you speak a little slower?",
+   "ko": "조금 천천히 말씀해 주시겠어요?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "What's our homework today?",
+   "ko": "오늘 숙제가 뭐예요?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Did you write down the homework?",
+   "ko": "숙제 뭐였는지 적어 뒀어?"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "How much homework do we have?",
+   "ko": "숙제가 얼마나 있어?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "I already finished my homework.",
+   "ko": "나는 숙제 다 했어."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "I'm still working on my math homework.",
+   "ko": "나는 아직 수학 숙제 하고 있어."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Can I copy your notes?",
+   "ko": "네 필기 좀 베껴도 돼?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "Could you help me with this problem?",
+   "ko": "이 문제 좀 도와줄 수 있어?"
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "What do we have to do for the science project?",
+   "ko": "과학 과제는 뭘 해야 해?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "I stayed up late doing my homework.",
+   "ko": "숙제하느라 어젯밤 늦게까지 깨어 있었어."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Let's do our homework together.",
+   "ko": "같이 숙제하자."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Can we study at the library after school?",
+   "ko": "방과 후에 도서관에서 공부해도 돼?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Do we need to print this out?",
+   "ko": "이거 프린트해야 해?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "I have to write a book report by Friday.",
+   "ko": "금요일까지 독후감을 써야 해."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "My printer isn't working.",
+   "ko": "우리 집 프린터가 안 돼."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Should we check the answers together?",
+   "ko": "답 같이 확인해 볼까?"
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "The teacher gave us too much homework.",
+   "ko": "선생님이 숙제를 너무 많이 내주셨어."
+  }
+ ],
+ "qa_pairs": [
+  {
+   "ask": "after",
+   "anchor": 1,
+   "answer": 2
+  },
+  {
+   "ask": "after",
+   "anchor": 7,
+   "answer": 8
+  },
+  {
+   "ask": "after",
+   "anchor": 12,
+   "answer": 13
+  },
+  {
+   "ask": "after",
+   "anchor": 15,
+   "answer": 16
+  },
+  {
+   "ask": "after",
+   "anchor": 17,
+   "answer": 19
+  },
+  {
+   "ask": "after",
+   "anchor": 18,
+   "answer": 20
+  },
+  {
+   "ask": "after",
+   "anchor": 23,
+   "answer": 24
+  },
+  {
+   "ask": "after",
+   "anchor": 29,
+   "answer": 18
+  }
+ ]
 }

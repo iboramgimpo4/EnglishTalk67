@@ -1,197 +1,239 @@
 {
-  "num": 9,
-  "id": "afterschool",
-  "title_ko": "방과 후 활동",
-  "title_en": "After-School Activities",
-  "emoji": "🎨",
-  "category": "학교",
-  "color": "#CCFBF1",
-  "ink": "#0F766E",
-  "active": true,
-  "sentence_count": 30,
-  "icon": "assets/icons/topic_09.png",
-  "img_dir": "assets/img/afterschool",
-  "audio_dir": "assets/audio/afterschool",
-  "sentences": [
-    {
-      "idx": 1,
-      "img": "01.jpg",
-      "en": "Are you going to the art club today?",
-      "ko": "오늘 미술 동아리 갈 거야?"
-    },
-    {
-      "idx": 2,
-      "img": "02.jpg",
-      "en": "I signed up for the coding class.",
-      "ko": "나 코딩 수업 신청했어."
-    },
-    {
-      "idx": 3,
-      "img": "03.jpg",
-      "en": "Which after-school activity do you want to join?",
-      "ko": "방과 후 활동 뭐 신청할 거야?"
-    },
-    {
-      "idx": 4,
-      "img": "04.jpg",
-      "en": "Can I still sign up?",
-      "ko": "아직 신청할 수 있어?"
-    },
-    {
-      "idx": 5,
-      "img": "05.jpg",
-      "en": "The sign-up sheet is on the board.",
-      "ko": "신청서는 게시판에 있어."
-    },
-    {
-      "idx": 6,
-      "img": "06.jpg",
-      "en": "What time does it start?",
-      "ko": "몇 시에 시작해?"
-    },
-    {
-      "idx": 7,
-      "img": "07.jpg",
-      "en": "It starts at four thirty.",
-      "ko": "4시 30분에 시작해."
-    },
-    {
-      "idx": 8,
-      "img": "08.jpg",
-      "en": "Do we have to pay for the materials?",
-      "ko": "재료비 내야 해?"
-    },
-    {
-      "idx": 9,
-      "img": "09.jpg",
-      "en": "Bring your own pencils and an apron.",
-      "ko": "연필이랑 앞치마는 직접 가져와."
-    },
-    {
-      "idx": 10,
-      "img": "10.jpg",
-      "en": "Sorry I'm late. The bus was delayed.",
-      "ko": "늦어서 미안. 버스가 늦었어."
-    },
-    {
-      "idx": 11,
-      "img": "11.jpg",
-      "en": "Where should I sit?",
-      "ko": "어디에 앉으면 돼?"
-    },
-    {
-      "idx": 12,
-      "img": "12.jpg",
-      "en": "Can you show me how to do this?",
-      "ko": "이거 어떻게 하는지 보여 줄래?"
-    },
-    {
-      "idx": 13,
-      "img": "13.jpg",
-      "en": "Mix the paint a little more.",
-      "ko": "물감을 조금 더 섞어 봐."
-    },
-    {
-      "idx": 14,
-      "img": "14.jpg",
-      "en": "That looks really good.",
-      "ko": "그거 정말 잘 됐다."
-    },
-    {
-      "idx": 15,
-      "img": "15.jpg",
-      "en": "I'm not good at drawing, though.",
-      "ko": "근데 나 그림 잘 못 그려."
-    },
-    {
-      "idx": 16,
-      "img": "16.jpg",
-      "en": "Let's practice together after class.",
-      "ko": "수업 끝나고 같이 연습하자."
-    },
-    {
-      "idx": 17,
-      "img": "17.jpg",
-      "en": "My mom is picking me up at six.",
-      "ko": "엄마가 6시에 데리러 와."
-    },
-    {
-      "idx": 18,
-      "img": "18.jpg",
-      "en": "Can I leave early today?",
-      "ko": "오늘 일찍 가도 돼요?"
-    },
-    {
-      "idx": 19,
-      "img": "19.jpg",
-      "en": "I have to go to my academy.",
-      "ko": "학원에 가야 해."
-    },
-    {
-      "idx": 20,
-      "img": "20.jpg",
-      "en": "Is it okay if I miss next week?",
-      "ko": "다음 주에 빠져도 괜찮아요?"
-    },
-    {
-      "idx": 21,
-      "img": "21.jpg",
-      "en": "We have a performance at the end of the term.",
-      "ko": "학기 말에 발표회가 있어."
-    },
-    {
-      "idx": 22,
-      "img": "22.jpg",
-      "en": "Can we choose our own song?",
-      "ko": "우리가 곡을 직접 고를 수 있어요?"
-    },
-    {
-      "idx": 23,
-      "img": "23.jpg",
-      "en": "Let's meet in the music room at lunch.",
-      "ko": "점심시간에 음악실에서 만나자."
-    },
-    {
-      "idx": 24,
-      "img": "24.jpg",
-      "en": "The club room is locked.",
-      "ko": "동아리방이 잠겨 있어."
-    },
-    {
-      "idx": 25,
-      "img": "25.jpg",
-      "en": "Do you know the password for the door?",
-      "ko": "문 비밀번호 알아?"
-    },
-    {
-      "idx": 26,
-      "img": "26.jpg",
-      "en": "I left my bag in the classroom.",
-      "ko": "가방을 교실에 두고 왔어."
-    },
-    {
-      "idx": 27,
-      "img": "27.jpg",
-      "en": "Let's clean up before we go.",
-      "ko": "가기 전에 정리하자."
-    },
-    {
-      "idx": 28,
-      "img": "28.jpg",
-      "en": "Same time next week?",
-      "ko": "다음 주에도 같은 시간에?"
-    },
-    {
-      "idx": 29,
-      "img": "29.jpg",
-      "en": "Thanks for helping me today.",
-      "ko": "오늘 도와줘서 고마워."
-    },
-    {
-      "idx": 30,
-      "img": "30.jpg",
-      "en": "See you at the club tomorrow.",
-      "ko": "내일 동아리에서 보자."
-    }
-  ]
+ "num": 9,
+ "id": "afterschool",
+ "title_ko": "방과 후 활동",
+ "title_en": "After-School Activities",
+ "emoji": "🎨",
+ "category": "학교",
+ "color": "#CCFBF1",
+ "ink": "#0F766E",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_09.png",
+ "img_dir": "assets/img/afterschool",
+ "audio_dir": "assets/audio/afterschool",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Are you going to the art club today?",
+   "ko": "오늘 미술 동아리 갈 거야?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "I signed up for the coding class.",
+   "ko": "나 코딩 수업 신청했어."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Which after-school activity do you want to join?",
+   "ko": "방과 후 활동 뭐 신청할 거야?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Can I still sign up?",
+   "ko": "아직 신청할 수 있어?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "The sign-up sheet is on the board.",
+   "ko": "신청서는 게시판에 있어."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "What time does it start?",
+   "ko": "몇 시에 시작해?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "It starts at four thirty.",
+   "ko": "4시 30분에 시작해."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Do we have to pay for the materials?",
+   "ko": "재료비 내야 해?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Bring your own pencils and an apron.",
+   "ko": "연필이랑 앞치마는 직접 가져와."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Sorry I'm late. The bus was delayed.",
+   "ko": "늦어서 미안. 버스가 늦었어."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Where should I sit?",
+   "ko": "어디에 앉으면 돼?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Can you show me how to do this?",
+   "ko": "이거 어떻게 하는지 보여 줄래?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Mix the paint a little more.",
+   "ko": "물감을 조금 더 섞어 봐."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "That looks really good.",
+   "ko": "그거 정말 잘 됐다."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "I'm not good at drawing, though.",
+   "ko": "근데 나 그림 잘 못 그려."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Let's practice together after class.",
+   "ko": "수업 끝나고 같이 연습하자."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "My mom is picking me up at six.",
+   "ko": "엄마가 6시에 데리러 와."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "Can I leave early today?",
+   "ko": "오늘 일찍 가도 돼요?"
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "I have to go to my academy.",
+   "ko": "학원에 가야 해."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Is it okay if I miss next week?",
+   "ko": "다음 주에 빠져도 괜찮아요?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "We have a performance at the end of the term.",
+   "ko": "학기 말에 발표회가 있어."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Can we choose our own song?",
+   "ko": "우리가 곡을 직접 고를 수 있어요?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Let's meet in the music room at lunch.",
+   "ko": "점심시간에 음악실에서 만나자."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "The club room is locked.",
+   "ko": "동아리방이 잠겨 있어."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Do you know the password for the door?",
+   "ko": "문 비밀번호 알아?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "I left my bag in the classroom.",
+   "ko": "가방을 교실에 두고 왔어."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Let's clean up before we go.",
+   "ko": "가기 전에 정리하자."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Same time next week?",
+   "ko": "다음 주에도 같은 시간에?"
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Thanks for helping me today.",
+   "ko": "오늘 도와줘서 고마워."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "See you at the club tomorrow.",
+   "ko": "내일 동아리에서 보자."
+  }
+ ],
+ "qa_pairs": [
+  {
+   "ask": "after",
+   "anchor": 3,
+   "answer": 4
+  },
+  {
+   "ask": "after",
+   "anchor": 4,
+   "answer": 5
+  },
+  {
+   "ask": "after",
+   "anchor": 6,
+   "answer": 7
+  },
+  {
+   "ask": "after",
+   "anchor": 10,
+   "answer": 11
+  },
+  {
+   "ask": "after",
+   "anchor": 15,
+   "answer": 16
+  },
+  {
+   "ask": "before",
+   "anchor": 18,
+   "answer": 17
+  },
+  {
+   "ask": "after",
+   "anchor": 21,
+   "answer": 22
+  },
+  {
+   "ask": "after",
+   "anchor": 24,
+   "answer": 25
+  }
+ ]
 }

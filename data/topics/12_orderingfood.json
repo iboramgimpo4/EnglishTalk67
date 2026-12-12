@@ -1,197 +1,239 @@
 {
-  "num": 12,
-  "id": "orderingfood",
-  "title_ko": "식당에서 주문하기",
-  "title_en": "Ordering Food",
-  "emoji": "📋",
-  "category": "식당",
-  "color": "#FFE4E6",
-  "ink": "#BE123C",
-  "active": true,
-  "icon": "assets/icons/topic_12.png",
-  "img_dir": "assets/img/orderingfood",
-  "audio_dir": "assets/audio/orderingfood",
-  "sentence_count": 30,
-  "sentences": [
-    {
-      "idx": 1,
-      "img": "01.jpg",
-      "en": "Could we see the menu, please?",
-      "ko": "메뉴판 좀 볼 수 있을까요?"
-    },
-    {
-      "idx": 2,
-      "img": "02.jpg",
-      "en": "What do you recommend?",
-      "ko": "뭐가 맛있어요?"
-    },
-    {
-      "idx": 3,
-      "img": "03.jpg",
-      "en": "What's today's special?",
-      "ko": "오늘의 특선 메뉴는 뭐예요?"
-    },
-    {
-      "idx": 4,
-      "img": "04.jpg",
-      "en": "We're ready to order.",
-      "ko": "주문할 준비됐어요."
-    },
-    {
-      "idx": 5,
-      "img": "05.jpg",
-      "en": "I'll have the grilled chicken.",
-      "ko": "그릴드 치킨으로 할게요."
-    },
-    {
-      "idx": 6,
-      "img": "06.jpg",
-      "en": "Could I get the same thing?",
-      "ko": "저도 같은 걸로 주시겠어요?"
-    },
-    {
-      "idx": 7,
-      "img": "07.jpg",
-      "en": "I'd like mine medium, please.",
-      "ko": "제 고기는 미디엄으로 해 주세요."
-    },
-    {
-      "idx": 8,
-      "img": "08.jpg",
-      "en": "Is this dish spicy?",
-      "ko": "이거 매운 음식인가요?"
-    },
-    {
-      "idx": 9,
-      "img": "09.jpg",
-      "en": "No onions, please.",
-      "ko": "양파는 빼 주세요."
-    },
-    {
-      "idx": 10,
-      "img": "10.jpg",
-      "en": "I'm allergic to shrimp.",
-      "ko": "저는 새우 알레르기가 있어요."
-    },
-    {
-      "idx": 11,
-      "img": "11.jpg",
-      "en": "Do you have a vegetarian option?",
-      "ko": "채식 메뉴도 있나요?"
-    },
-    {
-      "idx": 12,
-      "img": "12.jpg",
-      "en": "Can I get a refill on my soda?",
-      "ko": "콜라 리필해 주실 수 있나요?"
-    },
-    {
-      "idx": 13,
-      "img": "13.jpg",
-      "en": "I think there's been a mistake with my order.",
-      "ko": "제 주문이 잘못 나온 것 같아요."
-    },
-    {
-      "idx": 14,
-      "img": "14.jpg",
-      "en": "Can I get a box for the leftovers?",
-      "ko": "남은 거 담아 갈 통 주시겠어요?"
-    },
-    {
-      "idx": 15,
-      "img": "15.jpg",
-      "en": "Could we pay separately?",
-      "ko": "따로 계산할 수 있나요?"
-    },
-    {
-      "idx": 16,
-      "img": "16.jpg",
-      "en": "Can I get the number two combo?",
-      "ko": "2번 콤보 세트로 주세요."
-    },
-    {
-      "idx": 17,
-      "img": "17.jpg",
-      "en": "Could I make it a large?",
-      "ko": "라지로 바꿔 주시겠어요?"
-    },
-    {
-      "idx": 18,
-      "img": "18.jpg",
-      "en": "What comes with the set?",
-      "ko": "세트에는 뭐가 들어 있어요?"
-    },
-    {
-      "idx": 19,
-      "img": "19.jpg",
-      "en": "I'll have a double cheeseburger.",
-      "ko": "더블 치즈버거로 할게요."
-    },
-    {
-      "idx": 20,
-      "img": "20.jpg",
-      "en": "No pickles on mine, please.",
-      "ko": "제 건 피클은 빼 주세요."
-    },
-    {
-      "idx": 21,
-      "img": "21.jpg",
-      "en": "Could I get extra ketchup?",
-      "ko": "케첩 더 주시겠어요?"
-    },
-    {
-      "idx": 22,
-      "img": "22.jpg",
-      "en": "Can I order at the kiosk?",
-      "ko": "키오스크에서 주문해도 되나요?"
-    },
-    {
-      "idx": 23,
-      "img": "23.jpg",
-      "en": "Which counter do I pick up at?",
-      "ko": "어느 카운터에서 받아요?"
-    },
-    {
-      "idx": 24,
-      "img": "24.jpg",
-      "en": "We're eating here.",
-      "ko": "여기서 먹을게요."
-    },
-    {
-      "idx": 25,
-      "img": "25.jpg",
-      "en": "Can I use this coupon?",
-      "ko": "이 쿠폰 쓸 수 있어요?"
-    },
-    {
-      "idx": 26,
-      "img": "26.jpg",
-      "en": "Could I get a cup of water?",
-      "ko": "물 한 컵 주시겠어요?"
-    },
-    {
-      "idx": 27,
-      "img": "27.jpg",
-      "en": "Could I swap the fries for a salad?",
-      "ko": "감자튀김 대신 샐러드로 바꿀 수 있어요?"
-    },
-    {
-      "idx": 28,
-      "img": "28.jpg",
-      "en": "My order is missing the fries.",
-      "ko": "제 주문에 감자튀김이 빠졌어요."
-    },
-    {
-      "idx": 29,
-      "img": "29.jpg",
-      "en": "Could I get a refund?",
-      "ko": "환불받을 수 있을까요?"
-    },
-    {
-      "idx": 30,
-      "img": "30.jpg",
-      "en": "Could I get a kids' meal with a toy?",
-      "ko": "장난감 들어 있는 어린이 세트 주세요."
-    }
-  ]
+ "num": 12,
+ "id": "orderingfood",
+ "title_ko": "식당에서 주문하기",
+ "title_en": "Ordering Food",
+ "emoji": "📋",
+ "category": "식당",
+ "color": "#FFE4E6",
+ "ink": "#BE123C",
+ "active": true,
+ "icon": "assets/icons/topic_12.png",
+ "img_dir": "assets/img/orderingfood",
+ "audio_dir": "assets/audio/orderingfood",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Could we see the menu, please?",
+   "ko": "메뉴판 좀 볼 수 있을까요?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "What do you recommend?",
+   "ko": "뭐가 맛있어요?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "What's today's special?",
+   "ko": "오늘의 특선 메뉴는 뭐예요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "We're ready to order.",
+   "ko": "주문할 준비됐어요."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "I'll have the grilled chicken.",
+   "ko": "그릴드 치킨으로 할게요."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Could I get the same thing?",
+   "ko": "저도 같은 걸로 주시겠어요?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "I'd like mine medium, please.",
+   "ko": "제 고기는 미디엄으로 해 주세요."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Is this dish spicy?",
+   "ko": "이거 매운 음식인가요?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "No onions, please.",
+   "ko": "양파는 빼 주세요."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "I'm allergic to shrimp.",
+   "ko": "저는 새우 알레르기가 있어요."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Do you have a vegetarian option?",
+   "ko": "채식 메뉴도 있나요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Can I get a refill on my soda?",
+   "ko": "콜라 리필해 주실 수 있나요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "I think there's been a mistake with my order.",
+   "ko": "제 주문이 잘못 나온 것 같아요."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Can I get a box for the leftovers?",
+   "ko": "남은 거 담아 갈 통 주시겠어요?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Could we pay separately?",
+   "ko": "따로 계산할 수 있나요?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Can I get the number two combo?",
+   "ko": "2번 콤보 세트로 주세요."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Could I make it a large?",
+   "ko": "라지로 바꿔 주시겠어요?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "What comes with the set?",
+   "ko": "세트에는 뭐가 들어 있어요?"
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "I'll have a double cheeseburger.",
+   "ko": "더블 치즈버거로 할게요."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "No pickles on mine, please.",
+   "ko": "제 건 피클은 빼 주세요."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "Could I get extra ketchup?",
+   "ko": "케첩 더 주시겠어요?"
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Can I order at the kiosk?",
+   "ko": "키오스크에서 주문해도 되나요?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Which counter do I pick up at?",
+   "ko": "어느 카운터에서 받아요?"
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "We're eating here.",
+   "ko": "여기서 먹을게요."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Can I use this coupon?",
+   "ko": "이 쿠폰 쓸 수 있어요?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Could I get a cup of water?",
+   "ko": "물 한 컵 주시겠어요?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Could I swap the fries for a salad?",
+   "ko": "감자튀김 대신 샐러드로 바꿀 수 있어요?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "My order is missing the fries.",
+   "ko": "제 주문에 감자튀김이 빠졌어요."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Could I get a refund?",
+   "ko": "환불받을 수 있을까요?"
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Could I get a kids' meal with a toy?",
+   "ko": "장난감 들어 있는 어린이 세트 주세요."
+  }
+ ],
+ "qa_pairs": [
+  {
+   "ask": "after",
+   "anchor": 1,
+   "answer": 2
+  },
+  {
+   "ask": "after",
+   "anchor": 4,
+   "answer": 5
+  },
+  {
+   "ask": "after",
+   "anchor": 5,
+   "answer": 6
+  },
+  {
+   "ask": "after",
+   "anchor": 14,
+   "answer": 15
+  },
+  {
+   "ask": "after",
+   "anchor": 16,
+   "answer": 17
+  },
+  {
+   "ask": "after",
+   "anchor": 19,
+   "answer": 20
+  },
+  {
+   "ask": "after",
+   "anchor": 22,
+   "answer": 23
+  },
+  {
+   "ask": "after",
+   "anchor": 28,
+   "answer": 29
+  }
+ ]
 }

@@ -124,33 +124,36 @@
       </section>
     </section>
 
-    <!-- ── 토픽 메뉴: 6가지 학습 ───────────────────────── -->
-    <section class="screen" id="screen-menu" hidden>
-      <div class="subbar">
-        <button class="btn-back" data-act="home" aria-label="메인으로">←</button>
-        <div class="subbar-title" id="menuTitle"></div>
-        <button class="btn-ghost" data-act="home">토픽 목록</button>
-      </div>
-      <div class="topic-head" id="topicHead"></div>
-      <div class="menu-grid" id="menuGrid"></div>
-      <p class="menu-note">①구문 연습(약 12분) + ②~⑥ 게임(약 8분) — <b>6가지를 모두 해도 20분 안팎</b>이면 끝나요.<br>모든 학습은 마이크와 스피커를 사용해요. 조용한 곳에서 시작해 보세요.</p>
-    </section>
-
-    <!-- ── 1. 구문 연습 ─────────────────────────────────── -->
+    <!-- ── 1. 구문 연습 (토픽을 누르면 바로 여기) ─────────── -->
     <section class="screen screen-stretch" id="screen-practice" hidden>
       <div class="subbar">
-        <button class="btn-back" data-act="menu" aria-label="메뉴로">←</button>
+        <button class="btn-back" data-act="home" aria-label="홈으로">←</button>
         <div class="subbar-title">Sentence Practice <span class="subbar-topic" id="practiceTopic"></span></div>
         <div class="practice-side-tools">
           <label class="rate">
             배속
             <select id="rateSelect">
               <option value="0.75">0.75×</option>
-              <option value="1" selected>1×</option>
+              <option value="1">1×</option>
               <option value="1.25">1.25×</option>
             </select>
           </label>
-          <button class="btn-auto" id="autoStart">▶ 자동 진행</button>
+        </div>
+      </div>
+
+      <!-- 화면을 열면 바로 보이는 시작 버튼과 게임 시작 버튼 -->
+      <div class="practice-top" id="practiceTop">
+        <button class="btn-start" id="startBtn" type="button">
+          <span class="bs-ico">▶</span>
+          <span class="bs-text"><b>시작하기</b><i>2회씩 2바퀴 · 모두 4회 따라 말하기 (자동재생)</i></span>
+        </button>
+        <button class="btn-resume" id="resumeBtn" type="button" hidden>
+          <span class="bs-ico">↻</span>
+          <span class="bs-text"><b>이어서 자동재생</b><i id="resumeNote">멈춘 문장부터 다시 시작해요</i></span>
+        </button>
+        <div class="game-cta">
+          <button class="btn-game" id="gameStart" type="button">🎮 게임 시작</button>
+          <span class="game-cta-note" id="gameCtaNote">게임은 언제든 시작할 수 있어요</span>
         </div>
       </div>
 
@@ -191,25 +194,32 @@
       </div>
     </section>
 
-    <!-- ── 2. 사진 섞기 매칭 게임 ───────────────────────── -->
-    <section class="screen screen-stretch" id="screen-match" hidden>
+    <!-- ── 2. 앞·뒤 대화 맞히기 ─────────────────────────── -->
+    <section class="screen screen-stretch" id="screen-reply" hidden>
       <div class="subbar">
-        <button class="btn-back" data-act="menu" aria-label="메뉴로">←</button>
-        <div class="subbar-title">Photo Match <span class="subbar-topic" id="matchTopic"></span></div>
-        <div class="subbar-progress" id="matchProgress"></div>
+        <button class="btn-back" data-act="home" aria-label="홈으로">←</button>
+        <div class="subbar-title">What Comes Next? <span class="subbar-topic" id="replyTopic"></span></div>
+        <div class="subbar-progress" id="replyProgress"></div>
       </div>
-      <div class="game-wrap">
-        <div class="game-head">
-          <p class="game-ask" id="matchAsk">사진과 문장을 기억해 두세요.</p>
-          <div class="game-tools">
-            <button class="btn-ghost" id="matchReplay" hidden>🔊 다시 듣기</button>
-            <span class="set-dots" id="matchDots"></span>
+      <div class="reply-wrap">
+        <div class="reply-head">
+          <figure class="reply-photo" id="replyPhotoBox">
+            <div class="photo-media" id="replyPhoto"></div>
+          </figure>
+          <div class="reply-anchor">
+            <span class="reply-tag" id="replyTag">이 다음에 나올 문장은?</span>
+            <p class="reply-en" id="replyEn"></p>
+            <div class="reply-tools">
+              <button class="btn-play" id="replyPlay" type="button">🔊 다시 듣기</button>
+              <button class="ko-toggle" id="replyKoBtn" data-open="0" type="button">해석 보기</button>
+            </div>
+            <p class="reply-ko" id="replyKo" hidden></p>
           </div>
         </div>
-        <div class="match-grid" id="matchGrid"></div>
+        <div class="reply-options" id="replyOptions" aria-label="보기 4개"></div>
         <div class="game-foot">
-          <span class="game-msg" id="matchMsg"></span>
-          <button class="btn-primary" id="matchNext" hidden>다음 세트 →</button>
+          <p class="game-msg" id="replyMsg">이어지는 문장을 골라 보세요.</p>
+          <button class="btn-primary" id="replyNext" hidden>다음 문제 →</button>
         </div>
       </div>
     </section>
@@ -217,7 +227,7 @@
     <!-- ── 3. 내 목소리로 사진 찾기 ─────────────────────── -->
     <section class="screen screen-stretch" id="screen-find" hidden>
       <div class="subbar">
-        <button class="btn-back" data-act="menu" aria-label="메뉴로">←</button>
+        <button class="btn-back" data-act="home" aria-label="홈으로">←</button>
         <div class="subbar-title">Speak &amp; Find <span class="subbar-topic" id="findTopic"></span></div>
         <div class="subbar-progress" id="findProgress"></div>
       </div>
@@ -244,7 +254,7 @@
     <!-- ── 4. 스스로 읽어보기 ───────────────────────────── -->
     <section class="screen screen-stretch" id="screen-read" hidden>
       <div class="subbar">
-        <button class="btn-back" data-act="menu" aria-label="메뉴로">←</button>
+        <button class="btn-back" data-act="home" aria-label="홈으로">←</button>
         <div class="subbar-title">Read Aloud <span class="subbar-topic" id="readTopic"></span></div>
         <div class="subbar-progress" id="readProgress"></div>
       </div>
@@ -277,7 +287,7 @@
     <!-- ── 5. 문장 어순 맞추기 ─────────────────────────── -->
     <section class="screen screen-stretch" id="screen-order" hidden>
       <div class="subbar">
-        <button class="btn-back" data-act="menu" aria-label="메뉴로">←</button>
+        <button class="btn-back" data-act="home" aria-label="홈으로">←</button>
         <div class="subbar-title">Word Order <span class="subbar-topic" id="orderTopic"></span></div>
         <div class="subbar-progress" id="orderProgress"></div>
       </div>
@@ -300,11 +310,11 @@
       </div>
     </section>
 
-    <!-- ── 6. 실전 랜덤 퀴즈 ────────────────────────────── -->
+    <!-- ── 게임 1. 사진 퀴즈 ───────────────────────────── -->
     <section class="screen screen-stretch" id="screen-quiz" hidden>
       <div class="subbar">
-        <button class="btn-back" data-act="menu" aria-label="메뉴로">←</button>
-        <div class="subbar-title">Listening Quiz <span class="subbar-topic" id="quizTopic"></span></div>
+        <button class="btn-back" data-act="home" aria-label="홈으로">←</button>
+        <div class="subbar-title">Photo Quiz <span class="subbar-topic" id="quizTopic"></span></div>
         <div class="subbar-progress" id="quizProgress"></div>
       </div>
       <div class="quiz-wrap">
@@ -315,7 +325,7 @@
         </div>
         <div class="quiz-grid" id="quizGrid"></div>
         <div class="quiz-foot">
-          <p class="quiz-msg" id="quizMsg">문장을 듣고 맞는 사진을 골라 보세요.</p>
+          <p class="quiz-msg" id="quizMsg">문장을 듣고 맞는 사진을 골라 보세요 — 한 번만 찍을 수 있어요.</p>
           <button class="btn-primary" id="quizNext" hidden>다음 문제 →</button>
         </div>
       </div>

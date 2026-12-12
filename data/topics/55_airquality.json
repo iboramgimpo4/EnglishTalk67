@@ -1,197 +1,239 @@
 {
-  "num": 55,
-  "id": "airquality",
-  "title_ko": "미세먼지와 건강",
-  "title_en": "Fine Dust and Health",
-  "emoji": "😷",
-  "category": "날씨",
-  "color": "#DCFCE7",
-  "ink": "#15803D",
-  "active": true,
-  "sentence_count": 30,
-  "icon": "assets/icons/topic_55.png",
-  "img_dir": "assets/img/airquality",
-  "audio_dir": "assets/audio/airquality",
-  "sentences": [
-    {
-      "idx": 1,
-      "img": "01.jpg",
-      "en": "The air quality is really bad today.",
-      "ko": "오늘 공기 질이 정말 나빠."
-    },
-    {
-      "idx": 2,
-      "img": "02.jpg",
-      "en": "Let me check the fine dust level first.",
-      "ko": "미세먼지 수치부터 확인해 볼게."
-    },
-    {
-      "idx": 3,
-      "img": "03.jpg",
-      "en": "The fine dust reading is over a hundred today.",
-      "ko": "오늘 미세먼지 수치가 100을 넘었어."
-    },
-    {
-      "idx": 4,
-      "img": "04.jpg",
-      "en": "You should wear a mask when you go out.",
-      "ko": "나갈 때 마스크 꼭 써야 해."
-    },
-    {
-      "idx": 5,
-      "img": "05.jpg",
-      "en": "Did you bring a mask?",
-      "ko": "마스크 챙겼어?"
-    },
-    {
-      "idx": 6,
-      "img": "06.jpg",
-      "en": "I have a headache from the dust.",
-      "ko": "미세먼지 때문에 머리가 아파."
-    },
-    {
-      "idx": 7,
-      "img": "07.jpg",
-      "en": "My throat feels scratchy today.",
-      "ko": "오늘 목이 칼칼해."
-    },
-    {
-      "idx": 8,
-      "img": "08.jpg",
-      "en": "My eyes are itchy and watery.",
-      "ko": "눈이 가렵고 눈물이 나."
-    },
-    {
-      "idx": 9,
-      "img": "09.jpg",
-      "en": "Let's keep the windows closed today.",
-      "ko": "오늘은 창문을 닫아 두자."
-    },
-    {
-      "idx": 10,
-      "img": "10.jpg",
-      "en": "Turn on the air purifier, please.",
-      "ko": "공기청정기 좀 켜 줘."
-    },
-    {
-      "idx": 11,
-      "img": "11.jpg",
-      "en": "The filter needs to be changed.",
-      "ko": "필터를 바꿔야 해."
-    },
-    {
-      "idx": 12,
-      "img": "12.jpg",
-      "en": "Don't exercise outdoors when the dust is bad.",
-      "ko": "미세먼지가 심할 때는 밖에서 운동하지 마."
-    },
-    {
-      "idx": 13,
-      "img": "13.jpg",
-      "en": "Let's work out at the gym instead.",
-      "ko": "대신 헬스장에서 운동하자."
-    },
-    {
-      "idx": 14,
-      "img": "14.jpg",
-      "en": "It's better to stay indoors this afternoon.",
-      "ko": "오늘 오후에는 실내에 있는 게 좋겠어."
-    },
-    {
-      "idx": 15,
-      "img": "15.jpg",
-      "en": "Should we cancel the picnic?",
-      "ko": "소풍 취소할까?"
-    },
-    {
-      "idx": 16,
-      "img": "16.jpg",
-      "en": "We'd better skip the walk today.",
-      "ko": "오늘 산책은 건너뛰는 게 좋겠다."
-    },
-    {
-      "idx": 17,
-      "img": "17.jpg",
-      "en": "Is it okay to open the window now?",
-      "ko": "지금 창문 열어도 될까?"
-    },
-    {
-      "idx": 18,
-      "img": "18.jpg",
-      "en": "The air gets better in the afternoon.",
-      "ko": "오후에는 공기가 나아져."
-    },
-    {
-      "idx": 19,
-      "img": "19.jpg",
-      "en": "The dust is supposed to clear up tomorrow.",
-      "ko": "내일은 미세먼지가 걷힌대."
-    },
-    {
-      "idx": 20,
-      "img": "20.jpg",
-      "en": "My son has asthma, so we stay home.",
-      "ko": "우리 아들은 천식이 있어서 집에 있어."
-    },
-    {
-      "idx": 21,
-      "img": "21.jpg",
-      "en": "I always check the air quality app in the morning.",
-      "ko": "나는 아침마다 미세먼지 앱을 확인해."
-    },
-    {
-      "idx": 22,
-      "img": "22.jpg",
-      "en": "Wear a KF94 mask, not a cloth one.",
-      "ko": "천 마스크 말고 KF94 마스크를 써."
-    },
-    {
-      "idx": 23,
-      "img": "23.jpg",
-      "en": "Close the windows before you leave.",
-      "ko": "나가기 전에 창문 닫아."
-    },
-    {
-      "idx": 24,
-      "img": "24.jpg",
-      "en": "Rinse your nose after coming home.",
-      "ko": "집에 오면 코를 씻어."
-    },
-    {
-      "idx": 25,
-      "img": "25.jpg",
-      "en": "Wash your hands and face when you get home.",
-      "ko": "집에 오면 손과 얼굴을 씻어."
-    },
-    {
-      "idx": 26,
-      "img": "26.jpg",
-      "en": "The sky looks yellow because of the dust.",
-      "ko": "미세먼지 때문에 하늘이 누래 보여."
-    },
-    {
-      "idx": 27,
-      "img": "27.jpg",
-      "en": "Cars make the air worse in the city.",
-      "ko": "도시에서는 자동차가 공기를 더 나쁘게 해."
-    },
-    {
-      "idx": 28,
-      "img": "28.jpg",
-      "en": "I can't see the mountains today.",
-      "ko": "오늘은 산이 안 보여."
-    },
-    {
-      "idx": 29,
-      "img": "29.jpg",
-      "en": "The air is much cleaner after the rain.",
-      "ko": "비가 온 뒤에는 공기가 훨씬 깨끗해."
-    },
-    {
-      "idx": 30,
-      "img": "30.jpg",
-      "en": "Let's check the forecast before we go out.",
-      "ko": "나가기 전에 예보를 확인하자."
-    }
-  ]
+ "num": 55,
+ "id": "airquality",
+ "title_ko": "미세먼지와 건강",
+ "title_en": "Fine Dust and Health",
+ "emoji": "😷",
+ "category": "날씨",
+ "color": "#DCFCE7",
+ "ink": "#15803D",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_55.png",
+ "img_dir": "assets/img/airquality",
+ "audio_dir": "assets/audio/airquality",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "The air quality is really bad today.",
+   "ko": "오늘 공기 질이 정말 나빠."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Let me check the fine dust level first.",
+   "ko": "미세먼지 수치부터 확인해 볼게."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "The fine dust reading is over a hundred today.",
+   "ko": "오늘 미세먼지 수치가 100을 넘었어."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "You should wear a mask when you go out.",
+   "ko": "나갈 때 마스크 꼭 써야 해."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Did you bring a mask?",
+   "ko": "마스크 챙겼어?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "I have a headache from the dust.",
+   "ko": "미세먼지 때문에 머리가 아파."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "My throat feels scratchy today.",
+   "ko": "오늘 목이 칼칼해."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "My eyes are itchy and watery.",
+   "ko": "눈이 가렵고 눈물이 나."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Let's keep the windows closed today.",
+   "ko": "오늘은 창문을 닫아 두자."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Turn on the air purifier, please.",
+   "ko": "공기청정기 좀 켜 줘."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "The filter needs to be changed.",
+   "ko": "필터를 바꿔야 해."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Don't exercise outdoors when the dust is bad.",
+   "ko": "미세먼지가 심할 때는 밖에서 운동하지 마."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Let's work out at the gym instead.",
+   "ko": "대신 헬스장에서 운동하자."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "It's better to stay indoors this afternoon.",
+   "ko": "오늘 오후에는 실내에 있는 게 좋겠어."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Should we cancel the picnic?",
+   "ko": "소풍 취소할까?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "We'd better skip the walk today.",
+   "ko": "오늘 산책은 건너뛰는 게 좋겠다."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Is it okay to open the window now?",
+   "ko": "지금 창문 열어도 될까?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "The air gets better in the afternoon.",
+   "ko": "오후에는 공기가 나아져."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "The dust is supposed to clear up tomorrow.",
+   "ko": "내일은 미세먼지가 걷힌대."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "My son has asthma, so we stay home.",
+   "ko": "우리 아들은 천식이 있어서 집에 있어."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "I always check the air quality app in the morning.",
+   "ko": "나는 아침마다 미세먼지 앱을 확인해."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Wear a KF94 mask, not a cloth one.",
+   "ko": "천 마스크 말고 KF94 마스크를 써."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Close the windows before you leave.",
+   "ko": "나가기 전에 창문 닫아."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Rinse your nose after coming home.",
+   "ko": "집에 오면 코를 씻어."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Wash your hands and face when you get home.",
+   "ko": "집에 오면 손과 얼굴을 씻어."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "The sky looks yellow because of the dust.",
+   "ko": "미세먼지 때문에 하늘이 누래 보여."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Cars make the air worse in the city.",
+   "ko": "도시에서는 자동차가 공기를 더 나쁘게 해."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "I can't see the mountains today.",
+   "ko": "오늘은 산이 안 보여."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "The air is much cleaner after the rain.",
+   "ko": "비가 온 뒤에는 공기가 훨씬 깨끗해."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Let's check the forecast before we go out.",
+   "ko": "나가기 전에 예보를 확인하자."
+  }
+ ],
+ "qa_pairs": [
+  {
+   "ask": "after",
+   "anchor": 1,
+   "answer": 2
+  },
+  {
+   "ask": "after",
+   "anchor": 2,
+   "answer": 3
+  },
+  {
+   "ask": "after",
+   "anchor": 3,
+   "answer": 4
+  },
+  {
+   "ask": "after",
+   "anchor": 9,
+   "answer": 10
+  },
+  {
+   "ask": "after",
+   "anchor": 12,
+   "answer": 13
+  },
+  {
+   "ask": "after",
+   "anchor": 15,
+   "answer": 14
+  },
+  {
+   "ask": "after",
+   "anchor": 17,
+   "answer": 18
+  },
+  {
+   "ask": "after",
+   "anchor": 24,
+   "answer": 25
+  }
+ ]
 }

@@ -1,197 +1,239 @@
 {
-  "num": 50,
-  "id": "feelingscomfort",
-  "title_ko": "기분 표현과 위로",
-  "title_en": "Feelings & Comfort",
-  "emoji": "😢",
-  "category": "감정",
-  "color": "#FCE7F3",
-  "ink": "#BE185D",
-  "active": true,
-  "icon": "assets/icons/topic_50.png",
-  "img_dir": "assets/img/feelingscomfort",
-  "audio_dir": "assets/audio/feelingscomfort",
-  "sentence_count": 30,
-  "sentences": [
-    {
-      "idx": 1,
-      "img": "01.jpg",
-      "en": "I'm feeling great today.",
-      "ko": "오늘 기분이 정말 좋아."
-    },
-    {
-      "idx": 2,
-      "img": "02.jpg",
-      "en": "I'm a little tired.",
-      "ko": "좀 피곤해."
-    },
-    {
-      "idx": 3,
-      "img": "03.jpg",
-      "en": "I feel nervous about the test.",
-      "ko": "시험 때문에 긴장돼."
-    },
-    {
-      "idx": 4,
-      "img": "04.jpg",
-      "en": "I'm so happy to see you.",
-      "ko": "너 만나서 너무 반가워."
-    },
-    {
-      "idx": 5,
-      "img": "05.jpg",
-      "en": "I feel lonely these days.",
-      "ko": "요즘 외로워."
-    },
-    {
-      "idx": 6,
-      "img": "06.jpg",
-      "en": "I'm really stressed out.",
-      "ko": "스트레스가 정말 심해."
-    },
-    {
-      "idx": 7,
-      "img": "07.jpg",
-      "en": "I'm excited about the trip.",
-      "ko": "여행이 기대돼."
-    },
-    {
-      "idx": 8,
-      "img": "08.jpg",
-      "en": "I'm a bit worried about my mom.",
-      "ko": "엄마가 조금 걱정돼."
-    },
-    {
-      "idx": 9,
-      "img": "09.jpg",
-      "en": "I'm exhausted after work.",
-      "ko": "일하고 나면 녹초가 돼."
-    },
-    {
-      "idx": 10,
-      "img": "10.jpg",
-      "en": "I'm so proud of you.",
-      "ko": "네가 정말 자랑스러워."
-    },
-    {
-      "idx": 11,
-      "img": "11.jpg",
-      "en": "I'm bored. Let's do something.",
-      "ko": "심심해. 뭐라도 하자."
-    },
-    {
-      "idx": 12,
-      "img": "12.jpg",
-      "en": "I'm in a good mood today.",
-      "ko": "오늘 기분 좋아."
-    },
-    {
-      "idx": 13,
-      "img": "13.jpg",
-      "en": "I feel really relieved.",
-      "ko": "마음이 정말 놓여."
-    },
-    {
-      "idx": 14,
-      "img": "14.jpg",
-      "en": "I'm disappointed with the result.",
-      "ko": "결과가 실망스러워."
-    },
-    {
-      "idx": 15,
-      "img": "15.jpg",
-      "en": "How are you feeling?",
-      "ko": "기분이 어떠?"
-    },
-    {
-      "idx": 16,
-      "img": "16.jpg",
-      "en": "Don't worry too much. It'll be okay.",
-      "ko": "너무 걱정하지 마. 다 잘 될 거야."
-    },
-    {
-      "idx": 17,
-      "img": "17.jpg",
-      "en": "You look tired. Are you okay?",
-      "ko": "피곤해 보여. 괜찮아?"
-    },
-    {
-      "idx": 18,
-      "img": "18.jpg",
-      "en": "I'm sure you did your best.",
-      "ko": "최선을 다한 거 알아."
-    },
-    {
-      "idx": 19,
-      "img": "19.jpg",
-      "en": "Everything will work out in the end.",
-      "ko": "결국엔 다 잘 될 거야."
-    },
-    {
-      "idx": 20,
-      "img": "20.jpg",
-      "en": "You can always talk to me.",
-      "ko": "언제든 나한테 말해도 돼."
-    },
-    {
-      "idx": 21,
-      "img": "21.jpg",
-      "en": "Take your time. There's no rush.",
-      "ko": "천천히 해. 서두를 필요 없어."
-    },
-    {
-      "idx": 22,
-      "img": "22.jpg",
-      "en": "I feel much better after talking to you.",
-      "ko": "너랑 얘기하고 나니까 훨씬 나아."
-    },
-    {
-      "idx": 23,
-      "img": "23.jpg",
-      "en": "Don't be too hard on yourself.",
-      "ko": "너무 자책하지 마."
-    },
-    {
-      "idx": 24,
-      "img": "24.jpg",
-      "en": "It's not your fault.",
-      "ko": "네 잘못이 아니야."
-    },
-    {
-      "idx": 25,
-      "img": "25.jpg",
-      "en": "I'm here for you, no matter what.",
-      "ko": "무슨 일이 있어도 내가 네 편이야."
-    },
-    {
-      "idx": 26,
-      "img": "26.jpg",
-      "en": "Would you like a hug?",
-      "ko": "안아줄까?"
-    },
-    {
-      "idx": 27,
-      "img": "27.jpg",
-      "en": "Let's get some fresh air.",
-      "ko": "바람 좀 쐬자."
-    },
-    {
-      "idx": 28,
-      "img": "28.jpg",
-      "en": "You'll do great. I believe in you.",
-      "ko": "잘할 거야. 나는 너를 믿어."
-    },
-    {
-      "idx": 29,
-      "img": "29.jpg",
-      "en": "It's okay to feel that way.",
-      "ko": "그렇게 느끼는 건 당연해."
-    },
-    {
-      "idx": 30,
-      "img": "30.jpg",
-      "en": "You're not alone in this.",
-      "ko": "이 일에 혼자가 아니야."
-    }
-  ]
+ "num": 50,
+ "id": "feelingscomfort",
+ "title_ko": "기분 표현과 위로",
+ "title_en": "Feelings & Comfort",
+ "emoji": "😢",
+ "category": "감정",
+ "color": "#FCE7F3",
+ "ink": "#BE185D",
+ "active": true,
+ "icon": "assets/icons/topic_50.png",
+ "img_dir": "assets/img/feelingscomfort",
+ "audio_dir": "assets/audio/feelingscomfort",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "I'm feeling great today.",
+   "ko": "오늘 기분이 정말 좋아."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "I'm a little tired.",
+   "ko": "좀 피곤해."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "I feel nervous about the test.",
+   "ko": "시험 때문에 긴장돼."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "I'm so happy to see you.",
+   "ko": "너 만나서 너무 반가워."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "I feel lonely these days.",
+   "ko": "요즘 외로워."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "I'm really stressed out.",
+   "ko": "스트레스가 정말 심해."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "I'm excited about the trip.",
+   "ko": "여행이 기대돼."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "I'm a bit worried about my mom.",
+   "ko": "엄마가 조금 걱정돼."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "I'm exhausted after work.",
+   "ko": "일하고 나면 녹초가 돼."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "I'm so proud of you.",
+   "ko": "네가 정말 자랑스러워."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "I'm bored. Let's do something.",
+   "ko": "심심해. 뭐라도 하자."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "I'm in a good mood today.",
+   "ko": "오늘 기분 좋아."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "I feel really relieved.",
+   "ko": "마음이 정말 놓여."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "I'm disappointed with the result.",
+   "ko": "결과가 실망스러워."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "How are you feeling?",
+   "ko": "기분이 어떠?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Don't worry too much. It'll be okay.",
+   "ko": "너무 걱정하지 마. 다 잘 될 거야."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "You look tired. Are you okay?",
+   "ko": "피곤해 보여. 괜찮아?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "I'm sure you did your best.",
+   "ko": "최선을 다한 거 알아."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Everything will work out in the end.",
+   "ko": "결국엔 다 잘 될 거야."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "You can always talk to me.",
+   "ko": "언제든 나한테 말해도 돼."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "Take your time. There's no rush.",
+   "ko": "천천히 해. 서두를 필요 없어."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "I feel much better after talking to you.",
+   "ko": "너랑 얘기하고 나니까 훨씬 나아."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Don't be too hard on yourself.",
+   "ko": "너무 자책하지 마."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "It's not your fault.",
+   "ko": "네 잘못이 아니야."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "I'm here for you, no matter what.",
+   "ko": "무슨 일이 있어도 내가 네 편이야."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Would you like a hug?",
+   "ko": "안아줄까?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Let's get some fresh air.",
+   "ko": "바람 좀 쐬자."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "You'll do great. I believe in you.",
+   "ko": "잘할 거야. 나는 너를 믿어."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "It's okay to feel that way.",
+   "ko": "그렇게 느끼는 건 당연해."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "You're not alone in this.",
+   "ko": "이 일에 혼자가 아니야."
+  }
+ ],
+ "qa_pairs": [
+  {
+   "ask": "after",
+   "anchor": 15,
+   "answer": 1
+  },
+  {
+   "ask": "after",
+   "anchor": 3,
+   "answer": 16
+  },
+  {
+   "ask": "after",
+   "anchor": 5,
+   "answer": 20
+  },
+  {
+   "ask": "after",
+   "anchor": 6,
+   "answer": 23
+  },
+  {
+   "ask": "after",
+   "anchor": 9,
+   "answer": 17
+  },
+  {
+   "ask": "after",
+   "anchor": 14,
+   "answer": 18
+  },
+  {
+   "ask": "after",
+   "anchor": 11,
+   "answer": 27
+  },
+  {
+   "ask": "after",
+   "anchor": 24,
+   "answer": 25
+  }
+ ]
 }

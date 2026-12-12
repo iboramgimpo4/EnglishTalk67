@@ -211,6 +211,48 @@
      "en": "Have a great day. See you around.",
      "ko": "좋은 하루 보내세요. 또 봐요."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 8,
+     "answer": 9
+    },
+    {
+     "ask": "after",
+     "anchor": 10,
+     "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 15,
+     "answer": 21
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
+    }
    ]
   },
   {
@@ -407,6 +449,48 @@
      "img": "30.jpg",
      "en": "I'm looking forward to this year.",
      "ko": "올해가 기대돼요."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 8,
+     "answer": 9
+    },
+    {
+     "ask": "after",
+     "anchor": 12,
+     "answer": 13
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 19
+    },
+    {
+     "ask": "after",
+     "anchor": 28,
+     "answer": 29
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
     }
    ]
   },
@@ -605,6 +689,48 @@
      "en": "Let's keep in touch.",
      "ko": "계속 연락하자."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 5,
+     "answer": 6
+    },
+    {
+     "ask": "after",
+     "anchor": 10,
+     "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 12,
+     "answer": 13
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 20,
+     "answer": 21
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
+    }
    ]
   },
   {
@@ -801,6 +927,48 @@
      "img": "30.jpg",
      "en": "The teacher gave us too much homework.",
      "ko": "선생님이 숙제를 너무 많이 내주셨어."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 7,
+     "answer": 8
+    },
+    {
+     "ask": "after",
+     "anchor": 12,
+     "answer": 13
+    },
+    {
+     "ask": "after",
+     "anchor": 15,
+     "answer": 16
+    },
+    {
+     "ask": "after",
+     "anchor": 17,
+     "answer": 19
+    },
+    {
+     "ask": "after",
+     "anchor": 18,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 23,
+     "answer": 24
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 18
     }
    ]
   },
@@ -999,6 +1167,48 @@
      "en": "Good luck on your test!",
      "ko": "시험 잘 봐!"
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 8,
+     "answer": 9
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 26
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
+    }
    ]
   },
   {
@@ -1195,6 +1405,48 @@
      "img": "30.jpg",
      "en": "Good job, everyone. Let's go home.",
      "ko": "다들 수고했어. 집에 가자."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 5,
+     "answer": 6
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 12,
+     "answer": 13
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 22,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 26,
+     "answer": 27
     }
    ]
   },
@@ -1393,6 +1645,48 @@
      "en": "Thanks, I'll bring these back next week.",
      "ko": "감사합니다, 다음 주에 반납할게요."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 15,
+     "answer": 16
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
+    },
+    {
+     "ask": "after",
+     "anchor": 26,
+     "answer": 27
+    },
+    {
+     "ask": "after",
+     "anchor": 28,
+     "answer": 30
+    }
    ]
   },
   {
@@ -1589,6 +1883,48 @@
      "img": "30.jpg",
      "en": "I'm so tired, but that was fun.",
      "ko": "너무 힘들었지만 재밌었어."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 26
+    },
+    {
+     "ask": "after",
+     "anchor": 28,
+     "answer": 29
     }
    ]
   },
@@ -1787,6 +2123,48 @@
      "en": "See you at the club tomorrow.",
      "ko": "내일 동아리에서 보자."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 10,
+     "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 15,
+     "answer": 16
+    },
+    {
+     "ask": "before",
+     "anchor": 18,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 21,
+     "answer": 22
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
+    }
    ]
   },
   {
@@ -1983,6 +2361,48 @@
      "img": "30.jpg",
      "en": "Let's stay friends forever.",
      "ko": "우리 영원히 친구하자."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 7,
+     "answer": 8
+    },
+    {
+     "ask": "after",
+     "anchor": 10,
+     "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 20,
+     "answer": 21
+    },
+    {
+     "ask": "after",
+     "anchor": 23,
+     "answer": 24
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 26
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
     }
    ]
   },
@@ -2181,6 +2601,48 @@
      "en": "Could I get a different one?",
      "ko": "다른 걸로 바꿔 주시겠어요?"
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 17,
+     "answer": 18
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 21,
+     "answer": 22
+    },
+    {
+     "ask": "after",
+     "anchor": 23,
+     "answer": 24
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 26
+    },
+    {
+     "ask": "after",
+     "anchor": 27,
+     "answer": 28
+    }
    ]
   },
   {
@@ -2377,6 +2839,48 @@
      "img": "30.jpg",
      "en": "Could I get a kids' meal with a toy?",
      "ko": "장난감 들어 있는 어린이 세트 주세요."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 5,
+     "answer": 6
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 22,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 28,
+     "answer": 29
     }
    ]
   },
@@ -2575,6 +3079,48 @@
      "en": "I'm stuffed.",
      "ko": "배불러서 더 못 먹겠어요."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 21,
+     "answer": 30
+    },
+    {
+     "ask": "after",
+     "anchor": 23,
+     "answer": 16
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 21
+    }
    ]
   },
   {
@@ -2771,6 +3317,48 @@
      "img": "30.jpg",
      "en": "Great, see you at seven on Friday.",
      "ko": "좋아요, 금요일 7시에 뵐게요."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 30
+    },
+    {
+     "ask": "after",
+     "anchor": 12,
+     "answer": 13
+    },
+    {
+     "ask": "after",
+     "anchor": 15,
+     "answer": 16
+    },
+    {
+     "ask": "after",
+     "anchor": 22,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 23
     }
    ]
   },
@@ -2969,6 +3557,48 @@
      "en": "Good night, sleep well.",
      "ko": "잘 자, 좋은 꿈 꿔."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 8,
+     "answer": 9
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 18,
+     "answer": 19
+    },
+    {
+     "ask": "after",
+     "anchor": 20,
+     "answer": 21
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 26
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
+    }
    ]
   },
   {
@@ -3165,6 +3795,48 @@
      "img": "30.jpg",
      "en": "See you at six, don't be late!",
      "ko": "6시에 봐, 늦지 마!"
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 5,
+     "answer": 6
+    },
+    {
+     "ask": "after",
+     "anchor": 7,
+     "answer": 8
+    },
+    {
+     "ask": "after",
+     "anchor": 10,
+     "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 15,
+     "answer": 16
+    },
+    {
+     "ask": "after",
+     "anchor": 21,
+     "answer": 22
+    },
+    {
+     "ask": "after",
+     "anchor": 27,
+     "answer": 28
     }
    ]
   },
@@ -3363,6 +4035,48 @@
      "en": "Thanks for helping with the housework.",
      "ko": "집안일 도와줘서 고마워."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 7,
+     "answer": 8
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 20,
+     "answer": 21
+    },
+    {
+     "ask": "after",
+     "anchor": 12,
+     "answer": 29
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 28
+    }
    ]
   },
   {
@@ -3559,6 +4273,48 @@
      "img": "30.jpg",
      "en": "I want to try making bread next time.",
      "ko": "다음엔 빵을 만들어 보고 싶어."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 8
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 22
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 26
+    },
+    {
+     "ask": "after",
+     "anchor": 28,
+     "answer": 29
     }
    ]
   },
@@ -3757,6 +4513,48 @@
      "en": "Pets make the house feel warmer.",
      "ko": "반려동물이 있으면 집이 더 따뜻하게 느껴져."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 5,
+     "answer": 6
+    },
+    {
+     "ask": "after",
+     "anchor": 8,
+     "answer": 9
+    },
+    {
+     "ask": "after",
+     "anchor": 18,
+     "answer": 19
+    },
+    {
+     "ask": "after",
+     "anchor": 21,
+     "answer": 22
+    },
+    {
+     "ask": "after",
+     "anchor": 27,
+     "answer": 28
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
+    }
    ]
   },
   {
@@ -3953,6 +4751,48 @@
      "img": "30.jpg",
      "en": "Could you put it in a box for me?",
      "ko": "상자에 담아 주시겠어요?"
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 5,
+     "answer": 6
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 12,
+     "answer": 13
+    },
+    {
+     "ask": "after",
+     "anchor": 18,
+     "answer": 19
+    },
+    {
+     "ask": "after",
+     "anchor": 22,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 27,
+     "answer": 28
+    },
+    {
+     "ask": "after",
+     "anchor": 26,
+     "answer": 30
     }
    ]
   },
@@ -4151,6 +4991,48 @@
      "en": "How long does it take to break them in?",
      "ko": "신발이 발에 길들려면 얼마나 걸리나요?"
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 12,
+     "answer": 13
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 22,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 26
+    },
+    {
+     "ask": "after",
+     "anchor": 26,
+     "answer": 27
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
+    }
    ]
   },
   {
@@ -4347,6 +5229,48 @@
      "img": "30.jpg",
      "en": "She'll love this.",
      "ko": "걔가 이거 정말 좋아할 거야."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 5,
+     "answer": 6
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 18,
+     "answer": 19
+    },
+    {
+     "ask": "after",
+     "anchor": 23,
+     "answer": 24
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
+    },
+    {
+     "ask": "after",
+     "anchor": 28,
+     "answer": 29
     }
    ]
   },
@@ -4545,6 +5469,48 @@
      "en": "Is it okay if we take a photo together?",
      "ko": "같이 사진 찍어도 돼요?"
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 10,
+     "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 17,
+     "answer": 18
+    },
+    {
+     "ask": "before",
+     "anchor": 19,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 23,
+     "answer": 24
+    }
    ]
   },
   {
@@ -4741,6 +5707,48 @@
      "img": "30.jpg",
      "en": "I'm just checking my account on the app.",
      "ko": "그냥 앱으로 계좌 확인하는 중이에요."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
+    },
+    {
+     "ask": "after",
+     "anchor": 28,
+     "answer": 29
     }
    ]
   },
@@ -4939,6 +5947,48 @@
      "en": "Thanks, that's all.",
      "ko": "고맙습니다, 그게 다예요."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 5,
+     "answer": 6
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 17,
+     "answer": 18
+    },
+    {
+     "ask": "after",
+     "anchor": 21,
+     "answer": 22
+    },
+    {
+     "ask": "after",
+     "anchor": 23,
+     "answer": 24
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
+    }
    ]
   },
   {
@@ -5136,6 +6186,48 @@
      "en": "Thanks for your help.",
      "ko": "도와주셔서 감사합니다."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 7,
+     "answer": 8
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 17,
+     "answer": 18
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
+    },
+    {
+     "ask": "after",
+     "anchor": 8,
+     "answer": 9
+    }
    ]
   },
   {
@@ -5332,6 +6424,48 @@
      "img": "30.jpg",
      "en": "Thanks for your hard work today.",
      "ko": "오늘 정말 고생 많으셨어요."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 18,
+     "answer": 19
+    },
+    {
+     "ask": "after",
+     "anchor": 22,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
+    },
+    {
+     "ask": "after",
+     "anchor": 26,
+     "answer": 27
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
     }
    ]
   },
@@ -5560,6 +6694,48 @@
      "en": "Green sheep farms cover New Zealand.",
      "ko": "푸른 양 목장이 뉴질랜드에 펼쳐져 있어요."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 8,
+     "answer": 9
+    },
+    {
+     "ask": "after",
+     "anchor": 18,
+     "answer": 19
+    },
+    {
+     "ask": "after",
+     "anchor": 20,
+     "answer": 21
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
+    }
    ]
   },
   {
@@ -5756,6 +6932,48 @@
      "img": "30.jpg",
      "en": "I am here on business.",
      "ko": "일 때문에 왔습니다."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 8,
+     "answer": 9
+    },
+    {
+     "ask": "after",
+     "anchor": 17,
+     "answer": 18
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 21,
+     "answer": 22
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
     }
    ]
   },
@@ -5954,6 +7172,48 @@
      "en": "Thank you for the wonderful stay.",
      "ko": "편안하게 잘 지내다 갑니다, 감사합니다."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 18,
+     "answer": 9
+    },
+    {
+     "ask": "after",
+     "anchor": 22,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 26
+    },
+    {
+     "ask": "after",
+     "anchor": 26,
+     "answer": 27
+    }
    ]
   },
   {
@@ -6150,6 +7410,48 @@
      "img": "30.jpg",
      "en": "Sorry, I don't speak English well.",
      "ko": "죄송해요, 영어를 잘 못해요."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 10,
+     "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 21,
+     "answer": 22
+    },
+    {
+     "ask": "after",
+     "anchor": 27,
+     "answer": 28
     }
    ]
   },
@@ -6348,6 +7650,48 @@
      "en": "Thank you. Have a good day!",
      "ko": "감사합니다. 좋은 하루 보내세요!"
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 12,
+     "answer": 13
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 23,
+     "answer": 24
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
+    },
+    {
+     "ask": "after",
+     "anchor": 26,
+     "answer": 30
+    }
    ]
   },
   {
@@ -6544,6 +7888,48 @@
      "img": "30.jpg",
      "en": "Is the train delayed?",
      "ko": "기차가 연착됐나요?"
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 5,
+     "answer": 6
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 17,
+     "answer": 18
+    },
+    {
+     "ask": "after",
+     "anchor": 22,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 26
+    },
+    {
+     "ask": "after",
+     "anchor": 28,
+     "answer": 29
     }
    ]
   },
@@ -6742,6 +8128,48 @@
      "en": "I'll come back here next time.",
      "ko": "다음에 또 여기 올 거예요."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 5,
+     "answer": 6
+    },
+    {
+     "ask": "after",
+     "anchor": 7,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 20,
+     "answer": 24
+    },
+    {
+     "ask": "after",
+     "anchor": 21,
+     "answer": 22
+    },
+    {
+     "ask": "after",
+     "anchor": 26,
+     "answer": 27
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 30
+    }
    ]
   },
   {
@@ -6938,6 +8366,48 @@
      "img": "30.jpg",
      "en": "Thank you. It was a great car.",
      "ko": "고마워요. 정말 좋은 차였어요."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 8,
+     "answer": 9
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 18,
+     "answer": 19
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
     }
    ]
   },
@@ -7136,6 +8606,48 @@
      "en": "I hope you feel better soon.",
      "ko": "빨리 낫길 바라."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 8,
+     "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 26
+    },
+    {
+     "ask": "after",
+     "anchor": 27,
+     "answer": 28
+    }
    ]
   },
   {
@@ -7332,6 +8844,48 @@
      "img": "30.jpg",
      "en": "When can I go home?",
      "ko": "언제 집에 갈 수 있나요?"
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 8,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 18,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 20
     }
    ]
   },
@@ -7530,6 +9084,48 @@
      "en": "See you next week.",
      "ko": "다음 주에 봬요."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 17,
+     "answer": 18
+    },
+    {
+     "ask": "after",
+     "anchor": 18,
+     "answer": 19
+    },
+    {
+     "ask": "after",
+     "anchor": 21,
+     "answer": 22
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
+    }
    ]
   },
   {
@@ -7726,6 +9322,48 @@
      "img": "30.jpg",
      "en": "Thank you, doctor.",
      "ko": "감사합니다, 선생님."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 12,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 15,
+     "answer": 16
+    },
+    {
+     "ask": "after",
+     "anchor": 18,
+     "answer": 19
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 26
+    },
+    {
+     "ask": "after",
+     "anchor": 28,
+     "answer": 29
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
     }
    ]
   },
@@ -7924,6 +9562,48 @@
      "en": "Thanks for the help. I owe you one.",
      "ko": "도와줘서 고마워요. 신세졌네요."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 22,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 26,
+     "answer": 27
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
+    }
    ]
   },
   {
@@ -8120,6 +9800,48 @@
      "img": "30.jpg",
      "en": "Good meeting. See you next week.",
      "ko": "좋은 회의였어요. 다음 주에 봐요."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 10,
+     "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
+    },
+    {
+     "ask": "after",
+     "anchor": 27,
+     "answer": 28
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
     }
    ]
   },
@@ -8318,6 +10040,48 @@
      "en": "Thanks for calling. Have a good day.",
      "ko": "전화 주셔서 감사합니다. 좋은 하루 보내세요."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 9
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 7,
+     "answer": 8
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 17,
+     "answer": 22
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 21
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
+    }
    ]
   },
   {
@@ -8514,6 +10278,48 @@
      "img": "30.jpg",
      "en": "Let's grab a coffee before you go on leave.",
      "ko": "휴가 가기 전에 커피 한잔하자."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 7,
+     "answer": 8
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 15,
+     "answer": 16
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 23,
+     "answer": 24
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
     }
    ]
   },
@@ -8712,6 +10518,48 @@
      "en": "I think it went pretty well.",
      "ko": "꽤 잘 본 것 같아."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 7,
+     "answer": 8
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 12,
+     "answer": 13
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 23,
+     "answer": 24
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
+    }
    ]
   },
   {
@@ -8908,6 +10756,48 @@
      "img": "30.jpg",
      "en": "I learned a lot from this job.",
      "ko": "이 일에서 많이 배웠어."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 20,
+     "answer": 21
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 26
     }
    ]
   },
@@ -9106,6 +10996,48 @@
      "en": "You have a big heart.",
      "ko": "너는 마음이 참 넓다."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 5,
+     "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 9
+    },
+    {
+     "ask": "after",
+     "anchor": 10,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 29
+    },
+    {
+     "ask": "after",
+     "anchor": 20,
+     "answer": 28
+    },
+    {
+     "ask": "after",
+     "anchor": 17,
+     "answer": 18
+    }
    ]
   },
   {
@@ -9302,6 +11234,48 @@
      "img": "30.jpg",
      "en": "Thank you for understanding.",
      "ko": "이해해 줘서 고마워."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 13
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 15,
+     "answer": 16
+    },
+    {
+     "ask": "after",
+     "anchor": 26,
+     "answer": 27
+    },
+    {
+     "ask": "after",
+     "anchor": 22,
+     "answer": 30
     }
    ]
   },
@@ -9500,6 +11474,48 @@
      "en": "Thanks in advance for your help.",
      "ko": "미리 고마워."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 10,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 7,
+     "answer": 8
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 17,
+     "answer": 18
+    },
+    {
+     "ask": "after",
+     "anchor": 23,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
+    },
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 29
+    }
    ]
   },
   {
@@ -9696,6 +11712,48 @@
      "img": "30.jpg",
      "en": "Sorry for disappointing you.",
      "ko": "실망시켜서 미안해."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 27
+    },
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 8
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 18
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 22
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 17,
+     "answer": 25
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 16
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
     }
    ]
   },
@@ -9894,6 +11952,48 @@
      "en": "You're not alone in this.",
      "ko": "이 일에 혼자가 아니야."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 15,
+     "answer": 1
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 16
+    },
+    {
+     "ask": "after",
+     "anchor": 5,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 18
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 27
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
+    }
    ]
   },
   {
@@ -10090,6 +12190,48 @@
      "img": "30.jpg",
      "en": "I'm glad we talked it out.",
      "ko": "얘기해서 풀려서 다행이야."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 6
+    },
+    {
+     "ask": "after",
+     "anchor": 8,
+     "answer": 9
+    },
+    {
+     "ask": "after",
+     "anchor": 10,
+     "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 12,
+     "answer": 13
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 26
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
     }
    ]
   },
@@ -10288,6 +12430,48 @@
      "en": "Let's talk it over once more.",
      "ko": "한 번 더 얘기해 보자."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 8
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 15,
+     "answer": 16
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 28,
+     "answer": 30
+    }
    ]
   },
   {
@@ -10484,6 +12668,48 @@
      "img": "30.jpg",
      "en": "I hope it snows on Christmas.",
      "ko": "크리스마스에 눈이 오면 좋겠다."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 7,
+     "answer": 8
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 13
+    },
+    {
+     "ask": "after",
+     "anchor": 21,
+     "answer": 22
+    },
+    {
+     "ask": "after",
+     "anchor": 26,
+     "answer": 27
+    },
+    {
+     "ask": "after",
+     "anchor": 28,
+     "answer": 29
     }
    ]
   },
@@ -10682,6 +12908,48 @@
      "en": "Check the forecast before you pick your outfit.",
      "ko": "옷 고르기 전에 일기예보부터 확인해."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 10,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 15,
+     "answer": 16
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 18
+    },
+    {
+     "ask": "after",
+     "anchor": 21,
+     "answer": 22
+    },
+    {
+     "ask": "after",
+     "anchor": 26,
+     "answer": 28
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
+    }
    ]
   },
   {
@@ -10878,6 +13146,48 @@
      "img": "30.jpg",
      "en": "Let's check the forecast before we go out.",
      "ko": "나가기 전에 예보를 확인하자."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 12,
+     "answer": 13
+    },
+    {
+     "ask": "after",
+     "anchor": 15,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 17,
+     "answer": 18
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
     }
    ]
   },
@@ -11076,6 +13386,48 @@
      "en": "We won by two points.",
      "ko": "우리가 2점 차로 이겼어."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 18,
+     "answer": 19
+    },
+    {
+     "ask": "after",
+     "anchor": 21,
+     "answer": 22
+    },
+    {
+     "ask": "after",
+     "anchor": 22,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 26
+    }
    ]
   },
   {
@@ -11272,6 +13624,48 @@
      "img": "30.jpg",
      "en": "I'll check the highlights tomorrow.",
      "ko": "내일 하이라이트 볼게."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 26
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
     }
    ]
   },
@@ -11470,6 +13864,48 @@
      "en": "Let's come back next Saturday.",
      "ko": "다음 주 토요일에 또 오자."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 5,
+     "answer": 6
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 17,
+     "answer": 18
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
+    }
    ]
   },
   {
@@ -11666,6 +14102,48 @@
      "img": "30.jpg",
      "en": "See you at the gym tomorrow.",
      "ko": "내일 헬스장에서 봐."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 5,
+     "answer": 6
+    },
+    {
+     "ask": "after",
+     "anchor": 8,
+     "answer": 9
+    },
+    {
+     "ask": "after",
+     "anchor": 10,
+     "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 22,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
     }
    ]
   },
@@ -11864,6 +14342,48 @@
      "en": "I'm already looking forward to the next hike.",
      "ko": "다음 등산이 벌써 기대된다."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 15,
+     "answer": 16
+    },
+    {
+     "ask": "after",
+     "anchor": 23,
+     "answer": 24
+    },
+    {
+     "ask": "after",
+     "anchor": 27,
+     "answer": 28
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
+    }
    ]
   },
   {
@@ -12060,6 +14580,48 @@
      "img": "30.jpg",
      "en": "Let's do this again next weekend.",
      "ko": "다음 주말에 또 타자."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 8,
+     "answer": 9
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 23,
+     "answer": 24
+    },
+    {
+     "ask": "after",
+     "anchor": 25,
+     "answer": 26
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
     }
    ]
   },
@@ -12258,6 +14820,48 @@
      "en": "Camping was more fun than I expected.",
      "ko": "캠핑이 생각보다 훨씬 재밌었어."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 10,
+     "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 20,
+     "answer": 21
+    },
+    {
+     "ask": "after",
+     "anchor": 26,
+     "answer": 27
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
+    }
    ]
   },
   {
@@ -12454,6 +15058,48 @@
      "img": "30.jpg",
      "en": "I'm already waiting for the next tour.",
      "ko": "벌써 다음 투어가 기다려져."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 6,
+     "answer": 7
+    },
+    {
+     "ask": "after",
+     "anchor": 7,
+     "answer": 8
+    },
+    {
+     "ask": "after",
+     "anchor": 9,
+     "answer": 10
+    },
+    {
+     "ask": "after",
+     "anchor": 16,
+     "answer": 17
+    },
+    {
+     "ask": "after",
+     "anchor": 19,
+     "answer": 20
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
     }
    ]
   },
@@ -12652,6 +15298,48 @@
      "en": "I want to come back here next week.",
      "ko": "다음 주에 또 오고 싶다."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 10,
+     "answer": 11
+    },
+    {
+     "ask": "after",
+     "anchor": 14,
+     "answer": 15
+    },
+    {
+     "ask": "after",
+     "anchor": 20,
+     "answer": 21
+    },
+    {
+     "ask": "after",
+     "anchor": 22,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 24,
+     "answer": 25
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
+    }
    ]
   },
   {
@@ -12848,6 +15536,48 @@
      "img": "30.jpg",
      "en": "We should play together more often.",
      "ko": "우리 자주 같이 하자."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 2,
+     "answer": 3
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 13,
+     "answer": 14
+    },
+    {
+     "ask": "after",
+     "anchor": 15,
+     "answer": 16
+    },
+    {
+     "ask": "after",
+     "anchor": 17,
+     "answer": 18
+    },
+    {
+     "ask": "after",
+     "anchor": 20,
+     "answer": 21
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
     }
    ]
   },
@@ -13046,6 +15776,48 @@
      "en": "This book is better than the movie.",
      "ko": "이 책이 영화보다 나아."
     }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 5,
+     "answer": 6
+    },
+    {
+     "ask": "after",
+     "anchor": 7,
+     "answer": 8
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 18,
+     "answer": 19
+    },
+    {
+     "ask": "after",
+     "anchor": 20,
+     "answer": 21
+    },
+    {
+     "ask": "after",
+     "anchor": 27,
+     "answer": 28
+    }
    ]
   },
   {
@@ -13242,6 +16014,48 @@
      "img": "30.jpg",
      "en": "I can't wait for this trip.",
      "ko": "이번 여행이 너무 기대돼."
+    }
+   ],
+   "qa_pairs": [
+    {
+     "ask": "after",
+     "anchor": 1,
+     "answer": 2
+    },
+    {
+     "ask": "after",
+     "anchor": 3,
+     "answer": 4
+    },
+    {
+     "ask": "after",
+     "anchor": 4,
+     "answer": 5
+    },
+    {
+     "ask": "after",
+     "anchor": 11,
+     "answer": 12
+    },
+    {
+     "ask": "after",
+     "anchor": 21,
+     "answer": 22
+    },
+    {
+     "ask": "after",
+     "anchor": 22,
+     "answer": 23
+    },
+    {
+     "ask": "after",
+     "anchor": 27,
+     "answer": 28
+    },
+    {
+     "ask": "after",
+     "anchor": 29,
+     "answer": 30
     }
    ]
   }

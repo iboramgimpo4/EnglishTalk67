@@ -1,197 +1,239 @@
 {
-  "num": 37,
-  "id": "hospitaler",
-  "title_ko": "병원과 응급실",
-  "title_en": "Hospital & ER",
-  "emoji": "🏥",
-  "category": "건강",
-  "color": "#DCFCE7",
-  "ink": "#15803D",
-  "active": true,
-  "icon": "assets/icons/topic_37.png",
-  "img_dir": "assets/img/hospitaler",
-  "audio_dir": "assets/audio/hospitaler",
-  "sentence_count": 30,
-  "sentences": [
-    {
-      "idx": 1,
-      "img": "01.jpg",
-      "en": "I'd like to see a doctor.",
-      "ko": "진찰을 받고 싶어요."
-    },
-    {
-      "idx": 2,
-      "img": "02.jpg",
-      "en": "Where is the front desk?",
-      "ko": "접수처가 어디에 있나요?"
-    },
-    {
-      "idx": 3,
-      "img": "03.jpg",
-      "en": "Do I need an appointment?",
-      "ko": "예약이 필요한가요?"
-    },
-    {
-      "idx": 4,
-      "img": "04.jpg",
-      "en": "I have an appointment at three.",
-      "ko": "세 시에 예약했어요."
-    },
-    {
-      "idx": 5,
-      "img": "05.jpg",
-      "en": "Here's my insurance card.",
-      "ko": "여기 보험 카드요."
-    },
-    {
-      "idx": 6,
-      "img": "06.jpg",
-      "en": "I feel dizzy.",
-      "ko": "어지러워요."
-    },
-    {
-      "idx": 7,
-      "img": "07.jpg",
-      "en": "I've had a stomachache since yesterday.",
-      "ko": "어제부터 배가 아팠어요."
-    },
-    {
-      "idx": 8,
-      "img": "08.jpg",
-      "en": "It hurts here.",
-      "ko": "여기가 아파요."
-    },
-    {
-      "idx": 9,
-      "img": "09.jpg",
-      "en": "I can't sleep at night.",
-      "ko": "밤에 잠을 못 자요."
-    },
-    {
-      "idx": 10,
-      "img": "10.jpg",
-      "en": "Is it serious?",
-      "ko": "심각한가요?"
-    },
-    {
-      "idx": 11,
-      "img": "11.jpg",
-      "en": "Do I need any tests?",
-      "ko": "검사를 받아야 하나요?"
-    },
-    {
-      "idx": 12,
-      "img": "12.jpg",
-      "en": "When will the results be ready?",
-      "ko": "결과는 언제 나오나요?"
-    },
-    {
-      "idx": 13,
-      "img": "13.jpg",
-      "en": "Can I get a doctor's note?",
-      "ko": "진단서를 받을 수 있나요?"
-    },
-    {
-      "idx": 14,
-      "img": "14.jpg",
-      "en": "I'm allergic to aspirin.",
-      "ko": "아스피린 알레르기가 있어요."
-    },
-    {
-      "idx": 15,
-      "img": "15.jpg",
-      "en": "Can I lie down for a moment?",
-      "ko": "잠깐 누워도 될까요?"
-    },
-    {
-      "idx": 16,
-      "img": "16.jpg",
-      "en": "Call an ambulance, please!",
-      "ko": "구급차를 불러 주세요!"
-    },
-    {
-      "idx": 17,
-      "img": "17.jpg",
-      "en": "My friend is unconscious.",
-      "ko": "제 친구가 의식이 없어요."
-    },
-    {
-      "idx": 18,
-      "img": "18.jpg",
-      "en": "There's been an accident.",
-      "ko": "사고가 났어요."
-    },
-    {
-      "idx": 19,
-      "img": "19.jpg",
-      "en": "Where is the emergency room?",
-      "ko": "응급실이 어디에 있나요?"
-    },
-    {
-      "idx": 20,
-      "img": "20.jpg",
-      "en": "My hand won't stop bleeding.",
-      "ko": "손에서 피가 안 멈춰요."
-    },
-    {
-      "idx": 21,
-      "img": "21.jpg",
-      "en": "I think I broke my arm.",
-      "ko": "팔이 부러진 것 같아요."
-    },
-    {
-      "idx": 22,
-      "img": "22.jpg",
-      "en": "I can't breathe well.",
-      "ko": "숨쉬기가 힘들어요."
-    },
-    {
-      "idx": 23,
-      "img": "23.jpg",
-      "en": "He has a high fever.",
-      "ko": "그가 열이 매우 높아요."
-    },
-    {
-      "idx": 24,
-      "img": "24.jpg",
-      "en": "I stepped on broken glass.",
-      "ko": "깨진 유리를 밟았어요."
-    },
-    {
-      "idx": 25,
-      "img": "25.jpg",
-      "en": "My ankle is swollen.",
-      "ko": "발목이 부어 있어요."
-    },
-    {
-      "idx": 26,
-      "img": "26.jpg",
-      "en": "I got burned on my hand.",
-      "ko": "손에 화상을 입었어요."
-    },
-    {
-      "idx": 27,
-      "img": "27.jpg",
-      "en": "I'm allergic to this medicine.",
-      "ko": "이 약에 알레르기가 있어요."
-    },
-    {
-      "idx": 28,
-      "img": "28.jpg",
-      "en": "I have asthma.",
-      "ko": "천식이 있어요."
-    },
-    {
-      "idx": 29,
-      "img": "29.jpg",
-      "en": "I need stitches.",
-      "ko": "꿰매야 할 것 같아요."
-    },
-    {
-      "idx": 30,
-      "img": "30.jpg",
-      "en": "When can I go home?",
-      "ko": "언제 집에 갈 수 있나요?"
-    }
-  ]
+ "num": 37,
+ "id": "hospitaler",
+ "title_ko": "병원과 응급실",
+ "title_en": "Hospital & ER",
+ "emoji": "🏥",
+ "category": "건강",
+ "color": "#DCFCE7",
+ "ink": "#15803D",
+ "active": true,
+ "icon": "assets/icons/topic_37.png",
+ "img_dir": "assets/img/hospitaler",
+ "audio_dir": "assets/audio/hospitaler",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "I'd like to see a doctor.",
+   "ko": "진찰을 받고 싶어요."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Where is the front desk?",
+   "ko": "접수처가 어디에 있나요?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Do I need an appointment?",
+   "ko": "예약이 필요한가요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "I have an appointment at three.",
+   "ko": "세 시에 예약했어요."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Here's my insurance card.",
+   "ko": "여기 보험 카드요."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "I feel dizzy.",
+   "ko": "어지러워요."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "I've had a stomachache since yesterday.",
+   "ko": "어제부터 배가 아팠어요."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "It hurts here.",
+   "ko": "여기가 아파요."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "I can't sleep at night.",
+   "ko": "밤에 잠을 못 자요."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Is it serious?",
+   "ko": "심각한가요?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Do I need any tests?",
+   "ko": "검사를 받아야 하나요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "When will the results be ready?",
+   "ko": "결과는 언제 나오나요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Can I get a doctor's note?",
+   "ko": "진단서를 받을 수 있나요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "I'm allergic to aspirin.",
+   "ko": "아스피린 알레르기가 있어요."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Can I lie down for a moment?",
+   "ko": "잠깐 누워도 될까요?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Call an ambulance, please!",
+   "ko": "구급차를 불러 주세요!"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "My friend is unconscious.",
+   "ko": "제 친구가 의식이 없어요."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "There's been an accident.",
+   "ko": "사고가 났어요."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Where is the emergency room?",
+   "ko": "응급실이 어디에 있나요?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "My hand won't stop bleeding.",
+   "ko": "손에서 피가 안 멈춰요."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "I think I broke my arm.",
+   "ko": "팔이 부러진 것 같아요."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "I can't breathe well.",
+   "ko": "숨쉬기가 힘들어요."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "He has a high fever.",
+   "ko": "그가 열이 매우 높아요."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "I stepped on broken glass.",
+   "ko": "깨진 유리를 밟았어요."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "My ankle is swollen.",
+   "ko": "발목이 부어 있어요."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "I got burned on my hand.",
+   "ko": "손에 화상을 입었어요."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "I'm allergic to this medicine.",
+   "ko": "이 약에 알레르기가 있어요."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "I have asthma.",
+   "ko": "천식이 있어요."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "I need stitches.",
+   "ko": "꿰매야 할 것 같아요."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "When can I go home?",
+   "ko": "언제 집에 갈 수 있나요?"
+  }
+ ],
+ "qa_pairs": [
+  {
+   "ask": "after",
+   "anchor": 1,
+   "answer": 2
+  },
+  {
+   "ask": "after",
+   "anchor": 3,
+   "answer": 4
+  },
+  {
+   "ask": "after",
+   "anchor": 4,
+   "answer": 5
+  },
+  {
+   "ask": "after",
+   "anchor": 6,
+   "answer": 7
+  },
+  {
+   "ask": "after",
+   "anchor": 8,
+   "answer": 10
+  },
+  {
+   "ask": "after",
+   "anchor": 11,
+   "answer": 12
+  },
+  {
+   "ask": "after",
+   "anchor": 18,
+   "answer": 17
+  },
+  {
+   "ask": "after",
+   "anchor": 19,
+   "answer": 20
+  }
+ ]
 }

@@ -236,14 +236,16 @@
         if (!(r.topic_id in qBest) || b > qBest[r.topic_id]) qBest[r.topic_id] = b;
       }
     });
-    var kinds = ['practice', 'match', 'find', 'read', 'order', 'quiz'];
+    var kinds = ['practice', 'quiz', 'reply', 'find', 'read', 'order'];
+    var kindLabel = { practice: '연습', quiz: '사진퀴즈', reply: '앞뒤대화', find: '목소리', read: '읽기', order: '어순' };
     var topicIds = {};
     s.prog.forEach(function (r) { topicIds[r.topic_id] = true; });
     var list = Object.keys(topicIds).map(function (id) {
       var row = { id: id, kinds: {}, at: 0 };
       s.prog.forEach(function (r) {
         if (r.topic_id !== id) return;
-        row.kinds[r.kind] = r.best;
+        var kind = (r.kind === 'match' && r.detail && r.detail.game === 'reply') ? 'reply' : r.kind;
+        row.kinds[kind] = r.best;
         var at = Date.parse(r.updated_at) || 0;
         if (at > row.at) row.at = at;
       });
@@ -261,11 +263,11 @@
       list.forEach(function (row) {
         var marks = kinds.map(function (k) {
           var on = row.kinds[k] !== undefined && row.kinds[k] !== null;
-          if (!on) return '<span class="tk">' + k + '</span>';
+          if (!on) return '<span class="tk">' + kindLabel[k] + '</span>';
           var val = '';
-          if (k === 'quiz') val = ' ' + Math.round(Number(row.kinds[k])) + '/' + 10;
+          if (k === 'quiz' || k === 'reply') val = ' ' + Math.round(Number(row.kinds[k])) + '/' + 10;
           else if (k !== 'practice' && typeof row.kinds[k] === 'number') val = ' ' + Math.round(row.kinds[k] * 100) + '%';
-          return '<span class="tk on">' + k + val + '</span>';
+          return '<span class="tk on">' + kindLabel[k] + val + '</span>';
         }).join('');
         html += '<div class="admin-topic"><b>' + esc(topicTitle(row.id)) + '</b>' +
           '<span class="admin-topic-marks">' + marks + '</span>' +

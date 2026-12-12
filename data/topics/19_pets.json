@@ -1,197 +1,239 @@
 {
-  "num": 19,
-  "id": "pets",
-  "title_ko": "반려동물",
-  "title_en": "Pets",
-  "emoji": "🐶",
-  "category": "생활",
-  "color": "#FEE2E2",
-  "ink": "#B91C1C",
-  "active": true,
-  "sentence_count": 30,
-  "icon": "assets/icons/topic_19.png",
-  "img_dir": "assets/img/pets",
-  "audio_dir": "assets/audio/pets",
-  "sentences": [
-    {
-      "idx": 1,
-      "img": "01.jpg",
-      "en": "I have a dog at home.",
-      "ko": "우리 집에는 강아지가 있어요."
-    },
-    {
-      "idx": 2,
-      "img": "02.jpg",
-      "en": "What kind of dog is this?",
-      "ko": "이 강아지 무슨 종이에요?"
-    },
-    {
-      "idx": 3,
-      "img": "03.jpg",
-      "en": "He's a two-year-old golden retriever.",
-      "ko": "두 살 된 골든 리트리버예요."
-    },
-    {
-      "idx": 4,
-      "img": "04.jpg",
-      "en": "Your dog is so cute.",
-      "ko": "강아지 정말 귀여워요."
-    },
-    {
-      "idx": 5,
-      "img": "05.jpg",
-      "en": "Can I pet your dog?",
-      "ko": "강아지 만져 봐도 돼요?"
-    },
-    {
-      "idx": 6,
-      "img": "06.jpg",
-      "en": "He's friendly, so you can pet him.",
-      "ko": "얘는 순해서 만져도 돼요."
-    },
-    {
-      "idx": 7,
-      "img": "07.jpg",
-      "en": "Does he bite?",
-      "ko": "얘가 물어요?"
-    },
-    {
-      "idx": 8,
-      "img": "08.jpg",
-      "en": "How often do you walk him?",
-      "ko": "산책은 얼마나 자주 해요?"
-    },
-    {
-      "idx": 9,
-      "img": "09.jpg",
-      "en": "I walk him twice a day before work and after dinner.",
-      "ko": "출근 전이랑 저녁 먹고 하루 두 번 산책해요."
-    },
-    {
-      "idx": 10,
-      "img": "10.jpg",
-      "en": "He needs to go outside right now.",
-      "ko": "얘 지금 당장 나가야 해."
-    },
-    {
-      "idx": 11,
-      "img": "11.jpg",
-      "en": "Should I feed the cat now?",
-      "ko": "고양이 밥 지금 줘야 해?"
-    },
-    {
-      "idx": 12,
-      "img": "12.jpg",
-      "en": "Don't give him food from the table.",
-      "ko": "식탁 음식은 주지 마."
-    },
-    {
-      "idx": 13,
-      "img": "13.jpg",
-      "en": "The cat is sleeping in the sun.",
-      "ko": "고양이가 햇볕에서 자고 있어."
-    },
-    {
-      "idx": 14,
-      "img": "14.jpg",
-      "en": "She only eats one kind of cat food.",
-      "ko": "얘는 한 가지 사료만 먹어."
-    },
-    {
-      "idx": 15,
-      "img": "15.jpg",
-      "en": "I need to change the water in his bowl.",
-      "ko": "물그릇 물을 갈아 줘야 해."
-    },
-    {
-      "idx": 16,
-      "img": "16.jpg",
-      "en": "We should take him to the vet for a checkup.",
-      "ko": "건강검진을 위해 병원에 데려가야 해."
-    },
-    {
-      "idx": 17,
-      "img": "17.jpg",
-      "en": "He had his shots last month.",
-      "ko": "지난달에 예방접종했어요."
-    },
-    {
-      "idx": 18,
-      "img": "18.jpg",
-      "en": "My dog is scared of thunder.",
-      "ko": "우리 강아지는 천둥을 무서워해."
-    },
-    {
-      "idx": 19,
-      "img": "19.jpg",
-      "en": "She hides under the bed when it rains.",
-      "ko": "비가 오면 침대 밑에 숨어요."
-    },
-    {
-      "idx": 20,
-      "img": "20.jpg",
-      "en": "The puppy chewed my slipper again.",
-      "ko": "강아지가 또 내 슬리퍼를 갉았어."
-    },
-    {
-      "idx": 21,
-      "img": "21.jpg",
-      "en": "I'm teaching him to sit and stay.",
-      "ko": "앉아랑 기다려를 가르치는 중이에요."
-    },
-    {
-      "idx": 22,
-      "img": "22.jpg",
-      "en": "He waits by the door when I come home.",
-      "ko": "집에 오면 문 앞에서 기다려요."
-    },
-    {
-      "idx": 23,
-      "img": "23.jpg",
-      "en": "We're looking for a dog sitter for the weekend.",
-      "ko": "주말에 맡길 사람을 찾고 있어요."
-    },
-    {
-      "idx": 24,
-      "img": "24.jpg",
-      "en": "Can I bring my dog to the park?",
-      "ko": "공원에 강아지 데리고 가도 돼요?"
-    },
-    {
-      "idx": 25,
-      "img": "25.jpg",
-      "en": "Is there a pet fee for this apartment?",
-      "ko": "이 아파트는 반려동물 추가 요금이 있어요?"
-    },
-    {
-      "idx": 26,
-      "img": "26.jpg",
-      "en": "Do you sell dog food and treats?",
-      "ko": "강아지 사료랑 간식 파세요?"
-    },
-    {
-      "idx": 27,
-      "img": "27.jpg",
-      "en": "The cat likes to sit on my lap.",
-      "ko": "고양이는 내 무릎에 앉는 걸 좋아해."
-    },
-    {
-      "idx": 28,
-      "img": "28.jpg",
-      "en": "Bathing him is not easy.",
-      "ko": "얘 목욕시키기가 쉽지 않아."
-    },
-    {
-      "idx": 29,
-      "img": "29.jpg",
-      "en": "I can't imagine my life without my dog.",
-      "ko": "강아지 없는 내 삶은 상상이 안 돼."
-    },
-    {
-      "idx": 30,
-      "img": "30.jpg",
-      "en": "Pets make the house feel warmer.",
-      "ko": "반려동물이 있으면 집이 더 따뜻하게 느껴져."
-    }
-  ]
+ "num": 19,
+ "id": "pets",
+ "title_ko": "반려동물",
+ "title_en": "Pets",
+ "emoji": "🐶",
+ "category": "생활",
+ "color": "#FEE2E2",
+ "ink": "#B91C1C",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_19.png",
+ "img_dir": "assets/img/pets",
+ "audio_dir": "assets/audio/pets",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "I have a dog at home.",
+   "ko": "우리 집에는 강아지가 있어요."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "What kind of dog is this?",
+   "ko": "이 강아지 무슨 종이에요?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "He's a two-year-old golden retriever.",
+   "ko": "두 살 된 골든 리트리버예요."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Your dog is so cute.",
+   "ko": "강아지 정말 귀여워요."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Can I pet your dog?",
+   "ko": "강아지 만져 봐도 돼요?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "He's friendly, so you can pet him.",
+   "ko": "얘는 순해서 만져도 돼요."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Does he bite?",
+   "ko": "얘가 물어요?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "How often do you walk him?",
+   "ko": "산책은 얼마나 자주 해요?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "I walk him twice a day before work and after dinner.",
+   "ko": "출근 전이랑 저녁 먹고 하루 두 번 산책해요."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "He needs to go outside right now.",
+   "ko": "얘 지금 당장 나가야 해."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Should I feed the cat now?",
+   "ko": "고양이 밥 지금 줘야 해?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Don't give him food from the table.",
+   "ko": "식탁 음식은 주지 마."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "The cat is sleeping in the sun.",
+   "ko": "고양이가 햇볕에서 자고 있어."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "She only eats one kind of cat food.",
+   "ko": "얘는 한 가지 사료만 먹어."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "I need to change the water in his bowl.",
+   "ko": "물그릇 물을 갈아 줘야 해."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "We should take him to the vet for a checkup.",
+   "ko": "건강검진을 위해 병원에 데려가야 해."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "He had his shots last month.",
+   "ko": "지난달에 예방접종했어요."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "My dog is scared of thunder.",
+   "ko": "우리 강아지는 천둥을 무서워해."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "She hides under the bed when it rains.",
+   "ko": "비가 오면 침대 밑에 숨어요."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "The puppy chewed my slipper again.",
+   "ko": "강아지가 또 내 슬리퍼를 갉았어."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "I'm teaching him to sit and stay.",
+   "ko": "앉아랑 기다려를 가르치는 중이에요."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "He waits by the door when I come home.",
+   "ko": "집에 오면 문 앞에서 기다려요."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "We're looking for a dog sitter for the weekend.",
+   "ko": "주말에 맡길 사람을 찾고 있어요."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Can I bring my dog to the park?",
+   "ko": "공원에 강아지 데리고 가도 돼요?"
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Is there a pet fee for this apartment?",
+   "ko": "이 아파트는 반려동물 추가 요금이 있어요?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Do you sell dog food and treats?",
+   "ko": "강아지 사료랑 간식 파세요?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "The cat likes to sit on my lap.",
+   "ko": "고양이는 내 무릎에 앉는 걸 좋아해."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Bathing him is not easy.",
+   "ko": "얘 목욕시키기가 쉽지 않아."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "I can't imagine my life without my dog.",
+   "ko": "강아지 없는 내 삶은 상상이 안 돼."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Pets make the house feel warmer.",
+   "ko": "반려동물이 있으면 집이 더 따뜻하게 느껴져."
+  }
+ ],
+ "qa_pairs": [
+  {
+   "ask": "after",
+   "anchor": 1,
+   "answer": 2
+  },
+  {
+   "ask": "after",
+   "anchor": 2,
+   "answer": 3
+  },
+  {
+   "ask": "after",
+   "anchor": 5,
+   "answer": 6
+  },
+  {
+   "ask": "after",
+   "anchor": 8,
+   "answer": 9
+  },
+  {
+   "ask": "after",
+   "anchor": 18,
+   "answer": 19
+  },
+  {
+   "ask": "after",
+   "anchor": 21,
+   "answer": 22
+  },
+  {
+   "ask": "after",
+   "anchor": 27,
+   "answer": 28
+  },
+  {
+   "ask": "after",
+   "anchor": 29,
+   "answer": 30
+  }
+ ]
 }

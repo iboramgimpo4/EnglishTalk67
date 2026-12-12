@@ -1,197 +1,239 @@
 {
-  "num": 36,
-  "id": "coldpharmacy",
-  "title_ko": "감기와 약국",
-  "title_en": "Cold & Pharmacy",
-  "emoji": "💊",
-  "category": "건강",
-  "color": "#FEF3C7",
-  "ink": "#B45309",
-  "active": true,
-  "icon": "assets/icons/topic_36.png",
-  "img_dir": "assets/img/coldpharmacy",
-  "audio_dir": "assets/audio/coldpharmacy",
-  "sentence_count": 30,
-  "sentences": [
-    {
-      "idx": 1,
-      "img": "01.jpg",
-      "en": "Where is the nearest pharmacy?",
-      "ko": "가장 가까운 약국이 어디에 있나요?"
-    },
-    {
-      "idx": 2,
-      "img": "02.jpg",
-      "en": "Do you have anything for a headache?",
-      "ko": "두통에 듣는 약 있나요?"
-    },
-    {
-      "idx": 3,
-      "img": "03.jpg",
-      "en": "I've had a cough for three days.",
-      "ko": "사흘째 기침을 하고 있어요."
-    },
-    {
-      "idx": 4,
-      "img": "04.jpg",
-      "en": "Do you have cough drops?",
-      "ko": "목 캔디 있나요?"
-    },
-    {
-      "idx": 5,
-      "img": "05.jpg",
-      "en": "Do you have something for a runny nose?",
-      "ko": "콧물에 듣는 약 있나요?"
-    },
-    {
-      "idx": 6,
-      "img": "06.jpg",
-      "en": "I need eye drops.",
-      "ko": "안약이 필요해요."
-    },
-    {
-      "idx": 7,
-      "img": "07.jpg",
-      "en": "Do you have a bandage?",
-      "ko": "반창고 있나요?"
-    },
-    {
-      "idx": 8,
-      "img": "08.jpg",
-      "en": "I'd like some painkillers.",
-      "ko": "진통제 좀 주세요."
-    },
-    {
-      "idx": 9,
-      "img": "09.jpg",
-      "en": "Can I get this without a prescription?",
-      "ko": "이거 처방전 없이 살 수 있나요?"
-    },
-    {
-      "idx": 10,
-      "img": "10.jpg",
-      "en": "Here's my prescription.",
-      "ko": "여기 제 처방전이요."
-    },
-    {
-      "idx": 11,
-      "img": "11.jpg",
-      "en": "How many times a day should I take it?",
-      "ko": "하루에 몇 번 먹어야 하나요?"
-    },
-    {
-      "idx": 12,
-      "img": "12.jpg",
-      "en": "Will this make me sleepy?",
-      "ko": "이 약 먹으면 졸려요?"
-    },
-    {
-      "idx": 13,
-      "img": "13.jpg",
-      "en": "Can I take this with other medicine?",
-      "ko": "다른 약과 같이 먹어도 되나요?"
-    },
-    {
-      "idx": 14,
-      "img": "14.jpg",
-      "en": "What do you recommend for a fever?",
-      "ko": "열이 날 때 뭘 추천하시나요?"
-    },
-    {
-      "idx": 15,
-      "img": "15.jpg",
-      "en": "What should I do if it doesn't get better?",
-      "ko": "안 나으면 어떻게 해야 하나요?"
-    },
-    {
-      "idx": 16,
-      "img": "16.jpg",
-      "en": "I think I'm coming down with a cold.",
-      "ko": "감기에 걸린 것 같아요."
-    },
-    {
-      "idx": 17,
-      "img": "17.jpg",
-      "en": "My nose is stuffy.",
-      "ko": "코가 막혔어요."
-    },
-    {
-      "idx": 18,
-      "img": "18.jpg",
-      "en": "I keep sneezing.",
-      "ko": "계속 재채기가 나요."
-    },
-    {
-      "idx": 19,
-      "img": "19.jpg",
-      "en": "I have a headache.",
-      "ko": "머리가 아파요."
-    },
-    {
-      "idx": 20,
-      "img": "20.jpg",
-      "en": "I have a fever.",
-      "ko": "열이 나요."
-    },
-    {
-      "idx": 21,
-      "img": "21.jpg",
-      "en": "I feel achy all over.",
-      "ko": "온몸이 쑤셔요."
-    },
-    {
-      "idx": 22,
-      "img": "22.jpg",
-      "en": "I feel chilly.",
-      "ko": "으슬으슬해요."
-    },
-    {
-      "idx": 23,
-      "img": "23.jpg",
-      "en": "I can't stop coughing.",
-      "ko": "기침이 멈추지 않아요."
-    },
-    {
-      "idx": 24,
-      "img": "24.jpg",
-      "en": "I lost my voice.",
-      "ko": "목소리가 안 나와요."
-    },
-    {
-      "idx": 25,
-      "img": "25.jpg",
-      "en": "Do you have anything for a cold?",
-      "ko": "감기약 있나요?"
-    },
-    {
-      "idx": 26,
-      "img": "26.jpg",
-      "en": "I'd like to make an appointment with a doctor.",
-      "ko": "진료 예약하고 싶어요."
-    },
-    {
-      "idx": 27,
-      "img": "27.jpg",
-      "en": "I need a doctor's note for school.",
-      "ko": "학교에 낼 진단서가 필요해요."
-    },
-    {
-      "idx": 28,
-      "img": "28.jpg",
-      "en": "I'll stay home and rest today.",
-      "ko": "오늘은 집에서 쉴게요."
-    },
-    {
-      "idx": 29,
-      "img": "29.jpg",
-      "en": "Get well soon!",
-      "ko": "빨리 나아!"
-    },
-    {
-      "idx": 30,
-      "img": "30.jpg",
-      "en": "I hope you feel better soon.",
-      "ko": "빨리 낫길 바라."
-    }
-  ]
+ "num": 36,
+ "id": "coldpharmacy",
+ "title_ko": "감기와 약국",
+ "title_en": "Cold & Pharmacy",
+ "emoji": "💊",
+ "category": "건강",
+ "color": "#FEF3C7",
+ "ink": "#B45309",
+ "active": true,
+ "icon": "assets/icons/topic_36.png",
+ "img_dir": "assets/img/coldpharmacy",
+ "audio_dir": "assets/audio/coldpharmacy",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Where is the nearest pharmacy?",
+   "ko": "가장 가까운 약국이 어디에 있나요?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Do you have anything for a headache?",
+   "ko": "두통에 듣는 약 있나요?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "I've had a cough for three days.",
+   "ko": "사흘째 기침을 하고 있어요."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Do you have cough drops?",
+   "ko": "목 캔디 있나요?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Do you have something for a runny nose?",
+   "ko": "콧물에 듣는 약 있나요?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "I need eye drops.",
+   "ko": "안약이 필요해요."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Do you have a bandage?",
+   "ko": "반창고 있나요?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "I'd like some painkillers.",
+   "ko": "진통제 좀 주세요."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Can I get this without a prescription?",
+   "ko": "이거 처방전 없이 살 수 있나요?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Here's my prescription.",
+   "ko": "여기 제 처방전이요."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "How many times a day should I take it?",
+   "ko": "하루에 몇 번 먹어야 하나요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Will this make me sleepy?",
+   "ko": "이 약 먹으면 졸려요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Can I take this with other medicine?",
+   "ko": "다른 약과 같이 먹어도 되나요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "What do you recommend for a fever?",
+   "ko": "열이 날 때 뭘 추천하시나요?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "What should I do if it doesn't get better?",
+   "ko": "안 나으면 어떻게 해야 하나요?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "I think I'm coming down with a cold.",
+   "ko": "감기에 걸린 것 같아요."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "My nose is stuffy.",
+   "ko": "코가 막혔어요."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "I keep sneezing.",
+   "ko": "계속 재채기가 나요."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "I have a headache.",
+   "ko": "머리가 아파요."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "I have a fever.",
+   "ko": "열이 나요."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "I feel achy all over.",
+   "ko": "온몸이 쑤셔요."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "I feel chilly.",
+   "ko": "으슬으슬해요."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "I can't stop coughing.",
+   "ko": "기침이 멈추지 않아요."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "I lost my voice.",
+   "ko": "목소리가 안 나와요."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Do you have anything for a cold?",
+   "ko": "감기약 있나요?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "I'd like to make an appointment with a doctor.",
+   "ko": "진료 예약하고 싶어요."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "I need a doctor's note for school.",
+   "ko": "학교에 낼 진단서가 필요해요."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "I'll stay home and rest today.",
+   "ko": "오늘은 집에서 쉴게요."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Get well soon!",
+   "ko": "빨리 나아!"
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "I hope you feel better soon.",
+   "ko": "빨리 낫길 바라."
+  }
+ ],
+ "qa_pairs": [
+  {
+   "ask": "after",
+   "anchor": 1,
+   "answer": 2
+  },
+  {
+   "ask": "after",
+   "anchor": 4,
+   "answer": 5
+  },
+  {
+   "ask": "after",
+   "anchor": 8,
+   "answer": 11
+  },
+  {
+   "ask": "after",
+   "anchor": 9,
+   "answer": 10
+  },
+  {
+   "ask": "after",
+   "anchor": 11,
+   "answer": 12
+  },
+  {
+   "ask": "after",
+   "anchor": 16,
+   "answer": 17
+  },
+  {
+   "ask": "after",
+   "anchor": 25,
+   "answer": 26
+  },
+  {
+   "ask": "after",
+   "anchor": 27,
+   "answer": 28
+  }
+ ]
 }

@@ -1,197 +1,239 @@
 {
-  "num": 54,
-  "id": "seasons",
-  "title_ko": "계절과 옷차림",
-  "title_en": "Seasons and Clothes",
-  "emoji": "🧥",
-  "category": "날씨",
-  "color": "#FEE2E2",
-  "ink": "#B91C1C",
-  "active": true,
-  "sentence_count": 30,
-  "icon": "assets/icons/topic_54.png",
-  "img_dir": "assets/img/seasons",
-  "audio_dir": "assets/audio/seasons",
-  "sentences": [
-    {
-      "idx": 1,
-      "img": "01.jpg",
-      "en": "Which season do you like best?",
-      "ko": "어느 계절이 제일 좋아?"
-    },
-    {
-      "idx": 2,
-      "img": "02.jpg",
-      "en": "I love autumn because it's cool and clear.",
-      "ko": "가을이 시원하고 맑아서 좋아."
-    },
-    {
-      "idx": 3,
-      "img": "03.jpg",
-      "en": "Spring is too short here.",
-      "ko": "여긴 봄이 너무 짧아."
-    },
-    {
-      "idx": 4,
-      "img": "04.jpg",
-      "en": "It's already summer. It's getting hot.",
-      "ko": "벌써 여름이야. 더워지네."
-    },
-    {
-      "idx": 5,
-      "img": "05.jpg",
-      "en": "Summer here is hot and humid.",
-      "ko": "여기 여름은 덥고 습해."
-    },
-    {
-      "idx": 6,
-      "img": "06.jpg",
-      "en": "Winter in Korea is really cold.",
-      "ko": "한국 겨울은 정말 추워."
-    },
-    {
-      "idx": 7,
-      "img": "07.jpg",
-      "en": "The trees are turning red and yellow.",
-      "ko": "나무가 빨갛고 노랗게 물들고 있어."
-    },
-    {
-      "idx": 8,
-      "img": "08.jpg",
-      "en": "The cherry blossoms are out. Let's go see them.",
-      "ko": "벚꽃이 폈어. 보러 가자."
-    },
-    {
-      "idx": 9,
-      "img": "09.jpg",
-      "en": "I need to put away my winter clothes.",
-      "ko": "겨울옷을 정리해야겠어."
-    },
-    {
-      "idx": 10,
-      "img": "10.jpg",
-      "en": "Do I need a coat today?",
-      "ko": "오늘 코트 필요할까?"
-    },
-    {
-      "idx": 11,
-      "img": "11.jpg",
-      "en": "Wear a short-sleeved shirt. It's warm.",
-      "ko": "반팔 입어. 따뜻해."
-    },
-    {
-      "idx": 12,
-      "img": "12.jpg",
-      "en": "Take a light jacket for the evening.",
-      "ko": "저녁엔 가벼운 재킷 챙겨."
-    },
-    {
-      "idx": 13,
-      "img": "13.jpg",
-      "en": "Should I wear sandals or sneakers?",
-      "ko": "샌들이 좋을까, 운동화가 좋을까?"
-    },
-    {
-      "idx": 14,
-      "img": "14.jpg",
-      "en": "These jeans are too warm for summer.",
-      "ko": "이 청바지는 여름에 너무 더워."
-    },
-    {
-      "idx": 15,
-      "img": "15.jpg",
-      "en": "I bought a thick padded coat for winter.",
-      "ko": "겨울용 두꺼운 패딩을 샀어."
-    },
-    {
-      "idx": 16,
-      "img": "16.jpg",
-      "en": "Layering keeps you warm.",
-      "ko": "여러 겹 껴입으면 따뜻해."
-    },
-    {
-      "idx": 17,
-      "img": "17.jpg",
-      "en": "I can't find my winter boots.",
-      "ko": "겨울 부츠를 못 찾겠어."
-    },
-    {
-      "idx": 18,
-      "img": "18.jpg",
-      "en": "A scarf and gloves make a big difference.",
-      "ko": "목도리랑 장갑만 해도 많이 달라."
-    },
-    {
-      "idx": 19,
-      "img": "19.jpg",
-      "en": "The weather changed suddenly, so I dressed wrong.",
-      "ko": "날씨가 갑자기 변해서 옷을 잘못 입었어."
-    },
-    {
-      "idx": 20,
-      "img": "20.jpg",
-      "en": "It's warmer than yesterday, so leave the coat at home.",
-      "ko": "어제보다 따뜻하니까 코트는 두고 가."
-    },
-    {
-      "idx": 21,
-      "img": "21.jpg",
-      "en": "What should I wear to the picnic?",
-      "ko": "소풍에 뭐 입고 가지?"
-    },
-    {
-      "idx": 22,
-      "img": "22.jpg",
-      "en": "I'm changing into lighter clothes.",
-      "ko": "가벼운 옷으로 갈아입을게."
-    },
-    {
-      "idx": 23,
-      "img": "23.jpg",
-      "en": "The rainy season starts in June.",
-      "ko": "장마는 6월에 시작해."
-    },
-    {
-      "idx": 24,
-      "img": "24.jpg",
-      "en": "My mom tells me to wear long sleeves.",
-      "ko": "엄마가 긴팔 입으라고 해."
-    },
-    {
-      "idx": 25,
-      "img": "25.jpg",
-      "en": "Shorts are fine for the beach.",
-      "ko": "해변에선 반바지가 괜찮아."
-    },
-    {
-      "idx": 26,
-      "img": "26.jpg",
-      "en": "This coat goes with everything.",
-      "ko": "이 코트는 뭐든 잘 어울려."
-    },
-    {
-      "idx": 27,
-      "img": "27.jpg",
-      "en": "I sweat a lot in this sweater.",
-      "ko": "이 스웨터 입으면 땀이 많이 나."
-    },
-    {
-      "idx": 28,
-      "img": "28.jpg",
-      "en": "Fall clothes are my favorite.",
-      "ko": "가을옷이 제일 좋아."
-    },
-    {
-      "idx": 29,
-      "img": "29.jpg",
-      "en": "The temperature dropped a lot today. Zip up your jacket.",
-      "ko": "오늘 기온이 많이 떨어졌어. 재킷 지퍼 올려."
-    },
-    {
-      "idx": 30,
-      "img": "30.jpg",
-      "en": "Check the forecast before you pick your outfit.",
-      "ko": "옷 고르기 전에 일기예보부터 확인해."
-    }
-  ]
+ "num": 54,
+ "id": "seasons",
+ "title_ko": "계절과 옷차림",
+ "title_en": "Seasons and Clothes",
+ "emoji": "🧥",
+ "category": "날씨",
+ "color": "#FEE2E2",
+ "ink": "#B91C1C",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_54.png",
+ "img_dir": "assets/img/seasons",
+ "audio_dir": "assets/audio/seasons",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Which season do you like best?",
+   "ko": "어느 계절이 제일 좋아?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "I love autumn because it's cool and clear.",
+   "ko": "가을이 시원하고 맑아서 좋아."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Spring is too short here.",
+   "ko": "여긴 봄이 너무 짧아."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "It's already summer. It's getting hot.",
+   "ko": "벌써 여름이야. 더워지네."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Summer here is hot and humid.",
+   "ko": "여기 여름은 덥고 습해."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Winter in Korea is really cold.",
+   "ko": "한국 겨울은 정말 추워."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "The trees are turning red and yellow.",
+   "ko": "나무가 빨갛고 노랗게 물들고 있어."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "The cherry blossoms are out. Let's go see them.",
+   "ko": "벚꽃이 폈어. 보러 가자."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "I need to put away my winter clothes.",
+   "ko": "겨울옷을 정리해야겠어."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Do I need a coat today?",
+   "ko": "오늘 코트 필요할까?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Wear a short-sleeved shirt. It's warm.",
+   "ko": "반팔 입어. 따뜻해."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Take a light jacket for the evening.",
+   "ko": "저녁엔 가벼운 재킷 챙겨."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Should I wear sandals or sneakers?",
+   "ko": "샌들이 좋을까, 운동화가 좋을까?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "These jeans are too warm for summer.",
+   "ko": "이 청바지는 여름에 너무 더워."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "I bought a thick padded coat for winter.",
+   "ko": "겨울용 두꺼운 패딩을 샀어."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Layering keeps you warm.",
+   "ko": "여러 겹 껴입으면 따뜻해."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "I can't find my winter boots.",
+   "ko": "겨울 부츠를 못 찾겠어."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "A scarf and gloves make a big difference.",
+   "ko": "목도리랑 장갑만 해도 많이 달라."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "The weather changed suddenly, so I dressed wrong.",
+   "ko": "날씨가 갑자기 변해서 옷을 잘못 입었어."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "It's warmer than yesterday, so leave the coat at home.",
+   "ko": "어제보다 따뜻하니까 코트는 두고 가."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "What should I wear to the picnic?",
+   "ko": "소풍에 뭐 입고 가지?"
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "I'm changing into lighter clothes.",
+   "ko": "가벼운 옷으로 갈아입을게."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "The rainy season starts in June.",
+   "ko": "장마는 6월에 시작해."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "My mom tells me to wear long sleeves.",
+   "ko": "엄마가 긴팔 입으라고 해."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Shorts are fine for the beach.",
+   "ko": "해변에선 반바지가 괜찮아."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "This coat goes with everything.",
+   "ko": "이 코트는 뭐든 잘 어울려."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "I sweat a lot in this sweater.",
+   "ko": "이 스웨터 입으면 땀이 많이 나."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Fall clothes are my favorite.",
+   "ko": "가을옷이 제일 좋아."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "The temperature dropped a lot today. Zip up your jacket.",
+   "ko": "오늘 기온이 많이 떨어졌어. 재킷 지퍼 올려."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Check the forecast before you pick your outfit.",
+   "ko": "옷 고르기 전에 일기예보부터 확인해."
+  }
+ ],
+ "qa_pairs": [
+  {
+   "ask": "after",
+   "anchor": 1,
+   "answer": 2
+  },
+  {
+   "ask": "after",
+   "anchor": 9,
+   "answer": 10
+  },
+  {
+   "ask": "after",
+   "anchor": 10,
+   "answer": 12
+  },
+  {
+   "ask": "after",
+   "anchor": 15,
+   "answer": 16
+  },
+  {
+   "ask": "after",
+   "anchor": 16,
+   "answer": 18
+  },
+  {
+   "ask": "after",
+   "anchor": 21,
+   "answer": 22
+  },
+  {
+   "ask": "after",
+   "anchor": 26,
+   "answer": 28
+  },
+  {
+   "ask": "after",
+   "anchor": 29,
+   "answer": 30
+  }
+ ]
 }

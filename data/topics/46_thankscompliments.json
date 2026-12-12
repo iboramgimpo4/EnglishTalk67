@@ -1,197 +1,239 @@
 {
-  "num": 46,
-  "id": "thankscompliments",
-  "title_ko": "감사와 칭찬",
-  "title_en": "Thanks & Compliments",
-  "emoji": "😊",
-  "category": "감정",
-  "color": "#FEE2E2",
-  "ink": "#B91C1C",
-  "active": true,
-  "icon": "assets/icons/topic_46.png",
-  "img_dir": "assets/img/thankscompliments",
-  "audio_dir": "assets/audio/thankscompliments",
-  "sentence_count": 30,
-  "sentences": [
-    {
-      "idx": 1,
-      "img": "01.jpg",
-      "en": "Thanks a lot for helping me out.",
-      "ko": "도와줘서 정말 고마워."
-    },
-    {
-      "idx": 2,
-      "img": "02.jpg",
-      "en": "I really appreciate it.",
-      "ko": "정말 감사하게 생각해."
-    },
-    {
-      "idx": 3,
-      "img": "03.jpg",
-      "en": "Thanks for waiting for me.",
-      "ko": "기다려 줘서 고마워."
-    },
-    {
-      "idx": 4,
-      "img": "04.jpg",
-      "en": "Thank you for the lovely gift.",
-      "ko": "예쁜 선물 정말 고마워."
-    },
-    {
-      "idx": 5,
-      "img": "05.jpg",
-      "en": "Thanks for filling in for me yesterday.",
-      "ko": "어제 대신 일해 줘서 고마워."
-    },
-    {
-      "idx": 6,
-      "img": "06.jpg",
-      "en": "Thank you for listening to me.",
-      "ko": "내 얘기 들어 줘서 고마워."
-    },
-    {
-      "idx": 7,
-      "img": "07.jpg",
-      "en": "Thanks for the ride home.",
-      "ko": "집까지 태워 줘서 고마워."
-    },
-    {
-      "idx": 8,
-      "img": "08.jpg",
-      "en": "Thank you for being so patient.",
-      "ko": "그렇게 기다려 주셔서 감사해요."
-    },
-    {
-      "idx": 9,
-      "img": "09.jpg",
-      "en": "That means a lot to me.",
-      "ko": "그 말 정말 큰 힘이 돼."
-    },
-    {
-      "idx": 10,
-      "img": "10.jpg",
-      "en": "Thanks for the delicious meal.",
-      "ko": "맛있는 밥 잘 먹었어."
-    },
-    {
-      "idx": 11,
-      "img": "11.jpg",
-      "en": "I owe you one.",
-      "ko": "신세 졌어, 다음에 꼭 갚을게."
-    },
-    {
-      "idx": 12,
-      "img": "12.jpg",
-      "en": "Thanks for letting me know.",
-      "ko": "알려 줘서 고마워."
-    },
-    {
-      "idx": 13,
-      "img": "13.jpg",
-      "en": "Thanks for cheering me up.",
-      "ko": "기운 내라고 해 줘서 고마워."
-    },
-    {
-      "idx": 14,
-      "img": "14.jpg",
-      "en": "Thank you for your hard work.",
-      "ko": "수고 많으셨어요."
-    },
-    {
-      "idx": 15,
-      "img": "15.jpg",
-      "en": "Thanks a million!",
-      "ko": "정말정말 고마워!"
-    },
-    {
-      "idx": 16,
-      "img": "16.jpg",
-      "en": "You did a great job on the presentation.",
-      "ko": "발표 정말 잘했어."
-    },
-    {
-      "idx": 17,
-      "img": "17.jpg",
-      "en": "I love your new haircut.",
-      "ko": "새 머리 스타일 정말 마음에 들어."
-    },
-    {
-      "idx": 18,
-      "img": "18.jpg",
-      "en": "That dress looks amazing on you.",
-      "ko": "그 드레스 정말 잘 어울려."
-    },
-    {
-      "idx": 19,
-      "img": "19.jpg",
-      "en": "You have a great sense of humor.",
-      "ko": "너는 유머 감각이 정말 좋아."
-    },
-    {
-      "idx": 20,
-      "img": "20.jpg",
-      "en": "Your English is getting so much better.",
-      "ko": "네 영어 실력이 많이 늘었어."
-    },
-    {
-      "idx": 21,
-      "img": "21.jpg",
-      "en": "You're such a good cook.",
-      "ko": "너 정말 요리를 잘한다."
-    },
-    {
-      "idx": 22,
-      "img": "22.jpg",
-      "en": "I really admire your patience.",
-      "ko": "너의 인내심이 정말 존경스러워."
-    },
-    {
-      "idx": 23,
-      "img": "23.jpg",
-      "en": "You always make people feel comfortable.",
-      "ko": "너는 항상 사람들을 편하게 해 줘."
-    },
-    {
-      "idx": 24,
-      "img": "24.jpg",
-      "en": "That's a brilliant idea.",
-      "ko": "그거 정말 기발한 생각이야."
-    },
-    {
-      "idx": 25,
-      "img": "25.jpg",
-      "en": "You're doing better than you think.",
-      "ko": "너는 생각보다 잘하고 있어."
-    },
-    {
-      "idx": 26,
-      "img": "26.jpg",
-      "en": "You're so good with kids.",
-      "ko": "너는 아이들을 정말 잘 다뤄."
-    },
-    {
-      "idx": 27,
-      "img": "27.jpg",
-      "en": "You have a good eye for design.",
-      "ko": "너는 디자인 보는 눈이 좋아."
-    },
-    {
-      "idx": 28,
-      "img": "28.jpg",
-      "en": "Your pronunciation is excellent.",
-      "ko": "발음이 정말 좋아."
-    },
-    {
-      "idx": 29,
-      "img": "29.jpg",
-      "en": "You handled that really well.",
-      "ko": "그 상황 정말 잘 처리했어."
-    },
-    {
-      "idx": 30,
-      "img": "30.jpg",
-      "en": "You have a big heart.",
-      "ko": "너는 마음이 참 넓다."
-    }
-  ]
+ "num": 46,
+ "id": "thankscompliments",
+ "title_ko": "감사와 칭찬",
+ "title_en": "Thanks & Compliments",
+ "emoji": "😊",
+ "category": "감정",
+ "color": "#FEE2E2",
+ "ink": "#B91C1C",
+ "active": true,
+ "icon": "assets/icons/topic_46.png",
+ "img_dir": "assets/img/thankscompliments",
+ "audio_dir": "assets/audio/thankscompliments",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Thanks a lot for helping me out.",
+   "ko": "도와줘서 정말 고마워."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "I really appreciate it.",
+   "ko": "정말 감사하게 생각해."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Thanks for waiting for me.",
+   "ko": "기다려 줘서 고마워."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Thank you for the lovely gift.",
+   "ko": "예쁜 선물 정말 고마워."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Thanks for filling in for me yesterday.",
+   "ko": "어제 대신 일해 줘서 고마워."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Thank you for listening to me.",
+   "ko": "내 얘기 들어 줘서 고마워."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Thanks for the ride home.",
+   "ko": "집까지 태워 줘서 고마워."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Thank you for being so patient.",
+   "ko": "그렇게 기다려 주셔서 감사해요."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "That means a lot to me.",
+   "ko": "그 말 정말 큰 힘이 돼."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Thanks for the delicious meal.",
+   "ko": "맛있는 밥 잘 먹었어."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "I owe you one.",
+   "ko": "신세 졌어, 다음에 꼭 갚을게."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Thanks for letting me know.",
+   "ko": "알려 줘서 고마워."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Thanks for cheering me up.",
+   "ko": "기운 내라고 해 줘서 고마워."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Thank you for your hard work.",
+   "ko": "수고 많으셨어요."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Thanks a million!",
+   "ko": "정말정말 고마워!"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "You did a great job on the presentation.",
+   "ko": "발표 정말 잘했어."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "I love your new haircut.",
+   "ko": "새 머리 스타일 정말 마음에 들어."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "That dress looks amazing on you.",
+   "ko": "그 드레스 정말 잘 어울려."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "You have a great sense of humor.",
+   "ko": "너는 유머 감각이 정말 좋아."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Your English is getting so much better.",
+   "ko": "네 영어 실력이 많이 늘었어."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "You're such a good cook.",
+   "ko": "너 정말 요리를 잘한다."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "I really admire your patience.",
+   "ko": "너의 인내심이 정말 존경스러워."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "You always make people feel comfortable.",
+   "ko": "너는 항상 사람들을 편하게 해 줘."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "That's a brilliant idea.",
+   "ko": "그거 정말 기발한 생각이야."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "You're doing better than you think.",
+   "ko": "너는 생각보다 잘하고 있어."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "You're so good with kids.",
+   "ko": "너는 아이들을 정말 잘 다뤄."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "You have a good eye for design.",
+   "ko": "너는 디자인 보는 눈이 좋아."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Your pronunciation is excellent.",
+   "ko": "발음이 정말 좋아."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "You handled that really well.",
+   "ko": "그 상황 정말 잘 처리했어."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "You have a big heart.",
+   "ko": "너는 마음이 참 넓다."
+  }
+ ],
+ "qa_pairs": [
+  {
+   "ask": "after",
+   "anchor": 1,
+   "answer": 2
+  },
+  {
+   "ask": "after",
+   "anchor": 3,
+   "answer": 7
+  },
+  {
+   "ask": "after",
+   "anchor": 5,
+   "answer": 11
+  },
+  {
+   "ask": "after",
+   "anchor": 6,
+   "answer": 9
+  },
+  {
+   "ask": "after",
+   "anchor": 10,
+   "answer": 15
+  },
+  {
+   "ask": "after",
+   "anchor": 16,
+   "answer": 29
+  },
+  {
+   "ask": "after",
+   "anchor": 20,
+   "answer": 28
+  },
+  {
+   "ask": "after",
+   "anchor": 17,
+   "answer": 18
+  }
+ ]
 }

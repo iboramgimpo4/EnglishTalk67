@@ -1,197 +1,239 @@
 {
-  "num": 63,
-  "id": "movieconcert",
-  "title_ko": "영화관과 콘서트",
-  "title_en": "Movies & Concerts",
-  "emoji": "🎬",
-  "category": "여가",
-  "color": "#EDE9FE",
-  "ink": "#6D28D9",
-  "active": true,
-  "icon": "assets/icons/topic_63.png",
-  "img_dir": "assets/img/movieconcert",
-  "audio_dir": "assets/audio/movieconcert",
-  "sentence_count": 30,
-  "sentences": [
-    {
-      "idx": 1,
-      "img": "01.jpg",
-      "en": "What's playing at the theater tonight?",
-      "ko": "오늘 밤 영화관에서 뭐 상영해?"
-    },
-    {
-      "idx": 2,
-      "img": "02.jpg",
-      "en": "Which seat do you prefer?",
-      "ko": "어느 좌석이 좋아?"
-    },
-    {
-      "idx": 3,
-      "img": "03.jpg",
-      "en": "Let's sit in the middle row.",
-      "ko": "가운데 줄에 앉자."
-    },
-    {
-      "idx": 4,
-      "img": "04.jpg",
-      "en": "Two tickets for the seven o'clock show, please.",
-      "ko": "7시 영화 두 장 주세요."
-    },
-    {
-      "idx": 5,
-      "img": "05.jpg",
-      "en": "Can I get a student discount?",
-      "ko": "학생 할인 되나요?"
-    },
-    {
-      "idx": 6,
-      "img": "06.jpg",
-      "en": "Is this movie in English with subtitles?",
-      "ko": "이 영화는 영어에 자막이 나와?"
-    },
-    {
-      "idx": 7,
-      "img": "07.jpg",
-      "en": "How long is the movie?",
-      "ko": "영화 상영 시간이 얼마나 돼?"
-    },
-    {
-      "idx": 8,
-      "img": "08.jpg",
-      "en": "We should get popcorn before we go in.",
-      "ko": "들어가기 전에 팝콘 사야 해."
-    },
-    {
-      "idx": 9,
-      "img": "09.jpg",
-      "en": "Where is screen five?",
-      "ko": "5관이 어디예요?"
-    },
-    {
-      "idx": 10,
-      "img": "10.jpg",
-      "en": "Excuse me, you're in my seat.",
-      "ko": "실례지만 제 자리에 앉으셨어요."
-    },
-    {
-      "idx": 11,
-      "img": "11.jpg",
-      "en": "The previews were so long.",
-      "ko": "예고편이 정말 길었어."
-    },
-    {
-      "idx": 12,
-      "img": "12.jpg",
-      "en": "The person behind us keeps talking.",
-      "ko": "뒤에 앉은 사람이 계속 떠들어."
-    },
-    {
-      "idx": 13,
-      "img": "13.jpg",
-      "en": "That ending was a total surprise.",
-      "ko": "그 결말은 완전히 예상 밖이었어."
-    },
-    {
-      "idx": 14,
-      "img": "14.jpg",
-      "en": "The book was better than the movie.",
-      "ko": "책이 영화보다 나았어."
-    },
-    {
-      "idx": 15,
-      "img": "15.jpg",
-      "en": "Let's grab dinner after the movie.",
-      "ko": "영화 끝나고 저녁 먹자."
-    },
-    {
-      "idx": 16,
-      "img": "16.jpg",
-      "en": "Have you heard that the band is coming here?",
-      "ko": "그 밴드가 여기 온다는데 들었어?"
-    },
-    {
-      "idx": 17,
-      "img": "17.jpg",
-      "en": "I got two tickets for Friday night.",
-      "ko": "금요일 밤 표 두 장 구했어."
-    },
-    {
-      "idx": 18,
-      "img": "18.jpg",
-      "en": "The tickets sold out in five minutes.",
-      "ko": "표가 5분 만에 매진됐어."
-    },
-    {
-      "idx": 19,
-      "img": "19.jpg",
-      "en": "Where is the venue?",
-      "ko": "공연장이 어디야?"
-    },
-    {
-      "idx": 20,
-      "img": "20.jpg",
-      "en": "Do we need to print the tickets?",
-      "ko": "티켓을 출력해야 해?"
-    },
-    {
-      "idx": 21,
-      "img": "21.jpg",
-      "en": "They won't let you take in a big bag.",
-      "ko": "큰 가방은 못 들고 들어가."
-    },
-    {
-      "idx": 22,
-      "img": "22.jpg",
-      "en": "Let's buy a light stick before the show.",
-      "ko": "공연 전에 응원봉 사자."
-    },
-    {
-      "idx": 23,
-      "img": "23.jpg",
-      "en": "How much is the official T-shirt?",
-      "ko": "공식 티셔츠 얼마예요?"
-    },
-    {
-      "idx": 24,
-      "img": "24.jpg",
-      "en": "Our seats are near the stage.",
-      "ko": "우리 자리가 무대 가까이야."
-    },
-    {
-      "idx": 25,
-      "img": "25.jpg",
-      "en": "Everyone sang along to this song.",
-      "ko": "다들 이 노래를 같이 불렀어."
-    },
-    {
-      "idx": 26,
-      "img": "26.jpg",
-      "en": "Please don't push.",
-      "ko": "밀지 말아 주세요."
-    },
-    {
-      "idx": 27,
-      "img": "27.jpg",
-      "en": "My ears are still ringing.",
-      "ko": "아직도 귀가 울려."
-    },
-    {
-      "idx": 28,
-      "img": "28.jpg",
-      "en": "The singer sounded even better live.",
-      "ko": "가수가 라이브로 들으니 더 좋았어."
-    },
-    {
-      "idx": 29,
-      "img": "29.jpg",
-      "en": "I'm glad we came early.",
-      "ko": "일찍 온 게 잘한 일이야."
-    },
-    {
-      "idx": 30,
-      "img": "30.jpg",
-      "en": "I'm already waiting for the next tour.",
-      "ko": "벌써 다음 투어가 기다려져."
-    }
-  ]
+ "num": 63,
+ "id": "movieconcert",
+ "title_ko": "영화관과 콘서트",
+ "title_en": "Movies & Concerts",
+ "emoji": "🎬",
+ "category": "여가",
+ "color": "#EDE9FE",
+ "ink": "#6D28D9",
+ "active": true,
+ "icon": "assets/icons/topic_63.png",
+ "img_dir": "assets/img/movieconcert",
+ "audio_dir": "assets/audio/movieconcert",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "What's playing at the theater tonight?",
+   "ko": "오늘 밤 영화관에서 뭐 상영해?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Which seat do you prefer?",
+   "ko": "어느 좌석이 좋아?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Let's sit in the middle row.",
+   "ko": "가운데 줄에 앉자."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Two tickets for the seven o'clock show, please.",
+   "ko": "7시 영화 두 장 주세요."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Can I get a student discount?",
+   "ko": "학생 할인 되나요?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Is this movie in English with subtitles?",
+   "ko": "이 영화는 영어에 자막이 나와?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "How long is the movie?",
+   "ko": "영화 상영 시간이 얼마나 돼?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "We should get popcorn before we go in.",
+   "ko": "들어가기 전에 팝콘 사야 해."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Where is screen five?",
+   "ko": "5관이 어디예요?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Excuse me, you're in my seat.",
+   "ko": "실례지만 제 자리에 앉으셨어요."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "The previews were so long.",
+   "ko": "예고편이 정말 길었어."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "The person behind us keeps talking.",
+   "ko": "뒤에 앉은 사람이 계속 떠들어."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "That ending was a total surprise.",
+   "ko": "그 결말은 완전히 예상 밖이었어."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "The book was better than the movie.",
+   "ko": "책이 영화보다 나았어."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Let's grab dinner after the movie.",
+   "ko": "영화 끝나고 저녁 먹자."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Have you heard that the band is coming here?",
+   "ko": "그 밴드가 여기 온다는데 들었어?"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "I got two tickets for Friday night.",
+   "ko": "금요일 밤 표 두 장 구했어."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "The tickets sold out in five minutes.",
+   "ko": "표가 5분 만에 매진됐어."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Where is the venue?",
+   "ko": "공연장이 어디야?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Do we need to print the tickets?",
+   "ko": "티켓을 출력해야 해?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "They won't let you take in a big bag.",
+   "ko": "큰 가방은 못 들고 들어가."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Let's buy a light stick before the show.",
+   "ko": "공연 전에 응원봉 사자."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "How much is the official T-shirt?",
+   "ko": "공식 티셔츠 얼마예요?"
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Our seats are near the stage.",
+   "ko": "우리 자리가 무대 가까이야."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Everyone sang along to this song.",
+   "ko": "다들 이 노래를 같이 불렀어."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Please don't push.",
+   "ko": "밀지 말아 주세요."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "My ears are still ringing.",
+   "ko": "아직도 귀가 울려."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "The singer sounded even better live.",
+   "ko": "가수가 라이브로 들으니 더 좋았어."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "I'm glad we came early.",
+   "ko": "일찍 온 게 잘한 일이야."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "I'm already waiting for the next tour.",
+   "ko": "벌써 다음 투어가 기다려져."
+  }
+ ],
+ "qa_pairs": [
+  {
+   "ask": "after",
+   "anchor": 1,
+   "answer": 2
+  },
+  {
+   "ask": "after",
+   "anchor": 2,
+   "answer": 3
+  },
+  {
+   "ask": "after",
+   "anchor": 6,
+   "answer": 7
+  },
+  {
+   "ask": "after",
+   "anchor": 7,
+   "answer": 8
+  },
+  {
+   "ask": "after",
+   "anchor": 9,
+   "answer": 10
+  },
+  {
+   "ask": "after",
+   "anchor": 16,
+   "answer": 17
+  },
+  {
+   "ask": "after",
+   "anchor": 19,
+   "answer": 20
+  },
+  {
+   "ask": "after",
+   "anchor": 29,
+   "answer": 30
+  }
+ ]
 }

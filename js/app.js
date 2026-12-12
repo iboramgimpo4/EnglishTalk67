@@ -319,16 +319,18 @@
   }
 
   /* ── 메인: 토픽 목록 ──────────────────────────────── */
+  /* 연습·게임 5종 중 하나라도 하면 완료 배지 */
   function hasDone(t) {
     var p = window.ConvStore ? window.ConvStore.topic(t.id) : null;
     if (!p) return false;
-    return !!(p.practice || p.quiz || p.match || p.read || p.order || p.find);
+    return !!(p.practice || p.quiz || p.reply || p.find || p.read || p.order || p.match);
   }
 
   function topicCardHtml(t) {
     var done = hasDone(t);
+    var gd = gamesDone(t);
     var stateLine = t.active
-      ? '<span class="topic-state ready">30문장</span>'
+      ? '<span class="topic-state ready">' + (gd ? '게임 ' + gd + '/5' : '30문장') + '</span>'
       : '<span class="topic-state soon">준비 중</span>';
     var iconAttr = t.active && t.icon ? ' data-icon="' + esc(t.icon) + '"' : '';
     return '' +
@@ -390,75 +392,66 @@
     showScreen('home');
   }
 
-  /* ── 토픽 메뉴 ─────────────────────────────────────── */
-  var MODES = [
-    { key: 'practice', emoji: '🗣️', num: '1', title: 'Sentence Practice', desc: '30문장을 듣고 네 번씩 따라 말해요. 약 12분.' },
-    { key: 'match', emoji: '🃏', num: '2', title: 'Photo Match', desc: '사진 4장씩 3세트(12장)를 기억하고, 섞인 사진을 찾아요.' },
-    { key: 'find', emoji: '🎤', num: '3', title: 'Speak & Find', desc: '4장씩 2세트 — 말하고 싶은 사진의 문장을 직접 말해요.' },
-    { key: 'read', emoji: '📖', num: '4', title: 'Read Aloud', desc: '랜덤 8문장을 소리 내어 읽고 알아들은 단어를 확인해요.' },
-    { key: 'order', emoji: '🧩', num: '5', title: 'Word Order', desc: '랜덤 8문장의 단어 카드를 탭해 순서를 맞춰요.' },
-    { key: 'quiz', emoji: '🏁', num: '6', title: 'Listening Quiz', desc: '랜덤 10문항을 듣고 사진을 골라 점수를 내요.' },
+  /* ── 게임 5종 (이 순서로 이어서 진행) ─────────────── */
+  var GAMES = [
+    { key: 'quiz', emoji: '🖼️', num: 1, title: '사진 퀴즈', screen: 'quiz',
+      desc: '매번 새로운 사진 4장 중에서 듣고 한 번만 찍어요.' },
+    { key: 'reply', emoji: '💬', num: 2, title: '앞·뒤 대화 맞히기', screen: 'reply',
+      desc: '이 다음에 나올 문장(또는 앞의 문장)을 골라요.' },
+    { key: 'find', emoji: '🎤', num: 3, title: '내 목소리로 사진 찾기', screen: 'find',
+      desc: '말하고 싶은 사진의 문장을 직접 말해요.' },
+    { key: 'read', emoji: '📖', num: 4, title: '스스로 읽어보기', screen: 'read',
+      desc: '문장을 소리 내어 읽고 알아들은 단어를 확인해요.' },
+    { key: 'order', emoji: '🧩', num: 5, title: '문장 어순 맞추기', screen: 'order',
+      desc: '단어 카드를 탭해 문장 순서를 맞춰요.' },
   ];
 
-  function modeState(t, key) {
+  function gameInfo(key) {
+    for (var i = 0; i < GAMES.length; i++) if (GAMES[i].key === key) return GAMES[i];
+    return null;
+  }
+  function nextGameKey(key) {
+    var g = gameInfo(key);
+    if (!g) return null;
+    var n = GAMES[g.num];   // num 은 1부터
+    return n ? n.key : null;
+  }
+  /* 그 토픽에서 마친 게임 수 */
+  function gamesDone(t) {
     var p = window.ConvStore ? window.ConvStore.topic(t.id) : null;
-    if (!p || !p[key]) return '';
-    var r = p[key];
-    if (key === 'practice') return r.done ? '따라 말하기 완료' : '';
-    if (key === 'quiz') return r.best != null ? '최고 ' + r.best + '점' : '완료';
-    if (r.best != null) return Math.round(r.best * 100) + '%';
-    return '완료';
+    if (!p) return 0;
+    var n = 0;
+    GAMES.forEach(function (g) { if (p[g.key]) n++; });
+    return n;
   }
 
+  /* 토픽을 누르면 제목 음원을 들려주며 바로 구문 연습 */
   function openTopic(topicId) {
     var t = topic(topicId);
     if (!t) return;
     if (!t.active) { toast('아직 준비 중인 토픽이에요. 곧 열려요!', ''); return; }
     stopAll();
     state.topicId = t.id;
-    state.mode = null;
-    renderMenu();
-    showScreen('menu');
+    state.mode = 'practice';
+    openPractice();
     Sound.unlock();
-    Sound.play('assets/audio/topics/' + String(t.num).padStart(2, '0') + '.mp3', { text: t.title_en });
-  }
-
-  function renderMenu() {
-    var t = topic(state.topicId);
-    if (!t) return;
-    $('#menuTitle').textContent = t.num + '번 토픽';
-    $('#topicHead').innerHTML = '' +
-      '<div class="th-icon' + (hasImage(t.icon) ? ' has-img' : '') + '" style="--bg:' + esc(t.color) + '">' +
-        (hasImage(t.icon) ? '<img src="' + esc(t.icon) + '" alt="" onerror="this.remove()">' : t.emoji) +
-      '</div>' +
-      '<div><h2>' + t.num + '. ' + esc(t.title_en) + '</h2>' +
-      '<p>' + esc(t.title_ko) + ' · ' + esc(t.category) + ' · ' + t.sentence_count + '문장</p></div>' +
-      '<div class="th-meta"><b>6</b>가지 학습</div>';
-    $('#menuGrid').innerHTML = MODES.map(function (m) {
-      var s = modeState(t, m.key);
-      return '' +
-        '<button class="menu-card" data-mode="' + m.key + '">' +
-          '<span class="mc-emoji" aria-hidden="true">' + m.emoji + '</span>' +
-          '<span class="mc-num">STEP ' + m.num + '</span>' +
-          '<span class="mc-title">' + esc(m.title) + '</span>' +
-          '<span class="mc-desc">' + esc(m.desc) + '</span>' +
-          (s ? '<span class="mc-state">' + esc(s) + '</span>' : '') +
-        '</button>';
-    }).join('');
+    Sound.play('assets/audio/topics/' + pad2(t.num) + '.mp3', { text: t.title_en });
   }
 
   function openMode(mode) {
     var t = topic(state.topicId);
     if (!t) return;
+    var g = gameInfo(mode);
+    if (!g) return;
+    stopAll();
     state.mode = mode;
-    if (mode === 'practice') { openPractice(); return; }
-    showScreen(mode);
+    showScreen(g.screen);
     if (window.Games && window.Games.start) window.Games.start(mode, t);
   }
 
   /* ── 1. 구문 연습 ──────────────────────────────────── */
-  var P = { topic: null, idx: 0 };
-  var Auto = { token: 0, running: false, paused: false, pass: 1 };
+  var P = { topic: null, idx: 0, completed: false };
+  var Auto = { token: 0, running: false, paused: false, pass: 1, cur: null, from: null };
 
   function talkTime(en) {
     if (FAST) return 0.4;
@@ -468,10 +461,18 @@
     return clamp(s, lim.min, lim.max);
   }
 
+  function practiceRecorded(t) {
+    var p = window.ConvStore ? window.ConvStore.topic(t.id) : null;
+    return !!(p && p.practice && p.practice.done);
+  }
+
   function openPractice() {
     var t = topic(state.topicId);
     P.topic = t;
     P.idx = 0;
+    P.completed = practiceRecorded(t);
+    Auto.cur = null;
+    Auto.from = null;
     $('#practiceTopic').textContent = t.title_en;
     $('#pList').innerHTML = t.sentences.map(function (s, i) {
       return '' +
@@ -484,8 +485,11 @@
     }).join('');
     $$('#pList .sitem').forEach(function (li) {
       li.addEventListener('click', function () {
-        if (Auto.running) stopAuto(true);
-        selectSentence(+li.getAttribute('data-i'), true);
+        var i = +li.getAttribute('data-i');
+        if (Auto.running) stopAuto(true);   /* 자동재생 중 문장을 누르면 즉시 멈춤 */
+        Auto.from = { pass: (Auto.cur ? Auto.cur.pass : 1), i: i };
+        updateStartButtons();
+        selectSentence(i, true);
       });
       var kbtn = li.querySelector('.sitem-ko-btn');
       if (kbtn) {
@@ -506,10 +510,42 @@
       });
     }
     $('#autoBar').hidden = true;
-    $('#autoStart').textContent = '▶ 자동 진행';
-    $('#autoStart').classList.remove('on');
+    updateStartButtons();
     selectSentence(0, false);
     showScreen('practice');
+  }
+
+  /* 시작 버튼 · 이어서 자동재생 · 게임 시작 버튼의 모양 */
+  function updateStartButtons() {
+    var start = $('#startBtn');
+    var resume = $('#resumeBtn');
+    var game = $('#gameStart');
+    if (!start) return;
+    var doneN = P.topic ? gamesDone(P.topic) : 0;
+    if (Auto.running) {
+      start.classList.add('on');
+      start.querySelector('b').textContent = '자동재생 멈추기';
+      start.querySelector('i').textContent = '다른 문장을 누르면 바로 멈춰요';
+      resume.hidden = true;
+    } else {
+      start.classList.remove('on');
+      start.querySelector('b').textContent = '시작하기';
+      start.querySelector('i').textContent = P.completed
+        ? '2회씩 2바퀴 · 4회 따라 말하기 (한 번 더 들을 수 있어요)'
+        : '2회씩 2바퀴 · 모두 4회 따라 말하기 (자동재생)';
+      if (Auto.from) {
+        resume.hidden = false;
+        $('#resumeNote').textContent = (Auto.from.i + 1) + '번 문장 · ' +
+          (Auto.from.pass === 2 ? '2회차' : '1회차') + '부터 이어서';
+      } else {
+        resume.hidden = true;
+      }
+    }
+    game.classList.toggle('main', !!P.completed);
+    game.textContent = P.completed ? '🎮 게임 시작하기!' : '🎮 게임 시작';
+    $('#gameCtaNote').textContent = P.completed
+      ? '4회 따라 말하기를 마쳤어요 · 게임 ' + doneN + '/5 완료'
+      : '게임은 언제든 시작할 수 있어요 (4회를 마치면 메인 버튼으로 바뀝니다)';
   }
 
   function selectSentence(i, play) {
@@ -590,27 +626,32 @@
     if (li) li.classList.toggle(cls, !!on);
   }
 
-  function startAuto() {
+  function startAuto(from) {
     if (Auto.running) return;
+    var at = from || { pass: 1, i: 0 };
     Auto.running = true;
     Auto.paused = false;
     Auto.token++;
-    Auto.pass = 1;
+    Auto.pass = at.pass;
+    Auto.cur = { pass: at.pass, i: at.i };
+    Auto.from = null;
     $('#autoBar').hidden = false;
-    $('#autoStart').textContent = '■ 자동 진행 중';
-    $('#autoStart').classList.add('on');
     $('#autoPause').textContent = '일시정지';
+    updateStartButtons();
     Sound.unlock();
-    runAuto(Auto.token);
+    runAuto(Auto.token, at);
   }
 
-  async function runAuto(token) {
+  async function runAuto(token, at) {
     var t = P.topic;
     var n = t.sentences.length;
-    for (var pass = 1; pass <= 2; pass++) {
+    var startPass = at.pass, startIdx = at.i;
+    for (var pass = startPass; pass <= 2; pass++) {
       Auto.pass = pass;
-      for (var i = 0; i < n; i++) {
+      var begin = (pass === startPass) ? startIdx : 0;
+      for (var i = begin; i < n; i++) {
         if (!autoAlive(token)) return;
+        Auto.cur = { pass: pass, i: i };
         selectSentence(i, false);
         for (var rep = 1; rep <= 2; rep++) {
           if (!autoAlive(token)) return;
@@ -635,18 +676,15 @@
   }
 
   function stopAuto(silent) {
+    var was = Auto.running;
     Auto.running = false;
     Auto.paused = false;
     Auto.token++;
-    if (document.querySelector('#pList .sitem.listening')) {
-      $$('#pList .sitem').forEach(function (li) { li.classList.remove('listening'); });
-    }
-    if (!silent) {
-      $('#autoBar').hidden = true;
-      $('#autoStart').textContent = '▶ 자동 진행';
-      $('#autoStart').classList.remove('on');
-    }
+    $$('#pList .sitem').forEach(function (li) { li.classList.remove('listening'); });
     Sound.stop();
+    if (was && Auto.cur) Auto.from = { pass: Auto.cur.pass, i: Auto.cur.i };
+    $('#autoBar').hidden = true;   /* 멈추면 진행 바는 항상 닫는다 */
+    updateStartButtons();
   }
 
   function pauseToggle() {
@@ -659,27 +697,28 @@
 
   function finishAuto() {
     var t = P.topic;
-    var wasRunning = Auto.running;
     Auto.running = false;
     Auto.paused = false;
     Auto.token++;
+    Auto.cur = null;
+    Auto.from = null;
     $('#autoBar').hidden = true;
-    $('#autoStart').textContent = '▶ 자동 진행';
-    $('#autoStart').classList.remove('on');
+    P.completed = true;
     if (window.ConvStore && t) {
       window.ConvStore.mark(t.id, 'practice', { done: true, reps: 4, sentences: t.sentences.length });
     }
     Sound.sfx('finish');
+    updateStartButtons();
     modal({
       emoji: '🎉',
-      title: '문장 따라 말하기 끝! 게임으로!',
-      body: '30문장을 두 바퀴, 모두 네 번씩 따라 말했어요.<br>이제 사진 섞기 매칭 게임으로 넘어가 볼까요?',
+      title: '4회 따라 말하기 끝! 이제 게임으로!',
+      body: '30문장을 두 바퀴, 모두 네 번씩 따라 말했어요.<br>게임 1 · ' + GAMES[0].title + '부터 5개 게임을 이어서 해 볼까요?',
       buttons: [
-        { label: '사진 섞기 게임 시작', kind: 'primary', onClick: function () { openMode('match'); } },
-        { label: '여기서 마치기', kind: 'ghost', onClick: function () { openTopic(t.id); } },
+        { label: '게임 1 · 사진 퀴즈 시작', kind: 'primary', onClick: function () { openMode('quiz'); } },
+        { label: '한 번 더 듣기', kind: 'ghost', onClick: function () { startAuto({ pass: 1, i: 0 }); } },
+        { label: '홈으로', kind: 'ghost', onClick: goHome },
       ],
     });
-    if (!wasRunning) { /* 수동으로 끝낸 경우도 같은 안내 */ }
   }
 
   /* ── 전역 클릭 · 초기화 ────────────────────────────── */
@@ -687,15 +726,17 @@
     var el = e.target.closest ? e.target.closest('[data-act]') : null;
     if (!el) return;
     var act = el.getAttribute('data-act');
-    if (act === 'home') { closeModal(); goHome(); }
-    else if (act === 'menu') {
-      closeModal();
-      stopAll();
-      var t = topic(state.topicId);
-      if (t) { renderMenu(); showScreen('menu'); } else { goHome(); }
-    } else if (act === 'admin-if-admin') { if (window.Auth && window.Auth.openAdmin) window.Auth.openAdmin(); }
-    else if (act === 'prev') { if (Auto.running) stopAuto(true); selectSentence(P.idx - 1, true); }
-    else if (act === 'next') { if (Auto.running) stopAuto(true); selectSentence(P.idx + 1, true); }
+    if (act === 'home' || act === 'menu') { closeModal(); goHome(); }
+    else if (act === 'admin-if-admin') { if (window.Auth && window.Auth.openAdmin) window.Auth.openAdmin(); }
+    else if (act === 'prev') {
+      if (Auto.running) stopAuto(true);
+      Auto.from = { pass: (Auto.cur ? Auto.cur.pass : 1), i: P.idx - 1 < 0 ? P.topic.sentences.length - 1 : P.idx - 1 };
+      selectSentence(P.idx - 1, true);
+    } else if (act === 'next') {
+      if (Auto.running) stopAuto(true);
+      Auto.from = { pass: (Auto.cur ? Auto.cur.pass : 1), i: P.idx + 1 >= P.topic.sentences.length ? 0 : P.idx + 1 };
+      selectSentence(P.idx + 1, true);
+    }
   });
 
   document.addEventListener('DOMContentLoaded', function () {
@@ -706,13 +747,18 @@
       Sound.unlock();
       Sound.play(audioUrl(t, t.sentences[P.idx]), { rate: rateValue(), text: t.sentences[P.idx].en });
     });
-    $('#autoStart').addEventListener('click', function () {
+    $('#startBtn').addEventListener('click', function () {
       if (Auto.running) { stopAuto(); return; }
-      startAuto();
+      startAuto({ pass: 1, i: 0 });
     });
+    $('#resumeBtn').addEventListener('click', function () {
+      if (Auto.running) return;
+      startAuto(Auto.from || { pass: 1, i: 0 });
+    });
+    $('#gameStart').addEventListener('click', function () { openMode('quiz'); });
     $('#autoPause').addEventListener('click', pauseToggle);
     $('#autoStop').addEventListener('click', function () { stopAuto(); });
-    $('#autoSkip').addEventListener('click', function () { finishAuto(); });
+    $('#autoSkip').addEventListener('click', function () { stopAuto(); openMode('quiz'); });
     $('#rateSelect').addEventListener('change', function () { Sound.rate = rateValue(); });
     $('#topicSearch').addEventListener('input', renderHome);
     $('#catChips').addEventListener('click', function (e) {
@@ -730,11 +776,6 @@
       if (!t.active) { toast('아직 준비 중인 토픽이에요. 곧 열려요!'); return; }
       openTopic(t.id);
     });
-    $('#menuGrid').addEventListener('click', function (e) {
-      var card = e.target.closest('.menu-card');
-      if (!card) return;
-      openMode(card.getAttribute('data-mode'));
-    });
     // 첫 터치에서 오디오 잠금 해제
     document.addEventListener('pointerdown', function once() {
       Sound.unlock();
@@ -747,7 +788,14 @@
     state: state,
     topics: DATA.topics,
     topic: topic,
-    MODES: MODES,
+    GAMES: GAMES,
+    auto: Auto,
+    practice: P,
+    finishAuto: finishAuto,
+    gameInfo: gameInfo,
+    nextGameKey: nextGameKey,
+    gamesDone: gamesDone,
+    practiceRecorded: practiceRecorded,
     FAST: FAST,
     esc: esc,
     clamp: clamp,

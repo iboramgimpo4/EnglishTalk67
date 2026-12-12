@@ -1,7 +1,8 @@
 /* ============================================================
    말하기 영어 · 게임 5종
-   2 사진 섞기 매칭 · 3 목소리로 사진 찾기 · 4 스스로 읽기
-   5 문장 어순 · 6 실전 랜덤 퀴즈
+   1 사진 퀴즈 · 2 앞·뒤 대화 맞히기 · 3 목소리로 사진 찾기
+   4 스스로 읽기 · 5 문장 어순
+   끝나면 '다음 게임' 버튼으로 20분 코스를 이어서 진행한다.
    ============================================================ */
 (function () {
   'use strict';
@@ -20,7 +21,7 @@
     for (var i = 0; i < arr.length; i += n) out.push(arr.slice(i, i + n));
     return out;
   }
-  /* 한 번에 다 돌리지 않고 랜덤으로 가볍게 (전체 6개 메뉴 ≈ 20분) */
+  /* 한 번에 다 돌리지 않고 랜덤으로 가볍게 (5개 게임 ≈ 20분) */
   function pickSentences(topic, n) {
     return shuffle(topic.sentences).slice(0, Math.min(n, topic.sentences.length));
   }
@@ -31,183 +32,131 @@
   function store() { return window.ConvStore; }
   function pct(v) { return Math.round(v * 100); }
 
+  /* 다음 게임 안내 (게임 1→2→3→4→5) */
+  function nextLabel(key) {
+    var k = App.nextGameKey(key);
+    var g = k ? App.gameInfo(k) : null;
+    if (!g) return null;
+    return '다음 게임 · ' + g.title;
+  }
+  function goNext(key) {
+    var k = App.nextGameKey(key);
+    if (k) App.openMode(k);
+  }
+
   var current = null;
 
   /* ============================================================
-     2. 사진 섞기 매칭 게임
+     1. 사진 퀴즈  — 10문항, 문항마다 새로운 사진 4장, 한 번만 찍기
      ============================================================ */
-  var Match = (function () {
-    var t = null, sets = [], si = 0, order = [], target = null;
-    var phase = '', solved = 0, wrong = 0, askI = 0, token = 0, timers = [];
+  var Quiz = (function () {
+    var t = null, qs = [], qi = 0, score = 0, wrong = 0, answered = false;
+    var token = 0, timers = [], autoNext = null, results = [];
 
     function later(fn, ms) {
-      var id = setTimeout(fn, App.FAST ? Math.min(ms, 90) : ms);
+      var id = setTimeout(fn, App.FAST ? Math.min(ms, 600) : ms);
       timers.push(id);
       return id;
     }
-    function clearTimers() { timers.forEach(clearTimeout); timers = []; }
-    function alive(my) { return my === token && !!t; }
-
-    function cardHtml(s, pos) {
-      return '' +
-        '<button class="mcard" data-pos="' + pos + '" data-idx="' + s.idx + '" aria-label="' + (pos + 1) + '번 사진">' +
-          '<span class="mcard-inner">' +
-            '<span class="mface front">' +
-              '<span class="mnum">' + (pos + 1) + '</span>' +
-              '<span class="mimg">' + App.photoHtml(t, s) + '</span>' +
-              '<span class="msent">' + App.renderEn(s) + '</span>' +
-              '<span class="mcheck">✓</span>' +
-            '</span>' +
-            '<span class="mface back" aria-hidden="true">?</span>' +
-          '</span>' +
-        '</button>';
-    }
-
-    function dots() {
-      $('#matchDots').innerHTML = sets.map(function (_, i) {
-        return '<i class="' + (i < si ? 'done' : i === si ? 'on' : '') + '"></i>';
-      }).join('');
-    }
+    function clearTimers() { timers.forEach(clearTimeout); timers = []; autoNext = null; }
 
     function start(topic) {
       t = topic;
       token++;
       clearTimers();
-      sets = chunk(pickSentences(t, 12), 4);  // 4장 × 3세트
-      si = 0; solved = 0; wrong = 0;
-      $('#matchTopic').textContent = t.title_en;
-      dots();
-      openSet();
+      /* 문항마다 새 사진 4장(정답 1 + 다른 사진 3)을 새로 뽑는다 */
+      qs = shuffle(t.sentences).slice(0, 10).map(function (s) {
+        var others = shuffle(t.sentences.filter(function (x) { return x.idx !== s.idx; })).slice(0, 3);
+        return { s: s, options: shuffle([s].concat(others)) };
+      });
+      qi = 0; score = 0; wrong = 0; results = [];
+      $('#quizTopic').textContent = t.title_en;
+      render();
     }
 
-    async function openSet() {
-      var my = token;
-      order = shuffle(sets[si]);
-      askI = 0; solved = 0;
-      phase = 'preview';
-      $('#matchProgress').textContent = '세트 ' + (si + 1) + ' / ' + sets.length;
-      $('#matchAsk').textContent = '사진과 문장을 기억해 두세요.';
-      $('#matchMsg').textContent = '';
-      $('#matchMsg').className = 'game-msg';
-      $('#matchNext').hidden = true;
-      $('#matchReplay').hidden = true;
-      $('#matchGrid').className = 'match-grid';
-      $('#matchGrid').innerHTML = order.map(cardHtml).join('');
-      dots();
-      await wait(320);
-      for (var i = 0; i < order.length; i++) {
-        if (!alive(my)) return;
-        var card = $('#matchGrid').querySelector('.mcard[data-pos="' + i + '"]');
-        if (card) card.classList.add('cue');
-        $('#matchMsg').textContent = (i + 1) + ' / ' + order.length + ' — ' + order[i].en;
-        await App.Sound.play(audio(t, order[i]), { text: order[i].en });
-        if (card) card.classList.remove('cue');
-        if (!alive(my)) return;
-        await wait(260);
-      }
-      if (!alive(my)) return;
-
-      /* 뒤집고 → 자리를 섞고 → 다시 펼친다 */
-      $('#matchAsk').textContent = '사진을 뒤집어 섞을게요.';
-      $('#matchGrid').querySelectorAll('.mcard').forEach(function (c) { c.classList.add('flipped'); });
-      await wait(500);
-      if (!alive(my)) return;
-      order = shuffle(order);
-      $('#matchGrid').classList.add('shuffling');
-      $('#matchGrid').innerHTML = order.map(cardHtml).join('');
-      $('#matchGrid').querySelectorAll('.mcard').forEach(function (c) { c.classList.add('flipped'); });
-      await wait(420);
-      if (!alive(my)) return;
-      $('#matchGrid').classList.remove('shuffling');
-      $('#matchGrid').querySelectorAll('.mcard').forEach(function (c) { c.classList.remove('flipped'); });
-      await wait(320);
-      if (!alive(my)) return;
-      $('#matchGrid').classList.add('phase-ask');
-      $('#matchAsk').textContent = '문장을 듣고 맞는 사진을 골라 보세요.';
-      $('#matchReplay').hidden = false;
-      ask();
-    }
-
-    function ask() {
-      if (!t) return;
-      if (askI >= order.length) { completeSet(); return; }
-      target = order[askI];
-      phase = 'ask';
-      $('#matchMsg').className = 'game-msg';
-      $('#matchMsg').textContent = '♪ ' + (askI + 1) + ' / ' + order.length + ' 번째 문장';
-      App.Sound.play(audio(t, target), { text: target.en });
-    }
-
-    function onGridClick(e) {
-      var card = e.target.closest('.mcard');
-      if (!card || !t) return;
-      var pos = +card.getAttribute('data-pos');
-      var s = order[pos];
-      if (!s) return;
-      if (phase === 'preview') {
+    function render() {
+      var q = qs[qi], s = q.s;
+      answered = false;
+      $('#quizProgress').textContent = (qi + 1) + ' / ' + qs.length;
+      $('#quizQ').textContent = 'Q' + (qi + 1);
+      $('#quizScore').textContent = '맞은 개수 ' + score;
+      $('#quizMsg').className = 'quiz-msg';
+      $('#quizMsg').textContent = '문장을 듣고 맞는 사진을 골라 보세요 — 한 번만 찍을 수 있어요.';
+      $('#quizNext').hidden = true;
+      $('#quizNext').textContent = qi >= qs.length - 1 ? '결과 보기 →' : '다음 문제 →';
+      $('#quizGrid').innerHTML = q.options.map(function (o) {
+        return '<button class="qcard" data-idx="' + o.idx + '" aria-label="사진 선택">' +
+          App.photoHtml(t, o) + '<span class="qmark"></span></button>';
+      }).join('');
+      later(function () {
+        if (!t) return;
         App.Sound.play(audio(t, s), { text: s.en });
-        return;
-      }
-      if (phase !== 'ask' || !target) return;
-      if (card.classList.contains('solved')) {
-        App.Sound.play(audio(t, s), { text: s.en });
-        return;
-      }
-      if (s.idx === target.idx) {
-        card.classList.add('solved');
-        solved++;
+      }, 320);
+    }
+
+    function pick(e) {
+      var card = e.target.closest('.qcard');
+      if (!card || answered || !t) return;
+      answered = true;
+      var s = qs[qi].s;
+      var ok = +card.getAttribute('data-idx') === s.idx;
+      var correct = $('#quizGrid').querySelector('.qcard[data-idx="' + s.idx + '"]');
+      if (ok) {
+        score++;
+        card.classList.add('correct');
+        if (card.querySelector('.qmark')) card.querySelector('.qmark').textContent = '✓';
         App.Sound.sfx('yes');
-        $('#matchMsg').className = 'game-msg ok';
-        $('#matchMsg').textContent = 'Yes! 정답이에요.';
-        if (solved >= order.length) { completeSet(); return; }
-        askI++;
-        setTimeout(function () {
-          if (!t) return;
-          $('#matchMsg').textContent = '다음 문장이에요.';
-          ask();
-        }, App.FAST ? 60 : 700);
+        $('#quizMsg').className = 'quiz-msg ok';
+        $('#quizMsg').textContent = 'Yes! “' + s.en + '”';
       } else {
         wrong++;
         card.classList.add('wrong');
+        if (card.querySelector('.qmark')) card.querySelector('.qmark').textContent = '✕';
+        if (correct) {
+          correct.classList.add('correct');
+          if (correct.querySelector('.qmark')) correct.querySelector('.qmark').textContent = '✓';
+        }
         App.Sound.sfx('no');
-        $('#matchMsg').className = 'game-msg bad';
-        $('#matchMsg').textContent = 'Oops! 다시 들어 볼까요?';
-        setTimeout(function () {
-          card.classList.remove('wrong');
-          if (target) App.Sound.play(audio(t, target), { text: target.en });
-        }, App.FAST ? 80 : 800);
+        $('#quizMsg').className = 'quiz-msg bad';
+        $('#quizMsg').textContent = '아쉬워요. 정답은 “' + s.en + '” — 이 사진이에요.';
       }
+      $$('#quizGrid .qcard').forEach(function (c) {
+        if (!c.classList.contains('correct') && !c.classList.contains('wrong')) c.classList.add('dim');
+      });
+      results.push({ idx: s.idx, ok: ok });
+      $('#quizScore').textContent = '맞은 개수 ' + score;
+      $('#quizNext').hidden = false;
+      /* 피드백을 잠깐 보여 주고 바로 다음 문항으로 */
+      autoNext = later(function () { if (t) next(true); }, ok ? 1400 : 2200);
     }
 
-    function completeSet() {
-      phase = 'done';
-      App.Sound.sfx('great');
-      $('#matchMsg').className = 'game-msg ok';
-      $('#matchMsg').textContent = order.length + '장을 모두 찾았어요!';
-      if (si >= sets.length - 1) {
-        finish();
-      } else {
-        $('#matchNext').hidden = false;
-      }
-      dots();
+    function next(auto) {
+      if (!t) return;
+      if (autoNext) { clearTimeout(autoNext); autoNext = null; }
+      if (!answered) return;
+      if (qi >= qs.length - 1) { finish(); return; }
+      qi++;
+      render();
     }
 
     function finish() {
-      var total = 0, hit = 0;
-      sets.forEach(function (g) { total += g.length; });
-      hit = total;
-      var acc = total + wrong > 0 ? hit / (total + wrong) : 1;
-      if (store() && t) store().mark(t.id, 'match', { best: acc, sets: sets.length, wrong: wrong });
-      var stars = acc >= 0.95 ? '★★★' : acc >= 0.8 ? '★★☆' : '★☆☆';
+      var percent = Math.round((score / qs.length) * 100);
+      if (store() && t) store().mark(t.id, 'quiz', { best: score, total: qs.length, percent: percent, answers: results });
+      var stars = percent >= 90 ? '★★★' : percent >= 70 ? '★★☆' : percent >= 50 ? '★☆☆' : '☆☆☆';
+      var dots = results.map(function (r) {
+        return '<i class="' + (r.ok ? 'ok' : 'no') + '">' + (r.ok ? '✓' : '✕') + '</i>';
+      }).join('');
       App.modal({
-        emoji: '🃏',
-        title: '사진 섞기 게임 끝!',
-        score: pct(acc) + '%',
+        emoji: percent >= 70 ? '🏆' : '💪',
+        title: '사진 퀴즈 결과',
+        score: score + ' / ' + qs.length,
         stars: stars,
-        body: '사진 ' + total + '장을 모두 찾았어요.<br>틀린 횟수는 ' + wrong + '번이에요.',        buttons: [
-          { label: '실전 랜덤 퀴즈 도전', kind: 'primary', onClick: function () { App.openMode('quiz'); } },
-          { label: '한 번 더 하기', kind: 'ghost', onClick: function () { Match.start(t); } },
-          { label: '토픽 메뉴로', kind: 'ghost', onClick: function () { App.openTopic(t.id); } },
+        body: '정답률 ' + percent + '%' + (percent >= 90 ? ' — 아주 잘했어요!' : percent >= 70 ? ' — 좋아요!' : ' — 한 번 더 도전해 볼까요?'),
+        list: dots,
+        buttons: [
+          { label: nextLabel('quiz') || '다음 게임', kind: 'primary', onClick: function () { goNext('quiz'); } },
+          { label: '한 번 더 풀기', kind: 'ghost', onClick: function () { Quiz.start(t); } },
+          { label: '홈으로', kind: 'ghost', onClick: function () { App.goHome(); } },
         ],
       });
     }
@@ -216,19 +165,203 @@
       token++;
       clearTimers();
       t = null;
-      target = null;
     }
 
-    /* 이벤트는 한 번만 */
     document.addEventListener('DOMContentLoaded', function () {
-      $('#matchGrid').addEventListener('click', onGridClick);
-      $('#matchReplay').addEventListener('click', function () {
-        if (t && target) App.Sound.play(audio(t, target), { text: target.en });
+      $('#quizGrid').addEventListener('click', pick);
+      $('#quizPlay').addEventListener('click', function () {
+        if (t) App.Sound.play(audio(t, qs[qi].s), { text: qs[qi].s.en });
       });
-      $('#matchNext').addEventListener('click', function () {
+      $('#quizNext').addEventListener('click', function () { next(false); });
+    });
+
+    return { start: start, stop: stop };
+  })();
+
+  /* ============================================================
+     2. 앞·뒤 대화 맞히기  — 8문항
+     기준 문장을 보여 주고 '이 다음에 나올 문장 / 이 앞의 문장'을 고른다.
+     ============================================================ */
+  var Reply = (function () {
+    var t = null, qs = [], qi = 0, score = 0, answered = false;
+    var token = 0, timers = [], autoNext = null, results = [];
+
+    function later(fn, ms) {
+      var id = setTimeout(fn, App.FAST ? Math.min(ms, 600) : ms);
+      timers.push(id);
+      return id;
+    }
+    function clearTimers() { timers.forEach(clearTimeout); timers = []; autoNext = null; }
+    function alive(my) { return my === token && !!t; }
+
+    /* qa_pairs → 8문항 (짝이 모자라면 이어지는 문장으로 채운다) */
+    function buildQuestions(topic) {
+      var byIdx = {};
+      topic.sentences.forEach(function (s) { byIdx[s.idx] = s; });
+      var pairs = (topic.qa_pairs || []).filter(function (p) {
+        return byIdx[p.anchor] && byIdx[p.answer] && p.anchor !== p.answer;
+      });
+      if (pairs.length < 8) {
+        var have = {};
+        pairs.forEach(function (p) { have[p.anchor + '>' + p.answer] = 1; });
+        for (var i = 1; i < topic.sentences.length && pairs.length < 8; i++) {
+          var a = topic.sentences[i - 1].idx, b = topic.sentences[i].idx;
+          if (!have[a + '>' + b]) { pairs.push({ ask: 'after', anchor: a, answer: b }); have[a + '>' + b] = 1; }
+        }
+      }
+      var picked = shuffle(pairs).slice(0, 8);
+      /* 한 판에 '앞' 4문항 · '뒤' 4문항이 고르게 섞이게 한다 */
+      var dirs = shuffle(picked.map(function (_, i) { return i % 2 ? 'before' : 'after'; }));
+      return picked.map(function (p, qi) {
+        /* 짝은 (앞 문장 → 뒤 문장) 순서다. 물음은 앞/뒤를 무작위로 골라
+           '이 다음에 나올 문장은?'과 '이 앞의 문장은?'이 번갈아 나온다. */
+        var first = byIdx[p.ask === 'before' ? p.answer : p.anchor];
+        var second = byIdx[p.ask === 'before' ? p.anchor : p.answer];
+        var dir = dirs[qi];
+        var shown = dir === 'before' ? second : first;
+        var correctS = dir === 'before' ? first : second;
+        var others = shuffle(topic.sentences.filter(function (x) {
+          return x.idx !== correctS.idx && x.idx !== shown.idx;
+        })).slice(0, 3);
+        return { ask: dir, anchor: shown, answer: correctS, options: shuffle([correctS].concat(others)) };
+      });
+    }
+
+    function start(topic) {
+      t = topic;
+      token++;
+      clearTimers();
+      qs = buildQuestions(topic);
+      qi = 0; score = 0; results = [];
+      $('#replyTopic').textContent = t.title_en;
+      /* 해석 토글은 한 번만 묶는다 */
+      if (!$('#replyKoBtn').dataset.bound) {
+        $('#replyKoBtn').dataset.bound = '1';
+        $('#replyKoBtn').addEventListener('click', function () {
+          var el = $('#replyKoBtn');
+          var open = el.getAttribute('data-open') === '1';
+          el.setAttribute('data-open', open ? '0' : '1');
+          el.textContent = open ? '해석 보기' : '해석 닫기';
+          $('#replyKo').hidden = open;
+        });
+      }
+      render();
+    }
+
+    function render() {
+      var q = qs[qi];
+      answered = false;
+      $('#replyProgress').textContent = (qi + 1) + ' / ' + qs.length;
+      $('#replyTag').textContent = q.ask === 'before' ? '이 앞의 문장은?' : '이 다음에 나올 문장은?';
+      $('#replyEn').innerHTML = App.renderEn(q.anchor);
+      $('#replyPhoto').innerHTML = App.photoHtml(t, q.anchor);
+      $('#replyKo').textContent = q.anchor.ko;
+      $('#replyKo').hidden = true;
+      $('#replyKoBtn').setAttribute('data-open', '0');
+      $('#replyKoBtn').textContent = '해석 보기';
+      $('#replyMsg').className = 'game-msg';
+      $('#replyMsg').textContent = q.ask === 'before'
+        ? '이 문장 앞에 오는 말을 골라 보세요.'
+        : '이 문장 뒤에 이어질 말을 골라 보세요.';
+      $('#replyNext').hidden = true;
+      $('#replyNext').textContent = qi >= qs.length - 1 ? '결과 보기 →' : '다음 문제 →';
+      $('#replyOptions').innerHTML = q.options.map(function (o) {
+        return '<button class="rcard" data-idx="' + o.idx + '">' +
+          '<span class="rcard-photo">' + App.photoHtml(t, o) + '</span>' +
+          '<span class="rcard-en">' + App.renderEn(o) + '</span>' +
+          '<span class="qmark"></span>' +
+        '</button>';
+      }).join('');
+      clearTimers();
+      later(function () {
         if (!t) return;
-        si++;
-        openSet();
+        App.Sound.play(audio(t, q.anchor), { text: q.anchor.en });
+      }, 280);
+    }
+
+    function pick(e) {
+      var card = e.target.closest('.rcard');
+      if (!card || answered || !t) return;
+      answered = true;
+      var q = qs[qi];
+      var ok = +card.getAttribute('data-idx') === q.answer.idx;
+      var correct = $('#replyOptions').querySelector('.rcard[data-idx="' + q.answer.idx + '"]');
+      if (ok) {
+        score++;
+        card.classList.add('correct');
+        if (card.querySelector('.qmark')) card.querySelector('.qmark').textContent = '✓';
+        App.Sound.sfx('yes');
+        $('#replyMsg').className = 'game-msg ok';
+        $('#replyMsg').textContent = 'Yes! 이어지는 문장이에요.';
+        App.Sound.play(audio(t, q.answer), { text: q.answer.en });
+      } else {
+        card.classList.add('wrong');
+        if (card.querySelector('.qmark')) card.querySelector('.qmark').textContent = '✕';
+        if (correct) {
+          correct.classList.add('correct');
+          if (correct.querySelector('.qmark')) correct.querySelector('.qmark').textContent = '✓';
+        }
+        App.Sound.sfx('no');
+        $('#replyMsg').className = 'game-msg bad';
+        $('#replyMsg').textContent = '아쉬워요. 정답은 “' + q.answer.en + '”';
+      }
+      $$('#replyOptions .rcard').forEach(function (c) {
+        if (!c.classList.contains('correct') && !c.classList.contains('wrong')) c.classList.add('dim');
+      });
+      results.push({ anchor: q.anchor.idx, answer: q.answer.idx, ok: ok });
+      $('#replyNext').hidden = false;
+      autoNext = later(function () { if (t) next(true); }, ok ? 1600 : 2400);
+    }
+
+    function next(auto) {
+      if (!t) return;
+      if (autoNext) { clearTimeout(autoNext); autoNext = null; }
+      if (!answered) return;
+      if (qi >= qs.length - 1) { finish(); return; }
+      qi++;
+      render();
+    }
+
+    function finish() {
+      var percent = Math.round((score / qs.length) * 100);
+      if (store() && t) store().mark(t.id, 'reply', { best: score, total: qs.length, percent: percent, answers: results });
+      var dots = results.map(function (r) {
+        return '<i class="' + (r.ok ? 'ok' : 'no') + '">' + (r.ok ? '✓' : '✕') + '</i>';
+      }).join('');
+      App.modal({
+        emoji: percent >= 70 ? '🎉' : '💪',
+        title: '앞·뒤 대화 맞히기 결과',
+        score: score + ' / ' + qs.length,
+        stars: percent >= 90 ? '★★★' : percent >= 70 ? '★★☆' : '★☆☆',
+        body: '이어지는 문장을 ' + score + '번 맞혔어요.<br>대화의 흐름이 점점 보이기 시작해요!',
+        list: dots,
+        buttons: [
+          { label: nextLabel('reply') || '다음 게임', kind: 'primary', onClick: function () { goNext('reply'); } },
+          { label: '한 번 더 하기', kind: 'ghost', onClick: function () { Reply.start(t); } },
+          { label: '홈으로', kind: 'ghost', onClick: function () { App.goHome(); } },
+        ],
+      });
+    }
+
+    function stop() {
+      token++;
+      clearTimers();
+      t = null;
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      $('#replyOptions').addEventListener('click', pick);
+      $('#replyNext').addEventListener('click', function () { next(false); });
+      $('#replyPlay').addEventListener('click', function () {
+        var q = qs[qi];
+        if (t && q) App.Sound.play(audio(t, q.anchor), { text: q.anchor.en });
+      });
+      $('#replyKoBtn').addEventListener('click', function () {
+        var el = $('#replyKoBtn');
+        var open = el.getAttribute('data-open') === '1';
+        el.setAttribute('data-open', open ? '0' : '1');
+        el.textContent = open ? '해석 보기' : '해석 닫기';
+        $('#replyKo').hidden = open;
       });
     });
 
@@ -266,7 +399,6 @@
     }
 
     function openSet() {
-      var my = token;
       order = sets[si];
       found = {};
       $('#findProgress').textContent = '세트 ' + (si + 1) + ' / ' + sets.length;
@@ -464,9 +596,9 @@
         score: totalSets + '세트',
         body: '내 목소리로 ' + totalSets + '세트를 모두 지나왔어요.<br>말이 점점 또렷해지고 있어요!',
         buttons: [
-          { label: '스스로 읽어보기', kind: 'primary', onClick: function () { App.openMode('read'); } },
+          { label: nextLabel('find') || '다음 게임', kind: 'primary', onClick: function () { goNext('find'); } },
           { label: '한 번 더 하기', kind: 'ghost', onClick: function () { Find.start(t); } },
-          { label: '토픽 메뉴로', kind: 'ghost', onClick: function () { App.openTopic(t.id); } },
+          { label: '홈으로', kind: 'ghost', onClick: function () { App.goHome(); } },
         ],
       });
     }
@@ -650,9 +782,9 @@
         score: pct(avg) + '%',
         body: queue.length + '문장을 끝까지 읽었어요.<br>평균 ' + pct(avg) + '%를 알아들었어요.',
         buttons: [
-          { label: '문장 어순 맞추기', kind: 'primary', onClick: function () { App.openMode('order'); } },
+          { label: nextLabel('read') || '다음 게임', kind: 'primary', onClick: function () { goNext('read'); } },
           { label: '다시 읽기', kind: 'ghost', onClick: function () { Read.start(t); } },
-          { label: '토픽 메뉴로', kind: 'ghost', onClick: function () { App.openTopic(t.id); } },
+          { label: '홈으로', kind: 'ghost', onClick: function () { App.goHome(); } },
         ],
       });
     }
@@ -821,14 +953,13 @@
     function finish() {
       if (store() && t) store().mark(t.id, 'order', { best: 1 });
       App.modal({
-        emoji: '🧩',
-        title: '어순 맞추기 끝!',
+        emoji: '🏁',
+        title: '20분 코스 완주!',
         score: queue.length + '문장',
-        body: queue.length + '문장을 모두 완성했어요.<br>이제 실전 랜덤 퀴즈로 확인해 볼까요?',
+        body: '어순 맞추기까지 끝냈어요.<br>구문 연습부터 게임 5개까지 모두 지나왔어요. 정말 잘했어요!',
         buttons: [
-          { label: '실전 랜덤 퀴즈', kind: 'primary', onClick: function () { App.openMode('quiz'); } },
-          { label: '한 번 더', kind: 'ghost', onClick: function () { Order.start(t); } },
-          { label: '토픽 메뉴로', kind: 'ghost', onClick: function () { App.openTopic(t.id); } },
+          { label: '한 번 더 (사진 퀴즈부터)', kind: 'primary', onClick: function () { App.openMode('quiz'); } },
+          { label: '홈으로', kind: 'ghost', onClick: function () { App.goHome(); } },
         ],
       });
     }
@@ -852,140 +983,12 @@
   })();
 
   /* ============================================================
-     6. 실전 랜덤 퀴즈
-     ============================================================ */
-  var Quiz = (function () {
-    var t = null, qs = [], qi = 0, score = 0, answered = false;
-    var token = 0, timers = [], results = [];
-
-    function later(fn, ms) {
-      var id = setTimeout(fn, App.FAST ? Math.min(ms, 60) : ms);
-      timers.push(id);
-      return id;
-    }
-    function clearTimers() { timers.forEach(clearTimeout); timers = []; }
-
-    function start(topic) {
-      t = topic;
-      token++;
-      clearTimers();
-      qs = shuffle(t.sentences).slice(0, 10);
-      qi = 0; score = 0; results = [];
-      $('#quizTopic').textContent = t.title_en;
-      render();
-    }
-
-    function options(s) {
-      var others = shuffle(t.sentences.filter(function (x) { return x.idx !== s.idx; })).slice(0, 3);
-      return shuffle([s].concat(others));
-    }
-
-    function render() {
-      var s = qs[qi];
-      answered = false;
-      $('#quizProgress').textContent = (qi + 1) + ' / ' + qs.length;
-      $('#quizQ').textContent = 'Q' + (qi + 1);
-      $('#quizScore').textContent = '맞은 개수 ' + score;
-      $('#quizMsg').textContent = '문장을 듣고 맞는 사진을 골라 보세요.';
-      $('#quizMsg').className = 'quiz-msg';
-      $('#quizNext').hidden = true;
-      $('#quizGrid').innerHTML = options(s).map(function (o) {
-        return '<button class="qcard" data-idx="' + o.idx + '" aria-label="사진 선택">' +
-          App.photoHtml(t, o) + '<span class="qmark"></span></button>';
-      }).join('');
-      later(function () {
-        if (!t) return;
-        App.Sound.play(audio(t, s), { text: s.en });
-      }, 350);
-    }
-
-    function pick(e) {
-      var card = e.target.closest('.qcard');
-      if (!card || answered || !t) return;
-      answered = true;
-      var s = qs[qi];
-      var ok = +card.getAttribute('data-idx') === s.idx;
-      var correct = $('#quizGrid').querySelector('.qcard[data-idx="' + s.idx + '"]');
-      if (ok) {
-        score++;
-        card.classList.add('correct');
-        card.querySelector('.qmark').textContent = '✓';
-        App.Sound.sfx('yes');
-        $('#quizMsg').className = 'quiz-msg ok';
-        $('#quizMsg').textContent = 'Yes! 정답이에요.';
-      } else {
-        card.classList.add('wrong');
-        card.querySelector('.qmark').textContent = '✕';
-        if (correct) {
-          correct.classList.add('correct');
-          correct.querySelector('.qmark').textContent = '✓';
-        }
-        App.Sound.sfx('no');
-        $('#quizMsg').className = 'quiz-msg bad';
-        $('#quizMsg').textContent = '아쉬워요. 정답 사진을 표시했어요.';
-      }
-      $$('#quizGrid .qcard').forEach(function (c) {
-        if (!c.classList.contains('correct') && !c.classList.contains('wrong')) c.classList.add('dim');
-      });
-      results.push({ idx: s.idx, ok: ok });
-      $('#quizScore').textContent = '맞은 개수 ' + score;
-      $('#quizNext').hidden = false;
-      $('#quizNext').textContent = qi >= qs.length - 1 ? '결과 보기 →' : '다음 문제 →';
-    }
-
-    function next() {
-      if (!t) return;
-      if (qi >= qs.length - 1) { finish(); return; }
-      qi++;
-      render();
-    }
-
-    function finish() {
-      var percent = Math.round((score / qs.length) * 100);
-      if (store() && t) store().mark(t.id, 'quiz', { best: score, total: qs.length, percent: percent, answers: results });
-      var stars = percent >= 90 ? '★★★' : percent >= 70 ? '★★☆' : percent >= 50 ? '★☆☆' : '☆☆☆';
-      var dots = results.map(function (r) {
-        return '<i class="' + (r.ok ? 'ok' : 'no') + '">' + (r.ok ? '✓' : '✕') + '</i>';
-      }).join('');
-      App.modal({
-        emoji: percent >= 70 ? '🏆' : '💪',
-        title: '실전 랜덤 퀴즈 결과',
-        score: score + ' / ' + qs.length,
-        stars: stars,
-        body: '정답률 ' + percent + '%' + (percent >= 90 ? ' — 아주 잘했어요!' : percent >= 70 ? ' — 좋아요!' : ' — 한 번 더 도전해 볼까요?'),
-        list: dots,
-        buttons: [
-          { label: '한 번 더 풀기', kind: 'primary', onClick: function () { Quiz.start(t); } },
-          { label: '사진 섞기 게임', kind: 'ghost', onClick: function () { App.openMode('match'); } },
-          { label: '토픽 메뉴로', kind: 'ghost', onClick: function () { App.openTopic(t.id); } },
-        ],
-      });
-    }
-
-    function stop() {
-      token++;
-      clearTimers();
-      t = null;
-    }
-
-    document.addEventListener('DOMContentLoaded', function () {
-      $('#quizGrid').addEventListener('click', pick);
-      $('#quizPlay').addEventListener('click', function () {
-        if (t) App.Sound.play(audio(t, qs[qi]), { text: qs[qi].en });
-      });
-      $('#quizNext').addEventListener('click', next);
-    });
-
-    return { start: start, stop: stop };
-  })();
-
-  /* ============================================================
      연결
      ============================================================ */
   window.Games = {
     start: function (mode, topic) {
       this.stopAll();
-      var G = { match: Match, find: Find, read: Read, order: Order, quiz: Quiz }[mode];
+      var G = { quiz: Quiz, reply: Reply, find: Find, read: Read, order: Order }[mode];
       if (!G) return;
       current = G;
       G.start(topic);
