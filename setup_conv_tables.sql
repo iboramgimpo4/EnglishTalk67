@@ -143,10 +143,35 @@ group by learner, topic_id;
 
 grant select on public.conv_topic_summary to authenticated;
 
+-- ── 7. 로그인(authenticated) 권한 ─────────────────────────
+-- 앱은 이제 학생·관리자 모두 Supabase Auth 로 로그인해서 기록을 남깁니다.
+-- 정책(RLS)만으로는 동작하지 않고 테이블 권한도 함께 있어야 합니다.
+-- Supabase 기본 설정이면 이미 들어 있지만, 저장이 'permission denied for table' 로
+-- 거부되면 아래 줄만 따로 실행하세요. (여러 번 실행해도 안전합니다.)
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on public.conv_progress     to authenticated;
+grant select, insert                 on public.conv_quiz_results to authenticated;
+grant select, insert                 on public.conv_practice_log to authenticated;
+grant usage, select on sequence public.conv_progress_id_seq     to authenticated;
+grant usage, select on sequence public.conv_quiz_results_id_seq to authenticated;
+grant usage, select on sequence public.conv_practice_log_id_seq to authenticated;
+
+-- ── 8. (안내) 교실용 anon 정책이 켜져 있다면 이제 지우세요 ───────
+-- 이 앱은 로그인 없이 저장하는 방식을 쓰지 않습니다. 예전에 프로토타입용으로
+-- 5-3 의 anon 정책 + grant 를 실행했다면, anon 키를 가진 사람이 누구나 기록을
+-- 읽고 쓸 수 있는 상태입니다. 정리하려면 아래를 실행하세요.
+-- drop policy if exists conv_progress_class on public.conv_progress;
+-- drop policy if exists conv_quiz_class     on public.conv_quiz_results;
+-- drop policy if exists conv_practice_class on public.conv_practice_log;
+-- revoke all on public.conv_progress     from anon;
+-- revoke all on public.conv_quiz_results from anon;
+-- revoke all on public.conv_practice_log from anon;
+
 commit;
 
 -- ============================================================
 -- 적용 후 할 일
+-- 0) 7번(로그인 사용자 권한)까지 함께 실행해야 저장이 됩니다.
 -- 1) 프로토타입 config.js 의 supabase.enabled 를 true 로 바꾼다.
 -- 2) 페이지에 supabase-js 를 싣는다(예:
 --    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>).

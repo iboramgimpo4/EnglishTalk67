@@ -9,7 +9,29 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div class="app" id="app">
+
+<!-- ── 로그인 (기존 단어장과 같은 아이디·비밀번호) ─────────── -->
+<div class="login-screen" id="loginScreen">
+  <form class="login-card" id="loginForm" autocomplete="on">
+    <div class="login-mark">🗣️</div>
+    <h1 class="login-title">말하기 영어 <b>90</b></h1>
+    <p class="login-sub">아이디와 비밀번호로 들어와요.<br>선생님이 만들어 준 계정을 그대로 써요.</p>
+    <label class="login-field">
+      <span>아이디</span>
+      <input id="loginId" name="username" placeholder="예: admin" autocomplete="username"
+             autocapitalize="none" autocorrect="off" spellcheck="false" required>
+    </label>
+    <label class="login-field">
+      <span>비밀번호</span>
+      <input id="loginPw" name="password" type="password" placeholder="비밀번호"
+             autocomplete="current-password" required>
+    </label>
+    <button class="btn-primary login-btn" id="loginBtn" type="submit">로그인</button>
+    <p class="login-msg" id="loginMsg" role="alert"></p>
+  </form>
+</div>
+
+<div class="app" id="app" hidden>
 
   <header class="topbar">
     <button class="brand" data-act="home" title="처음 화면으로">
@@ -20,11 +42,13 @@
       </span>
     </button>
     <div class="topbar-right">
-      <button class="user-chip" data-act="user">
+      <button class="btn-ghost top-admin" id="adminBtn" hidden>관리자</button>
+      <button class="user-chip" id="userChip" title="계정">
         <span class="user-avatar" id="userAvatar">🙂</span>
-        <span class="user-name" id="userName">게스트</span>
-        <span class="user-caret">▾</span>
+        <span class="user-name" id="userName"></span>
+        <span class="preview-badge" id="previewBadge" hidden>미리보기</span>
       </button>
+      <button class="btn-ghost top-logout" id="logoutBtn">로그아웃</button>
     </div>
   </header>
 
@@ -33,7 +57,7 @@
     <!-- ── 메인: 90개 토픽 ─────────────────────────────── -->
     <section class="screen" id="screen-home">
       <div class="hero">
-        <h1 class="hero-title"><span id="heroName">게스트</span>님, 어떤 상황을 말해 볼까요?</h1>
+        <h1 class="hero-title"><span id="heroName"></span>님, 어떤 상황을 말해 볼까요?</h1>
         <p class="hero-sub">생활 속 90가지 상황 · 상황마다 30문장 · 듣고, 따라 말하고, 게임으로 익혀요.</p>
         <div class="hero-tools">
           <label class="search">
@@ -50,6 +74,54 @@
       <div class="home-foot">
         <span class="dot-live"></span> 지금 <b id="openCount">2</b>개 토픽이 열려 있어요 · 나머지 <b id="soonCount">88</b>개는 준비 중
       </div>
+    </section>
+
+    <!-- ── 관리자: 학생 계정 · 학습 현황 ─────────────────── -->
+    <section class="screen" id="screen-admin" hidden>
+      <div class="admin-head">
+        <div>
+          <h1 class="admin-title">관리자</h1>
+          <p class="admin-sub">학생 계정을 만들고, 회화 학습 현황을 봐요.</p>
+        </div>
+        <div class="admin-actions">
+          <button class="btn-ghost" id="adminRefresh">↻ 새로고침</button>
+          <button class="btn-primary" id="adminPreview">학생 화면 보기</button>
+        </div>
+      </div>
+
+      <section class="admin-card">
+        <h2>학생 계정 만들기</h2>
+        <p class="admin-note">아이디는 영문 소문자·숫자 3자 이상, 비밀번호는 6자 이상이에요.<br>
+          단어장(수능단어2000·중학단어2000)과 같은 계정이라, 여기서 만든 아이디로 단어장에도 들어갈 수 있어요.</p>
+        <div class="admin-form">
+          <input id="newUsername" placeholder="아이디 (예: minji1)" autocomplete="off"
+                 autocapitalize="none" autocorrect="off" spellcheck="false">
+          <input id="newName" placeholder="이름 (예: 김민지)" autocomplete="off">
+          <input id="newPassword" type="password" placeholder="비밀번호 (6자 이상)" autocomplete="new-password">
+          <button class="btn-primary" id="newStudentBtn">만들기</button>
+        </div>
+        <p class="admin-msg" id="newStudentMsg" role="status"></p>
+      </section>
+
+      <section class="admin-card">
+        <div class="admin-card-head">
+          <h2>학생 현황 <span class="admin-count" id="adminCount"></span></h2>
+          <div class="admin-sort">
+            <button class="mini on" id="sortRecent" data-sort="recent">최신순</button>
+            <button class="mini" id="sortName" data-sort="name">이름순</button>
+          </div>
+        </div>
+        <div class="admin-table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr><th>학생</th><th>학습한 토픽</th><th>최근 퀴즈</th><th>마지막 학습</th></tr>
+            </thead>
+            <tbody id="adminRows"></tbody>
+          </table>
+        </div>
+        <p class="admin-empty" id="adminEmpty" hidden>아직 만든 학생 계정이 없어요. 위에서 아이디를 만들어 주세요.</p>
+        <p class="admin-msg" id="adminMsg" role="status"></p>
+      </section>
     </section>
 
     <!-- ── 토픽 메뉴: 6가지 학습 ───────────────────────── -->
@@ -262,5 +334,6 @@
 <script src="js/storage.js"></script>
 <script src="js/app.js"></script>
 <script src="js/games.js"></script>
+<script src="js/auth.js"></script>
 </body>
 </html>

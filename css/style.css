@@ -631,3 +631,135 @@ img{display:block;max-width:100%}
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.001s !important;transition-duration:.001s !important}
 }
+
+/* ── 로그인 (단어장과 같은 아이디·비밀번호) ─────────────── */
+.login-screen{
+  position:fixed;inset:0;z-index:60;display:grid;place-items:center;
+  padding:24px 18px calc(24px + var(--safe-b));
+  background:
+    radial-gradient(900px 460px at 12% -8%, #e8f1ff 0%, rgba(232,241,255,0) 62%),
+    radial-gradient(760px 380px at 100% 6%, #fdf2e7 0%, rgba(253,242,231,0) 58%),
+    var(--bg);
+  overflow:auto;
+}
+.login-card{
+  width:min(392px,100%);background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);
+  box-shadow:var(--shadow-lg);padding:30px 26px 22px;display:flex;flex-direction:column;gap:12px;
+  text-align:center;
+}
+.login-mark{
+  width:58px;height:58px;margin:0 auto 2px;display:grid;place-items:center;font-size:28px;
+  background:linear-gradient(145deg,#dbeafe,#eff6ff);border-radius:19px;box-shadow:inset 0 0 0 1px #dbeafe;
+}
+.login-title{margin:0;font-size:23px;letter-spacing:-.03em}
+.login-title b{color:var(--blue)}
+.login-sub{margin:0 0 6px;color:var(--muted);font-size:12.5px;line-height:1.65}
+.login-field{display:flex;flex-direction:column;gap:5px;text-align:left}
+.login-field span{font-size:11.5px;font-weight:800;color:var(--ink-2);letter-spacing:.01em}
+.login-field input{
+  width:100%;border:1px solid var(--line);border-radius:13px;background:#fbfcff;
+  padding:12px 13px;font:inherit;font-size:14px;color:var(--ink);
+}
+.login-field input::placeholder{color:#a8b3c4}
+.login-field input:focus{outline:none;border-color:var(--blue);background:#fff;box-shadow:0 0 0 3px var(--blue-100)}
+.login-btn{width:100%;margin-top:6px;padding:14px 18px;border-radius:14px;font-size:15px}
+.login-btn:disabled{opacity:.65;cursor:default}
+.login-msg{min-height:17px;margin:2px 0 0;font-size:12.5px;line-height:1.5;color:var(--bad);word-break:keep-all}
+.login-msg:empty{margin:0}
+
+/* ── 상단 오른쪽 계정 영역 ──────────────────────────── */
+.topbar-right{display:flex;align-items:center;gap:8px;min-width:0}
+.top-admin,.top-logout{padding:7px 11px;font-size:12.5px;border-radius:11px}
+.top-admin{border-color:var(--blue-100);background:var(--blue-50);color:var(--blue-dark)}
+.user-chip{cursor:default}
+.user-chip:hover{border-color:var(--line);background:#fff}
+.preview-badge{
+  font-size:10px;font-weight:800;letter-spacing:.02em;padding:2px 6px;border-radius:6px;
+  background:#fef3c7;color:#92400e;white-space:nowrap;
+}
+
+/* ── 관리자 ─────────────────────────────────────────── */
+.admin-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:4px 2px 18px}
+.admin-title{margin:0;font-size:clamp(20px,2.6vw,26px);letter-spacing:-.03em}
+.admin-sub{margin:7px 0 0;color:var(--muted);font-size:13px;line-height:1.55}
+.admin-actions{display:flex;gap:8px;flex-wrap:wrap}
+.admin-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  box-shadow:var(--shadow-sm);padding:18px 18px 16px;margin-bottom:16px;
+}
+.admin-card h2{margin:0 0 8px;font-size:16px;letter-spacing:-.02em}
+.admin-note{margin:0 0 13px;font-size:12px;color:var(--muted);line-height:1.65;word-break:keep-all}
+.admin-form{display:flex;gap:8px;flex-wrap:wrap}
+.admin-form input{
+  flex:1 1 170px;min-width:0;border:1px solid var(--line);border-radius:12px;background:#fbfcff;
+  padding:11px 12px;font:inherit;font-size:13.5px;
+}
+.admin-form input::placeholder{color:#a8b3c4}
+.admin-form input:focus{outline:none;border-color:var(--blue);background:#fff;box-shadow:0 0 0 3px var(--blue-100)}
+.admin-form .btn-primary{flex:0 0 auto;padding:11px 18px;border-radius:12px}
+.admin-form .btn-primary:disabled{opacity:.65}
+.admin-msg{min-height:16px;margin:10px 0 0;font-size:12.5px;line-height:1.55;color:var(--muted);word-break:keep-all}
+.admin-msg.ok{color:var(--ok)}
+.admin-msg.bad{color:var(--bad)}
+.admin-msg:empty{margin:0;min-height:0}
+.admin-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.admin-card-head h2{margin:0}
+.admin-count{font-size:12px;font-weight:700;color:var(--muted)}
+.admin-sort{display:flex;gap:6px}
+.mini{
+  padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:12px;font-weight:700;color:var(--ink-2);
+}
+.mini.on{background:var(--blue-50);border-color:var(--blue-100);color:var(--blue-dark)}
+.admin-table-wrap{overflow-x:auto;margin:4px -4px 0}
+.admin-table{width:100%;border-collapse:collapse;font-size:13px}
+.admin-table th{
+  text-align:left;font-size:11.5px;color:var(--muted);font-weight:800;
+  padding:9px 10px;border-bottom:1px solid var(--line);white-space:nowrap;
+}
+.admin-table td{padding:11px 10px;border-bottom:1px solid var(--line-2);vertical-align:top;line-height:1.5}
+.admin-table small{color:var(--muted);font-size:11px}
+.admin-row{cursor:pointer}
+.admin-row:hover td{background:#fbfdff}
+.admin-detail-row td{background:#fafcff}
+.admin-loading{text-align:center;color:var(--muted);font-size:12.5px;padding:20px 0}
+.admin-empty{margin:10px 0 0;text-align:center;color:var(--muted);font-size:13px;padding:16px 0}
+.admin-detail{display:flex;flex-direction:column;gap:9px;padding:4px 2px 8px}
+.admin-detail-line{margin:0;font-size:12px;color:var(--ink-2);line-height:1.8;word-break:keep-all}
+.admin-detail-line b{color:var(--muted);font-weight:800}
+.admin-detail-empty{margin:0;font-size:12px;color:var(--muted)}
+.admin-topic-list{display:flex;flex-direction:column;gap:2px}
+.admin-topic{
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  padding:6px 0;border-bottom:1px dashed var(--line-2);font-size:12.5px;
+}
+.admin-topic b{font-weight:700}
+.admin-topic small{margin-left:auto;color:var(--muted);font-size:11px;white-space:nowrap}
+.admin-topic-marks{display:flex;gap:3px;flex-wrap:wrap}
+.tk{font-size:10px;font-weight:800;padding:2px 6px;border-radius:6px;background:#f1f5f9;color:#9aa7ba}
+.tk.on{background:var(--ok-50);color:#15803d}
+@media (max-width:640px){
+  .login-card{padding:24px 18px 18px}
+  .top-logout{padding:6px 9px;font-size:11.5px}
+  .top-admin{padding:6px 9px;font-size:11.5px}
+  .user-chip{padding:6px 8px;max-width:34vw}
+  .admin-form input{flex:1 1 100%}
+  .admin-form .btn-primary{flex:1 1 100%}
+  .admin-table th:nth-child(4),.admin-table td:nth-child(4){display:none}
+}
+@media (max-width:640px){
+  .topbar{gap:8px;padding-left:12px;padding-right:12px}
+  .brand{flex:0 0 auto;gap:8px;padding:4px 2px 4px 0}
+  .brand-mark{width:34px;height:34px;font-size:19px;flex:0 0 auto;border-radius:11px}
+  .brand-text strong{font-size:14px;white-space:nowrap}
+  .brand-text small{font-size:9.5px;letter-spacing:.02em}
+  .topbar-right{gap:5px;min-width:0}
+  .user-chip{max-width:32vw;gap:6px}
+  .user-name{max-width:76px}
+}
+@media (max-width:400px){
+  .brand-text small{display:none}
+  .top-logout{padding:6px 8px}
+  .top-admin{padding:6px 8px}
+  .user-avatar{display:none}
+}

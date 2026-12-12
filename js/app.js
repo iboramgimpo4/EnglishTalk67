@@ -367,10 +367,11 @@
     var openN = DATA.topics.filter(function (x) { return x.active; }).length;
     $('#openCount').textContent = openN;
     $('#soonCount').textContent = DATA.topics.length - openN;
-    var name = window.ConvStore ? window.ConvStore.current() : '게스트';
-    $('#heroName').textContent = name;
+    var name = window.ConvStore ? window.ConvStore.current() : '';
+    var hero = (window.ConvStore && window.ConvStore.isPreview && window.ConvStore.isPreview()) ? '학생' : name;
+    $('#heroName').textContent = hero;
     $('#userName').textContent = name;
-    $('#userAvatar').textContent = name === '게스트' ? '🙂' : name.slice(0, 1);
+    $('#userAvatar').textContent = name ? name.slice(0, 1) : '🙂';
   }
 
   function goHome() {
@@ -673,50 +674,6 @@
     if (!wasRunning) { /* 수동으로 끝낸 경우도 같은 안내 */ }
   }
 
-  /* ── 사용자 선택 ───────────────────────────────────── */
-  function openUserModal() {
-    var names = window.ConvStore ? window.ConvStore.learners() : ['게스트'];
-    var cur = window.ConvStore ? window.ConvStore.current() : '게스트';
-    var list = names.map(function (n) {
-      return '<button class="learner" data-name="' + esc(n) + '">' +
-        '<b>' + esc(n === '게스트' ? '🙂' : n.slice(0, 1)) + '</b><span>' + esc(n) + '</span>' +
-        (n === cur ? '<small>학습 중</small>' : '') + '</button>';
-    }).join('');
-    var root = $('#modalRoot');
-    root.innerHTML = '' +
-      '<div class="modal" role="dialog" aria-modal="true">' +
-        '<div class="m-emoji">👤</div>' +
-        '<h3>누가 학습하나요?</h3>' +
-        '<p>이름마다 학습 기록이 따로 쌓여요.</p>' +
-        '<div class="learner-list">' + list + '</div>' +
-        '<div class="name-row"><input id="newLearner" maxlength="20" placeholder="새 학습자 이름"><button class="btn-primary" id="addLearner">추가</button></div>' +
-        '<p class="tiny-note">단어장(SNword2000) 계정과 잇는 기능은 Supabase에 conv_ 테이블을 만든 뒤 켜집니다.</p>' +
-        '<div class="m-btns"><button class="btn-ghost" id="closeUser">닫기</button></div>' +
-      '</div>';
-    root.hidden = false;
-    root.onclick = function (e) { if (e.target === root) closeModal(); };
-    root.firstElementChild.addEventListener('click', function (e) { e.stopPropagation(); });
-
-    function choose(name) {
-      window.ConvStore.setLearner(name);
-      closeModal();
-      renderHome();
-      toast(name + '님, 반가워요!', 'ok');
-    }
-    $$('.learner', root).forEach(function (b) {
-      b.addEventListener('click', function () { choose(b.getAttribute('data-name')); });
-    });
-    $('#addLearner', root).addEventListener('click', function () {
-      var v = $('#newLearner', root).value.trim();
-      if (!v) { toast('이름을 입력해 주세요.'); return; }
-      choose(v);
-    });
-    $('#newLearner', root).addEventListener('keydown', function (e) {
-      if (e.key === 'Enter') $('#addLearner', root).click();
-    });
-    $('#closeUser', root).addEventListener('click', closeModal);
-  }
-
   /* ── 전역 클릭 · 초기화 ────────────────────────────── */
   document.addEventListener('click', function (e) {
     var el = e.target.closest ? e.target.closest('[data-act]') : null;
@@ -728,18 +685,13 @@
       stopAll();
       var t = topic(state.topicId);
       if (t) { renderMenu(); showScreen('menu'); } else { goHome(); }
-    } else if (act === 'user') { openUserModal(); }
+    } else if (act === 'admin-if-admin') { if (window.Auth && window.Auth.openAdmin) window.Auth.openAdmin(); }
     else if (act === 'prev') { if (Auto.running) stopAuto(true); selectSentence(P.idx - 1, true); }
     else if (act === 'next') { if (Auto.running) stopAuto(true); selectSentence(P.idx + 1, true); }
   });
 
   document.addEventListener('DOMContentLoaded', function () {
     renderChips();
-    renderHome();
-    /* 켜져 있으면 서버에 쌓인 그 사람 기록을 받아 화면에 바로 반영한다. */
-    if (window.ConvStore && window.ConvStore.pull) {
-      window.ConvStore.pull(function (err, changed) { if (!err && changed) renderHome(); });
-    }
     $('#pPlay').addEventListener('click', function () {
       var t = P.topic;
       if (!t) return;

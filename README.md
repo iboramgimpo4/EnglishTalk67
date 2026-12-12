@@ -7,7 +7,7 @@
   배포 주소: https://iboramgimpo4.github.io/EnglishTalk90/
 - 문장 음성 2,700개 + 정답/오답·효과음 4개를 `edge-tts`로 미리 만들어 두었습니다.
 - 사진·음원이 아직 없어도 자리 표시(이모지)로 화면이 깨지지 않습니다.
-- 학습 기록은 브라우저(localStorage)에 저장되고, Supabase `conv_` 테이블에도 함께 저장됩니다(아래 anon 권한을 준 뒤부터).
+- 학습 기록은 로그인한 계정 기준으로 브라우저(localStorage)에 저장되고, Supabase `conv_` 테이블에도 `user_id`와 함께 저장됩니다.
 
 ## 실행
 
@@ -42,7 +42,26 @@ python3 -m http.server 8080
   (`pilot_spec.json`의 `highlight` 값으로 표시)
 - 메인은 **90개 토픽 원형 아이콘 + 제목** 그리드(모바일 3열 · 태블릿 5열 · PC 7열)이고,
   검색과 분류(여행·쇼핑·식당…) 필터가 있습니다.
-- 상단 `게스트` 버튼에서 **학습자 이름을 바꾸면 이름별로 기록이 따로** 쌓입니다.
+- 상단에는 로그인한 사람의 이름, `로그아웃`, 관리자에게만 보이는 `관리자` 버튼이 있습니다.
+
+## 로그인 · 관리자
+
+- 첫 화면은 **아이디·비밀번호 로그인**입니다. 기존 단어장(수능단어2000·중학단어2000)과 같은
+  Supabase Auth 계정을 그대로 씁니다. 입력한 아이디는 `{아이디}@student.local` 로 바뀌어
+  `signInWithPassword` 로 들어갑니다.
+- 로그인하면 `profiles` 에서 내 정보를 읽어 `is_admin` 이면 **관리자 화면**부터, 학생이면 90토픽 홈부터 시작합니다.
+  이미 로그인한 세션이 남아 있으면 로그인 화면을 건너뜁니다.
+- 관리자 화면
+  - **학생 계정 만들기** — 아이디·이름·비밀번호를 넣고 `만들기`. 단어장 관리자 화면과 같은 함수
+    `rpc('admin_create_student', {p_username, p_password, p_name})` 를 부릅니다. 프로필을 공유하므로
+    여기서 만든 아이디로 단어장에도 로그인됩니다.
+  - **학생 현황** — 학생별로 학습한 토픽 수, 따라 말하기 횟수, 최근 퀴즈 점수, 마지막 학습 시각을 보여 주고,
+    줄을 누르면 토픽별 학습(practice·match·find·read·order·quiz)과 최근 퀴즈가 펼쳐집니다.
+    (`conv_progress`, `conv_quiz_results`, `conv_practice_log`)
+  - **학생 화면 보기** — 90토픽 학습 화면을 그대로 체험하는 미리보기. 이때는 기록을 읽지도 쓰지도 않습니다.
+    헤더의 `관리자로 돌아가기` 로 되돌아옵니다.
+- 기록은 계정별로 따로 쌓입니다. `localStorage` 키도 `conv_app_v1_{user_id}` 로 나뉘고,
+  서버 기록도 `user_id = 내 계정` 으로만 읽습니다.
 
 ## 폴더 구조
 
@@ -53,8 +72,9 @@ conv_app/
 ├─ setup_conv_tables.sql   Supabase conv_ 테이블 + RLS + 요약 뷰
 ├─ css/style.css
 ├─ js/app.js               화면 전환, 메인/메뉴/구문 연습, 소리, 모달
+├─ js/auth.js              로그인·세션·관리자(학생 계정 만들기·현황·미리보기)
 ├─ js/games.js             게임 5종(②~⑥)
-├─ js/storage.js           학습 기록(localStorage + Supabase 준비)
+├─ js/storage.js           학습 기록(계정별 localStorage + Supabase)
 ├─ data/pilot_data.js      브라우저가 읽는 토픽 데이터 (자동 생성)
 ├─ data/topics.json        같은 내용의 JSON (다른 프로그램용)
 ├─ data/images.js          지금 있는 사진 목록 (자동 생성)
@@ -86,15 +106,11 @@ conv_app/
 `conv_progress`, `conv_quiz_results`, `conv_practice_log`와 요약 뷰 `conv_topic_summary`가 생깁니다.
 기존 `words`·`profiles`·`progress` 테이블은 건드리지 않습니다.
 
-그다음
+그다음 `config.js`의 `supabase.enabled`를 `true`로 두면 됩니다(index.html이 supabase-js를 싣고 있습니다).
+학생은 단어장 계정으로 로그인하고, 관리자는 단어장 관리자 계정(`admin`)으로 들어와 학생 계정을 만들어 줍니다.
 
-1. `config.js`의 `supabase.enabled`를 `true`로,
-2. `index.html`에 supabase-js를 추가:
-   `<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>`
-3. 단어장 계정으로 로그인해 쓰려면 그대로 두고, 로그인 없이 이름만 쓰려면 SQL의 `5-3` 주석을 풀어
-   anon 정책 **과 grant 6줄**(테이블 3줄 + 시퀀스 3줄)을 함께 만듭니다(교실용, 정식 배포 전 제거 권장).
-   이 프로젝트는 anon 역할의 테이블 권한이 회수되어 있어 정책만 만들어서는 동작하지 않고,
-   `id`가 bigserial이라 시퀀스 grant가 없으면 INSERT가 `permission denied for sequence`로 거부됩니다.
+> 로그인 없이 이름만으로 저장하던 교실용 설정(anon 정책 + grant)은 이제 쓰지 않습니다.
+> 그 설정이 남아 있으면 아무나 기록을 읽고 쓸 수 있으니 SQL의 `5-3` 부분은 주석 상태로 두세요.
 
 ## 자체 점검(Playwright)
 
@@ -102,12 +118,16 @@ conv_app/
 python3 tools/test_app.py
 ```
 
-- 데스크톱 1280×800, 모바일 390×844에서 49개 항목을 확인합니다.
-- 확인 항목: 90개 토픽 그리드, 검색·준비 중 안내, 6개 메뉴, 구문 연습 30문장,
-  나라 이름 파란색 강조(`rgb(37,99,235)`)·본문 검정(`rgb(17,24,39)`), 자동 진행·일시정지,
+- 데스크톱 1280×800, 모바일 390×844에서 81개 항목을 확인합니다.
+- 확인 항목: 로그인 화면(아이디·비밀번호·오류 안내), `{아이디}@student.local` 매핑, 관리자 학생 계정 만들기
+  (`admin_create_student` RPC 인자·중복 안내), 학생 현황 표·펼치기, 미리보기에서 저장 0건, 로그아웃,
+  학생 로그인·관리자 버튼 숨김·계정별 저장 키, `user_id`/`learner` 저장, 90개 토픽 그리드, 검색, 6개 메뉴,
+  구문 연습 30문장, 나라 이름 파란색 강조(`rgb(37,99,235)`)·본문 검정(`rgb(17,24,39)`), 자동 진행·일시정지,
   완료 팝업 → 매칭 게임 이동, 4장×3세트 매칭(정답/오답 피드백), 4장×2세트 목소리 찾기,
   패스하기 버튼(③④), 랜덤 8문장 읽기·어순, 10문항 퀴즈와 결과, 모바일 배치·가로 스크롤,
   **콘솔 에러 0건**.
+- Supabase 응답은 시험용 가짜 서버(`tools/test_app.py` 안의 `MOCK_JS`)로 바꿔 끼웁니다.
+  진짜 계정·진짜 기록은 건드리지 않습니다.
 - 결과는 `screenshots/report.json`, 화면은 `screenshots/*.png`에 남습니다.
 - `?fast=1`을 붙이면 오디오 대기·카운트다운이 짧아져 점검이 빨라집니다.
 
@@ -122,7 +142,7 @@ python3 tools/test_app.py
   다시 인코딩해 72MB → 10MB로 줄였고, 토픽 아이콘은 1254px PNG(1.3MB)를 384px로 줄여 117MB → 7MB로
   줄였습니다. 원본은 `assets/_gen/`(저장소 제외)에 백업해 두었습니다.
 - ①의 자동 진행은 화면이 꺼지거나 탭이 백그라운드로 가면 느려집니다(브라우저의 requestAnimationFrame 제한).
-- 학습 기록은 브라우저를 바꾸면 이어지지 않습니다. anon 권한을 주면 같은 이름으로 들어올 때 서버 기록을 받아 이어집니다.
+- 학습 기록은 브라우저를 바꾸면 이어지지 않습니다(계정별 localStorage). 계정으로 로그인하면 서버에 쌓인 내 기록을 받아 이어집니다.
 ## 배포 (GitHub Pages)
 
 `main` 브랜치 루트를 그대로 올리면 됩니다. `assets/_gen/`, `tmp/`, `screenshots/`,
