@@ -8,10 +8,10 @@
  "color": "#DCFCE7",
  "ink": "#15803D",
  "active": true,
+ "sentence_count": 30,
  "icon": "assets/icons/topic_75.png",
  "img_dir": "assets/img/airquality",
  "audio_dir": "assets/audio/airquality",
- "sentence_count": 30,
  "sentences": [
   {
    "idx": 1,

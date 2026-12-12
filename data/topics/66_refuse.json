@@ -8,10 +8,10 @@
  "color": "#FEF3C7",
  "ink": "#B45309",
  "active": true,
+ "sentence_count": 30,
  "icon": "assets/icons/topic_66.png",
  "img_dir": "assets/img/refuse",
  "audio_dir": "assets/audio/refuse",
- "sentence_count": 30,
  "sentences": [
   {
    "idx": 1,

@@ -1,0 +1,197 @@
+{
+ "num": 53,
+ "id": "eyedoctor",
+ "title_ko": "안과에서",
+ "title_en": "At the Eye Doctor",
+ "emoji": "👁️",
+ "category": "건강",
+ "color": "#CCFBF1",
+ "ink": "#0F766E",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_53.png",
+ "img_dir": "assets/img/eyedoctor",
+ "audio_dir": "assets/audio/eyedoctor",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "I'd like to make an appointment for an eye exam.",
+   "ko": "시력검사 예약하고 싶어요."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "My eyes are blurry.",
+   "ko": "눈이 잘 안 보여요."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "I have trouble reading small letters.",
+   "ko": "작은 글씨가 잘 안 보여요."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "I can't see things far away clearly.",
+   "ko": "먼 곳이 잘 안 보여요."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "I get headaches when I read.",
+   "ko": "글을 읽으면 머리가 아파요."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "My eyes feel dry.",
+   "ko": "눈이 건조해요."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "I have itchy eyes.",
+   "ko": "눈이 가려워요."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "There's something in my eye.",
+   "ko": "눈에 뭐가 들어갔어요."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "I woke up with red eyes.",
+   "ko": "일어나 보니 눈이 빨개요."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "My eyelid is swollen.",
+   "ko": "눈꺼풀이 부었어요."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "I wear contact lenses.",
+   "ko": "콘택트렌즈를 써요."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Do I need to take off my glasses?",
+   "ko": "안경 벗어야 하나요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Could you check my eyes?",
+   "ko": "제 눈 좀 봐 주시겠어요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "I think my glasses don't fit me anymore.",
+   "ko": "안경이 더 안 맞는 것 같아요."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Should I read the letters on the wall?",
+   "ko": "벽에 있는 글자를 읽어야 하나요?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "The right eye is clearer.",
+   "ko": "오른쪽 눈이 더 잘 보여요."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "The first one is better.",
+   "ko": "첫 번째가 더 좋아요."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "My prescription has changed.",
+   "ko": "도수가 바뀌었어요."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "I'd like new glasses.",
+   "ko": "새 안경을 맞추고 싶어요."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "How long will my glasses take?",
+   "ko": "안경 나오는 데 얼마나 걸리나요?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "I need contact lens solution.",
+   "ko": "렌즈 세정액이 필요해요."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Can I wear sunglasses after the exam?",
+   "ko": "검사 후에 선글라스 써도 되나요?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "My eyes are sensitive to light.",
+   "ko": "눈이 빛에 예민해요."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Drops make my eyes sting.",
+   "ko": "안약을 넣으면 눈이 따가워요."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "How often should I use the eye drops?",
+   "ko": "안약을 하루에 몇 번 넣어야 하나요?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Should I wear glasses all day?",
+   "ko": "안경을 하루 종일 써야 하나요?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Can I still wear contact lenses?",
+   "ko": "렌즈 계속 써도 되나요?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Is it serious?",
+   "ko": "심각한 건가요?"
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "I'll come back for a checkup next week.",
+   "ko": "다음 주에 검사받으러 다시 올게요."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Thank you, doctor.",
+   "ko": "감사합니다, 선생님."
+  }
+ ]
+}

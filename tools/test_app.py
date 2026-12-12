@@ -358,8 +358,12 @@ def desktop(browser):
     locked = page.locator(".topic-card.locked").count()
     check("메인: 토픽 90개 그리드", cards == 90, f"{cards}개")
     check("메인: 90개 토픽 모두 열림", active == 90 and locked == 0, f"활성 {active}, 준비 중 {locked}")
-    check("메인: 검색창·분류 칩", page.locator("#topicSearch").is_visible() and page.locator(".chip").count() == 12,
-          f"칩 {page.locator('.chip').count()}개")
+    cats = page.evaluate("(window.CONV_DATA.categories || []).length")
+    chips = page.locator(".chip")
+    chip_text = [chips.nth(i).inner_text() for i in range(chips.count())]
+    check("메인: 검색창·분류 칩", page.locator("#topicSearch").is_visible() and chips.count() == cats + 1
+          and chip_text[0] == "전체",
+          f"칩 {chips.count()}개 (분류 {cats}개 + 전체)")
     page.fill("#topicSearch", "호텔")
     page.wait_for_timeout(150)
     check("메인: 검색 '호텔' 결과", page.locator(".topic-card").count() == 1, page.locator(".topic-card").count())

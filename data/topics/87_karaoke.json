@@ -8,10 +8,10 @@
  "color": "#CCFBF1",
  "ink": "#0F766E",
  "active": true,
+ "sentence_count": 30,
  "icon": "assets/icons/topic_87.png",
  "img_dir": "assets/img/karaoke",
  "audio_dir": "assets/audio/karaoke",
- "sentence_count": 30,
  "sentences": [
   {
    "idx": 1,

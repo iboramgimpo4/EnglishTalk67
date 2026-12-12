@@ -1,0 +1,197 @@
+{
+ "num": 4,
+ "id": "inclass",
+ "title_ko": "수업 시간",
+ "title_en": "In Class",
+ "emoji": "📚",
+ "category": "학교",
+ "color": "#EDE9FE",
+ "ink": "#6D28D9",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_04.png",
+ "img_dir": "assets/img/inclass",
+ "audio_dir": "assets/audio/inclass",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "May I come in?",
+   "ko": "들어가도 될까요?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Sorry I'm late.",
+   "ko": "늦어서 죄송합니다."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Could you repeat that, please?",
+   "ko": "다시 한번 말씀해 주시겠어요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "I didn't catch that.",
+   "ko": "잘 못 들었어요."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "What page are we on?",
+   "ko": "몇 쪽이에요?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Could you explain it again?",
+   "ko": "다시 설명해 주시겠어요?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "I don't understand this part.",
+   "ko": "이 부분이 이해가 안 돼요."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Can I ask a question?",
+   "ko": "질문 하나 해도 될까요?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "How do you spell that?",
+   "ko": "철자가 어떻게 되나요?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "What does this word mean?",
+   "ko": "이 단어가 무슨 뜻이에요?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "May I go to the restroom?",
+   "ko": "화장실 좀 다녀와도 될까요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Could I borrow a pencil?",
+   "ko": "연필 좀 빌려도 될까요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "I forgot my textbook.",
+   "ko": "교과서를 안 가져왔어요."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Can I share with Jisu?",
+   "ko": "지수랑 같이 봐도 될까요?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Should I write this down?",
+   "ko": "이거 받아 적어야 해요?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Do we have to do this in pairs?",
+   "ko": "이거 둘씩 짝지어 해야 해요?"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "What's the answer to number three?",
+   "ko": "3번 답이 뭐예요?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "Is this going to be on the test?",
+   "ko": "이거 시험에 나와요?"
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "When is the assignment due?",
+   "ko": "과제 언제까지예요?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Could you write it on the board?",
+   "ko": "칠판에 써 주시겠어요?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "I'm not finished yet.",
+   "ko": "아직 다 못 했어요."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Can I have more time?",
+   "ko": "시간 좀 더 주실 수 있어요?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Here's my worksheet.",
+   "ko": "학습지 여기 있습니다."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "I left my homework at home.",
+   "ko": "숙제를 집에 두고 왔어요."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Could I hand it in tomorrow?",
+   "ko": "내일 내도 될까요?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Can I open the window?",
+   "ko": "창문 열어도 될까요?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Could you speak a little slower?",
+   "ko": "조금 천천히 말씀해 주시겠어요?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "What's our homework today?",
+   "ko": "오늘 숙제가 뭐예요?"
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "See you next class.",
+   "ko": "다음 수업 때 봐요."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Thank you for the lesson.",
+   "ko": "수업 감사합니다."
+  }
+ ]
+}

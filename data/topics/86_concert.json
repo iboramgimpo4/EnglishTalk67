@@ -8,10 +8,10 @@
  "color": "#FFEDD5",
  "ink": "#C2410C",
  "active": true,
+ "sentence_count": 30,
  "icon": "assets/icons/topic_86.png",
  "img_dir": "assets/img/concert",
  "audio_dir": "assets/audio/concert",
- "sentence_count": 30,
  "sentences": [
   {
    "idx": 1,

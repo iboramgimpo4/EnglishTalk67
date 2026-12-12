@@ -8,10 +8,10 @@
  "color": "#FEF3C7",
  "ink": "#B45309",
  "active": true,
+ "sentence_count": 30,
  "icon": "assets/icons/topic_82.png",
  "img_dir": "assets/img/hiking",
  "audio_dir": "assets/audio/hiking",
- "sentence_count": 30,
  "sentences": [
   {
    "idx": 1,

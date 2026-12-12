@@ -1,0 +1,197 @@
+{
+ "num": 61,
+ "id": "parttime",
+ "title_ko": "아르바이트",
+ "title_en": "A Part-Time Job",
+ "emoji": "🧑‍🍳",
+ "category": "직장",
+ "color": "#CCFBF1",
+ "ink": "#0F766E",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_61.png",
+ "img_dir": "assets/img/parttime",
+ "audio_dir": "assets/audio/parttime",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Are you hiring right now?",
+   "ko": "지금 직원 구해요?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "We have an application form at the counter.",
+   "ko": "카운터에 지원서 있어요."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Can I fill it out here?",
+   "ko": "여기에서 작성해도 돼요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Do you have any experience?",
+   "ko": "일해 본 경험 있어요?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "I worked part-time at a bakery last year.",
+   "ko": "작년에 빵집에서 아르바이트했어요."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Which days can you work?",
+   "ko": "무슨 요일 일할 수 있어요?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "I'm free after class on weekdays.",
+   "ko": "평일에는 수업 끝나고 시간 돼요."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Can you start this week?",
+   "ko": "이번 주부터 시작할 수 있어요?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "What's the hourly wage?",
+   "ko": "시급이 어떻게 돼요?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "You get paid more on weekends.",
+   "ko": "주말은 시급이 더 높아요."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "What time does the morning shift start?",
+   "ko": "오전 근무는 몇 시에 시작해요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Be here by eight, please.",
+   "ko": "8시까지 나와 주세요."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Is there a break during the shift?",
+   "ko": "근무 중에 쉬는 시간 있어요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "You get a thirty-minute break.",
+   "ko": "30분 휴식 시간이 있어요."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Here's your apron and cap.",
+   "ko": "앞치마와 모자 여기 있어요."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "What should I do first?",
+   "ko": "뭐부터 하면 돼요?"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Just watch how I make it.",
+   "ko": "제가 만드는 거 보세요."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "How do I use this machine?",
+   "ko": "이 기계는 어떻게 써요?"
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Could you wipe the tables?",
+   "ko": "테이블 좀 닦아 줄래요?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "I dropped a cup. I'm sorry.",
+   "ko": "컵을 떨어뜨렸어요. 죄송합니다."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "Don't worry. It happens.",
+   "ko": "괜찮아요. 그럴 수 있죠."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Can I switch shifts with someone?",
+   "ko": "다른 사람이랑 근무를 바꿀 수 있어요?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "I need Saturday off next week.",
+   "ko": "다음 주 토요일은 쉬어야 해요."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "The afternoon shift is always busy.",
+   "ko": "오후 근무는 항상 바빠."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "When is payday?",
+   "ko": "월급은 언제 나와요?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "It's on the tenth of every month.",
+   "ko": "매달 10일이에요."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Are you covering my shift tonight?",
+   "ko": "오늘 저녁 내 근무 대신 서 주는 거야?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "I'm going to quit next month.",
+   "ko": "다음 달에 그만두려고 해."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Thank you for everything.",
+   "ko": "그동안 정말 고마웠어요."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "I learned a lot from this job.",
+   "ko": "이 일에서 많이 배웠어."
+  }
+ ]
+}

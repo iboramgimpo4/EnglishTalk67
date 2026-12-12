@@ -1,0 +1,197 @@
+{
+ "num": 22,
+ "id": "cooking",
+ "title_ko": "요리하기",
+ "title_en": "Cooking",
+ "emoji": "🍳",
+ "category": "생활",
+ "color": "#FFEDD5",
+ "ink": "#C2410C",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_22.png",
+ "img_dir": "assets/img/cooking",
+ "audio_dir": "assets/audio/cooking",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "I'm going to cook dinner at home tonight.",
+   "ko": "오늘 저녁은 집에서 해 먹을 거예요."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Do we have all the ingredients for this recipe?",
+   "ko": "이 요리 재료가 다 있어?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Let me check the recipe one more time.",
+   "ko": "레시피를 한 번 더 확인해 볼게."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Could you chop the onions for me?",
+   "ko": "양파 좀 썰어 줄래?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Cut the vegetables into small pieces.",
+   "ko": "채소를 작게 잘라 주세요."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Boil some water in a big pot.",
+   "ko": "큰 냄비에 물을 끓여."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "How long should I boil the noodles?",
+   "ko": "면은 얼마나 삶아야 해?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Turn down the heat a little.",
+   "ko": "불을 조금 줄여."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "The pan is too hot.",
+   "ko": "팬이 너무 뜨거워."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Add a spoonful of salt.",
+   "ko": "소금 한 숟가락 넣어."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Stir it slowly so it doesn't burn.",
+   "ko": "타지 않게 천천히 저어."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Let it cook for ten more minutes.",
+   "ko": "10분만 더 익혀."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Cover the pot with a lid.",
+   "ko": "냄비에 뚜껑을 덮어."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Preheat the oven to 180 degrees.",
+   "ko": "오븐을 180도로 예열해 주세요."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Put the tray in the middle of the oven.",
+   "ko": "오븐 가운데에 팬을 넣어."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "It smells really good in here.",
+   "ko": "여기 좋은 냄새가 나네."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Taste it and tell me if it needs more salt.",
+   "ko": "맛보고 소금이 더 필요한지 말해 줘."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "It needs a little more sugar.",
+   "ko": "설탕이 조금 더 필요해."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "I think I added too much pepper.",
+   "ko": "후추를 너무 많이 넣은 것 같아."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Something is burning on the stove.",
+   "ko": "가스레인지에서 뭔가 타고 있어."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "I burned the first pancake.",
+   "ko": "첫 팬케이크를 태웠어."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Don't worry, it still tastes fine.",
+   "ko": "걱정 마, 그래도 맛은 괜찮아."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Can you hand me a bigger bowl?",
+   "ko": "더 큰 그릇 좀 줘."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Mix the eggs and milk together.",
+   "ko": "달걀과 우유를 함께 섞어."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "This is my first time making this dish.",
+   "ko": "이 요리는 처음 만들어 봐."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Where did you learn to cook this?",
+   "ko": "이거 어디서 배웠어?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Cooking together is more fun.",
+   "ko": "같이 요리하니까 더 재밌다."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Let's clean the pans after we eat.",
+   "ko": "먹고 나서 팬을 씻자."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "There's enough left for tomorrow's lunch.",
+   "ko": "내일 점심으로 먹을 만큼 남았어."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "I want to try making bread next time.",
+   "ko": "다음엔 빵을 만들어 보고 싶어."
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "num": 8,
+ "id": "library",
+ "title_ko": "도서관에서",
+ "title_en": "At the Library",
+ "emoji": "📖",
+ "category": "학교",
+ "color": "#EDE9FE",
+ "ink": "#6D28D9",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_08.png",
+ "img_dir": "assets/img/library",
+ "audio_dir": "assets/audio/library",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Excuse me, where is the return desk?",
+   "ko": "실례지만 반납대가 어디예요?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "I'd like to borrow these two books.",
+   "ko": "이 책 두 권 빌리고 싶어요."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "How long can I keep this book?",
+   "ko": "이 책 얼마나 빌릴 수 있어요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Can I renew it online?",
+   "ko": "온라인으로 연장할 수 있나요?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "I'm looking for a book on World War II.",
+   "ko": "제2차 세계대전에 관한 책을 찾고 있어요."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Do you have the second book in this series?",
+   "ko": "이 시리즈 두 번째 책 있나요?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Is this book available right now?",
+   "ko": "이 책 지금 대출 가능한가요?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "I'd like to reserve this book.",
+   "ko": "이 책 예약하고 싶어요."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Where is the science section?",
+   "ko": "과학 코너는 어디에 있나요?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Can you help me find this call number?",
+   "ko": "이 청구기호 책 찾는 것 좀 도와주시겠어요?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Is there a study room I can use?",
+   "ko": "이용할 수 있는 열람실이 있나요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Do I need a library card to use the computer?",
+   "ko": "컴퓨터 쓰려면 도서관 카드가 필요한가요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Could I get a library card?",
+   "ko": "도서관 카드를 만들 수 있나요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "I forgot my card. Can I still borrow?",
+   "ko": "카드를 두고 왔는데 그래도 빌릴 수 있나요?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "I'd like to return this book.",
+   "ko": "이 책 반납할게요."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "It's a little late. Is there a fine?",
+   "ko": "조금 늦었는데 연체료가 있나요?"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "How much is the fine?",
+   "ko": "연체료가 얼마예요?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "I think I lost a book.",
+   "ko": "책을 잃어버린 것 같아요."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Please be quiet. I'm trying to study.",
+   "ko": "조용히 해 주세요. 공부하고 있어요."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Could you turn the volume down?",
+   "ko": "소리 좀 줄여 주시겠어요?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "Is it okay to eat here?",
+   "ko": "여기서 먹어도 되나요?"
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "This seat is taken.",
+   "ko": "이 자리 주인 있어요."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Can I leave my bag here for a minute?",
+   "ko": "가방을 잠깐 여기 두어도 될까요?"
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Do you have any English books for beginners?",
+   "ko": "초보자용 영어책 있나요?"
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "What do you recommend?",
+   "ko": "뭐 추천해 주실래요?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "The library closes at nine, right?",
+   "ko": "도서관 9시에 닫죠?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "I need to finish this before it closes.",
+   "ko": "닫기 전에 이걸 끝내야 해요."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "I'll come back tomorrow.",
+   "ko": "내일 다시 올게요."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Could I use the printer?",
+   "ko": "프린터를 쓸 수 있나요?"
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Thank you for your help.",
+   "ko": "도와주셔서 감사합니다."
+  }
+ ]
+}

@@ -8,10 +8,10 @@
  "color": "#FEE2E2",
  "ink": "#B91C1C",
  "active": true,
+ "sentence_count": 30,
  "icon": "assets/icons/topic_88.png",
  "img_dir": "assets/img/games",
  "audio_dir": "assets/audio/games",
- "sentence_count": 30,
  "sentences": [
   {
    "idx": 1,

@@ -1,0 +1,197 @@
+{
+ "num": 39,
+ "id": "airport",
+ "title_ko": "공항에서",
+ "title_en": "At the Airport",
+ "emoji": "✈️",
+ "category": "여행",
+ "color": "#DCFCE7",
+ "ink": "#15803D",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_39.png",
+ "img_dir": "assets/img/airport",
+ "audio_dir": "assets/audio/airport",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Where is the check-in counter for this flight?",
+   "ko": "이 항공편 체크인 카운터는 어디에 있나요?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "I would like to check in for my flight.",
+   "ko": "제 항공편 체크인하고 싶어요."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Here is my passport and ticket.",
+   "ko": "여기 제 여권과 항공권이에요."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "I have two bags to check.",
+   "ko": "부칠 가방이 두 개 있어요."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Is my bag too heavy?",
+   "ko": "제 가방이 무게가 넘나요?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Can I have a window seat, please?",
+   "ko": "창가 자리로 주시겠어요?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "How much is the extra bag fee?",
+   "ko": "가방 초과 요금은 얼마인가요?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Which gate does this flight leave from?",
+   "ko": "이 비행기는 몇 번 게이트에서 출발하나요?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "What time does boarding start?",
+   "ko": "탑승은 몇 시에 시작하나요?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Where is the security check?",
+   "ko": "보안 검색대가 어디에 있나요?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Do I have to take off my shoes?",
+   "ko": "신발을 벗어야 하나요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Can I put my laptop in this tray?",
+   "ko": "노트북을 이 바구니에 넣어도 되나요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Can I bring this water bottle?",
+   "ko": "이 물병 가져가도 되나요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Where can I get some water?",
+   "ko": "물은 어디서 받을 수 있나요?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Is this the line for gate 24?",
+   "ko": "이 줄이 24번 게이트 줄인가요?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Is the flight on time?",
+   "ko": "비행기 정시에 출발하나요?"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "My flight is delayed by an hour.",
+   "ko": "제 비행기가 한 시간 지연됐어요."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "Where is the departure board?",
+   "ko": "출발 안내판이 어디에 있나요?"
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Can I charge my phone here?",
+   "ko": "여기서 휴대폰을 충전할 수 있나요?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Where is the restroom?",
+   "ko": "화장실이 어디에 있나요?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "I think this is my seat.",
+   "ko": "제 자리인 것 같아요."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Could you help me with my bag?",
+   "ko": "제 가방 좀 도와주시겠어요?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Can I have a blanket, please?",
+   "ko": "담요 하나 주시겠어요?"
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Could I have some water, please?",
+   "ko": "물 좀 주시겠어요?"
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "How long is the flight?",
+   "ko": "비행시간이 얼마나 되나요?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Can I sit next to my friend?",
+   "ko": "제 친구 옆에 앉아도 되나요?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Where is the baggage claim?",
+   "ko": "수하물 찾는 곳이 어디에 있나요?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Where can I find a luggage cart?",
+   "ko": "짐 카트는 어디에 있나요?"
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "My suitcase did not come out.",
+   "ko": "제 캐리어가 안 나왔어요."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Excuse me, where is the exit?",
+   "ko": "실례합니다, 출구가 어디에 있나요?"
+  }
+ ]
+}

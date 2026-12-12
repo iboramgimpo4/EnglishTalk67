@@ -8,10 +8,10 @@
  "color": "#FCE7F3",
  "ink": "#BE185D",
  "active": true,
+ "sentence_count": 30,
  "icon": "assets/icons/topic_84.png",
  "img_dir": "assets/img/camping",
  "audio_dir": "assets/audio/camping",
- "sentence_count": 30,
  "sentences": [
   {
    "idx": 1,

@@ -1,0 +1,190 @@
+{
+ "num": 1,
+ "id": "greetings",
+ "title_ko": "첫만남 & 자기소개",
+ "title_en": "Meeting Someone New",
+ "icon_prompt": "A perfect square 3D realistic icon on a pure white background: a circular gold-rimmed medal badge containing a realistic miniature scene of a smiling young woman waving hello with one hand, next to a small round cafe table with two coffee cups and a tiny green potted plant, warm golden glow behind them, glossy gold ring, soft studio lighting, centered composition, no text, no letters, no watermark",
+ "style": "Photorealistic candid lifestyle photograph, realistic natural skin tones, shot on a full-frame camera with a 35mm lens, shallow depth of field, bright soft daylight or warm indoor light, no text, no letters, no numbers, no logos, no watermark, and nothing readable on any sign, poster, name tag, phone screen, notebook or menu. Everyday Korean places where people meet for the first time: a bright cafe with a window seat, a rooftop house party, a university club room, a campus courtyard, a small park bench, a bookstore aisle, a volunteer event table, a bakery table, a bus stop and a quiet street corner at dusk. The recurring subject is a Korean woman in her early twenties with long dark hair, wearing a cream knit sweater and a light beige coat, smiling as she introduces herself. The people she meets are a Korean man in his mid-twenties in a navy sweater and a Korean woman of the same age with a short bob and round glasses.",
+ "sentences": [
+  {
+   "idx": 1,
+   "en": "Hi, I don't think we've met yet.",
+   "ko": "안녕하세요, 우리 아직 인사 안 했죠?",
+   "img_prompt": "the woman walking up to a cafe table with a small smile, one hand slightly raised in greeting, a man in a navy sweater turning toward her"
+  },
+  {
+   "idx": 2,
+   "en": "I'm Jisoo. Good to finally meet you.",
+   "ko": "저는 지수예요. 드디어 만나 뵙네요.",
+   "img_prompt": "the woman shaking hands with the man in the navy sweater at a cafe window seat, both smiling warmly"
+  },
+  {
+   "idx": 3,
+   "en": "Sorry, I didn't catch your name.",
+   "ko": "죄송해요, 이름을 못 들었어요.",
+   "img_prompt": "the woman leaning in with a hand near her ear and an apologetic smile at a busy rooftop party, the woman with a short bob talking to her"
+  },
+  {
+   "idx": 4,
+   "en": "How do you know the host?",
+   "ko": "주최자분이랑 어떻게 아세요?",
+   "img_prompt": "the woman and the woman with a short bob standing by a drinks table at the rooftop party, both glancing toward a host greeting guests in the soft background"
+  },
+  {
+   "idx": 5,
+   "en": "This is my first time at a meetup like this.",
+   "ko": "이런 모임은 처음이에요.",
+   "img_prompt": "the woman standing at the doorway of a university club room looking around with a small nervous smile, the woman with a short bob approaching to greet her"
+  },
+  {
+   "idx": 6,
+   "en": "May I ask your name?",
+   "ko": "이름 여쭤봐도 될까요?",
+   "img_prompt": "the woman politely asking the man in the navy sweater in a bookstore aisle, he holds a book that is turned away from the camera"
+  },
+  {
+   "idx": 7,
+   "en": "Just call me Min.",
+   "ko": "그냥 민이라고 불러 주세요.",
+   "img_prompt": "the woman pointing lightly at herself with a friendly grin at a cafe table, the man in the navy sweater nodding"
+  },
+  {
+   "idx": 8,
+   "en": "Are you from around here?",
+   "ko": "이 근처에서 사세요?",
+   "img_prompt": "the woman and the man in the navy sweater sitting on a park bench in soft afternoon light, she asks with a curious smile"
+  },
+  {
+   "idx": 9,
+   "en": "I'm from Busan, but I live in Seoul now.",
+   "ko": "부산에서 왔는데 지금은 서울에 살아요.",
+   "img_prompt": "the woman walking along a riverside path beside the man in the navy sweater, gesturing with one hand as she talks, city skyline blurred behind"
+  },
+  {
+   "idx": 10,
+   "en": "What do you do for work?",
+   "ko": "무슨 일 하세요?",
+   "img_prompt": "the woman and the man in the navy sweater at a volunteer event table with folded aprons and boxes, she asks while sorting supplies"
+  },
+  {
+   "idx": 11,
+   "en": "I'm a college student in Seoul.",
+   "ko": "저는 서울에 있는 대학생이에요.",
+   "img_prompt": "the woman with a backpack on a campus courtyard answering the man in the navy sweater, modern university building softly blurred behind"
+  },
+  {
+   "idx": 12,
+   "en": "I majored in design.",
+   "ko": "디자인을 전공했어요.",
+   "img_prompt": "the woman holding an open sketchbook showing a few pencil sketches to the man in the navy sweater at a cafe, both leaning over the table"
+  },
+  {
+   "idx": 13,
+   "en": "Have you been in Seoul long?",
+   "ko": "서울에 오신 지 오래됐어요?",
+   "img_prompt": "the woman and the woman with a short bob sitting across from each other at a neighborhood bakery table with pastries, warm morning light"
+  },
+  {
+   "idx": 14,
+   "en": "What do you like to do in your free time?",
+   "ko": "여가 시간엔 뭐 하는 걸 좋아하세요?",
+   "img_prompt": "the woman asking the woman with a short bob on a small park path with trees, both walking slowly side by side"
+  },
+  {
+   "idx": 15,
+   "en": "I'm into photography these days.",
+   "ko": "요즘 사진에 빠져 있어요.",
+   "img_prompt": "the woman with a camera hanging around her neck showing the screen turned away from the camera to the man in the navy sweater, proud smile"
+  },
+  {
+   "idx": 16,
+   "en": "How do you usually spend your weekends?",
+   "ko": "주말엔 보통 뭐 하면서 지내요?",
+   "img_prompt": "the woman and the man in the navy sweater waiting at a bus stop in the late afternoon, she asks casually, city street blurred behind"
+  },
+  {
+   "idx": 17,
+   "en": "What kind of music do you listen to?",
+   "ko": "어떤 음악 들어요?",
+   "img_prompt": "the woman holding out one earbud with earphones around her neck to the man in the navy sweater, phone screen blank and turned away, cafe background"
+  },
+  {
+   "idx": 18,
+   "en": "I've heard a lot about you.",
+   "ko": "이야기 많이 들었어요.",
+   "img_prompt": "the woman greeting the woman with a short bob at a house party entrance, both laughing, string lights and warm lamp light behind"
+  },
+  {
+   "idx": 19,
+   "en": "What a coincidence!",
+   "ko": "우연이네요!",
+   "img_prompt": "the woman and the man in the navy sweater realizing they wear the same beige coat, both laughing and pointing at each other in a bookstore"
+  },
+  {
+   "idx": 20,
+   "en": "That makes sense.",
+   "ko": "그렇군요, 이해돼요.",
+   "img_prompt": "the woman nodding slowly with a small smile of understanding, warm eye contact with the woman with a short bob at a cafe table"
+  },
+  {
+   "idx": 21,
+   "en": "That sounds really interesting.",
+   "ko": "정말 흥미롭네요.",
+   "img_prompt": "the woman listening with bright interested eyes while the man in the navy sweater explains something, bookstore shelves softly blurred"
+  },
+  {
+   "idx": 22,
+   "en": "I'm sorry, I'm terrible with names.",
+   "ko": "죄송해요, 저는 이름을 잘 못 외워요.",
+   "img_prompt": "the woman pressing a palm to her forehead with an embarrassed laugh, the man in the navy sweater smiling kindly at a cafe table"
+  },
+  {
+   "idx": 23,
+   "en": "Could we exchange numbers?",
+   "ko": "번호 서로 바꿀 수 있을까요?",
+   "img_prompt": "the woman holding her phone with the screen turned away while the man in the navy sweater types his number into it, both smiling on a cafe terrace"
+  },
+  {
+   "idx": 24,
+   "en": "I'm really glad I met you.",
+   "ko": "만나서 정말 반가웠어요.",
+   "img_prompt": "the woman and the man in the navy sweater saying goodbye outside a small venue at dusk, warm street lamps glowing, genuine smiles"
+  },
+  {
+   "idx": 25,
+   "en": "I hope we meet again soon.",
+   "ko": "조만간 또 뵈면 좋겠어요.",
+   "img_prompt": "the woman waving with a bright smile from a few steps away on a quiet evening street, the man in the navy sweater waving back"
+  },
+  {
+   "idx": 26,
+   "en": "I'll add you to the group chat.",
+   "ko": "단체 채팅방에 초대할게요.",
+   "img_prompt": "the woman showing her phone with the screen turned away to the man in the navy sweater, the woman with a short bob beside them, rooftop party in the background"
+  },
+  {
+   "idx": 27,
+   "en": "Thanks for saying hi first.",
+   "ko": "먼저 인사해 줘서 고마워요.",
+   "img_prompt": "the woman shaking hands with the woman with a short bob who approached her first, both cheerful at the rooftop party"
+  },
+  {
+   "idx": 28,
+   "en": "Welcome to the group. I'm glad you joined us.",
+   "ko": "우리 모임에 온 걸 환영해요. 함께하게 되어 기뻐요.",
+   "img_prompt": "the woman welcoming a new young member into the university club room where a few students sit around a table in the soft background"
+  },
+  {
+   "idx": 29,
+   "en": "Let's talk more next time.",
+   "ko": "다음에 더 이야기해요.",
+   "img_prompt": "the woman and the woman with a short bob walking out of a cafe door together, still talking and smiling"
+  },
+  {
+   "idx": 30,
+   "en": "Have a great day. See you around.",
+   "ko": "좋은 하루 보내세요. 또 봐요.",
+   "img_prompt": "the woman waving goodbye on a sunny street corner, the man in the navy sweater walking away and waving back over his shoulder"
+  }
+ ]
+}

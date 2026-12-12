@@ -1,0 +1,197 @@
+{
+ "num": 67,
+ "id": "feelings",
+ "title_ko": "기분 표현",
+ "title_en": "Talking About Feelings",
+ "emoji": "😢",
+ "category": "감정",
+ "color": "#FCE7F3",
+ "ink": "#BE185D",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_67.png",
+ "img_dir": "assets/img/feelings",
+ "audio_dir": "assets/audio/feelings",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "I'm feeling great today.",
+   "ko": "오늘 기분이 정말 좋아."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "I'm a little tired.",
+   "ko": "좀 피곤해."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "I feel nervous about the test.",
+   "ko": "시험 때문에 긴장돼."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "I'm so happy to see you.",
+   "ko": "너 만나서 너무 반가워."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "I feel lonely these days.",
+   "ko": "요즘 외로워."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "I'm really stressed out.",
+   "ko": "스트레스가 정말 심해."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "I feel sad for no reason.",
+   "ko": "이유 없이 슬퍼."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "I'm excited about the trip.",
+   "ko": "여행이 기대돼."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "I'm a bit worried about my mom.",
+   "ko": "엄마가 조금 걱정돼."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "I feel like myself again.",
+   "ko": "이제 다시 내 기분으로 돌아온 것 같아."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "I'm exhausted after work.",
+   "ko": "일하고 나면 녹초가 돼."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "I'm so proud of you.",
+   "ko": "네가 정말 자랑스러워."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "I feel embarrassed.",
+   "ko": "창피해."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "I'm bored. Let's do something.",
+   "ko": "심심해. 뭐라도 하자."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "I feel guilty about it.",
+   "ko": "그것 때문에 죄책감이 들어."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "I'm in a good mood today.",
+   "ko": "오늘 기분 좋아."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "I feel left out sometimes.",
+   "ko": "가끔은 소외된 기분이야."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "I'm scared of the dark.",
+   "ko": "나는 어두운 게 무서워."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "I feel safe with you.",
+   "ko": "너와 있으면 안심돼."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "I'm not in the mood to go out.",
+   "ko": "나갈 기분이 아니야."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "I feel really relieved.",
+   "ko": "마음이 정말 놓여."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "I'm disappointed with the result.",
+   "ko": "결과가 실망스러워."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "I'm tired of waiting.",
+   "ko": "기다리는 것도 지겨워."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "I feel like crying.",
+   "ko": "울고 싶은 기분이야."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "I feel hopeful about the future.",
+   "ko": "미래가 희망차게 느껴져."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "I feel a little sick today.",
+   "ko": "오늘 몸이 좀 안 좋아."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "I'm jealous of her.",
+   "ko": "그녀가 부러워."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "I feel calm when I listen to music.",
+   "ko": "음악 들으면 마음이 편해."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "How are you feeling?",
+   "ko": "기분이 어떠?"
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "I'm fine, thanks for asking.",
+   "ko": "괜찮아, 물어봐 줘서 고마워."
+  }
+ ]
+}

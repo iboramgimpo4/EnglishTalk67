@@ -8,10 +8,10 @@
  "color": "#DCFCE7",
  "ink": "#15803D",
  "active": true,
+ "sentence_count": 30,
  "icon": "assets/icons/topic_83.png",
  "img_dir": "assets/img/cycling",
  "audio_dir": "assets/audio/cycling",
- "sentence_count": 30,
  "sentences": [
   {
    "idx": 1,

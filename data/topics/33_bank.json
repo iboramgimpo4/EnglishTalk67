@@ -1,0 +1,197 @@
+{
+ "num": 33,
+ "id": "bank",
+ "title_ko": "은행에서",
+ "title_en": "At the Bank",
+ "emoji": "🏦",
+ "category": "생활",
+ "color": "#FEE2E2",
+ "ink": "#B91C1C",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_33.png",
+ "img_dir": "assets/img/bank",
+ "audio_dir": "assets/audio/bank",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Where's the nearest bank around here?",
+   "ko": "이 근처에 은행이 어디 있어요?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "I'd like to open a bank account.",
+   "ko": "계좌를 하나 만들고 싶어요."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "What do I need to bring to open an account?",
+   "ko": "계좌 만들려면 뭐 챙겨 와야 해요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Can I open an account with my passport?",
+   "ko": "여권으로 계좌를 만들 수 있나요?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "I'm here to update my address on my account.",
+   "ko": "계좌에 등록된 주소를 바꾸러 왔어요."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "I lost my debit card. Can I get a new one?",
+   "ko": "체크카드를 잃어버렸어요. 새로 발급받을 수 있나요?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "How long will the new card take to arrive?",
+   "ko": "새 카드는 언제쯤 받을 수 있어요?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "I'd like to deposit this money.",
+   "ko": "이 돈을 입금하고 싶어요."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "I'd like to withdraw fifty thousand won.",
+   "ko": "오만 원만 찾고 싶어요."
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Could you break this into smaller bills?",
+   "ko": "이거 잔돈으로 바꿔 주실 수 있어요?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "I need to send money to this account.",
+   "ko": "이 계좌로 송금하고 싶어요."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Could you check my balance?",
+   "ko": "잔액 좀 확인해 주시겠어요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Where is the ATM?",
+   "ko": "ATM이 어디에 있어요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "The ATM won't accept my card.",
+   "ko": "ATM에 카드가 인식이 안 돼요."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "I forgot my PIN. What should I do?",
+   "ko": "비밀번호를 잊어버렸어요. 어떻게 해야 하죠?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "I'd like to exchange some dollars for won.",
+   "ko": "달러를 원화로 바꾸고 싶어요."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "What's the exchange rate today?",
+   "ko": "오늘 환율이 어떻게 되나요?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "What time does the bank close?",
+   "ko": "은행은 몇 시에 문을 닫아요?"
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Do I need an appointment for a loan consultation?",
+   "ko": "대출 상담은 예약해야 하나요?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "I'd like to apply for a loan.",
+   "ko": "대출을 신청하고 싶어요."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "Can I set up automatic payments for my bills?",
+   "ko": "공과금 자동이체를 걸고 싶어요."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "I'd like to get a bank statement.",
+   "ko": "거래 내역서를 받고 싶어요."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Could you print out a statement for the last three months?",
+   "ko": "지난 석 달치 거래 내역서를 출력해 주시겠어요?"
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "My card was charged twice for the same purchase.",
+   "ko": "같은 결제가 두 번 청구됐어요."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "I'd like to cancel a recent transaction.",
+   "ko": "최근 거래를 취소하고 싶어요."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "I'd like to cash this check.",
+   "ko": "이 수표를 현금으로 바꾸고 싶어요."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Is there a fee for international transfers?",
+   "ko": "해외 송금 수수료가 있나요?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "I'll take a number and wait.",
+   "ko": "번호표 뽑고 기다릴게요."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Could you help me use this machine?",
+   "ko": "이 기계 사용하는 것 좀 도와주시겠어요?"
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "I'm just checking my account on the app.",
+   "ko": "그냥 앱으로 계좌 확인하는 중이에요."
+  }
+ ]
+}

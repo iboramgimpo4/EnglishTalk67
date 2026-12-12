@@ -1,0 +1,197 @@
+{
+ "num": 44,
+ "id": "subway",
+ "title_ko": "지하철 타기",
+ "title_en": "Taking the Subway",
+ "emoji": "🚇",
+ "category": "여행",
+ "color": "#CCFBF1",
+ "ink": "#0F766E",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_44.png",
+ "img_dir": "assets/img/subway",
+ "audio_dir": "assets/audio/subway",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Where is the nearest subway station?",
+   "ko": "가장 가까운 지하철역이 어디예요?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "How do I get to the subway station?",
+   "ko": "지하철역에 어떻게 가나요?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Which line goes downtown?",
+   "ko": "시내로 가는 노선은 몇 호선이에요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Where can I buy a ticket?",
+   "ko": "표는 어디서 사나요?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "One ticket to Central Station, please.",
+   "ko": "센트럴역까지 한 장 주세요."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Can I buy a one-day pass?",
+   "ko": "1일권을 살 수 있나요?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "How much is a single ticket?",
+   "ko": "편도 표가 얼마예요?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Do you have a subway map?",
+   "ko": "지하철 노선도 있어요?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Which platform do I need?",
+   "ko": "몇 번 승강장으로 가야 해요?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Which direction is the airport train?",
+   "ko": "공항 가는 열차는 어느 방향이에요?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Is this the right platform for City Hall?",
+   "ko": "시청역 가는 승강장이 맞나요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Does this train go to the museum?",
+   "ko": "이 열차 박물관에 가나요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "How many stops is it?",
+   "ko": "몇 정거장이에요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Where do I transfer?",
+   "ko": "어디서 갈아타요?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Which exit should I take?",
+   "ko": "몇 번 출구로 나가야 해요?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Where is the restroom in this station?",
+   "ko": "이 역에 화장실이 어디예요?"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Is there an elevator?",
+   "ko": "엘리베이터 있어요?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "Excuse me, is this seat taken?",
+   "ko": "실례지만 이 자리 주인 있나요?"
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "The train is crowded.",
+   "ko": "열차가 붐비네요."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "I missed my stop.",
+   "ko": "내릴 역을 지나쳤어요."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "I need to go back one stop.",
+   "ko": "한 정거장 되돌아가야 해요."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Where is the lost and found office?",
+   "ko": "분실물 센터가 어디예요?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "I lost my ticket.",
+   "ko": "표를 잃어버렸어요."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "What time is the last train?",
+   "ko": "막차가 몇 시예요?"
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "How often do the trains run?",
+   "ko": "열차가 얼마나 자주 와요?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Please stand behind the yellow line.",
+   "ko": "노란 선 뒤로 서 주세요."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Can I take my bike on the subway?",
+   "ko": "자전거를 지하철에 태울 수 있나요?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Please let me through.",
+   "ko": "잠깐 지나갈게요."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "The train is arriving now.",
+   "ko": "열차가 곧 도착합니다."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Thank you for your help.",
+   "ko": "도와주셔서 감사합니다."
+  }
+ ]
+}

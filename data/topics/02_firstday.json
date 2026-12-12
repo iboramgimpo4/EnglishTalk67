@@ -1,0 +1,197 @@
+{
+ "num": 2,
+ "id": "firstday",
+ "title_ko": "학교 첫날",
+ "title_en": "First Day of School",
+ "emoji": "🎒",
+ "category": "학교",
+ "color": "#E0F2FE",
+ "ink": "#0369A1",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_02.png",
+ "img_dir": "assets/img/firstday",
+ "audio_dir": "assets/audio/firstday",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Hi, I'm a new student here.",
+   "ko": "안녕하세요, 저는 새로 온 학생이에요."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Nice to meet you.",
+   "ko": "만나서 반가워요."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Which class am I in?",
+   "ko": "저는 몇 반이에요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Where is the teachers' office?",
+   "ko": "교무실이 어디예요?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Where is my classroom?",
+   "ko": "제 교실이 어디예요?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "Is this seat taken?",
+   "ko": "이 자리 비었어요?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Can I sit here?",
+   "ko": "여기 앉아도 돼요?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "What's your name?",
+   "ko": "이름이 뭐예요?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Which elementary school did you go to?",
+   "ko": "어느 초등학교 나왔어요?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Do we have to wear a uniform?",
+   "ko": "교복 입어야 해요?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Where can I buy the textbooks?",
+   "ko": "교과서는 어디서 사요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "When is lunch time?",
+   "ko": "점심시간은 언제예요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Where is the cafeteria?",
+   "ko": "급식실이 어디예요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Could you show me around?",
+   "ko": "학교 좀 안내해 줄 수 있어요?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Where is the gym?",
+   "ko": "체육관이 어디예요?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Is there a locker for me?",
+   "ko": "제 사물함은 어디예요?"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Where is the restroom?",
+   "ko": "화장실이 어디예요?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "I'm a little nervous.",
+   "ko": "조금 긴장돼요."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Don't worry, I'll help you.",
+   "ko": "걱정 마, 내가 도와줄게."
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "What's the homework?",
+   "ko": "숙제가 뭐예요?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "Can I borrow a pen?",
+   "ko": "펜 좀 빌려도 돼요?"
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Could you say that again, please?",
+   "ko": "다시 한번 말해 줄래요?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "How do I get to the science room?",
+   "ko": "과학실은 어떻게 가요?"
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "What time does school start?",
+   "ko": "학교는 몇 시에 시작해요?"
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Where do I wait after school?",
+   "ko": "방과 후에 어디서 기다려요?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Could I join the soccer club?",
+   "ko": "축구부에 들어갈 수 있나요?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "I like your backpack.",
+   "ko": "가방 예쁘다."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Let's have lunch together.",
+   "ko": "같이 점심 먹자."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "Thank you for being so kind.",
+   "ko": "친절하게 해 줘서 고마워."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "I'm looking forward to this year.",
+   "ko": "올해가 기대돼요."
+  }
+ ]
+}

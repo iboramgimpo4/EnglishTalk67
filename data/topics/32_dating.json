@@ -1,0 +1,197 @@
+{
+ "num": 32,
+ "id": "dating",
+ "title_ko": "데이트",
+ "title_en": "Going on a Date",
+ "emoji": "💕",
+ "category": "생활",
+ "color": "#EDE9FE",
+ "ink": "#6D28D9",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_32.png",
+ "img_dir": "assets/img/dating",
+ "audio_dir": "assets/audio/dating",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Are you doing anything tonight?",
+   "ko": "오늘 밤에 뭐 해요?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Would you like to grab dinner with me?",
+   "ko": "저랑 저녁 먹을래요?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "I'd love to. What time works for you?",
+   "ko": "좋아요. 몇 시가 좋아요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "How about seven at the cafe near the station?",
+   "ko": "역 근처 카페에서 7시 어때요?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "You look really nice today.",
+   "ko": "오늘 정말 멋있어 보여요."
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "I brought you a small flower.",
+   "ko": "작은 꽃 하나 가져왔어요."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "That's so sweet of you.",
+   "ko": "너무 다정하네요."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "This place has great pasta.",
+   "ko": "이 집 파스타가 정말 맛있어요."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Do you want to share a dessert?",
+   "ko": "디저트 같이 먹을래요?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "I had a really good time tonight.",
+   "ko": "오늘 정말 즐거웠어요."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Should we walk a little before we go home?",
+   "ko": "집에 가기 전에 좀 걸을까요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "It's chilly. Here, take my jacket.",
+   "ko": "쌀쌀하네요. 내 재킷 걸쳐요."
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Thank you. I'll give it back next time.",
+   "ko": "고마워요. 다음에 돌려줄게요."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Are you free this weekend?",
+   "ko": "이번 주말에 시간 있어요?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "How about seeing a movie on Saturday?",
+   "ko": "토요일에 영화 보는 거 어때요?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "I've been looking forward to seeing you.",
+   "ko": "오늘 만나기만 기다렸어요."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "I'm a little nervous, honestly.",
+   "ko": "솔직히 조금 떨려요."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "Don't be. It's just me.",
+   "ko": "뭐가 그래요. 저잖아요."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Can I hold your hand?",
+   "ko": "손잡아도 돼요?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Your hands are cold.",
+   "ko": "손이 차네요."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "I made a reservation for two at seven.",
+   "ko": "7시에 두 명 예약했어요."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "The view from here is beautiful at night.",
+   "ko": "여기서 보는 밤 풍경이 예뻐요."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "I'm sorry I was late. The bus didn't come.",
+   "ko": "늦어서 미안해요. 버스가 안 왔어요."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "It's okay. I just got here too.",
+   "ko": "괜찮아요. 저도 방금 왔어요."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Can I call you later?",
+   "ko": "나중에 전화해도 돼요?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "I'll text you when I get home.",
+   "ko": "집에 도착하면 문자할게요."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "I had fun. Let's do this again.",
+   "ko": "즐거웠어요. 또 만나요."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Do you like taking walks by the river?",
+   "ko": "강변 산책 좋아해요?"
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "I bought two tickets.",
+   "ko": "표 두 장 샀어요."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Is it okay if we take a photo together?",
+   "ko": "같이 사진 찍어도 돼요?"
+  }
+ ]
+}

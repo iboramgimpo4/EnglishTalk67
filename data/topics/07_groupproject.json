@@ -1,0 +1,197 @@
+{
+ "num": 7,
+ "id": "groupproject",
+ "title_ko": "조별 과제",
+ "title_en": "A Group Project",
+ "emoji": "👥",
+ "category": "학교",
+ "color": "#FCE7F3",
+ "ink": "#BE185D",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_07.png",
+ "img_dir": "assets/img/groupproject",
+ "audio_dir": "assets/audio/groupproject",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "Are we in the same group?",
+   "ko": "우리 같은 조야?"
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Let's start by introducing ourselves.",
+   "ko": "먼저 자기소개부터 하자."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Who wants to be the leader?",
+   "ko": "조장은 누가 할래?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "I can be the note-taker.",
+   "ko": "내가 기록 맡을게."
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "How should we divide the work?",
+   "ko": "역할은 어떻게 나눌까?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "I'll do the research.",
+   "ko": "나는 자료 조사할게."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Can you make the slides?",
+   "ko": "너가 슬라이드 만들 수 있어?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Let's meet at the library after school.",
+   "ko": "방과 후에 도서관에서 만나자."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "What should our topic be?",
+   "ko": "주제는 뭐로 할까?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "That's a good idea, but it's too hard.",
+   "ko": "좋은 생각인데 너무 어려워."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "I'm not sure about that.",
+   "ko": "그건 잘 모르겠어."
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Can we go with my idea instead?",
+   "ko": "대신 내 아이디어로 하면 안 될까?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Let's vote on it.",
+   "ko": "투표로 정하자."
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "We only have three days left.",
+   "ko": "우리 사흘밖에 안 남았어."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Let's set a deadline for each part.",
+   "ko": "각자 마감일을 정하자."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Sorry I'm late. Let's get started.",
+   "ko": "늦어서 미안. 시작하자."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Can you send me the file?",
+   "ko": "파일 나한테 보내 줄 수 있어?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "I couldn't finish my part yet.",
+   "ko": "내 부분을 아직 못 끝냈어."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Can you help me with this part?",
+   "ko": "이 부분 좀 도와줄 수 있어?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Let's check it together before we submit.",
+   "ko": "내기 전에 같이 확인하자."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "Who's going to present?",
+   "ko": "발표는 누가 할 거야?"
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "I get nervous speaking in front of the class.",
+   "ko": "반 앞에서 말하려면 긴장돼."
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Just speak slowly and look at us.",
+   "ko": "천천히 말하고 우리를 보면 돼."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Let's practice one more time.",
+   "ko": "한 번만 더 연습하자."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Our team did a great job.",
+   "ko": "우리 조 정말 잘했어."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "One person isn't doing anything.",
+   "ko": "한 명이 아무것도 안 하고 있어."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Let's talk to the teacher about it.",
+   "ko": "선생님께 그걸 말씀드리자."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Can we have a little more time, please?",
+   "ko": "시간을 조금만 더 주시겠어요?"
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "What did the teacher say about the format?",
+   "ko": "형식에 대해 선생님이 뭐라고 하셨어?"
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Good job, everyone. Let's go home.",
+   "ko": "다들 수고했어. 집에 가자."
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "num": 41,
+ "id": "hotel",
+ "title_ko": "호텔에서",
+ "title_en": "At a Hotel",
+ "emoji": "🏨",
+ "category": "여행",
+ "color": "#FEF3C7",
+ "ink": "#B45309",
+ "active": true,
+ "icon": "assets/icons/topic_41.png",
+ "img_dir": "assets/img/hotel",
+ "audio_dir": "assets/audio/hotel",
+ "sentence_count": 30,
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "I have a reservation under Kim.",
+   "ko": "김 이름으로 예약했어요."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "I would like to check in, please.",
+   "ko": "체크인하고 싶습니다."
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Here is my passport and credit card.",
+   "ko": "여기 제 여권과 신용카드입니다."
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Is breakfast included in the room rate?",
+   "ko": "객실 요금에 조식이 포함되어 있나요?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "What time is breakfast served?",
+   "ko": "조식은 몇 시에 나오나요?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "What is the Wi-Fi password?",
+   "ko": "와이파이 비밀번호가 뭐예요?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Which floor is my room on?",
+   "ko": "제 방은 몇 층에 있나요?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Where is the elevator?",
+   "ko": "엘리베이터가 어디에 있나요?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Can I get an extra room key?",
+   "ko": "방 열쇠 하나 더 받을 수 있을까요?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Could you help me with my luggage?",
+   "ko": "짐 옮기는 것 좀 도와주시겠어요?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Could I have a room with a nice view?",
+   "ko": "전망이 좋은 방으로 받을 수 있을까요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Can I request a quiet room?",
+   "ko": "조용한 방으로 요청할 수 있나요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "Can we have two extra towels, please?",
+   "ko": "수건 두 장만 더 주시겠어요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "The air conditioner is not working.",
+   "ko": "에어컨이 작동하지 않아요."
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "There is no hot water in the shower.",
+   "ko": "샤워기에서 뜨거운 물이 안 나와요."
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Could you clean our room today?",
+   "ko": "오늘 방 청소 좀 해주시겠어요?"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Please do not disturb us this morning.",
+   "ko": "오늘 아침에는 방해하지 말아 주세요."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "I locked myself out of my room.",
+   "ko": "방 키를 안에 두고 문이 잠겼어요."
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Can I order room service now?",
+   "ko": "지금 룸서비스 주문할 수 있나요?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Where is the swimming pool?",
+   "ko": "수영장이 어디에 있나요?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "Is there a convenience store nearby?",
+   "ko": "근처에 편의점이 있나요?"
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "What time is check-out?",
+   "ko": "체크아웃은 몇 시인가요?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Can I have a late check-out?",
+   "ko": "체크아웃을 조금 늦출 수 있을까요?"
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "I would like to check out now.",
+   "ko": "지금 체크아웃하려고 합니다."
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "Can you keep my bags until five?",
+   "ko": "5시까지 제 짐을 맡아주실 수 있나요?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Could you call a taxi for me?",
+   "ko": "택시 좀 불러주시겠어요?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "How far is the airport from here?",
+   "ko": "여기서 공항까지 얼마나 먼가요?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "May I have a receipt, please?",
+   "ko": "영수증 좀 받을 수 있을까요?"
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "I left my charger in the room.",
+   "ko": "방에 충전기를 두고 나왔어요."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Thank you for the wonderful stay.",
+   "ko": "편안하게 잘 지내다 갑니다, 감사합니다."
+  }
+ ]
+}

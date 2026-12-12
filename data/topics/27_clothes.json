@@ -1,0 +1,197 @@
+{
+ "num": 27,
+ "id": "clothes",
+ "title_ko": "옷 사기",
+ "title_en": "Buying Clothes",
+ "emoji": "👕",
+ "category": "쇼핑",
+ "color": "#EDE9FE",
+ "ink": "#6D28D9",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_27.png",
+ "img_dir": "assets/img/clothes",
+ "audio_dir": "assets/audio/clothes",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "I'm looking for a winter jacket.",
+   "ko": "겨울용 재킷을 찾고 있어요."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Could you show me that jacket in the window?",
+   "ko": "쇼윈도에 있는 저 재킷 좀 보여 주시겠어요?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "Can I try this on?",
+   "ko": "이거 입어 봐도 될까요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Where is the fitting room?",
+   "ko": "탈의실이 어디에 있나요?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "Do you have this in a medium?",
+   "ko": "이거 미디엄 사이즈 있나요?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "I think I need a bigger size.",
+   "ko": "더 큰 사이즈가 필요한 것 같아요."
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "This is too tight around the shoulders.",
+   "ko": "어깨 부분이 너무 끼네요."
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "This one fits perfectly.",
+   "ko": "이건 딱 맞아요."
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "Does this come in a different color?",
+   "ko": "이거 다른 색상으로도 나오나요?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "I'd like to see this one in black, please.",
+   "ko": "이거 검은색으로 보고 싶어요."
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "How much are these jeans?",
+   "ko": "이 청바지 얼마예요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Is this machine washable?",
+   "ko": "이거 세탁기에 돌려도 되나요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "What is this made of?",
+   "ko": "이거 어떤 소재로 만들어졌나요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "It's one hundred percent cotton, right?",
+   "ko": "순면 100퍼센트 맞나요?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "Can I return it if it doesn't fit?",
+   "ko": "안 맞으면 반품할 수 있나요?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "I'll take two of these.",
+   "ko": "이거 두 개로 할게요."
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "These pants are too long.",
+   "ko": "이 바지가 너무 길어요."
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "Could you shorten the sleeves?",
+   "ko": "소매를 조금 줄여 주시겠어요?"
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "Is there a tailor shop near here?",
+   "ko": "이 근처에 수선집이 있나요?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "I need a dress for a wedding.",
+   "ko": "결혼식에 입을 원피스가 필요해요."
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "I like this style, but I want it in a lighter color.",
+   "ko": "디자인은 마음에 드는데 더 밝은 색이면 좋겠어요."
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Is this the new collection?",
+   "ko": "이거 신상품인가요?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "Is this on sale too?",
+   "ko": "이것도 할인되나요?"
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Could you put it in a bag for me?",
+   "ko": "이거 봉투에 담아 주시겠어요?"
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "I'd like to exchange this shirt for a larger size.",
+   "ko": "이 셔츠를 더 큰 사이즈로 교환하고 싶어요."
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "There's a small stain on this one.",
+   "ko": "이거에 작은 얼룩이 있어요."
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "Do you have this in a set with pants?",
+   "ko": "이거 바지랑 세트로도 있나요?"
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "I'll look around a little more.",
+   "ko": "조금 더 둘러볼게요."
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "This color looks good on me, right?",
+   "ko": "이 색이 저한테 어울리죠?"
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "I'll take it. Please wrap it nicely.",
+   "ko": "이걸로 할게요. 예쁘게 포장해 주세요."
+  }
+ ]
+}

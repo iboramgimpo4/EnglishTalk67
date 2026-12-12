@@ -8,10 +8,10 @@
  "color": "#FEF3C7",
  "ink": "#B45309",
  "active": true,
+ "sentence_count": 30,
  "icon": "assets/icons/topic_90.png",
  "img_dir": "assets/img/travelplan",
  "audio_dir": "assets/audio/travelplan",
- "sentence_count": 30,
  "sentences": [
   {
    "idx": 1,

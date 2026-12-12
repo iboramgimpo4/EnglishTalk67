@@ -1,0 +1,197 @@
+{
+ "num": 36,
+ "id": "findinghome",
+ "title_ko": "집 구하기",
+ "title_en": "Finding a Home",
+ "emoji": "🏠",
+ "category": "생활",
+ "color": "#DCFCE7",
+ "ink": "#15803D",
+ "active": true,
+ "sentence_count": 30,
+ "icon": "assets/icons/topic_36.png",
+ "img_dir": "assets/img/findinghome",
+ "audio_dir": "assets/audio/findinghome",
+ "sentences": [
+  {
+   "idx": 1,
+   "img": "01.jpg",
+   "en": "I'm looking for a place near the subway.",
+   "ko": "지하철 근처에 있는 집을 찾고 있어요."
+  },
+  {
+   "idx": 2,
+   "img": "02.jpg",
+   "en": "Is this apartment still available?",
+   "ko": "이 아파트 아직 구할 수 있나요?"
+  },
+  {
+   "idx": 3,
+   "img": "03.jpg",
+   "en": "How much is the deposit?",
+   "ko": "보증금이 얼마예요?"
+  },
+  {
+   "idx": 4,
+   "img": "04.jpg",
+   "en": "Is the rent negotiable?",
+   "ko": "월세 조정이 가능한가요?"
+  },
+  {
+   "idx": 5,
+   "img": "05.jpg",
+   "en": "How many bedrooms does it have?",
+   "ko": "방이 몇 개예요?"
+  },
+  {
+   "idx": 6,
+   "img": "06.jpg",
+   "en": "When can I come see it?",
+   "ko": "언제 보러 갈 수 있어요?"
+  },
+  {
+   "idx": 7,
+   "img": "07.jpg",
+   "en": "Could we see the place this afternoon?",
+   "ko": "오늘 오후에 집을 볼 수 있을까요?"
+  },
+  {
+   "idx": 8,
+   "img": "08.jpg",
+   "en": "Is it close to a bus stop?",
+   "ko": "버스 정류장과 가까운가요?"
+  },
+  {
+   "idx": 9,
+   "img": "09.jpg",
+   "en": "How long does it take to get downtown?",
+   "ko": "시내까지 얼마나 걸려요?"
+  },
+  {
+   "idx": 10,
+   "img": "10.jpg",
+   "en": "Is the building pet-friendly?",
+   "ko": "이 건물은 반려동물 키워도 되나요?"
+  },
+  {
+   "idx": 11,
+   "img": "11.jpg",
+   "en": "Are utilities included in the rent?",
+   "ko": "월세에 공과금이 포함돼 있나요?"
+  },
+  {
+   "idx": 12,
+   "img": "12.jpg",
+   "en": "Is there a parking space?",
+   "ko": "주차 공간이 있나요?"
+  },
+  {
+   "idx": 13,
+   "img": "13.jpg",
+   "en": "What floor is it on?",
+   "ko": "몇 층이에요?"
+  },
+  {
+   "idx": 14,
+   "img": "14.jpg",
+   "en": "Is there a security guard in the building?",
+   "ko": "건물에 경비원이 있나요?"
+  },
+  {
+   "idx": 15,
+   "img": "15.jpg",
+   "en": "How long is the lease?",
+   "ko": "계약 기간은 얼마나 되나요?"
+  },
+  {
+   "idx": 16,
+   "img": "16.jpg",
+   "en": "Can I pay the rent monthly?",
+   "ko": "월세는 매달 내면 되나요?"
+  },
+  {
+   "idx": 17,
+   "img": "17.jpg",
+   "en": "Is the kitchen furnished?",
+   "ko": "주방에 가구가 갖춰져 있나요?"
+  },
+  {
+   "idx": 18,
+   "img": "18.jpg",
+   "en": "Does it come with a washing machine?",
+   "ko": "세탁기도 딸려 있나요?"
+  },
+  {
+   "idx": 19,
+   "img": "19.jpg",
+   "en": "How old is the building?",
+   "ko": "이 건물은 지은 지 얼마나 됐어요?"
+  },
+  {
+   "idx": 20,
+   "img": "20.jpg",
+   "en": "Is the water pressure okay?",
+   "ko": "수압은 괜찮은가요?"
+  },
+  {
+   "idx": 21,
+   "img": "21.jpg",
+   "en": "Could I have a look at the contract first?",
+   "ko": "계약서를 먼저 볼 수 있을까요?"
+  },
+  {
+   "idx": 22,
+   "img": "22.jpg",
+   "en": "Are there any extra fees?",
+   "ko": "추가로 드는 비용이 있나요?"
+  },
+  {
+   "idx": 23,
+   "img": "23.jpg",
+   "en": "I'd like to think about it for a day.",
+   "ko": "하루만 생각해 볼게요."
+  },
+  {
+   "idx": 24,
+   "img": "24.jpg",
+   "en": "Is the neighborhood quiet at night?",
+   "ko": "밤에 이 동네는 조용한가요?"
+  },
+  {
+   "idx": 25,
+   "img": "25.jpg",
+   "en": "How far is the nearest supermarket?",
+   "ko": "가장 가까운 마트가 얼마나 멀어요?"
+  },
+  {
+   "idx": 26,
+   "img": "26.jpg",
+   "en": "Can I move in next month?",
+   "ko": "다음 달에 들어갈 수 있나요?"
+  },
+  {
+   "idx": 27,
+   "img": "27.jpg",
+   "en": "I'd like to sign the lease.",
+   "ko": "계약서에 서명하고 싶어요."
+  },
+  {
+   "idx": 28,
+   "img": "28.jpg",
+   "en": "Could you show me another place?",
+   "ko": "다른 집도 보여 주시겠어요?"
+  },
+  {
+   "idx": 29,
+   "img": "29.jpg",
+   "en": "The place looks smaller than the photos.",
+   "ko": "사진보다 집이 작아 보이네요."
+  },
+  {
+   "idx": 30,
+   "img": "30.jpg",
+   "en": "Thank you, I'll call you back.",
+   "ko": "감사합니다, 다시 연락드릴게요."
+  }
+ ]
+}
