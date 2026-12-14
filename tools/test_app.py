@@ -373,11 +373,24 @@ AUDIO_SPY = r"""
 (function () {
   var A = window.Audio;
   window.__AUDIO = [];
+  window.__RATES = [];          /* 실제로 재생기에 걸린 playbackRate 기록 */
   window.Audio = function (src) {
     window.__AUDIO.push(String(src));
     return new A(src);
   };
   window.Audio.prototype = A.prototype;
+  try {
+    var d = Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, 'playbackRate');
+    Object.defineProperty(HTMLMediaElement.prototype, 'playbackRate', {
+      configurable: true,
+      get: function () { return (d && d.get) ? d.get.call(this) : this.__pr; },
+      set: function (v) {
+        if (d && d.set) d.set.call(this, v);
+        this.__pr = v;
+        window.__RATES.push({ src: String(this.currentSrc || this.src || ''), rate: v });
+      }
+    });
+  } catch (e) {}
 })();
 """
 
@@ -756,7 +769,163 @@ def desktop(browser):
 
 
 # ══════════════════════════════════════════════════════════════
+# 2-2. 2바퀴 완주 → 차수 4회 갱신 · 연습 로그 한 줄
+# ══════════════════════════════════════════════════════════════
+def two_laps(browser):
+    """문장 3개짜리 시험용 토픽으로 2바퀴(0.85× 2회 → 1× 2회)를 실제로 끝까지 돌린다."""
+    ctx, page = new_page(browser, S2, viewport={"width": 1280, "height": 800})
+    page.add_init_script(AUDIO_SPY)
+    page.goto(BASE + "/index.html?fast=1", wait_until="load")
+    page.wait_for_selector(".topic-card")
+
+    page.evaluate("""() => {
+      window.CONV_DATA.topics.push({
+        num: 99, id: 'zz_speedcheck', title_ko: '배속 확인용', title_en: 'Speed Check', emoji: '🧪',
+        category: '일상', active: true, sentence_count: 3,
+        img_dir: 'assets/img/zz_speedcheck', audio_dir: 'assets/audio/zz_speedcheck',
+        sentences: [
+          { idx: 1, img: '01.jpg', en: 'One test sentence here.', ko: '하나' },
+          { idx: 2, img: '02.jpg', en: 'Two test sentences here.', ko: '둘' },
+          { idx: 3, img: '03.jpg', en: 'Three test sentences here.', ko: '셋' }
+        ]
+      });
+    }""")
+    page.evaluate("window.App.openTopic('zz_speedcheck')")
+    page.wait_for_selector("#screen-practice:not([hidden])")
+    page.wait_for_timeout(250)
+    page.evaluate("window.__CALLS.writes = []")
+    page.evaluate("window.__RATES = []")
+
+    page.click("#startBtn")
+    page.wait_for_function("() => window.App.auto.running === true", timeout=8000)
+    page.wait_for_selector("#modalRoot .modal", timeout=120000)
+
+    r = page.evaluate("window.__RATES.map(function (x) { return x.rate; })")
+    title2 = page.locator("#modalRoot .modal h3").inner_text()
+    rec2 = page.evaluate("((window.ConvStore.all()['zz_speedcheck'] || {}).practice) || null")
+    check("2바퀴: 12회 재생이 0.85× 6회 → 1× 6회 순서",
+          len(r) == 12 and all(abs(x - 0.85) < 0.001 for x in r[:6]) and all(abs(x - 1) < 0.001 for x in r[6:]),
+          r)
+    check("2바퀴: 완주하면 차수가 4회로 갱신", bool(rec2) and rec2.get("reps") == 4, rec2)
+    check("2바퀴: 완주 안내는 '4회 따라 말하기 끝'", "4회 따라 말하기 끝" in title2, title2)
+    shot(page, "44_four_reps_modal.png")
+    log2 = page.evaluate("window.__CALLS.writes.filter(w => w.table === 'conv_practice_log' && w.row.topic_id === 'zz_speedcheck')")
+    check("2바퀴: 연습 로그는 한 줄만(1바퀴·완주 중복 없음)", len(log2) == 1, f"{len(log2)}건")
+    # 시험용 토픽의 음원·사진은 없으므로 404 는 뺀다
+    errs2 = [e for e in page.errors if "404" not in e]
+    check("2바퀴: 콘솔 에러 0건(404 제외)", len(errs2) == 0, "; ".join(errs2[:5]))
+    ctx.close()
+
+
+# ══════════════════════════════════════════════════════════════
+# 2-3. 배속 규칙: 1회차 0.85× → 2회차 1× · 빠르게만 한 바퀴도 연습 완료 · 게임 1.0×
+# ══════════════════════════════════════════════════════════════
+def speed_rules(browser):
+    ctx, page = new_page(browser, S2, viewport={"width": 1280, "height": 800})
+    page.add_init_script(AUDIO_SPY)
+    page.goto(BASE + "/index.html?fast=1", wait_until="load")
+    page.wait_for_selector(".topic-card")
+
+    def rates():
+        return page.evaluate("window.__RATES.map(function (r) { return r.rate; })")
+
+    def reset_rates():
+        page.evaluate("window.__RATES = []")
+
+    # ① 배속 선택지: 기본 0.85×
+    sel = page.evaluate("""() => {
+      var s = document.querySelector('#rateSelect');
+      return { val: s.value, opts: Array.prototype.map.call(s.options, function (o) { return o.value; }) };
+    }""")
+    check("배속: 선택지 0.85·1·1.25 이고 기본 0.85×",
+          sel["val"] == "0.85" and sel["opts"] == ["0.85", "1", "1.25"], sel)
+
+    page.evaluate("window.App.openTopic('family')")
+    page.wait_for_selector("#screen-practice:not([hidden])")
+    page.wait_for_timeout(250)
+    check("배속: 연습 화면에 '빠르게(1×)만 시작' 보조 버튼",
+          page.locator("#fastBtn").is_visible() and "1×" in page.locator("#fastBtn").inner_text(),
+          page.locator("#fastBtn").inner_text())
+
+    # ② 문장을 직접 눌러 들을 때도 0.85×
+    reset_rates()
+    page.click("#pList .sitem[data-i='2']")
+    page.wait_for_timeout(400)
+    r = rates()
+    check("배속: 문장 터치 재생은 0.85×", bool(r) and abs(r[-1] - 0.85) < 0.001, r[-3:])
+
+    # ③ 시작하기 → 1회차는 0.85×
+    reset_rates()
+    page.click("#startBtn")
+    page.wait_for_function("() => window.App.auto.running === true", timeout=8000)
+    page.wait_for_timeout(320)
+    r = rates()
+    detail = page.locator("#autoDetail").inner_text()
+    check("자동진행 1회차: 0.85× 로 재생", bool(r) and abs(r[0] - 0.85) < 0.001, r[:4])
+    check("자동진행 1회차: 진행 배너에 '1회차(0.85×)'", "1회차(0.85×)" in detail, detail)
+    page.click("#autoStop")
+    page.wait_for_timeout(220)
+
+    # ④ 빠르게(1×)만 시작 → 2회차 1× 부터, 1회차는 돌지 않음
+    reset_rates()
+    page.click("#fastBtn")
+    page.wait_for_function("() => window.App.auto.running === true", timeout=8000)
+    page.wait_for_timeout(320)
+    r = rates()
+    detail2 = page.locator("#autoDetail").inner_text()
+    check("빠른 시작: 2회차(pass 2)부터 시작", page.evaluate("window.App.auto.cur.pass") == 2,
+          page.evaluate("window.App.auto.cur.pass"))
+    check("빠른 시작: 1.0× 로 재생", bool(r) and abs(r[0] - 1) < 0.001, r[:4])
+    check("빠른 시작: 진행 배너에 '2회차(1×)'", "2회차(1×)" in detail2, detail2)
+
+    # ⑤ 일시정지 → 다시 진행해도 자동 진행 상태가 꼬이지 않음
+    page.click("#autoPause")
+    page.wait_for_timeout(200)
+    check("일시정지: 멈춰 있고 진행 바는 그대로",
+          page.evaluate("window.App.auto.paused === true && window.App.auto.running === true")
+          and page.locator("#autoBar").is_visible(),
+          page.locator("#autoPhase").inner_text())
+    page.click("#autoPause")
+    page.wait_for_timeout(300)
+    check("다시 진행: 일시정지가 풀리고 같은 회차에서 이어짐",
+          page.evaluate("window.App.auto.paused === false && window.App.auto.running === true")
+          and page.evaluate("window.App.auto.cur.pass") == 2,
+          page.evaluate("window.App.auto.cur.pass"))
+    page.click("#autoStop")
+    page.wait_for_timeout(220)
+
+    # ⑥ 빠르게만 한 바퀴를 끝내도 연습 완료로 저장 (마지막 두 문장으로 짧게)
+    page.evaluate("window.App.openTopic('weathertalk')")
+    page.wait_for_selector("#screen-practice:not([hidden])")
+    page.wait_for_timeout(250)
+    page.evaluate("window.__CALLS.writes = []")
+    page.evaluate("window.App.startFresh({ pass: 2, i: 28 })")
+    page.wait_for_selector("#modalRoot .modal", timeout=40000)
+    title = page.locator("#modalRoot .modal h3").inner_text()
+    rec = page.evaluate("((window.ConvStore.all()['weathertalk'] || {}).practice) || null")
+    check("빠르게 1바퀴: 연습 완료로 저장", bool(rec) and rec.get("done") is True, rec)
+    check("빠르게 1바퀴: 저장 차수는 2회", bool(rec) and rec.get("reps") == 2, rec)
+    check("빠르게 1바퀴: 완료 안내도 '한 바퀴'", "한 바퀴" in title, title)
+    shot(page, "43_fast_one_lap_modal.png")
+    page.evaluate("window.App.closeModal()")
+    page.wait_for_timeout(200)
+
+    # ⑦ 게임 음성은 배속 선택과 무관하게 언제나 1.0×
+    page.select_option("#rateSelect", "1.25")
+    page.wait_for_timeout(120)
+    reset_rates()
+    page.evaluate("document.querySelector('#gameStart').click()")  # 강조 애니메이션 때문에 좌표 클릭 대신
+    page.wait_for_timeout(1200)
+    r = rates()
+    check("게임 음성: 배속을 1.25× 로 바꿔도 언제나 1.0×",
+          bool(r) and all(abs(x - 1) < 0.001 for x in r), r[:5])
+    check("배속 규칙: 콘솔 에러 0건", len(page.errors) == 0, "; ".join(page.errors[:5]))
+    ctx.close()
+
+
+# ══════════════════════════════════════════════════════════════
 # 3. 모바일
+
 # ══════════════════════════════════════════════════════════════
 def app_icon(browser):
     """앱 아이콘·manifest·파비콘 연결 (홈 화면에 추가했을 때 검은 모서리 없이 보라색으로 꾹 차는지)."""
@@ -918,25 +1087,6 @@ def badge_rule(browser):
     check("게임 수: reply·roleplay 기록이 없어도 countries 는 전체 완료",
           page.evaluate("!(window.ConvStore.all()['countries'].reply) && !(window.ConvStore.all()['countries'].roleplay)"),
           "없음")
-
-    # ⑥ 2바퀴까지 마치면 차수 4회로 갱신되고 연습 로그는 한 번만
-    page.evaluate("window.App.openTopic('greetings')")
-    page.wait_for_selector("#screen-practice:not([hidden])")
-    page.wait_for_timeout(200)
-    page.evaluate("window.__CALLS.writes = []")
-    page.click("#pList .sitem[data-i='28']")
-    page.wait_for_timeout(150)
-    page.click("#resumeBtn")
-    page.wait_for_function("() => window.App.auto.pass === 2", timeout=60000)
-    page.evaluate("window.App.finishAuto()")
-    page.wait_for_timeout(300)
-    rec2 = page.evaluate("((window.ConvStore.all()['greetings'] || {}).practice) || null")
-    check("2바퀴: 완주하면 차수가 4회로 갱신", bool(rec2) and rec2.get("reps") == 4, rec2)
-    log2 = page.evaluate("window.__CALLS.writes.filter(w => w.table === 'conv_practice_log' && w.row.topic_id === 'greetings')")
-    check("2바퀴: 연습 로그는 한 줄만(1바퀴·완주 중복 없음)", len(log2) == 1, f"{len(log2)}건")
-    if page.locator("#modalRoot .modal").count():
-        page.click("#modalRoot .m-btns .btn-ghost:last-child") if page.locator("#modalRoot .m-btns .btn-ghost").count() >= 2 else None
-        page.evaluate("window.App.closeModal()")
 
     check("✓ 배지: 콘솔 에러 0건", len(page.errors) == 0, "; ".join(page.errors[:5]))
     ctx.close()
@@ -1407,21 +1557,31 @@ def roleplay_game(browser):
     ctx.close()
 
 
+SCENARIOS = [
+    ("auth", auth_flow),
+    ("desktop", desktop),
+    ("reply", reply_game),
+    ("roleplay", roleplay_game),
+    ("icon", app_icon),
+    ("badge", badge_rule),
+    ("twolaps", two_laps),
+    ("speed", speed_rules),
+    ("mobile", mobile),
+    ("mobile_login", mobile_login),
+]
+
+
 def main():
     subprocess.run([sys.executable, os.path.join(ROOT, "tools", "build_manifest.py")], check=False)
+    want = [a for a in sys.argv[1:] if not a.startswith("-")]
+    todo = [(n, f) for n, f in SCENARIOS if not want or n in want]
     server = start_server()
     try:
         with sync_playwright() as p:
             browser = p.chromium.launch()
             try:
-                auth_flow(browser)
-                desktop(browser)
-                reply_game(browser)
-                roleplay_game(browser)
-                app_icon(browser)
-                badge_rule(browser)
-                mobile(browser)
-                mobile_login(browser)
+                for _n, fn in todo:
+                    fn(browser)
             finally:
                 browser.close()
     finally:

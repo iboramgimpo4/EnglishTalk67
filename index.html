@@ -138,8 +138,8 @@
         <div class="practice-side-tools">
           <label class="rate">
             배속
-            <select id="rateSelect">
-              <option value="0.75">0.75×</option>
+            <select id="rateSelect" title="문장을 다시 들을 때의 배속">
+              <option value="0.85" selected>0.85×</option>
               <option value="1">1×</option>
               <option value="1.25">1.25×</option>
             </select>
@@ -149,14 +149,17 @@
 
       <!-- 화면을 열면 바로 보이는 시작 버튼과 게임 시작 버튼 -->
       <div class="practice-top" id="practiceTop">
-        <button class="btn-start" id="startBtn" type="button">
-          <span class="bs-ico">▶</span>
-          <span class="bs-text"><b>시작하기</b><i>2회씩 2바퀴 · 모두 4회 따라 말하기 (자동재생)</i></span>
-        </button>
-        <button class="btn-resume" id="resumeBtn" type="button" hidden>
-          <span class="bs-ico">↻</span>
-          <span class="bs-text"><b>이어서 자동재생</b><i id="resumeNote">멈춘 문장부터 다시 시작해요</i></span>
-        </button>
+        <div class="start-col">
+          <button class="btn-start" id="startBtn" type="button">
+            <span class="bs-ico">▶</span>
+            <span class="bs-text"><b>시작하기</b><i>천천히 0.85× 2회 → 빠르게 1× 2회 (자동진행)</i></span>
+          </button>
+          <button class="btn-resume" id="resumeBtn" type="button" hidden>
+            <span class="bs-ico">↻</span>
+            <span class="bs-text"><b>이어서 자동재생</b><i id="resumeNote">멈춘 문장부터 다시 시작해요</i></span>
+          </button>
+          <button class="btn-fast" id="fastBtn" type="button">⚡ 빠르게(1×)만 시작 · 문장마다 2회</button>
+        </div>
         <div class="game-cta">
           <button class="btn-game" id="gameStart" type="button">🎮 게임 시작</button>
           <span class="game-cta-note" id="gameCtaNote">게임은 언제든 시작할 수 있어요</span>

@@ -183,7 +183,7 @@
     play: function (url, opts) {
       var self = this;
       opts = opts || {};
-      var rate = opts.rate || this.rate || 1;
+      var rate = opts.rate || 1;   /* 게임 음성은 항상 1.0× (Sound.rate 를 타지 않음) */
       return new Promise(function (resolve) {
         var done = false;
         var timer = null;
@@ -488,7 +488,7 @@
 
   /* ── 1. 구문 연습 ──────────────────────────────────── */
   var P = { topic: null, idx: 0, completed: false };
-  var Auto = { token: 0, running: false, paused: false, pass: 1, cur: null, from: null };
+  var Auto = { token: 0, running: false, paused: false, pass: 1, cur: null, from: null, laps: 0 };
 
   /* 따라 말하기 대기 시간 — 문장 재생 뒤 기다리는 텀을 조금 줄였다(약 1/4) */
   function talkTime(en) {
@@ -526,6 +526,7 @@
     P.pracSaved = P.completed;
     Auto.cur = null;
     Auto.from = null;
+    Auto.laps = 0;
     $('#practiceTopic').textContent = t.title_en;
     $('#pList').innerHTML = t.sentences.map(function (s, i) {
       return '' +
@@ -572,6 +573,7 @@
   function updateStartButtons() {
     var start = $('#startBtn');
     var resume = $('#resumeBtn');
+    var fast = $('#fastBtn');
     var game = $('#gameStart');
     if (!start) return;
     var doneN = P.topic ? gamesDone(P.topic) : 0;
@@ -580,16 +582,23 @@
       start.querySelector('b').textContent = '자동재생 멈추기';
       start.querySelector('i').textContent = '다른 문장을 누르면 바로 멈춰요';
       resume.hidden = true;
+      if (fast) fast.hidden = true;
     } else {
       start.classList.remove('on');
       start.querySelector('b').textContent = '시작하기';
       start.querySelector('i').textContent = P.completed
-        ? '2회씩 2바퀴 · 4회 따라 말하기 (한 번 더 들을 수 있어요)'
-        : '2회씩 2바퀴 · 모두 4회 따라 말하기 (자동재생)';
+        ? '천천히 0.85× · 빠르게 1× (한 번 더 들을 수 있어요)'
+        : '천천히 0.85× 2회 → 빠르게 1× 2회 (자동진행)';
+      if (fast) {
+        fast.hidden = false;
+        fast.textContent = P.completed
+          ? '⚡ 빠르게(1×)로 한 바퀴 더'
+          : '⚡ 빠르게(1×)만 시작 · 문장마다 2회';
+      }
       if (Auto.from) {
         resume.hidden = false;
         $('#resumeNote').textContent = (Auto.from.i + 1) + '번 문장 · ' +
-          (Auto.from.pass === 2 ? '2회차' : '1회차') + '부터 이어서';
+          (Auto.from.pass === 2 ? '2회차(1×)' : '1회차(0.85×)') + '부터 이어서';
       } else {
         resume.hidden = true;
       }
@@ -630,8 +639,13 @@
 
   function rateValue() {
     var v = parseFloat($('#rateSelect').value);
-    return isFinite(v) ? v : 1;
+    return isFinite(v) ? v : 0.85;
   }
+
+  /* 자동진행 배속 — 1회차는 천천히 0.85×, 2회차는 빠르게 1× */
+  var PASS_RATE = { 1: 0.85, 2: 1 };
+  function passRate(pass) { return PASS_RATE[pass] || PASS_RATE[1]; }
+  function passTag(pass) { return pass === 2 ? '2회차(1×)' : '1회차(0.85×)'; }
 
   function setAutoCount(text, ratio) {
     var c = $('#autoCount');
@@ -679,6 +693,11 @@
     if (li) li.classList.toggle(cls, !!on);
   }
 
+  function startFresh(from) {
+    Auto.laps = 0;
+    startAuto(from);
+  }
+
   function startAuto(from) {
     if (Auto.running) return;
     var at = from || { pass: 1, i: 0 };
@@ -701,6 +720,8 @@
     var startPass = at.pass, startIdx = at.i;
     for (var pass = startPass; pass <= 2; pass++) {
       Auto.pass = pass;
+      var rate = passRate(pass);
+      var tag = passTag(pass);
       var begin = (pass === startPass) ? startIdx : 0;
       for (var i = begin; i < n; i++) {
         if (!autoAlive(token)) return;
@@ -708,23 +729,25 @@
         selectSentence(i, false);
         for (var rep = 1; rep <= 2; rep++) {
           if (!autoAlive(token)) return;
-          setAutoPhase('LISTEN', (pass === 1 ? '1회차' : '2회차') + ' · ' + (i + 1) + '/' + n + '문장 · ' + rep + '/2회 따라 말하기');
+          setAutoPhase('LISTEN', tag + ' · ' + (i + 1) + '/' + n + '문장 · ' + rep + '/2회 따라 말하기');
           setAutoCount('🔊', 1);
           markListItem(i, 'listening', true);
-          await Sound.play(audioUrl(t, t.sentences[i]), { rate: rateValue(), text: t.sentences[i].en });
+          await Sound.play(audioUrl(t, t.sentences[i]), { rate: rate, text: t.sentences[i].en });
           markListItem(i, 'listening', false);
           if (!autoAlive(token)) return;
           await waitWhilePaused(token);
           if (!autoAlive(token)) return;
-          setAutoPhase('SPEAK', '따라 말해 보세요 · ' + (pass === 1 ? '1회차' : '2회차') + ' · ' + rep + '/2');
+          setAutoPhase('SPEAK', '따라 말해 보세요 · ' + tag + ' · ' + rep + '/2');
           await countdown(talkTime(t.sentences[i].en), token);
           setAutoCount('✓', 1);
           await new Promise(function (r) { setTimeout(r, FAST ? 30 : 300); });
         }
         markListItem(i, 'done', true);
       }
-      /* 1바퀴를 마친 순간 → 연습 완료 저장 (2바퀴는 계속 이어서) */
-      if (pass === 1 && autoAlive(token)) markPracticeOneLap(t);
+      if (!autoAlive(token)) return;
+      Auto.laps = (Auto.laps || 0) + 1;
+      /* 천천히(1회차)든 빠르게(2회차)든 시작한 바퀴를 끝내면 연습 완료로 인정 (남은 바퀴는 이어서) */
+      if (pass === startPass) markPracticeOneLap(t);
     }
     if (!autoAlive(token)) return;
     finishAuto();
@@ -752,26 +775,33 @@
 
   function finishAuto() {
     var t = P.topic;
+    /* 이번에 마친 바퀴 수 — 직접 호출 등 정보가 없으면 두 바퀴로 본다 */
+    var laps = Auto.laps || 2;
+    var reps = 2 * laps;
+    var oneLap = laps <= 1;
     Auto.running = false;
     Auto.paused = false;
     Auto.token++;
     Auto.cur = null;
     Auto.from = null;
+    Auto.laps = 0;
     $('#autoBar').hidden = true;
     P.completed = true;
     if (window.ConvStore && t) {
       P.pracSaved = true;
-      window.ConvStore.mark(t.id, 'practice', { done: true, reps: 4, sentences: t.sentences.length });
+      window.ConvStore.mark(t.id, 'practice', { done: true, reps: reps, sentences: t.sentences.length });
     }
     Sound.sfx('finish');
     updateStartButtons();
     modal({
       emoji: '🎉',
-      title: '4회 따라 말하기 끝! 이제 게임으로!',
-      body: '30문장을 두 바퀴, 모두 네 번씩 따라 말했어요.<br>게임 1 · ' + GAMES[0].title + '부터 5개 게임을 이어서 해 볼까요?',
+      title: oneLap ? '한 바퀴 따라 말하기 끝! 이제 게임으로!' : '4회 따라 말하기 끝! 이제 게임으로!',
+      body: oneLap
+        ? '빠르게 1×로 한 바퀴, 문장마다 두 번씩 따라 말했어요.<br>게임 1 · ' + GAMES[0].title + '부터 5개 게임을 이어서 해 볼까요?'
+        : '천천히 0.85×로 한 바퀴, 빠르게 1×로 한 바퀴 — 모두 네 번씩 따라 말했어요.<br>게임 1 · ' + GAMES[0].title + '부터 5개 게임을 이어서 해 볼까요?',
       buttons: [
         { label: '게임 1 · 사진 퀴즈 시작', kind: 'primary', onClick: function () { openMode('quiz'); } },
-        { label: '한 번 더 듣기', kind: 'ghost', onClick: function () { startAuto({ pass: 1, i: 0 }); } },
+        { label: '한 번 더 듣기', kind: 'ghost', onClick: function () { startFresh({ pass: 1, i: 0 }); } },
         { label: '홈으로', kind: 'ghost', onClick: goHome },
       ],
     });
@@ -805,7 +835,12 @@
     });
     $('#startBtn').addEventListener('click', function () {
       if (Auto.running) { stopAuto(); return; }
-      startAuto({ pass: 1, i: 0 });
+      startFresh({ pass: 1, i: 0 });
+    });
+    /* 빠르게(1×)만 한 바퀴 — 이어서 천천히 회차는 돌지 않는다 */
+    $('#fastBtn').addEventListener('click', function () {
+      if (Auto.running) return;
+      startFresh({ pass: 2, i: 0 });
     });
     $('#resumeBtn').addEventListener('click', function () {
       if (Auto.running) return;
@@ -815,7 +850,6 @@
     $('#autoPause').addEventListener('click', pauseToggle);
     $('#autoStop').addEventListener('click', function () { stopAuto(); });
     $('#autoSkip').addEventListener('click', function () { stopAuto(); openMode('quiz'); });
-    $('#rateSelect').addEventListener('change', function () { Sound.rate = rateValue(); });
     $('#topicSearch').addEventListener('input', renderHome);
     $('#catChips').addEventListener('click', function (e) {
       var c = e.target.closest('.chip');
@@ -875,6 +909,9 @@
     showScreen: showScreen,
     stopAll: stopAll,
     rateValue: rateValue,
+    passRate: passRate,
+    startAuto: startAuto,
+    startFresh: startFresh,
     store: window.ConvStore,
   };
   window.App = App;

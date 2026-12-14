@@ -701,7 +701,16 @@ img{display:block;max-width:100%}
 .tiny-note{font-size:10.5px;color:#9ca3af;margin-top:12px;line-height:1.45}
 
 /* ── 구문 연습: 시작하기 · 이어서 · 게임 시작 ─────────── */
-.practice-top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:12px}
+.practice-top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:12px;align-items:start}
+.start-col{display:flex;flex-direction:column;gap:10px;min-width:0}
+.btn-fast{
+  align-self:flex-start;max-width:100%;
+  padding:8px 13px;border-radius:12px;font-size:12px;font-weight:800;letter-spacing:-.01em;
+  color:var(--blue-dark);background:#eef2ff;border:1px solid var(--blue-100);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.btn-fast:hover{background:#e0e7ff}
+.btn-fast:active{background:#c7d2fe}
 .btn-start,.btn-resume{
   display:flex;align-items:center;gap:14px;text-align:left;
   padding:16px 20px;border-radius:22px;color:#fff;
